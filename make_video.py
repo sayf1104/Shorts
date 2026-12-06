@@ -158,7 +158,9 @@ def stills(tl: dict, mp4: Path, dst: Path) -> None:
         w = s["words"][len(s["words"]) // 2] if s["words"] else None
         return (w["start"] + w["end"]) / 2 if w else (s["start"] + s["end"]) / 2
 
-    picks = [("1_hook", mid_word(sc[0])), ("2_midden", mid_word(sc[len(sc) // 2])), ("3_twist", mid_word(sc[-1]))]
+    kws = [w for w in sc[-1]["words"] if w.get("kw")]
+    twist_t = kws[-1]["start"] + 0.35 if kws else mid_word(sc[-1])  # óp de onthulling
+    picks = [("1_hook", mid_word(sc[0])), ("2_midden", mid_word(sc[len(sc) // 2])), ("3_twist", twist_t)]
     for name, t in picks:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.3f}", "-i", str(mp4), "-frames:v", "1",
                         str(dst / f"{name}_{t:.1f}s.png")], check=True)
