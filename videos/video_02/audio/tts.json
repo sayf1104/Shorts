@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "piper:en_US-ryan-high"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "piper:en_US-ryan-high"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "piper:en_US-ryan-high"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "piper:en_GB-jenny_dioco-medium"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
+    "engine": "piper:en_GB-northern_english_male-medium"
+  },
+  {
+    "id": 6,
+    "file": "audio/scene_06.wav",
+    "engine": "piper:en_US-ryan-high"
+  },
+  {
+    "id": 7,
+    "file": "audio/scene_07.wav",
+    "engine": "piper:en_GB-northern_english_male-medium"
+  },
+  {
+    "id": 8,
+    "file": "audio/scene_08.wav",
+    "engine": "piper:en_GB-jenny_dioco-medium"
+  },
+  {
+    "id": 9,
+    "file": "audio/scene_09.wav",
+    "engine": "piper:en_US-ryan-high"
+  }
+]

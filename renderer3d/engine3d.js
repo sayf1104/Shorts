@@ -1,0 +1,246 @@
+// =====================================================================
+//  3D-ENGINE — zelfde timeline.json als 2D, maar gerenderd met three.js.
+//  Camera-shots, keyword-punches, 'POOF'-transformaties (liegen = eten worden),
+//  en de gedeelde overlay (ondertitels/kopregel/FX) uit renderer/overlay.js.
+// =====================================================================
+import * as THREE from "three";
+import { BUILDERS, FOODS, PROP_BUILDERS, mat } from "./characters3d.js";
+import { buildWorld, buildFork, SET_PROPS } from "./world3d.js";
+
+const W = 1080, H = 1920;
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.NeutralToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 120);
+buildWorld(scene);
+
+// Alle modellen één keer bouwen; per frame alleen tonen/plaatsen.
+const MODELS = {};
+for (const [k, b] of Object.entries(BUILDERS)) MODELS[k] = b();
+for (const [k, b] of Object.entries(FOODS)) MODELS[k] = b();
+for (const [k, b] of Object.entries(PROP_BUILDERS)) MODELS[k] = b();
+for (const [k, b] of Object.entries(SET_PROPS)) MODELS[k] = b();
+for (const m of Object.values(MODELS)) { m.group.visible = false; scene.add(m.group); }
+const fork = buildFork(); fork.visible = false; scene.add(fork);
+
+// rookwolk voor de transformatie
+const puffMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 1 });
+const puffs = [];
+for (let k = 0; k < 18; k++) {
+  const p = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), puffMat);
+  const a = (k / 18) * Math.PI * 2, b = Math.sin(k * 2.3) * 0.9;
+  p.userData.dir = new THREE.Vector3(Math.cos(a) * Math.cos(b), Math.sin(b) * 0.8 + 0.3, Math.sin(a) * Math.cos(b));
+  p.visible = false; scene.add(p); puffs.push(p);
+}
+
+let TLd = null;
+const FOOD_OF = {};   // wie -> foodmodel, uit de poof-events
+
+// ---------------------------------------------------------------------
+function layout(sc) {
+  const items = [...sc.cast.map((id) => ({ kind: "char", id })), ...(sc.prop ? [{ kind: "prop", id: sc.prop }] : [])];
+  const xs = { 1: [0], 2: [-0.85, 0.85], 3: [-1.4, 0, 1.4] }[items.length] || [0];
+  return items.map((it, k) => ({ ...it, x: xs[k], rotY: items.length > 1 ? (xs[k] < 0 ? 0.32 : -0.32) : 0 }));
+}
+
+function poofOf(id) { return TLd.events.find((e) => e.type === "poof" && e.who === id); }
+function modelFor(it, t) {
+  if (it.kind === "prop") return MODELS[it.id];
+  const p = poofOf(it.id);
+  return p && t >= p.t + 0.1 ? MODELS[p.into] : MODELS[it.id];
+}
+function headWorld(it, t) {
+  const m = modelFor(it, t);
+  return new THREE.Vector3(it.x, m.headY, 0);
+}
+
+function planShots(sc) {
+  const chars = sc.items.filter((i) => i.kind === "char");
+  const speaker = chars.find((c) => c.id === sc.speaker);
+  const prop = sc.items.find((i) => i.kind === "prop");
+  const listener = chars.find((c) => c !== speaker);
+  const main = speaker || prop || chars[0];
+  const shots = [];
+  const firstType = sc.camera === "punch" ? "close" : sc.items.length > 1 ? "wide" : "medium";
+  shots.push({ t: sc.start, type: firstType, target: firstType === "wide" ? null : main });
+  const cycle = sc.items.length > 1
+    ? [{ type: "close", target: speaker || chars[0] }, { type: "medium", target: listener || chars[0] }, { type: "wide", target: null }]
+    : [{ type: "close", target: main }, { type: "wide", target: null }, { type: "medium", target: main }];
+  let ci = firstType === "close" ? 1 : 0, last = sc.start;
+  sc.words.forEach((w, k) => {
+    const prev = sc.words[k - 1];
+    const afterPunct = prev && /[.,!?…]$/.test(prev.word);
+    if (w.start - last >= (afterPunct ? 0.9 : 1.4) && sc.end - w.start > 0.6 && !w.kw) {
+      shots.push({ t: w.start - 0.03, ...cycle[ci++ % cycle.length] });
+      last = w.start;
+    }
+  });
+  // transformatie in deze scène: harde cut naar close-up op wie verandert
+  const poof = TLd.events.find((e) => e.type === "poof" && e.t >= sc.start && e.t < sc.end);
+  if (poof) {
+    const who = sc.items.find((i) => i.id === poof.who);
+    if (who) shots.push({ t: poof.t - 0.05, type: "close", target: who, poof: true });
+  }
+  if (sc.twist) {
+    const kw = sc.words.filter((w) => w.kw).pop();
+    if (kw) shots.push({ t: kw.start - 0.02, type: "twist", target: null });
+  }
+  shots.sort((a, b) => a.t - b.t);
+  shots.forEach((s, k) => (s.side = [0, 1, -1][k % 3]));
+  return shots;
+}
+
+function setup(tl) {
+  TLd = tl; window.TL = tl;   // overlay.js gebruikt een globale TL
+  let kwCount = 0;
+  for (const sc of tl.scenes) {
+    sc.items = layout(sc);
+    for (const w of sc.words) if (w.kw) w.kwIndex = kwCount++;
+    sc.shots = planShots(sc);
+  }
+}
+
+function sceneAt(t) {
+  const s = TLd.scenes;
+  for (let i = 0; i < s.length; i++) if (t < s[i].end || i === s.length - 1) return { sc: s[i], i };
+}
+
+function placeCamera(sc, t) {
+  let shot = sc.shots[0];
+  for (const s of sc.shots) if (t >= s.t) shot = s;
+  const dt = t - shot.t;
+  let pos, look;
+  const side = shot.side || 0;
+  if (shot.type === "wide" || !shot.target) {
+    const cx = sc.items.length ? sc.items.reduce((a, b) => a + b.x, 0) / sc.items.length : 0;
+    const tall = sc.items.some((i) => i.kind === "char" && modelFor(i, t).height > 2);
+    if (shot.type === "twist") { pos = new THREE.Vector3(cx, 1.25, 6.6); look = new THREE.Vector3(cx, 0.85, 0); }
+    else { pos = new THREE.Vector3(cx + side * 0.6, tall ? 1.8 : 1.3, tall ? 8.6 : 5.6); look = new THREE.Vector3(cx, tall ? 1.35 : 0.75, 0); }
+  } else {
+    const h = headWorld(shot.target, t);
+    // kleine modellen (eten, props) iets dichterbij dan mensen; hoofd + schouders in beeld, hoofd onder de kopregel
+    const big = modelFor(shot.target, t).height > 2;
+    // 9:16 is smal: zichtbare breedte ≈ 0,37 × afstand (fov 36). Afstanden daarop afgestemd.
+    if (shot.type === "medium") { const d = big ? 6.0 : 5.0; pos = new THREE.Vector3(h.x + side * 0.7, h.y + 0.05, d); look = new THREE.Vector3(h.x, h.y - (big ? 0.62 : 0.4), 0); }
+    else if (shot.type === "close") { const d = big ? 4.2 : 3.7; pos = new THREE.Vector3(h.x + side * 0.5, h.y + 0.1, d); look = new THREE.Vector3(h.x, h.y - (big ? 0.42 : 0.28), 0); }
+  }
+  // langzame dolly naar voren
+  const dolly = Math.min(0.1, 0.03 * dt);
+  pos.lerp(look, dolly);
+  let fov = 36 * (1 - 0.07 * decay(dt, 0.18));
+  if (shot.type === "twist") fov *= 1 + 0.18 * (1 - easeOutBack(clamp(dt / 0.35, 0, 1)));
+  for (const w of sc.words) if (w.kw) fov *= 1 - 0.06 * decay(t - w.start, 0.22);
+  let shake = 0;
+  for (const e of TLd.events) {
+    if (e.type === "impact" || e.type === "poof") shake += 0.05 * decay(t - e.t, 0.35);
+    if (e.type === "sting") shake += 0.04 * decay(t - e.t - 0.56, 0.5);
+  }
+  pos.x += Math.sin(t * 0.9) * 0.01 + Math.sin(t * 71) * shake;
+  pos.y += Math.cos(t * 0.7) * 0.01 + Math.cos(t * 63) * shake;
+  camera.position.copy(pos);
+  camera.fov = fov; camera.updateProjectionMatrix();
+  camera.lookAt(look);
+  return shot;
+}
+
+function project(v) {
+  const p = v.clone().project(camera);
+  return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H, p.z];
+}
+
+function renderFrame(n) {
+  const t = n / TLd.fps;
+  const { sc } = sceneAt(t);
+  const m = TLd.mouth[n] || 0;
+  for (const mm of Object.values(MODELS)) mm.group.visible = false;
+  // set-prop (bv. tafel met lege taartschaal)
+  if (sc.set_prop && MODELS[sc.set_prop]) { const sp = MODELS[sc.set_prop]; sp.group.visible = true; sp.group.position.set(0, 0, -1.4); }
+
+  let fx = "";
+  for (const it of sc.items) {
+    const model = modelFor(it, t);
+    model.group.visible = true;
+    model.group.position.set(it.x, 0, 0);
+    model.group.rotation.y = it.rotY;
+    const talking = sc.speaker === it.id && t >= sc.speech_start && t <= sc.speech_end + 0.05;
+    const emotion = sc.speaker === it.id ? sc.emotion : (sc.cast_emotion && sc.cast_emotion[it.id]) || "neutraal";
+    const other = sc.items.find((o) => o !== it);
+    const look = other ? Math.sign(other.x - it.x) * (sc.speaker !== it.id && sc.speaker !== "verteller" ? 0.8 : 0.5) : 0;
+    const seed = { henk: 3, truus: 11 }[it.id] || 5;
+    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start });
+    // POOF: plat drukken, wolk, nieuwe vorm springt tevoorschijn
+    const p = it.kind === "char" && poofOf(it.id);
+    let s = 1;
+    if (p) {
+      const d = t - p.t;
+      if (d > -0.12 && d < 0.1) s = 1 - 0.45 * clamp((d + 0.12) / 0.22, 0, 1);
+      else if (d >= 0.1 && d < 0.45) s = 0.2 + 0.8 * easeOutBack(clamp((d - 0.1) / 0.3, 0, 1));
+      model.group.scale.set(1 + (1 - s) * 0.4, s, 1 + (1 - s) * 0.4);
+      if (d >= 0 && d < 0.7) {
+        const u = d / 0.7;
+        puffMat.opacity = 1 - u * u;
+        puffs.forEach((pf, k) => {
+          pf.visible = true;
+          const r = 0.25 + 1.1 * easeOutBack(Math.min(1, u * 1.6)) * (0.7 + 0.3 * Math.sin(k));
+          pf.position.set(it.x, 0.9, 0.1).addScaledVector(pf.userData.dir, r);
+          pf.scale.setScalar(0.18 + 0.32 * (1 - u) + 0.1 * Math.sin(k * 1.7));
+        });
+      }
+    } else model.group.scale.set(1, 1, 1);
+    // emotie-FX boven het hoofd, geprojecteerd naar het scherm
+    const hw = headWorld(it, t);
+    const [hx, hy, hz] = project(hw);
+    const [, ty] = project(hw.clone().add(new THREE.Vector3(0, 0.4, 0)));
+    if (hz < 1 && it.kind === "char") fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
+  }
+  if (!TLd.events.some((e) => e.type === "poof" && t - e.t >= 0 && t - e.t < 0.7)) puffs.forEach((pf) => (pf.visible = false));
+
+  // eindbeeld: vork die twijfelt tussen de twee
+  fork.visible = false;
+  const sting = TLd.events.find((e) => e.type === "sting");
+  if (TLd.ending === "fork" && sting && t >= sting.t + 0.4) {
+    const d = t - sting.t - 0.4;
+    const xs = sc.items.map((i) => i.x), mid = xs.reduce((a, b) => a + b, 0) / xs.length;
+    fork.visible = true;
+    fork.position.set(mid + Math.sin(d * 5) * 0.75, 3.2 - 1.9 * easeOutBack(clamp(d / 0.6, 0, 1)), 0.35);
+    fork.rotation.z = Math.sin(d * 5) * -0.2;
+  }
+
+  const shot = placeCamera(sc, t);
+  renderer.render(scene, camera);
+
+  let lines = 0, flash = 0, red = 0;
+  for (const e of TLd.events) {
+    if (e.type === "impact" || e.type === "poof") lines = Math.max(lines, decay(t - e.t, 0.45));
+    if (e.type === "whoosh") flash = Math.max(flash, 0.45 * decay(t - e.t, 0.1));
+    if (e.type === "poof") flash = Math.max(flash, 0.7 * decay(t - e.t, 0.12));
+    if (e.type === "sting") { red = Math.max(red, decay(t - e.t - 0.56, 1.2)); lines = Math.max(lines, decay(t - e.t, 0.7)); }
+  }
+  const subY = sc.subtitle_y || (shot.type === "twist" ? 1560 : TLd.style.subtitles.y);
+  document.getElementById("ov").innerHTML = `
+    <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+      ${fx}
+      ${particles(false, t)}
+      ${speedLines(lines * 0.85, t)}
+      <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.3"/></radialGradient>
+      <rect width="${W}" height="${H}" fill="url(#vig)"/>
+      <radialGradient id="redvig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.45" stop-color="#C00000" stop-opacity="0"/><stop offset="1" stop-color="#C00000" stop-opacity="0.75"/></radialGradient>
+      ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
+      ${headline(t)}
+      ${subtitle(sc, t, subY)}
+      ${progressBar(t)}
+      ${flash > 0.01 ? `<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>` : ""}
+    </svg>`;
+}
+
+window.setup = setup;
+window.renderFrame = renderFrame;
+window.__ready = true;

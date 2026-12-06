@@ -81,8 +81,19 @@ def sting():
     return 0.6 * out / np.abs(out).max()
 
 
-MAKERS = {"whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
-GAIN = {"whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
+def poof(dur=0.6):
+    """Transformatie: zachte 'pfff'-wolk + omhoog glijdende 'bloop'."""
+    t = _t(dur)
+    noise = _lowpass(_rng.standard_normal(len(t)), 0.25) * np.exp(-t * 7)
+    f = 220 * (2 ** (t * 5))
+    bloop = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9)
+    sparkle = sum(np.sin(2 * np.pi * fr * t) * np.exp(-(t - d) * 18) * (t > d) for fr, d in [(1760, 0.12), (2349, 0.18), (2960, 0.24)])
+    x = 0.8 * noise / (np.abs(noise).max() + 1e-9) + 0.6 * bloop + 0.18 * sparkle
+    return 0.9 * x / np.abs(x).max()
+
+
+MAKERS = {"poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
+GAIN = {"poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
 def build_track(events: list[dict], duration: float) -> np.ndarray:

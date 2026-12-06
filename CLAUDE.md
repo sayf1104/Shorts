@@ -9,6 +9,7 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
   (Overleg met de gebruiker blijft in het Nederlands.) De personagenamen Henk en Truus blijven zoals ze zijn.
 - **Genre:** fictional stories about village rivals (kleine ruzies, grote gevolgen, altijd met een twist)
 - **Formaat:** 1080x1920, 30 fps, **max 45 s** (de pipeline weigert langer), H.264 + AAC
+- **Stijlen:** 2D-cartoon (video_01) en 3D-toylook (video_02). Kies per video met `"renderer"`; vraag de gebruiker welke de standaard wordt.
 - Bron van waarheid voor stijl/personages/stemmen: `channel/channel.json`
 
 ## Stijl (niet per video veranderen)
@@ -22,6 +23,25 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
 - **Muziek:** zelf gegenereerd (`pipeline/music.py`, rechtenvrij), volume 0.13, duikt automatisch weg onder de stem.
   Moods: `mysterious`, `playful`.
 - Camera: `punch` (hook, begint met close-up), anders begint de scène medium/wide; daarna automatische shot-wissels. Korte witte flits + whoosh bij scènewissel.
+
+## 3D-stijl (sinds video_02, naast 2D)
+- `"renderer": "3d"` in script.json → `renderer3d/` (three.js r187, lokaal in `renderer3d/vendor`, MIT).
+  Zonder dat veld: 2D (`renderer/`). Beide gebruiken dezelfde timeline, stemmen, SFX en overlay
+  (`renderer/overlay.js`: ondertitels, kopregel, voortgangsbalk, emotie-FX, speedlines, blaadjes).
+- Look: speelgoed-/klei-3D, ronde vormen, zachte schaduwen, NeutralToneMapping, herfstdorp met kerk,
+  huizen en oranje bomen (`renderer3d/world3d.js`). Personages in `renderer3d/characters3d.js`:
+  dezelfde Henk en Truus (zelfde kleuren en kenmerken als in 2D). **Niet per video aanpassen.**
+- Voedselvormen (liegen = eten worden): `pumpkin_henk` (pompoen met Henks snor en hoed),
+  `pie_truus` (taart met Truus' bril en knot), prop `cabbage_liar` (kool met bolhoed).
+  Set-prop `table_empty_pie` (`"set_prop"`). Eindgag `"ending": "fork"` (vork twijfelt tussen de twee).
+- Transformatie: scène met `"transform": {"who": "henk", "into": "pumpkin_henk"}`; het eerste keyword
+  (bv. `*Poof!*`) is het moment: platdrukken → rookwolk + flits + poof-geluid → nieuwe vorm springt op.
+  Daarna blijft het personage eten in alle volgende scènes.
+- `"tail"` in script.json = uitloop na de laatste zin (standaard 1,6 s; 2,6 s bij de vork-eindgag).
+- Camera (staand 9:16 is smal: zichtbare breedte ≈ 0,37 × afstand): close 4,2 m (mens) / 3,7 m (eten),
+  medium 6 / 5 m, totaal 8,6 m, twist-shot 6,6 m. Hoofd staat altijd onder de kopregel.
+- Rendertijd 3D: ~0,35 s per frame met 4 workers (30 s video ≈ 5 min). Pagina's worden via een lokale
+  webserver geladen (`renderer/serve.js`), want ES-modules werken niet via file://.
 
 ## Retentie / "dopamine"-editing (standaard in elke video)
 - **Tempo:** stem op `speech_tempo` 1.08, 0,10 s tussen scènes, J-cut (beeld wisselt 0,07 s vóór de zin).

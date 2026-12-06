@@ -1,0 +1,157 @@
+{
+  "video_id": "video_02",
+  "title": "Every Lie Turns You Into Food",
+  "headline": "LIE ONCE. BECOME FOOD.",
+  "topic": "In this town every lie turns you into food",
+  "renderer": "3d",
+  "ending": "fork",
+  "target_seconds": 30,
+  "music": {
+    "mood": "playful"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "In this town, every *lie* turns you into *food*.",
+      "background": "dorpsplein",
+      "cast": [],
+      "prop": "cabbage_liar",
+      "camera": "punch"
+    },
+    {
+      "id": 2,
+      "speaker": "verteller",
+      "emotion": "blij",
+      "text": "See that cabbage in a hat? He told his wife he went *jogging*. He was at the bakery. Eating donuts.",
+      "background": "dorpsplein",
+      "cast": [],
+      "prop": "cabbage_liar",
+      "camera": "zoom_in"
+    },
+    {
+      "id": 3,
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "So nobody lies here. Ever. Well... *almost* nobody.",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "camera": "zoom_in",
+      "cast_emotion": {
+        "henk": "neutraal",
+        "truus": "sluw"
+      }
+    },
+    {
+      "id": 4,
+      "speaker": "truus",
+      "emotion": "sluw",
+      "text": "Henk, darling. Did you eat my fresh *apple pie*?",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "set_prop": "table_empty_pie",
+      "camera": "zoom_in",
+      "cast_emotion": {
+        "henk": "bang"
+      }
+    },
+    {
+      "id": 5,
+      "speaker": "henk",
+      "emotion": "bang",
+      "text": "Me? *No!* I would never touch your pie!",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "set_prop": "table_empty_pie",
+      "camera": "zoom_in",
+      "cast_emotion": {
+        "truus": "sluw"
+      }
+    },
+    {
+      "id": 6,
+      "speaker": "verteller",
+      "emotion": "geschokt",
+      "text": "*Poof!* Henk is now a pumpkin. A pumpkin with a *mustache*.",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "set_prop": "table_empty_pie",
+      "camera": "zoom_in",
+      "transform": {
+        "who": "henk",
+        "into": "pumpkin_henk"
+      },
+      "cast_emotion": {
+        "henk": "geschokt",
+        "truus": "blij"
+      }
+    },
+    {
+      "id": 7,
+      "speaker": "henk",
+      "emotion": "boos",
+      "text": "Truus! Turn me *back*! Right now! I mean it!",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "set_prop": "table_empty_pie",
+      "camera": "zoom_in",
+      "cast_emotion": {
+        "truus": "sluw"
+      }
+    },
+    {
+      "id": 8,
+      "speaker": "truus",
+      "emotion": "blij",
+      "text": "Oh, relax, pumpkin. I didn't even *bake* that pie.",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "set_prop": "table_empty_pie",
+      "camera": "zoom_in",
+      "cast_emotion": {
+        "henk": "boos"
+      }
+    },
+    {
+      "id": 9,
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "*Poof.* Oh, she baked it. Two snacks... so who gets eaten *first*?",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "camera": "zoom_in",
+      "twist": true,
+      "transform": {
+        "who": "truus",
+        "into": "pie_truus"
+      },
+      "cast_emotion": {
+        "henk": "bang",
+        "truus": "geschokt"
+      }
+    }
+  ],
+  "tail": 2.6
+}

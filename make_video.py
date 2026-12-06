@@ -48,6 +48,7 @@ def build_timeline(video_dir: Path) -> dict:
     fmt = channel["channel"]["format"]
     fps = fmt["fps"]
 
+    tail = script.get("tail", TAIL)  # bv. langer bij een eindgag (vork)
     parts, scenes, t = [np.zeros(int(LEAD_IN * SR))], [], LEAD_IN
     for i, sc in enumerate(script["scenes"]):
         a = read_wav(video_dir / "audio" / f"scene_{sc['id']:02d}.wav")
@@ -55,8 +56,8 @@ def build_timeline(video_dir: Path) -> dict:
         start = t - (LEAD_IN if i == 0 else JCUT)
         speech_start = t
         t += dur
-        end = t + (TAIL if i == len(script["scenes"]) - 1 else GAP - JCUT)
-        parts += [a, np.zeros(int((TAIL if i == len(script["scenes"]) - 1 else GAP) * SR))]
+        end = t + (tail if i == len(script["scenes"]) - 1 else GAP - JCUT)
+        parts += [a, np.zeros(int((tail if i == len(script["scenes"]) - 1 else GAP) * SR))]
         # *woord* in het script = keyword (andere kleur, punch-in, pop-geluid)
         sw = [{"word": w["word"].replace("*", ""), "kw": w["word"].startswith("*"),
                "start": round(speech_start + w["start"], 3), "end": round(speech_start + w["end"], 3)}
@@ -82,6 +83,7 @@ def build_timeline(video_dir: Path) -> dict:
     events, mutes = make_events(scenes, duration)
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
+          "renderer": script.get("renderer", "2d"), "ending": script.get("ending"),
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
           "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
@@ -101,6 +103,11 @@ def make_events(scenes: list, duration: float):
         if i > 0 and shocked:
             ev.append({"t": sc["start"] + 0.02, "type": "impact"})
         kws = [w for w in sc["words"] if w["kw"]]
+        tf = sc.get("transform")  # {"who": "henk", "into": "pumpkin_henk"}: liegen = eten worden
+        if tf:
+            at = kws[0]["start"] if kws else sc["speech_start"]
+            ev.append({"t": at, "type": "poof", "who": tf["who"], "into": tf["into"]})
+            kws = kws[1:]  # het 'Poof'-woord krijgt geen extra pop
         for k, w in enumerate(kws):
             if sc.get("twist") and k == len(kws) - 1:
                 ev.append({"t": w["start"], "type": "riser"})
