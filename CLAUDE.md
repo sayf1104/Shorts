@@ -73,6 +73,15 @@ Regels voor consistentie:
               "camera":"punch","prop":"(optioneel)","twist":"(laatste scène: true)","subtitle_y":"(optioneel)"}]}
   ```
 
+## Captions (bij elke video)
+- Schrijf `videos/video_NN/captions.md` met: YouTube Shorts (titel ≤100 tekens met `#shorts` + beschrijving),
+  Instagram Reels (caption met regelafbrekingen) en TikTok (één korte regel + vast te pinnen reactie).
+- Engels. Opbouw: hook-vraag (de twist als vraag) → 1–2 zinnen context → vraag aan de kijker
+  (comment-bait, bv. "Team Henk or Team Truus?") → "Follow for Part N+1".
+- Reeksnaam: **Village Feud**, genummerd: YouTube `Village Feud #N`, Reels `Part N`, TikTok `pt. N`.
+- Hashtags: YouTube 3–5, Reels 6–10, TikTok 4–5. Vast: #animation #storytime #plottwist, aangevuld per onderwerp.
+- Geen clickbait die de video niet waarmaakt; de caption verklapt de twist niet volledig.
+
 ## Pipeline
 ```bash
 ./setup.sh                                  # eenmalig: pakketten + stemmodellen + Whisper
