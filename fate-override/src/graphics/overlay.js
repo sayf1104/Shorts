@@ -38,10 +38,10 @@ const css = `
 .cite { left: 120px; top: 900px; width: 1680px; font: 500 26px/1.35 Inter; color: rgba(255,255,255,0.9); background: rgba(12,13,16,0.78); padding: 14px 24px; border-left: 6px solid ${Y}; }
 .dk { width: 1920px; height: 1080px; }
 .dk .head { position: absolute; width: 1920px; top: 90px; text-align: center; font: 700 64px Oswald; letter-spacing: 4px; }
-.dk .lbl { position: absolute; font: 700 40px Oswald; letter-spacing: 3px; text-align: center; width: 520px; }
-.dk .big { position: absolute; font: 400 92px Anton; text-align: center; width: 520px; }
-.dk .note { position: absolute; width: 1920px; top: 930px; text-align: center; font: 500 28px Inter; color: rgba(255,255,255,0.8); letter-spacing: 1px; }
-.dk .src { position: absolute; left: 70px; top: 1010px; font: 500 19px Inter; color: rgba(255,255,255,0.55); }
+.dk .lbl { position: absolute; font: 700 36px Oswald; letter-spacing: 3px; text-align: center; width: 380px; line-height: 1.1; }
+.dk .big { position: absolute; font: 400 92px Anton; text-align: center; width: 380px; }
+.dk .note { position: absolute; width: 1920px; top: 962px; text-align: center; font: 500 28px Inter; color: rgba(255,255,255,0.8); letter-spacing: 1px; }
+.dk .src { position: absolute; left: 70px; top: 1036px; font: 500 19px Inter; color: rgba(255,255,255,0.55); }
 .recap { left: 96px; top: 830px; }
 .recap .n { font: 400 120px/1 Anton; color: ${Y}; display: inline-block; vertical-align: middle; margin-right: 24px; }
 .recap .t { font: 700 66px Oswald; letter-spacing: 3px; display: inline-block; vertical-align: middle; text-shadow: 0 4px 20px #000; }
@@ -135,8 +135,8 @@ export class Overlay {
       const src = `<div class="src">Kruger &amp; Dunning (1999), Journal of Personality and Social Psychology 77(6) · bottom-quartile participants, studies of humor, grammar and logic</div>`;
       const html = {
         0: `<div class="head">HOW WELL DO WE JUDGE <span style="color:${Y}">OURSELVES?</span></div>`,
-        1: `<div class="head">CONFIDENCE <span style="color:${Y}">VS.</span> DEMONSTRATED ABILITY</div><div class="lbl" style="left:440px;top:860px;color:${Y}">CONFIDENCE</div><div class="lbl" style="left:960px;top:860px">ABILITY</div>`,
-        2: `<div class="head">LOWEST SCORERS: <span style="color:${Y}">SCORE VS. SELF-ESTIMATE</span></div><div class="big b1" style="left:430px;top:600px">12th</div><div class="lbl" style="left:430px;top:860px">ACTUAL<br>PERCENTILE</div><div class="big b2" style="left:960px;top:240px;color:${Y}">62nd</div><div class="lbl l2" style="left:960px;top:860px;color:${Y}">THEIR OWN<br>ESTIMATE</div><div class="lbl" style="left:1380px;top:420px;color:${R};width:420px;text-align:left">AVERAGE (50th)</div>${src}`,
+        1: `<div class="head">CONFIDENCE <span style="color:${Y}">VS.</span> DEMONSTRATED ABILITY</div><div class="lbl" style="left:489px;top:905px;color:${Y}">CONFIDENCE</div><div class="lbl" style="left:1051px;top:905px">ABILITY</div>`,
+        2: `<div class="head">LOWEST SCORERS: <span style="color:${Y}">SCORE VS. SELF-ESTIMATE</span></div><div class="big b1" style="left:533px;top:640px">12th</div><div class="lbl" style="left:503px;top:962px;width:440px;font-size:32px">ACTUAL PERCENTILE</div><div class="big b2" style="left:1007px;top:208px;color:${Y}">62nd</div><div class="lbl l2" style="left:977px;top:962px;width:440px;font-size:32px;color:${Y}">THEIR OWN ESTIMATE</div><div class="lbl" style="left:1432px;top:420px;color:${R};width:300px;text-align:left">AVERAGE<br>(50th)</div>${src}`,
         3: `<div class="head">THE <span style="color:${Y}">DUNNING–KRUGER</span> EFFECT</div><div class="note">Still debated: how big the effect is, and how best to measure it.</div>${src}`,
         4: `<div class="head">WHAT IT IS <span style="color:${R}">NOT</span></div><div class="note">Not a label for every confident beginner · Not a diagnosis of any one person</div>`,
       }[step] || "";

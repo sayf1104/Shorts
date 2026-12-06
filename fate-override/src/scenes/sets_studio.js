@@ -265,8 +265,8 @@ export function buildExplainer() {
   // bars: actual (white) vs self-estimate (yellow) for the bottom quartile (Kruger & Dunning 1999 abstract: 12th vs 62nd)
   const bars = G(); s.add(bars);
   const mkBar = (color, x) => { const g = G(); g.position.x = x; const b = rbox(0.9, 1, 0.9, 0.06, mat(color, 0.35, 0.1, { emissive: color, emissiveIntensity: 0.15 })); b.position.y = 0.5; g.add(b); bars.add(g); return g; };
-  const actual = mkBar(0xf2f2f2, -0.75), est = mkBar(0xffd60a, 0.75);
-  const avg = box(4.2, 0.02, 0.02, mat(0xff3b3b, 0.4, 0, { emissive: 0xff3b3b, emissiveIntensity: 1 }), false); avg.position.set(0, 2.5, 0.0); bars.add(avg);
+  const actual = mkBar(0xf2f2f2, -1.1), est = mkBar(0xffd60a, 1.1);
+  const avg = box(4.2, 0.02, 0.02, mat(0xff3b3b, 0.4, 0, { emissive: 0xff3b3b, emissiveIntensity: 1 }), false); avg.position.set(0, 2.0, 0.0); bars.add(avg);   // 50th percentile (4 m = 100th)
   // confidence vs ability gauges (step 1)
   const gauges = G(); s.add(gauges);
   const gConf = mkGauge(0xffd60a, -1.3), gAbil = mkGauge(0xf2f2f2, 1.3);
@@ -278,7 +278,7 @@ export function buildExplainer() {
   const handle = mesh(new THREE.TorusGeometry(0.17, 0.035, 8, 24, Math.PI), mat(0x3b2f20, 0.7)); handle.position.y = 1.62; bagG.add(handle);
   const pound = C.textTex("£", { w: 256, h: 256, size: 200, font: "Anton", color: "#FFD60A" });
   const pl = mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshBasicMaterial({ map: pound, transparent: true })); pl.position.set(0, 1.32, 0.2); bagG.add(pl);
-  st.cams = { static: { pos: [0, 1.9, 6.4], look: [0, 1.4, 0], fov: 34, ap: 0.08 } };
+  st.cams = { static: { pos: [0, 1.75, 8.2], look: [0, 1.55, 0], fov: 34, ap: 0.06 } };
   const lerp = (a, b, k) => a + (b - a) * Math.min(1, Math.max(0, k));
   st.update = (shot, tau, T) => {
     const p = shot.p || {};

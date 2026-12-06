@@ -677,7 +677,7 @@
             {"type": "citation", "text": "Kruger & Dunning (1999). “Unskilled and Unaware of It.” Journal of Personality and Social Psychology, 77(6), 1121–1134.", "at": "paper", "dur": 4.2}
           ]
         },
-        {"text": "The case became associated with research into how people assess their own abilities.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "dk", "step": 0}}], "g": [{"type": "dk", "step": 0, "at": 0, "dur": 30}]},
+        {"text": "The case became associated with research into how people assess their own abilities.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "dk", "step": 0}}], "g": [{"type": "dk", "step": 0, "at": 0, "dur": 33.3}]},
         {"text": "In certain situations, people with limited knowledge or skill can struggle to recognize the limitations of their own performance.", "pause": 0.35, "shots": [{"set": "explainer", "cam": "static", "mv": "drift", "p": {"panel": "dk", "step": 1}}]},
         {"text": "In their studies, people who scored lowest on tests of logic, grammar and humor rated their own performance, on average, as above average.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "dk", "step": 2}}]},
         {"text": "It became known as the Dunning-Kruger effect. Researchers still debate how strong it is, and how best to measure it.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "pull", "p": {"panel": "dk", "step": 3}}]},
