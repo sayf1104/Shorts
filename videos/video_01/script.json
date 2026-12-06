@@ -11,7 +11,7 @@
       "id": 1,
       "speaker": "verteller",
       "emotion": "geschokt",
-      "text": "Last night, someone stole Henk's giant pumpkin. Just one day before the village fair.",
+      "text": "Last night, someone *stole* Henk's giant pumpkin. One day before the *fair*.",
       "background": "moestuin_nacht",
       "cast": [
         "henk"
@@ -25,7 +25,7 @@
       "id": 2,
       "speaker": "henk",
       "emotion": "boos",
-      "text": "This was Truus. I'm one hundred percent sure of it!",
+      "text": "This was *Truus*. I'm one hundred percent *sure*!",
       "background": "moestuin",
       "cast": [
         "henk"
@@ -36,7 +36,7 @@
       "id": 3,
       "speaker": "truus",
       "emotion": "sluw",
-      "text": "Me? Oh please. My pumpkin is way bigger, Henky.",
+      "text": "Me? Oh please. My pumpkin is *way* bigger, Henky.",
       "background": "dorpsplein",
       "cast": [
         "henk",
@@ -49,9 +49,24 @@
     },
     {
       "id": 4,
+      "speaker": "henk",
+      "emotion": "geschokt",
+      "text": "*Bigger?* Show me that pumpkin!",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "cast_emotion": {
+        "truus": "sluw"
+      },
+      "camera": "punch"
+    },
+    {
+      "id": 5,
       "speaker": "verteller",
       "emotion": "mysterieus",
-      "text": "So why does her pumpkin say Henk?",
+      "text": "So why does her pumpkin say... *Henk?*",
       "background": "dorpsplein",
       "cast": [
         "truus"
@@ -60,7 +75,9 @@
         "truus": "bang"
       },
       "prop": "pompoen_henk",
-      "camera": "zoom_in"
+      "camera": "zoom_in",
+      "twist": true
     }
-  ]
+  ],
+  "headline": "WHO STOLE HENK'S PUMPKIN?"
 }

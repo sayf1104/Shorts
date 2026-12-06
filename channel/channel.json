@@ -39,11 +39,23 @@
       "stroke_width": 22,
       "size": 150,
       "y": 1300,
-      "mode": "one-word-pop"
+      "mode": "one-word-pop",
+      "keyword_colors": [
+        "#FF3B3B",
+        "#3BFF7A",
+        "#FFFFFF"
+      ]
     },
     "music": {
-      "volume": 0.11,
+      "volume": 0.13,
       "duck_under_voice": true
+    },
+    "speech_tempo": 1.08,
+    "headline": {
+      "font": "Luckiest Guy",
+      "y": 250,
+      "bg": "#FFFFFF",
+      "color": "#111111"
     }
   },
   "characters": {

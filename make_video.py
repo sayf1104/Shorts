@@ -18,11 +18,12 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from pipeline import music, transcribe, tts  # noqa: E402
+from pipeline import music, sfx, transcribe, tts  # noqa: E402
 
-LEAD_IN = 0.12   # seconden stilte vóór de eerste zin (hook direct)
-GAP = 0.28       # pauze tussen scènes
-TAIL = 0.9       # uitloop na de laatste zin (cliffhanger laten landen)
+LEAD_IN = 0.08   # seconden stilte vóór de eerste zin (hook direct)
+GAP = 0.10       # pauze tussen scènes: strak, geen dode lucht
+JCUT = 0.07      # beeld wisselt net vóór de nieuwe zin begint (J-cut)
+TAIL = 1.6       # uitloop na de twist (sting laten landen)
 SR = 48000
 STEPS = ["tts", "whisper", "timeline", "render"]
 
@@ -51,12 +52,14 @@ def build_timeline(video_dir: Path) -> dict:
     for i, sc in enumerate(script["scenes"]):
         a = read_wav(video_dir / "audio" / f"scene_{sc['id']:02d}.wav")
         dur = len(a) / SR
-        start = t - (LEAD_IN if i == 0 else GAP / 2)
+        start = t - (LEAD_IN if i == 0 else JCUT)
         speech_start = t
         t += dur
-        end = t + (TAIL if i == len(script["scenes"]) - 1 else GAP / 2)
+        end = t + (TAIL if i == len(script["scenes"]) - 1 else GAP - JCUT)
         parts += [a, np.zeros(int((TAIL if i == len(script["scenes"]) - 1 else GAP) * SR))]
-        sw = [{"word": w["word"], "start": round(speech_start + w["start"], 3), "end": round(speech_start + w["end"], 3)}
+        # *woord* in het script = keyword (andere kleur, punch-in, pop-geluid)
+        sw = [{"word": w["word"].replace("*", ""), "kw": w["word"].startswith("*"),
+               "start": round(speech_start + w["start"], 3), "end": round(speech_start + w["end"], 3)}
               for w in words[str(sc["id"])]["words"]]
         scenes.append({**sc, "start": round(max(0, start), 3), "end": round(end, 3),
                        "speech_start": round(speech_start, 3), "speech_end": round(t, 3), "words": sw})
@@ -76,13 +79,36 @@ def build_timeline(video_dir: Path) -> dict:
     mouth[mouth < 0.12] = 0
     mouth = np.convolve(mouth, [0.25, 0.5, 0.25], mode="same")
 
-    tl = {"video_id": script["video_id"], "title": script["title"], "fps": fps,
+    events, mutes = make_events(scenes, duration)
+
+    tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
+          "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
           "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
           "style": channel["style"], "characters": channel["characters"]}
     (video_dir / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
     print(f"  duur {duration:.2f}s, {n_frames} frames, {len(scenes)} scènes")
     return tl
+
+
+def make_events(scenes: list, duration: float):
+    """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen."""
+    ev, mutes = [{"t": 0.0, "type": "impact"}], []
+    for i, sc in enumerate(scenes):
+        if i > 0:
+            ev.append({"t": sc["start"], "type": "whoosh"})
+        shocked = sc["emotion"] == "geschokt" and sc["speaker"] != "verteller"
+        if i > 0 and shocked:
+            ev.append({"t": sc["start"] + 0.02, "type": "impact"})
+        kws = [w for w in sc["words"] if w["kw"]]
+        for k, w in enumerate(kws):
+            if sc.get("twist") and k == len(kws) - 1:
+                ev.append({"t": w["start"], "type": "riser"})
+                ev.append({"t": w["start"], "type": "sting"})
+                mutes.append((max(0, w["start"] - 1.0), duration + 1))  # muziek valt weg: spanning
+            elif not (i == 0 and w["start"] < 0.3):
+                ev.append({"t": w["start"], "type": "pop"})
+    return sorted(ev, key=lambda e: e["t"]), mutes
 
 
 def render(video_dir: Path, workers: int) -> Path:
@@ -95,7 +121,10 @@ def render(video_dir: Path, workers: int) -> Path:
                     str(workers)], check=True)
 
     mus = video_dir / "audio" / "music.wav"
-    music.generate(tl["duration"], json.loads((video_dir / "script.json").read_text()).get("music", {}).get("mood", "mysterious"), mus)
+    mood = json.loads((video_dir / "script.json").read_text()).get("music", {}).get("mood", "mysterious")
+    music.generate(tl["duration"], mood, mus, energy=True, mutes=tl.get("music_mutes", []))
+    fx = video_dir / "audio" / "sfx.wav"
+    write_wav(fx, sfx.build_track(tl.get("events", []), tl["duration"]))
     vol = tl["style"]["music"]["volume"]
     out_dir = ROOT / "output"
     out_dir.mkdir(exist_ok=True)
@@ -104,11 +133,12 @@ def render(video_dir: Path, workers: int) -> Path:
     fc = (f"[2:a]volume={vol},aformat=channel_layouts=mono[m];"
           f"[1:a]aformat=channel_layouts=mono,asplit[v][sc];"
           f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[md];"
-          f"[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,"
+          f"[3:a]volume=0.55,aformat=channel_layouts=mono[fx];"
+          f"[v][md][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95,"
           f"aformat=channel_layouts=stereo[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats",
                     "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.jpg"),
-                    "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus),
+                    "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus), "-i", str(fx),
                     "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
                     "-r", str(tl["fps"]), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",

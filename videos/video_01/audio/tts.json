@@ -17,6 +17,11 @@
   {
     "id": 4,
     "file": "audio/scene_04.wav",
+    "engine": "piper:en_GB-northern_english_male-medium"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
     "engine": "piper:en_US-ryan-high"
   }
 ]

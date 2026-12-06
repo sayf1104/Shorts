@@ -36,13 +36,16 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
     subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
 
 
+TEMPO = 1.0  # wordt gezet uit channel.json -> style.speech_tempo
+
+
 def to_wav48(src: Path, dst: Path) -> None:
     """Normaliseer naar 48 kHz mono wav met een klein beetje stilte-trim aan de randen."""
     subprocess.run([
         "ffmpeg", "-y", "-v", "error", "-i", str(src),
         "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-               "loudnorm=I=-16:TP=-1.5:LRA=11",
+               f"atempo={TEMPO},loudnorm=I=-16:TP=-1.5:LRA=11",
         "-ar", "48000", "-ac", "1", str(dst)], check=True)
 
 
@@ -57,13 +60,15 @@ def apply_pronunciation(text: str, lexicon: dict) -> str:
 def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
     channel = json.loads((ROOT / "channel" / "channel.json").read_text())
     script = json.loads((video_dir / "script.json").read_text())
+    global TEMPO
+    TEMPO = channel["style"].get("speech_tempo", 1.0)
     audio_dir = video_dir / "audio"
     audio_dir.mkdir(exist_ok=True)
     results = []
     edge_ok = engine in ("auto", "edge")
     for sc in script["scenes"]:
         voice = channel["characters"][sc["speaker"]]["voice"]
-        spoken = apply_pronunciation(sc["text"], channel.get("pronunciation", {}))
+        spoken = apply_pronunciation(sc["text"].replace("*", ""), channel.get("pronunciation", {}))
         out = audio_dir / f"scene_{sc['id']:02d}.wav"
         used = None
         if edge_ok:

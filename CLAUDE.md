@@ -17,11 +17,28 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
   heuvels `#9CC06A`/`#6E9E45`, aarde `#8A5A3B`, pompoen `#F28C28`, daken `#C2523C`/`#8E4A6B`.
 - Sfeer: gezellig-komisch met een vleugje mysterie. Lichte vignettering, nachtscènes donkerder.
 - **Ondertitels:** één woord tegelijk, Luckiest Guy, geel `#FFD60A`, zwarte rand 22px, ~150px,
-  pop-animatie, y=1300 (automatisch y=640 als er een prop in beeld is, of per scène `subtitle_y`).
+  pop-animatie, y=1300 (y=1560 bij extreme close-up, of per scène `subtitle_y`).
   Spelling komt altijd uit het script; Whisper levert alleen de timing.
-- **Muziek:** zelf gegenereerd (`pipeline/music.py`, rechtenvrij), volume 0.11, duikt automatisch weg onder de stem.
+- **Muziek:** zelf gegenereerd (`pipeline/music.py`, rechtenvrij), volume 0.13, duikt automatisch weg onder de stem.
   Moods: `mysterious`, `playful`.
-- Camera: `punch` (hook), `zoom_in`, `zoom_out`, `pan`, `static`. Korte witte flits bij scènewissel.
+- Camera: `punch` (hook, begint met close-up), anders begint de scène medium/wide; daarna automatische shot-wissels. Korte witte flits + whoosh bij scènewissel.
+
+## Retentie / "dopamine"-editing (standaard in elke video)
+- **Tempo:** stem op `speech_tempo` 1.08, 0,10 s tussen scènes, J-cut (beeld wisselt 0,07 s vóór de zin).
+- **Shots:** binnen elke scène wisselt de camera elke ~1–1,4 s (close → wide → medium, of close op spreker →
+  reactie van luisteraar → wide), altijd op een woordgrens, met een kleine punch-in bij elke cut.
+- **Keywords:** zet 1–2 woorden per scène tussen `*sterretjes*` in het script → andere kleur
+  (rood/groen/wit wisselend), 1,3x groter, wiebel, camera-punch en pop-geluid. Sterretjes worden niet uitgesproken.
+- **Twist-scène:** `"twist": true` → muziek valt 1 s vóór het laatste keyword weg, riser + sting
+  ("dun-dun-DUUN"), harde cut naar extreme close-up op de prop, rode vignet en speedlines, 1,6 s uitloop.
+- **Hook:** eerste frame = impact-geluid + speedlines + camera `punch`. Scène met geschokte spreker = extra impact.
+- **Kopregel:** `"headline"` in script.json (vraag die nieuwsgierig maakt, bv. "WHO STOLE HENK'S PUMPKIN?"),
+  bovenin in een wit kader, de hele video zichtbaar. Gele voortgangsbalk helemaal bovenaan.
+- **Emotie-FX** (gedeeld, in `engine.js`, níet in de personagecomponenten): boos = ader + stoom,
+  geschokt = uitroeptekens, sluw = sterretjes, bang/mysterieus = zwevende vraagtekens.
+- **Ambient beweging:** vallende herfstbladeren (dag), vuurvliegjes (nacht).
+- **Geluid:** `pipeline/sfx.py` (whoosh bij scènewissel, pop op keyword, impact, riser, sting), muziek 118 bpm met drums.
+- Framing: in close-ups staat het hoofd onder de kopregel; ondertitels op y=1300, bij extreme close-up y=1560.
 
 ## Personages (vast; componenten in `renderer/characters.js`)
 | id | Naam | Uiterlijk | Stem edge-tts | Stem Piper (fallback) |
@@ -50,10 +67,10 @@ Regels voor consistentie:
 - Engels, ~2,6 woorden per seconde incl. pauzes. 15 s ≈ 38 woorden, 45 s ≈ 110 woorden.
 - Opslaan als `videos/video_NN/script.json`:
   ```json
-  {"video_id":"video_02","title":"...","topic":"...","music":{"mood":"mysterious"},
+  {"video_id":"video_02","title":"...","headline":"HOOK QUESTION?","topic":"...","music":{"mood":"mysterious"},
    "scenes":[{"id":1,"speaker":"verteller|henk|truus","emotion":"geschokt","text":"...",
               "background":"moestuin_nacht","cast":["henk"],"cast_emotion":{"henk":"geschokt"},
-              "camera":"punch","prop":"(optioneel)","subtitle_y":"(optioneel)"}]}
+              "camera":"punch","prop":"(optioneel)","twist":"(laatste scène: true)","subtitle_y":"(optioneel)"}]}
   ```
 
 ## Pipeline

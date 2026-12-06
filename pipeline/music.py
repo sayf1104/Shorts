@@ -12,9 +12,9 @@ SR = 48000
 
 MOODS = {
     # bpm, akkoorden (MIDI-grondtonen + type), melodie-toonladder
-    "mysterious": {"bpm": 96, "chords": [(57, "m"), (53, "M"), (55, "M"), (52, "M")],
+    "mysterious": {"bpm": 118, "chords": [(57, "m"), (53, "M"), (55, "M"), (52, "M")],
                    "scale": [69, 71, 72, 74, 76, 77, 80, 81], "seed": 7},
-    "playful": {"bpm": 112, "chords": [(60, "M"), (57, "m"), (53, "M"), (55, "M")],
+    "playful": {"bpm": 124, "chords": [(60, "M"), (57, "m"), (53, "M"), (55, "M")],
                 "scale": [72, 74, 76, 77, 79, 81, 83, 84], "seed": 3},
 }
 
@@ -44,7 +44,27 @@ def pad(freqs, dur):
     return x * fade / len(freqs)
 
 
-def generate(seconds: float, mood: str, out: Path) -> Path:
+def kick(dur=0.35):
+    t = np.arange(int(dur * SR)) / SR
+    f = 120 * np.exp(-t * 25) + 45
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9)
+
+
+def hat(dur=0.05, rng=None):
+    n = int(dur * SR)
+    x = (rng or np.random.default_rng(0)).standard_normal(n)
+    x = np.diff(x, prepend=0)  # grof hoogdoorlaat
+    return x * np.exp(-np.arange(n) / SR * 90)
+
+
+def snare(dur=0.2, rng=None):
+    t = np.arange(int(dur * SR)) / SR
+    x = (rng or np.random.default_rng(1)).standard_normal(len(t)) * np.exp(-t * 22)
+    return 0.7 * x + 0.5 * np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30)
+
+
+def generate(seconds: float, mood: str, out: Path, energy: bool = True, mutes=()) -> Path:
+    """energy: drums erbij (tempo/drive voor retentie). mutes: [(t0, t1)] stiltes, bv. de 'drop' vóór de twist."""
     cfg = MOODS.get(mood, MOODS["mysterious"])
     rng = np.random.default_rng(cfg["seed"])
     beat = 60 / cfg["bpm"]
@@ -64,6 +84,11 @@ def generate(seconds: float, mood: str, out: Path) -> Path:
         add(0.10 * pad([mtof(root - 12), mtof(root - 12 + third), mtof(root - 5)], bar), t)
         for b in range(4):  # bas op elke tel
             add(0.22 * pluck(mtof(root - 24), beat * 0.9, 0.18), t + b * beat)
+        if energy:
+            for b in range(4):
+                add(0.32 * kick(), t + b * beat) if b in (0, 2) else add(0.16 * snare(rng=rng), t + b * beat)
+            for s in range(8):
+                add(0.05 * hat(rng=rng) * (1.0 if s % 2 else 0.6), t + s * beat / 2)
         for s in range(8):  # pizzicato melodie op achtsten, met rusten
             if rng.random() < 0.62:
                 note = cfg["scale"][rng.integers(0, len(cfg["scale"]))]
@@ -77,6 +102,15 @@ def generate(seconds: float, mood: str, out: Path) -> Path:
     for _ in range(3):
         mix[d:] += 0.28 * mix[:-d]
     mix /= max(1e-6, np.abs(mix).max()) / 0.8
+    for t0, t1 in mutes:  # korte fades zodat het niet klikt
+        i0, i1 = int(t0 * SR), min(len(mix), int(t1 * SR))
+        f = int(0.04 * SR)
+        if i1 > i0:
+            mix[i0:i1] = 0
+            mix[max(0, i0 - f):i0] *= np.linspace(1, 0, min(f, i0))
+            if i1 < len(mix):
+                k = min(f, len(mix) - i1)
+                mix[i1:i1 + k] *= np.linspace(0, 1, k)
     fade = int(1.2 * SR)
     mix[-fade:] *= np.linspace(1, 0, fade)
     pcm = (mix * 32767).astype(np.int16)
