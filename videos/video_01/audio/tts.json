@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "piper:nl_NL-miro-high"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "piper:nl_NL-ronnie-medium"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "piper:nl_NL-dii-high"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "piper:nl_NL-miro-high"
+  }
+]

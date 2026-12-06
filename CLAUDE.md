@@ -1,0 +1,86 @@
+# CLAUDE.md: Shorts-studio "Dorpsdrama"
+
+Jij (Claude) bent de videoproducent van dit kanaal. Dit bestand is je geheugen: lees het vóór elke video
+en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verandert.
+
+## Kanaal (standaardkeuzes, de gebruiker heeft ze nog niet definitief ingevuld)
+- **Naam:** Dorpsdrama (werktitel)
+- **Taal:** Nederlands
+- **Genre:** fictieve verhalen over dorpsrivalen (kleine ruzies, grote gevolgen, altijd met een twist)
+- **Formaat:** 1080x1920, 30 fps, **max 45 s** (de pipeline weigert langer), H.264 + AAC
+- Bron van waarheid voor stijl/personages/stemmen: `channel/channel.json`
+
+## Stijl (niet per video veranderen)
+- Platte 2D-vectorcartoon, **dikke donkerbruine contour `#2B1D14` (9px)**, ronde vormen.
+- Warm herfstpalet: lucht `#8FD0E8`→`#FDEBC8` (dag), `#141A38`→`#3C3770` (nacht), gras `#7DB04B`,
+  heuvels `#9CC06A`/`#6E9E45`, aarde `#8A5A3B`, pompoen `#F28C28`, daken `#C2523C`/`#8E4A6B`.
+- Sfeer: gezellig-komisch met een vleugje mysterie. Lichte vignettering, nachtscènes donkerder.
+- **Ondertitels:** één woord tegelijk, Luckiest Guy, geel `#FFD60A`, zwarte rand 22px, ~150px,
+  pop-animatie, y=1300 (automatisch y=640 als er een prop in beeld is, of per scène `subtitle_y`).
+  Spelling komt altijd uit het script; Whisper levert alleen de timing.
+- **Muziek:** zelf gegenereerd (`pipeline/music.py`, rechtenvrij), volume 0.11, duikt automatisch weg onder de stem.
+  Moods: `mysterious`, `playful`.
+- Camera: `punch` (hook), `zoom_in`, `zoom_out`, `pan`, `static`. Korte witte flits bij scènewissel.
+
+## Personages (vast; componenten in `renderer/characters.js`)
+| id | Naam | Uiterlijk | Stem edge-tts | Stem Piper (fallback) |
+|---|---|---|---|---|
+| `verteller` | Verteller | niet in beeld (faceless) | nl-NL-MaartenNeural, +6%, -4Hz | nl_NL-miro-high, 0.92 |
+| `henk` | Boer Henk | groot en rond, strohoed met rode band, dikke bruine snor, grote neus, rode wangen, rood geruit hemd, groene tuinbroek, gele knopen, bruine laarzen. Opvliegend, trots op zijn pompoenen | nl-BE-ArnaudNeural, +4%, -10Hz | nl_NL-ronnie-medium, 0.9 |
+| `truus` | Truus | lang en dun, grijze knot, ronde bril, puntneus, paars vest, donkergroene rok, parelketting, rode schoentjes. Sluw en poeslief | nl-NL-FennaNeural, +6%, +2Hz | nl_NL-dii-high, 0.9 |
+
+Regels voor consistentie:
+- **Pas `drawHenk`/`drawTruus` nooit aan voor één video.** Wijzigingen aan een personage gelden voor alle
+  toekomstige video's en gebeuren alleen op verzoek van de gebruiker. Werk dan ook deze tabel bij.
+- Nieuw personage = nieuwe `drawX()` in `characters.js` met dezelfde opbouw (voeten op 0,0, gedeelde
+  `eyes/brows/mouthShape/bodyMotion`), een entry in `CHARACTERS`, `channel.json` en deze tabel.
+- Emoties (gedeeld door iedereen): neutraal, boos, blij, geschokt, sluw, bang, verdrietig, mysterieus.
+- Decors (`renderer/backgrounds.js`): `dorpsplein`, `moestuin`, `moestuin_nacht`. Props: `pompoen_henk`.
+- **Eén TTS-engine per kanaal.** edge-tts en Piper klinken anders; meng ze niet tussen video's.
+  `audio/tts.json` per video zegt welke engine gebruikt is.
+
+## Scriptregels (stap 1)
+- Hook in de eerste 2 seconden (eerste scène = verteller of uitroep, camera `punch`).
+- Korte zinnen (max ~8 woorden), 3–6 scènes, eindigen met cliffhanger of twist (vraag).
+- ~2,8 woorden per seconde. 15 s ≈ 38 woorden, 45 s ≈ 115 woorden (pauzes tellen mee).
+- Opslaan als `videos/video_NN/script.json`:
+  ```json
+  {"video_id":"video_02","title":"...","topic":"...","music":{"mood":"mysterious"},
+   "scenes":[{"id":1,"speaker":"verteller|henk|truus","emotion":"geschokt","text":"...",
+              "background":"moestuin_nacht","cast":["henk"],"cast_emotion":{"henk":"geschokt"},
+              "camera":"punch","prop":"(optioneel)","subtitle_y":"(optioneel)"}]}
+  ```
+
+## Pipeline
+```bash
+./setup.sh                                  # eenmalig: pakketten + stemmodellen + Whisper
+python make_video.py videos/video_01        # TTS -> Whisper -> tijdlijn -> render -> mp4 + 3 stills
+python make_video.py videos/video_01 --from render    # alleen beeld opnieuw (na stijlwijziging)
+python make_video.py videos/video_01 --from timeline  # na handmatig aanpassen van words.json
+python make_video.py videos/video_01 --tts piper      # engine forceren (auto|edge|piper)
+node renderer/preview.js videos/video_01/timeline.json /tmp/prev 30 200   # losse frames checken
+```
+| Stap | Bestand | Wat |
+|---|---|---|
+| 2 | `pipeline/tts.py` | edge-tts (primair), anders Piper lokaal → `audio/scene_NN.wav` (48 kHz, loudnorm) |
+| 3 | `pipeline/transcribe.py` | faster-whisper small, woord-timestamps → `audio/words.json` (uitgelijnd op scripttekst) |
+| 4 | `make_video.py` `build_timeline` | scènetijden, `voice.wav`, mond-envelop per frame → `timeline.json` |
+| 4 | `renderer/*.js` + `render.js` | HTML/SVG-scènes, frame-voor-frame screenshots met Playwright (4 workers) |
+| 5 | ffmpeg in `make_video.py` | x264 CRF 18 + stem + muziek (sidechain-ducking) → `output/video_NN.mp4` |
+| 6 | `stills()` | 3 frames (hook, midden, twist) → `output/video_NN_stills/` |
+
+## Werkafspraak
+1. Gebruiker geeft onderwerp → schrijf script.json volgens de regels hierboven.
+2. Draai `make_video.py`, controleer de log (Whisper-transcript, duur ≤ 45 s).
+3. **Laat de 3 stills zien en vraag om feedback vóór je iets aanpast.**
+4. Feedback over stijl/personages → aanpassen in componenten én in dit bestand vastleggen.
+
+## Omgevingsnotities
+- Alleen gratis tools: edge-tts, Piper, faster-whisper, Playwright/Chromium, ffmpeg, numpy, Fontsource-fonts (OFL).
+- In de Claude-cloudomgeving is `speech.platform.bing.com` geblokkeerd (en de proxy doet geen WebSockets),
+  dus daar valt edge-tts automatisch terug op Piper. Op een eigen computer werkt edge-tts gewoon.
+- Hugging Face is in de cloudomgeving ook geblokkeerd: Piper-stemmen komen van de GitHub-releases van
+  k2-fsa/sherpa-onnx, het Whisper-model via `setup.sh --whisper-npm-mirror` (CTranslate2-kopie van
+  Whisper small op npm, sha256 gecontroleerd). Op een normale verbinding downloadt faster-whisper zelf het officiële model.
+- `models/` staat niet in git (te groot); `./setup.sh` haalt alles opnieuw op.
+- PyAV-versieconflict: faster-whisper krijgt audio als numpy-array (via ffmpeg), niet als bestandspad.

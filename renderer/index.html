@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Luckiest Guy"; src: url("fonts/LuckiestGuy.woff2") format("woff2"); }
+  @font-face { font-family: "Fredoka"; font-weight: 700; src: url("fonts/Fredoka-Bold.woff2") format("woff2"); }
+  html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #stage, #stage svg { display: block; width: 1080px; height: 1920px; }
+  .preload { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+  <div id="stage"></div>
+  <span class="preload" style="font-family:'Luckiest Guy'">ABC</span>
+  <span class="preload" style="font-family:'Fredoka';font-weight:700">ABC</span>
+  <script src="characters.js"></script>
+  <script src="backgrounds.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

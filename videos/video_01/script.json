@@ -1,0 +1,66 @@
+{
+  "video_id": "video_01",
+  "title": "De verdwenen pompoen",
+  "topic": "Iemand steelt de reuzenpompoen van Boer Henk vlak voor de dorpskeuring",
+  "target_seconds": 15,
+  "music": {
+    "mood": "mysterious"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "verteller",
+      "emotion": "geschokt",
+      "text": "Vannacht is de reuzenpompoen van Henk gestolen. Eén dag voor de keuring.",
+      "background": "moestuin_nacht",
+      "cast": [
+        "henk"
+      ],
+      "cast_emotion": {
+        "henk": "geschokt"
+      },
+      "camera": "punch"
+    },
+    {
+      "id": 2,
+      "speaker": "henk",
+      "emotion": "boos",
+      "text": "Dit was Truus. Dat weet ik honderd procent zeker!",
+      "background": "moestuin",
+      "cast": [
+        "henk"
+      ],
+      "camera": "zoom_in"
+    },
+    {
+      "id": 3,
+      "speaker": "truus",
+      "emotion": "sluw",
+      "text": "Ik? Mijn pompoen is toch veel groter, Henkie.",
+      "background": "dorpsplein",
+      "cast": [
+        "henk",
+        "truus"
+      ],
+      "cast_emotion": {
+        "henk": "boos"
+      },
+      "camera": "zoom_in"
+    },
+    {
+      "id": 4,
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "Maar waarom staat er dan Henk op haar pompoen?",
+      "background": "dorpsplein",
+      "cast": [
+        "truus"
+      ],
+      "cast_emotion": {
+        "truus": "bang"
+      },
+      "prop": "pompoen_henk",
+      "camera": "zoom_in"
+    }
+  ]
+}
