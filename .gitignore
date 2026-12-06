@@ -4,3 +4,6 @@ videos/*/audio/*.wav
 videos/*/audio/*.mp3
 __pycache__/
 node_modules/
+projects/*/ep*/frames/
+projects/*/ep*/audio/*.wav
+projects/*/ep*/audio/lexicon-*.txt

@@ -1,0 +1,357 @@
+[
+ {
+  "t": 0,
+  "type": "impact",
+  "gain": 1.1
+ },
+ {
+  "t": 0,
+  "type": "riser",
+  "gain": 0.7
+ },
+ {
+  "t": 0,
+  "type": "music:start",
+  "dur": 0
+ },
+ {
+  "t": 0.87,
+  "type": "splash",
+  "gain": 1
+ },
+ {
+  "t": 1.56,
+  "type": "whoosh",
+  "gain": 0.6
+ },
+ {
+  "t": 2.455,
+  "type": "hit",
+  "gain": 0.9
+ },
+ {
+  "t": 3.505,
+  "type": "siren",
+  "gain": 0.7
+ },
+ {
+  "t": 3.605,
+  "type": "cuff",
+  "gain": 0.8
+ },
+ {
+  "t": 4.78,
+  "type": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 5.09,
+  "type": "flash",
+  "gain": 0.9
+ },
+ {
+  "t": 6.91,
+  "type": "flash",
+  "gain": 1
+ },
+ {
+  "t": 8.101,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 8.221,
+  "type": "boom",
+  "gain": 1
+ },
+ {
+  "t": 10.653,
+  "type": "dial",
+  "gain": 0.8
+ },
+ {
+  "t": 12.28,
+  "type": "ring",
+  "gain": 0.6
+ },
+ {
+  "t": 14.355,
+  "type": "whoosh",
+  "gain": 0.6
+ },
+ {
+  "t": 15.075,
+  "type": "siren",
+  "gain": 0.9
+ },
+ {
+  "t": 15.125,
+  "type": "impact",
+  "gain": 0.9
+ },
+ {
+  "t": 16.369,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 16.489,
+  "type": "boom",
+  "gain": 1
+ },
+ {
+  "t": 18.359,
+  "type": "paper",
+  "gain": 0.8
+ },
+ {
+  "t": 19.789,
+  "type": "paper",
+  "gain": 1
+ },
+ {
+  "t": 21.119,
+  "type": "marker",
+  "gain": 0.9
+ },
+ {
+  "t": 22.059,
+  "type": "marker",
+  "gain": 0.9
+ },
+ {
+  "t": 23.442,
+  "type": "error",
+  "gain": 1
+ },
+ {
+  "t": 24.222,
+  "type": "bass",
+  "gain": 1
+ },
+ {
+  "t": 24.272,
+  "type": "siren",
+  "gain": 0.5
+ },
+ {
+  "t": 25.1,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 25.22,
+  "type": "boom",
+  "gain": 1
+ },
+ {
+  "t": 25.3,
+  "type": "engine",
+  "gain": 0.6
+ },
+ {
+  "t": 26.367,
+  "type": "whoosh",
+  "gain": 0.5
+ },
+ {
+  "t": 26.867,
+  "type": "paper",
+  "gain": 0.6
+ },
+ {
+  "t": 27.577,
+  "type": "splash",
+  "gain": 1.1
+ },
+ {
+  "t": 27.577,
+  "type": "boom",
+  "gain": 0.8
+ },
+ {
+  "t": 29.107,
+  "type": "whoosh",
+  "gain": 0.6
+ },
+ {
+  "t": 29.157,
+  "type": "brake",
+  "gain": 0.8
+ },
+ {
+  "t": 30.75,
+  "type": "hit",
+  "gain": 0.6
+ },
+ {
+  "t": 31.19,
+  "type": "door",
+  "gain": 1
+ },
+ {
+  "t": 31.91,
+  "type": "thud",
+  "gain": 1
+ },
+ {
+  "t": 32.106,
+  "type": "siren",
+  "gain": 0.8
+ },
+ {
+  "t": 34.324,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 34.444,
+  "type": "boom",
+  "gain": 1
+ },
+ {
+  "t": 38.057,
+  "type": "kaching",
+  "gain": 1
+ },
+ {
+  "t": 41.439,
+  "type": "scratch",
+  "gain": 1
+ },
+ {
+  "t": 41.439,
+  "type": "music:stop",
+  "dur": 0.9
+ },
+ {
+  "t": 42.623,
+  "type": "boing",
+  "gain": 1
+ },
+ {
+  "t": 42.623,
+  "type": "flash",
+  "gain": 0.6
+ },
+ {
+  "t": 42.623,
+  "type": "music:stop",
+  "dur": 0.7
+ },
+ {
+  "t": 43.266,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 43.366,
+  "type": "music:swell",
+  "dur": 0
+ },
+ {
+  "t": 43.386,
+  "type": "boom",
+  "gain": 1
+ },
+ {
+  "t": 44.891,
+  "type": "squish",
+  "gain": 1
+ },
+ {
+  "t": 45.831,
+  "type": "squish",
+  "gain": 0.6
+ },
+ {
+  "t": 46.64,
+  "type": "sparkle",
+  "gain": 1
+ },
+ {
+  "t": 49.121,
+  "type": "beep",
+  "gain": 1
+ },
+ {
+  "t": 49.401,
+  "type": "zoom",
+  "gain": 0.8
+ },
+ {
+  "t": 49.981,
+  "type": "reveal",
+  "gain": 1.1
+ },
+ {
+  "t": 50.798,
+  "type": "tv",
+  "gain": 0.9
+ },
+ {
+  "t": 52.511,
+  "type": "siren",
+  "gain": 0.7
+ },
+ {
+  "t": 53.651,
+  "type": "cuff",
+  "gain": 1
+ },
+ {
+  "t": 53.651,
+  "type": "impact",
+  "gain": 0.9
+ },
+ {
+  "t": 54.031,
+  "type": "sad",
+  "gain": 0.9
+ },
+ {
+  "t": 54.631,
+  "type": "whoosh",
+  "gain": 0.8
+ },
+ {
+  "t": 54.711,
+  "type": "pop",
+  "gain": 1
+ },
+ {
+  "t": 55.051,
+  "type": "pop",
+  "gain": 1
+ },
+ {
+  "t": 55.391,
+  "type": "pop",
+  "gain": 1
+ },
+ {
+  "t": 55.731,
+  "type": "pop",
+  "gain": 1
+ },
+ {
+  "t": 56.071,
+  "type": "pop",
+  "gain": 1
+ },
+ {
+  "t": 56.992,
+  "type": "hit",
+  "gain": 0.6
+ },
+ {
+  "t": 58.68,
+  "type": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 58.73,
+  "type": "riser",
+  "gain": 0.8
+ }
+]

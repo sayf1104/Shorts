@@ -1,0 +1,174 @@
+{
+ "project": "FATE OVERRIDE",
+ "series": "TOP 5 BIZARRE STORIES",
+ "episode": "001",
+ "title": "5 Dumbest Robbers Ever",
+ "headline": "5 DUMBEST ROBBERS",
+ "voice": {
+  "engine": "kokoro",
+  "model": "kokoro-multi-lang-v1_0",
+  "speaker": "am_michael",
+  "sid": 16,
+  "speed": 1.04
+ },
+ "_markup": "*word* = yellow emphasis, ~word~ = red (mistake). Markers are not spoken.",
+ "segments": [
+  {
+   "id": "hook1",
+   "beat": "hook",
+   "text": "Imagine being so ~bad~ at robbing a bank...",
+   "pause": 0.12
+  },
+  {
+   "id": "hook2",
+   "beat": "hook",
+   "text": "that you basically *help* the police catch you.",
+   "pause": 0.22
+  },
+  {
+   "id": "hook3",
+   "beat": "hook",
+   "text": "Here are five real robbers who messed up *spectacularly.*",
+   "pause": 0.3
+  },
+  {
+   "id": "n5",
+   "beat": "s5",
+   "text": "Number *five.*",
+   "pause": 0.2
+  },
+  {
+   "id": "s5a",
+   "beat": "s5",
+   "text": "Two robbers in Connecticut ~called~ the bank ahead of time,",
+   "pause": 0.06
+  },
+  {
+   "id": "s5b",
+   "beat": "s5",
+   "text": "and told them to have the *cash* ready.",
+   "pause": 0.15
+  },
+  {
+   "id": "s5c",
+   "beat": "s5",
+   "text": "When they showed up, *police* were waiting.",
+   "pause": 0.3
+  },
+  {
+   "id": "n4",
+   "beat": "s4",
+   "text": "Number *four.*",
+   "pause": 0.2
+  },
+  {
+   "id": "s4a",
+   "beat": "s4",
+   "text": "This robber wrote his demand note on his own ~pay~ ~stub,~ and it had his *name* and home *address* on it.",
+   "pause": 0.12
+  },
+  {
+   "id": "s4c",
+   "beat": "s4",
+   "text": "He basically ~identified~ himself.",
+   "pause": 0.3
+  },
+  {
+   "id": "n3",
+   "beat": "s3",
+   "text": "Number *three.*",
+   "pause": 0.2
+  },
+  {
+   "id": "s3a",
+   "beat": "s3",
+   "text": "One robber's stolen cash exploded with ~red~ ~dye...~ inside a *taxi.*",
+   "pause": 0.12
+  },
+  {
+   "id": "s3c",
+   "beat": "s3",
+   "text": "The driver kicked him *out.*",
+   "pause": 0.1
+  },
+  {
+   "id": "s3d",
+   "beat": "s3",
+   "text": "Police found him still covered in ~red.~",
+   "pause": 0.3
+  },
+  {
+   "id": "n2",
+   "beat": "s2",
+   "text": "Number *two.*",
+   "pause": 0.2
+  },
+  {
+   "id": "s2a",
+   "beat": "s2",
+   "text": "A London robber demanded *seven* *hundred* *thousand* *pounds.*",
+   "pause": 0.12
+  },
+  {
+   "id": "s2b",
+   "beat": "s2",
+   "text": "Then he accidentally handed the cashier his own ~weapon~...",
+   "pause": 0.05
+  },
+  {
+   "id": "s2c",
+   "beat": "s2",
+   "text": "instead of his *bag.*",
+   "pause": 0.35
+  },
+  {
+   "id": "n1",
+   "beat": "s1",
+   "text": "And number *one.*",
+   "pause": 0.25
+  },
+  {
+   "id": "s1a",
+   "beat": "s1",
+   "text": "This man covered his face in ~lemon~ ~juice,~",
+   "pause": 0.05
+  },
+  {
+   "id": "s1b",
+   "beat": "s1",
+   "text": "because he believed cameras couldn't *see* him.",
+   "pause": 0.3
+  },
+  {
+   "id": "s1c",
+   "beat": "s1",
+   "text": "The cameras saw *everything.*",
+   "pause": 0.15
+  },
+  {
+   "id": "s1d",
+   "beat": "s1",
+   "text": "His face made the *evening* *news,*",
+   "pause": 0.05
+  },
+  {
+   "id": "s1e",
+   "beat": "s1",
+   "text": "and that same night, he was ~arrested.~",
+   "pause": 0.35
+  },
+  {
+   "id": "end1",
+   "beat": "end",
+   "text": "Five criminals. *Zero* common sense.",
+   "pause": 0.15
+  },
+  {
+   "id": "end2",
+   "beat": "end",
+   "text": "Which one was the *dumbest?*",
+   "pause": 0.0
+  }
+ ],
+ "tail": 1.1
+}

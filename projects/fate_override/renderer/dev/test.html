@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#222}canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "../../../../renderer3d/vendor/three.module.js" } }</script></head>
+<body><canvas id="c" width="1600" height="900"></canvas>
+<script type="module">
+import { THREE } from "../lib.js";
+import { buildActor, CAST, POSES } from "../actors.js";
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById("c"), antialias: true });
+r.toneMapping = THREE.NeutralToneMapping; r.outputColorSpace = THREE.SRGBColorSpace; r.shadowMap.enabled = true;
+const s = new THREE.Scene(); s.background = new THREE.Color(0x30343c);
+s.add(new THREE.HemisphereLight(0xffffff, 0x404050, 1.2));
+const d = new THREE.DirectionalLight(0xffffff, 2.2); d.position.set(3, 6, 5); d.castShadow = true; s.add(d);
+const params = new URLSearchParams(location.search);
+const mode = params.get("mode") || "poses";
+const cam = new THREE.PerspectiveCamera(30, 16 / 9, 0.1, 100);
+if (mode === "poses") {
+  const names = Object.keys(POSES);
+  names.forEach((n, i) => {
+    const a = buildActor(CAST[Object.keys(CAST)[i % 12]]);
+    a.group.position.set((i % 7 - 3) * 1.25, -Math.floor(i / 7) * 2.2, 0); const lab=document.createElement("div");
+    a.update({ t: 1, pose: POSES[n], emo: "neutral", seed: i }); s.add(a.group);
+  });
+  cam.position.set(0, -2.2, 13.5); cam.lookAt(0, -2.4, 0);
+} else if (mode === "cand") {
+  const C = JSON.parse(decodeURIComponent(params.get("c")));
+  C.forEach((L,i)=>{ for (const ry of [0, 1.2]) { const a=buildActor(CAST.teller); a.group.position.set((i-(C.length-1)/2)*0.9, ry? 0:0, ry? -1.2:0); a.group.rotation.y=ry;
+    const P0 = JSON.parse(JSON.stringify(POSES.idle)); P0.L = L; a.update({t:0.5,pose:P0,emo:"neutral",seed:1}); s.add(a.group);
+    const ph=new THREE.Mesh(new THREE.BoxGeometry(0.04,0.04,0.2), new THREE.MeshStandardMaterial({color:0xff0000})); a.arms.L.grip.add(ph);} });
+  cam.position.set(0,1.6,4.6); cam.lookAt(0,1.3,-0.5);
+} else if (mode === "pose") {
+  const pn = params.get("pose"), cs = params.get("cast") || "teller"; const names = pn.split(",");
+  names.forEach((nm,i)=>[[0,0.0],[0,1.2]].forEach(([x,ry],j)=>{ const a=buildActor(CAST[cs]); a.group.position.set((i-(names.length-1)/2)*0.95, 0, j? -1.4:0); a.group.rotation.y=ry; a.update({t:0.5,pose:POSES[nm],emo:"neutral",seed:1}); s.add(a.group);
+    const ph=new THREE.Mesh(new THREE.BoxGeometry(0.04,0.04,0.2), new THREE.MeshStandardMaterial({color:0xff0000})); a.arms[nm==="phone"?"R":"L"].grip.add(ph); }));
+  cam.position.set(0,1.6,5.2); cam.lookAt(0,1.2,-0.6);
+} else if (mode === "head") {
+  const emos=["neutral","happy","smug","shocked","confused","scared","sad","angry","disbelief","focused","grin"];
+  emos.slice(0,8).forEach((e,i)=>{ const a=buildActor(CAST[["robberA","teller","robber3","robber4","driver","cashierUK"][i%6]]); a.group.position.set((i-3.5)*0.42,0,0); a.update({t:0.5,pose:POSES.idle,emo:e,seed:i}); s.add(a.group); });
+  cam.position.set(0,1.62,3.4); cam.lookAt(0,1.6,0);
+} else {
+  const keys = Object.keys(CAST); const emos = ["neutral","happy","smug","shocked","confused","scared","sad","angry","disbelief","focused","grin","neutral","shocked","sad"];
+  keys.forEach((k, i) => {
+    const a = buildActor(CAST[k]); a.group.position.set((i % 7 - 3) * 0.55, 0, -Math.floor(i / 7) * 0.0 + (i>=7? -1.2:0));
+    if (i >= 7) a.group.position.x = (i % 7 - 3) * 0.55;
+    a.update({ t: 0.5, pose: POSES.idle, emo: emos[i], seed: i }); s.add(a.group);
+  });
+  cam.position.set(0, 1.55, 4.2); cam.lookAt(0, 1.35, -0.6);
+}
+r.setSize(1600, 900, false); r.render(s, cam); window.done = true;
+</script></body></html>

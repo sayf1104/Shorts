@@ -1,0 +1,248 @@
+[
+ {
+  "name": "hook_ecu",
+  "start": 0,
+  "end": 0.75,
+  "set": "dark"
+ },
+ {
+  "name": "hook_dye",
+  "start": 0.75,
+  "end": 1.56,
+  "set": "studio"
+ },
+ {
+  "name": "hook_teller",
+  "start": 1.56,
+  "end": 2.455,
+  "set": "bankUS"
+ },
+ {
+  "name": "hook_lemon",
+  "start": 2.455,
+  "end": 3.5050000000000003,
+  "set": "studio"
+ },
+ {
+  "name": "hook_cuffs",
+  "start": 3.5050000000000003,
+  "end": 4.78,
+  "set": "night"
+ },
+ {
+  "name": "hook_lineup",
+  "start": 4.78,
+  "end": 8.101,
+  "set": "lineup"
+ },
+ {
+  "name": "s5_plan",
+  "start": 8.101,
+  "end": 10.603000000000002,
+  "set": "hideout"
+ },
+ {
+  "name": "s5_call",
+  "start": 10.603000000000002,
+  "end": 12.280000000000001,
+  "set": "hideout"
+ },
+ {
+  "name": "s5_teller",
+  "start": 12.280000000000001,
+  "end": 14.355,
+  "set": "bankUS"
+ },
+ {
+  "name": "s5_walk",
+  "start": 14.355,
+  "end": 15.075000000000001,
+  "set": "day"
+ },
+ {
+  "name": "s5_police",
+  "start": 15.075000000000001,
+  "end": 16.369,
+  "set": "day"
+ },
+ {
+  "name": "s4_bank",
+  "start": 16.369,
+  "end": 18.259,
+  "set": "bankUS"
+ },
+ {
+  "name": "s4_note",
+  "start": 18.259,
+  "end": 19.538999999999998,
+  "set": "bankUS"
+ },
+ {
+  "name": "s4_macro",
+  "start": 19.538999999999998,
+  "end": 20.538999999999998,
+  "set": "bankUS"
+ },
+ {
+  "name": "s4_fields",
+  "start": 20.538999999999998,
+  "end": 22.862000000000002,
+  "set": "bankUS"
+ },
+ {
+  "name": "s4_detective",
+  "start": 22.862000000000002,
+  "end": 24.172,
+  "set": "office"
+ },
+ {
+  "name": "s4_arrest",
+  "start": 24.172,
+  "end": 25.1,
+  "set": "night"
+ },
+ {
+  "name": "s3_taxi",
+  "start": 25.1,
+  "end": 26.367,
+  "set": "day"
+ },
+ {
+  "name": "s3_count",
+  "start": 26.367,
+  "end": 27.327,
+  "set": "day"
+ },
+ {
+  "name": "s3_boom",
+  "start": 27.327,
+  "end": 28.447,
+  "set": "day"
+ },
+ {
+  "name": "s3_red_face",
+  "start": 28.447,
+  "end": 29.107,
+  "set": "day"
+ },
+ {
+  "name": "s3_smoke",
+  "start": 29.107,
+  "end": 30.630000000000003,
+  "set": "day"
+ },
+ {
+  "name": "s3_driver",
+  "start": 30.630000000000003,
+  "end": 31.14,
+  "set": "day"
+ },
+ {
+  "name": "s3_out",
+  "start": 31.14,
+  "end": 32.006,
+  "set": "day"
+ },
+ {
+  "name": "s3_found",
+  "start": 32.006,
+  "end": 34.324,
+  "set": "day"
+ },
+ {
+  "name": "s2_london",
+  "start": 34.324,
+  "end": 36.187,
+  "set": "bankUK"
+ },
+ {
+  "name": "s2_demand",
+  "start": 36.187,
+  "end": 38.979,
+  "set": "bankUK"
+ },
+ {
+  "name": "s2_hand",
+  "start": 38.979,
+  "end": 40.278999999999996,
+  "set": "bankUK"
+ },
+ {
+  "name": "s2_cashier",
+  "start": 40.278999999999996,
+  "end": 41.843,
+  "set": "bankUK"
+ },
+ {
+  "name": "s2_bag",
+  "start": 41.843,
+  "end": 43.266,
+  "set": "bankUK"
+ },
+ {
+  "name": "s1_lemon",
+  "start": 43.266,
+  "end": 44.741,
+  "set": "studio"
+ },
+ {
+  "name": "s1_squeeze",
+  "start": 44.741,
+  "end": 45.781,
+  "set": "hideout"
+ },
+ {
+  "name": "s1_wipe",
+  "start": 45.781,
+  "end": 46.64,
+  "set": "hideout"
+ },
+ {
+  "name": "s1_belief",
+  "start": 46.64,
+  "end": 49.101,
+  "set": "dark"
+ },
+ {
+  "name": "s1_cctv",
+  "start": 49.101,
+  "end": 50.798,
+  "set": "bankUS"
+ },
+ {
+  "name": "s1_news",
+  "start": 50.798,
+  "end": 52.511,
+  "set": "living"
+ },
+ {
+  "name": "s1_arrest",
+  "start": 52.511,
+  "end": 53.981,
+  "set": "night"
+ },
+ {
+  "name": "s1_sad",
+  "start": 53.981,
+  "end": 54.631,
+  "set": "night"
+ },
+ {
+  "name": "end_lineup",
+  "start": 54.631,
+  "end": 56.992000000000004,
+  "set": "lineup"
+ },
+ {
+  "name": "end_question",
+  "start": 56.992000000000004,
+  "end": 58.68,
+  "set": "lineup"
+ },
+ {
+  "name": "loop_ecu",
+  "start": 58.68,
+  "end": 59.63,
+  "set": "dark"
+ }
+]

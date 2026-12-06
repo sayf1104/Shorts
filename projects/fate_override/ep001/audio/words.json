@@ -1,0 +1,1024 @@
+{
+ "segments": {
+  "hook1": {
+   "heard": "Imagine being so bad at robbing a bank.",
+   "words": [
+    {
+     "word": "Imagine",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "being",
+     "start": 0.4,
+     "end": 0.7
+    },
+    {
+     "word": "so",
+     "start": 0.7,
+     "end": 1.02
+    },
+    {
+     "word": "~bad~",
+     "start": 1.02,
+     "end": 1.34
+    },
+    {
+     "word": "at",
+     "start": 1.34,
+     "end": 1.48
+    },
+    {
+     "word": "robbing",
+     "start": 1.48,
+     "end": 1.84
+    },
+    {
+     "word": "a",
+     "start": 1.84,
+     "end": 1.96
+    },
+    {
+     "word": "bank...",
+     "start": 1.96,
+     "end": 2.08
+    }
+   ]
+  },
+  "hook2": {
+   "heard": "that you basically helped the police catch you.",
+   "words": [
+    {
+     "word": "that",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "you",
+     "start": 0.12,
+     "end": 0.24
+    },
+    {
+     "word": "basically",
+     "start": 0.24,
+     "end": 0.7
+    },
+    {
+     "word": "*help*",
+     "start": 0.7,
+     "end": 1.06
+    },
+    {
+     "word": "the",
+     "start": 1.06,
+     "end": 1.22
+    },
+    {
+     "word": "police",
+     "start": 1.22,
+     "end": 1.52
+    },
+    {
+     "word": "catch",
+     "start": 1.52,
+     "end": 1.78
+    },
+    {
+     "word": "you.",
+     "start": 1.78,
+     "end": 2.1
+    }
+   ]
+  },
+  "hook3": {
+   "heard": "Here are five real robbers who messed up spectacularly.",
+   "words": [
+    {
+     "word": "Here",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "are",
+     "start": 0.12,
+     "end": 0.26
+    },
+    {
+     "word": "five",
+     "start": 0.26,
+     "end": 0.64
+    },
+    {
+     "word": "real",
+     "start": 0.64,
+     "end": 1.04
+    },
+    {
+     "word": "robbers",
+     "start": 1.04,
+     "end": 1.56
+    },
+    {
+     "word": "who",
+     "start": 1.56,
+     "end": 1.7
+    },
+    {
+     "word": "messed",
+     "start": 1.7,
+     "end": 1.92
+    },
+    {
+     "word": "up",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "word": "*spectacularly.*",
+     "start": 2.08,
+     "end": 3.02
+    }
+   ]
+  },
+  "n5": {
+   "heard": "Number 5.",
+   "words": [
+    {
+     "word": "Number",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "*five.*",
+     "start": 0.26,
+     "end": 0.68
+    }
+   ]
+  },
+  "s5a": {
+   "heard": "two robbers in Connecticut called the bank ahead of time.",
+   "words": [
+    {
+     "word": "Two",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "robbers",
+     "start": 0.16,
+     "end": 0.76
+    },
+    {
+     "word": "in",
+     "start": 0.76,
+     "end": 0.92
+    },
+    {
+     "word": "Connecticut",
+     "start": 0.92,
+     "end": 1.44
+    },
+    {
+     "word": "~called~",
+     "start": 1.44,
+     "end": 1.82
+    },
+    {
+     "word": "the",
+     "start": 1.82,
+     "end": 1.98
+    },
+    {
+     "word": "bank",
+     "start": 1.98,
+     "end": 2.26
+    },
+    {
+     "word": "ahead",
+     "start": 2.26,
+     "end": 2.5
+    },
+    {
+     "word": "of",
+     "start": 2.5,
+     "end": 2.64
+    },
+    {
+     "word": "time,",
+     "start": 2.64,
+     "end": 2.92
+    }
+   ]
+  },
+  "s5b": {
+   "heard": "and told them to have the cash ready.",
+   "words": [
+    {
+     "word": "and",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "told",
+     "start": 0.12,
+     "end": 0.28
+    },
+    {
+     "word": "them",
+     "start": 0.28,
+     "end": 0.56
+    },
+    {
+     "word": "to",
+     "start": 0.56,
+     "end": 0.76
+    },
+    {
+     "word": "have",
+     "start": 0.76,
+     "end": 0.96
+    },
+    {
+     "word": "the",
+     "start": 0.96,
+     "end": 1.1
+    },
+    {
+     "word": "*cash*",
+     "start": 1.1,
+     "end": 1.42
+    },
+    {
+     "word": "ready.",
+     "start": 1.42,
+     "end": 1.74
+    }
+   ]
+  },
+  "s5c": {
+   "heard": "when they showed up, police were waiting.",
+   "words": [
+    {
+     "word": "When",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "they",
+     "start": 0.12,
+     "end": 0.24
+    },
+    {
+     "word": "showed",
+     "start": 0.24,
+     "end": 0.46
+    },
+    {
+     "word": "up,",
+     "start": 0.46,
+     "end": 0.68
+    },
+    {
+     "word": "*police*",
+     "start": 0.74,
+     "end": 0.96
+    },
+    {
+     "word": "were",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "word": "waiting.",
+     "start": 1.2,
+     "end": 1.5
+    }
+   ]
+  },
+  "n4": {
+   "heard": "Number four.",
+   "words": [
+    {
+     "word": "Number",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "*four.*",
+     "start": 0.24,
+     "end": 0.6
+    }
+   ]
+  },
+  "s4a": {
+   "heard": "This robber wrote his demand note on his own pay stub, and it had his name and home address on it.",
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "robber",
+     "start": 0.12,
+     "end": 0.54
+    },
+    {
+     "word": "wrote",
+     "start": 0.54,
+     "end": 0.72
+    },
+    {
+     "word": "his",
+     "start": 0.72,
+     "end": 0.9
+    },
+    {
+     "word": "demand",
+     "start": 0.9,
+     "end": 1.2
+    },
+    {
+     "word": "note",
+     "start": 1.2,
+     "end": 1.58
+    },
+    {
+     "word": "on",
+     "start": 1.58,
+     "end": 1.78
+    },
+    {
+     "word": "his",
+     "start": 1.78,
+     "end": 1.92
+    },
+    {
+     "word": "own",
+     "start": 1.92,
+     "end": 2.18
+    },
+    {
+     "word": "~pay~",
+     "start": 2.18,
+     "end": 2.48
+    },
+    {
+     "word": "~stub,~",
+     "start": 2.48,
+     "end": 2.82
+    },
+    {
+     "word": "and",
+     "start": 3.18,
+     "end": 3.3
+    },
+    {
+     "word": "it",
+     "start": 3.3,
+     "end": 3.42
+    },
+    {
+     "word": "had",
+     "start": 3.42,
+     "end": 3.54
+    },
+    {
+     "word": "his",
+     "start": 3.54,
+     "end": 3.66
+    },
+    {
+     "word": "*name*",
+     "start": 3.66,
+     "end": 4.02
+    },
+    {
+     "word": "and",
+     "start": 4.02,
+     "end": 4.3
+    },
+    {
+     "word": "home",
+     "start": 4.3,
+     "end": 4.6
+    },
+    {
+     "word": "*address*",
+     "start": 4.6,
+     "end": 4.9
+    },
+    {
+     "word": "on",
+     "start": 4.9,
+     "end": 5.28
+    },
+    {
+     "word": "it.",
+     "start": 5.28,
+     "end": 5.4
+    }
+   ]
+  },
+  "s4c": {
+   "heard": "He basically identified himself.",
+   "words": [
+    {
+     "word": "He",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "basically",
+     "start": 0.12,
+     "end": 0.56
+    },
+    {
+     "word": "~identified~",
+     "start": 0.56,
+     "end": 1.28
+    },
+    {
+     "word": "himself.",
+     "start": 1.28,
+     "end": 1.68
+    }
+   ]
+  },
+  "n3": {
+   "heard": "Number 3",
+   "words": [
+    {
+     "word": "Number",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "*three.*",
+     "start": 0.3,
+     "end": 0.66
+    }
+   ]
+  },
+  "s3a": {
+   "heard": "One robber's stolen cash exploded with red dye inside a taxi.",
+   "words": [
+    {
+     "word": "One",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "robber's",
+     "start": 0.16,
+     "end": 0.64
+    },
+    {
+     "word": "stolen",
+     "start": 0.64,
+     "end": 0.92
+    },
+    {
+     "word": "cash",
+     "start": 0.92,
+     "end": 1.32
+    },
+    {
+     "word": "exploded",
+     "start": 1.32,
+     "end": 1.98
+    },
+    {
+     "word": "with",
+     "start": 1.98,
+     "end": 2.24
+    },
+    {
+     "word": "~red~",
+     "start": 2.24,
+     "end": 2.52
+    },
+    {
+     "word": "~dye...~",
+     "start": 2.52,
+     "end": 2.9
+    },
+    {
+     "word": "inside",
+     "start": 2.9,
+     "end": 3.4
+    },
+    {
+     "word": "a",
+     "start": 3.4,
+     "end": 3.72
+    },
+    {
+     "word": "*taxi.*",
+     "start": 3.72,
+     "end": 4.06
+    }
+   ]
+  },
+  "s3c": {
+   "heard": "The driver kicked him out.",
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "driver",
+     "start": 0.12,
+     "end": 0.48
+    },
+    {
+     "word": "kicked",
+     "start": 0.48,
+     "end": 0.78
+    },
+    {
+     "word": "him",
+     "start": 0.78,
+     "end": 1.02
+    },
+    {
+     "word": "*out.*",
+     "start": 1.02,
+     "end": 1.2
+    }
+   ]
+  },
+  "s3d": {
+   "heard": "Police found him still covered in red.",
+   "words": [
+    {
+     "word": "Police",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "found",
+     "start": 0.18,
+     "end": 0.58
+    },
+    {
+     "word": "him",
+     "start": 0.58,
+     "end": 0.7
+    },
+    {
+     "word": "still",
+     "start": 0.7,
+     "end": 0.96
+    },
+    {
+     "word": "covered",
+     "start": 0.96,
+     "end": 1.36
+    },
+    {
+     "word": "in",
+     "start": 1.36,
+     "end": 1.6
+    },
+    {
+     "word": "~red.~",
+     "start": 1.6,
+     "end": 1.84
+    }
+   ]
+  },
+  "n2": {
+   "heard": "Number two.",
+   "words": [
+    {
+     "word": "Number",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "*two.*",
+     "start": 0.3,
+     "end": 0.66
+    }
+   ]
+  },
+  "s2a": {
+   "heard": "London Robber demanded 700 ,000 pounds.",
+   "words": [
+    {
+     "word": "A",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "London",
+     "start": 0.12,
+     "end": 0.26
+    },
+    {
+     "word": "robber",
+     "start": 0.26,
+     "end": 0.82
+    },
+    {
+     "word": "demanded",
+     "start": 0.82,
+     "end": 1.18
+    },
+    {
+     "word": "*seven*",
+     "start": 1.18,
+     "end": 1.52
+    },
+    {
+     "word": "*hundred*",
+     "start": 1.52,
+     "end": 1.996
+    },
+    {
+     "word": "*thousand*",
+     "start": 1.996,
+     "end": 2.54
+    },
+    {
+     "word": "*pounds.*",
+     "start": 2.54,
+     "end": 2.88
+    }
+   ]
+  },
+  "s2b": {
+   "heard": "Then he accidentally handed the cashier his own weapon.",
+   "words": [
+    {
+     "word": "Then",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "he",
+     "start": 0.14,
+     "end": 0.3
+    },
+    {
+     "word": "accidentally",
+     "start": 0.3,
+     "end": 0.88
+    },
+    {
+     "word": "handed",
+     "start": 0.88,
+     "end": 1.4
+    },
+    {
+     "word": "the",
+     "start": 1.4,
+     "end": 1.6
+    },
+    {
+     "word": "cashier",
+     "start": 1.6,
+     "end": 2.16
+    },
+    {
+     "word": "his",
+     "start": 2.16,
+     "end": 2.36
+    },
+    {
+     "word": "own",
+     "start": 2.36,
+     "end": 2.66
+    },
+    {
+     "word": "~weapon~...",
+     "start": 2.66,
+     "end": 2.92
+    }
+   ]
+  },
+  "s2c": {
+   "heard": "instead of his bag.",
+   "words": [
+    {
+     "word": "instead",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "of",
+     "start": 0.3,
+     "end": 0.48
+    },
+    {
+     "word": "his",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "word": "*bag.*",
+     "start": 0.6,
+     "end": 0.88
+    }
+   ]
+  },
+  "n1": {
+   "heard": "and number one.",
+   "words": [
+    {
+     "word": "And",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "number",
+     "start": 0.12,
+     "end": 0.36
+    },
+    {
+     "word": "*one.*",
+     "start": 0.36,
+     "end": 0.68
+    }
+   ]
+  },
+  "s1a": {
+   "heard": "This man covered his face in lemon juice.",
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "man",
+     "start": 0.12,
+     "end": 0.4
+    },
+    {
+     "word": "covered",
+     "start": 0.4,
+     "end": 0.74
+    },
+    {
+     "word": "his",
+     "start": 0.74,
+     "end": 0.94
+    },
+    {
+     "word": "face",
+     "start": 0.94,
+     "end": 1.2
+    },
+    {
+     "word": "in",
+     "start": 1.2,
+     "end": 1.46
+    },
+    {
+     "word": "~lemon~",
+     "start": 1.46,
+     "end": 1.7
+    },
+    {
+     "word": "~juice,~",
+     "start": 1.7,
+     "end": 2.0
+    }
+   ]
+  },
+  "s1b": {
+   "heard": "because he believed cameras couldn't see him.",
+   "words": [
+    {
+     "word": "because",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "he",
+     "start": 0.16,
+     "end": 0.38
+    },
+    {
+     "word": "believed",
+     "start": 0.38,
+     "end": 0.8
+    },
+    {
+     "word": "cameras",
+     "start": 0.8,
+     "end": 1.3
+    },
+    {
+     "word": "couldn't",
+     "start": 1.3,
+     "end": 1.74
+    },
+    {
+     "word": "*see*",
+     "start": 1.74,
+     "end": 1.86
+    },
+    {
+     "word": "him.",
+     "start": 1.86,
+     "end": 2.06
+    }
+   ]
+  },
+  "s1c": {
+   "heard": "The cameras saw everything.",
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "cameras",
+     "start": 0.12,
+     "end": 0.5
+    },
+    {
+     "word": "saw",
+     "start": 0.5,
+     "end": 0.88
+    },
+    {
+     "word": "*everything.*",
+     "start": 0.88,
+     "end": 1.2
+    }
+   ]
+  },
+  "s1d": {
+   "heard": "His face made the evening news.",
+   "words": [
+    {
+     "word": "His",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "face",
+     "start": 0.12,
+     "end": 0.38
+    },
+    {
+     "word": "made",
+     "start": 0.38,
+     "end": 0.68
+    },
+    {
+     "word": "the",
+     "start": 0.68,
+     "end": 0.82
+    },
+    {
+     "word": "*evening*",
+     "start": 0.82,
+     "end": 1.08
+    },
+    {
+     "word": "*news,*",
+     "start": 1.08,
+     "end": 1.42
+    }
+   ]
+  },
+  "s1e": {
+   "heard": "and that same night he was arrested.",
+   "words": [
+    {
+     "word": "and",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "that",
+     "start": 0.12,
+     "end": 0.24
+    },
+    {
+     "word": "same",
+     "start": 0.24,
+     "end": 0.5
+    },
+    {
+     "word": "night,",
+     "start": 0.5,
+     "end": 0.82
+    },
+    {
+     "word": "he",
+     "start": 0.82,
+     "end": 1.0
+    },
+    {
+     "word": "was",
+     "start": 1.0,
+     "end": 1.14
+    },
+    {
+     "word": "~arrested.~",
+     "start": 1.14,
+     "end": 1.36
+    }
+   ]
+  },
+  "end1": {
+   "heard": "five criminals, zero common sense.",
+   "words": [
+    {
+     "word": "Five",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "criminals.",
+     "start": 0.2,
+     "end": 0.68
+    },
+    {
+     "word": "*Zero*",
+     "start": 1.06,
+     "end": 1.28
+    },
+    {
+     "word": "common",
+     "start": 1.28,
+     "end": 1.66
+    },
+    {
+     "word": "sense.",
+     "start": 1.66,
+     "end": 1.96
+    }
+   ]
+  },
+  "end2": {
+   "heard": "Which one was the dumbest?",
+   "words": [
+    {
+     "word": "Which",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "one",
+     "start": 0.2,
+     "end": 0.5
+    },
+    {
+     "word": "was",
+     "start": 0.5,
+     "end": 0.74
+    },
+    {
+     "word": "the",
+     "start": 0.74,
+     "end": 0.9
+    },
+    {
+     "word": "*dumbest?*",
+     "start": 0.9,
+     "end": 1.34
+    }
+   ]
+  }
+ },
+ "unheard": [
+  [
+   "hook2",
+   "help"
+  ],
+  [
+   "n5",
+   "five"
+  ],
+  [
+   "n3",
+   "three"
+  ],
+  [
+   "s2a",
+   "a"
+  ],
+  [
+   "s2a",
+   "seven"
+  ],
+  [
+   "s2a",
+   "hundred"
+  ],
+  [
+   "s2a",
+   "thousand"
+  ]
+ ]
+}

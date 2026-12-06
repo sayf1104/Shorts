@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Anton"; src: url("fonts/Anton.woff2") format("woff2"); }
+  html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #c, #fx, #cap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  .preload { position: absolute; left: -9999px; font-family: "Anton"; }
+</style>
+<script type="importmap">{ "imports": { "three": "../../../renderer3d/vendor/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="fx"></div>
+  <div id="cap"></div>
+  <span class="preload">ABC 0123</span>
+  <script type="module" src="engine.js"></script>
+</body>
+</html>
