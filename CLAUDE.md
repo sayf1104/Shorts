@@ -5,8 +5,9 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
 
 ## Kanaal (standaardkeuzes, de gebruiker heeft ze nog niet definitief ingevuld)
 - **Naam:** Dorpsdrama (werktitel)
-- **Taal:** Nederlands
-- **Genre:** fictieve verhalen over dorpsrivalen (kleine ruzies, grote gevolgen, altijd met een twist)
+- **Taal: Engels.** Alle scripts, ondertitels en teksten in beeld (bordjes, props) in het Engels.
+  (Overleg met de gebruiker blijft in het Nederlands.) De personagenamen Henk en Truus blijven zoals ze zijn.
+- **Genre:** fictional stories about village rivals (kleine ruzies, grote gevolgen, altijd met een twist)
 - **Formaat:** 1080x1920, 30 fps, **max 45 s** (de pipeline weigert langer), H.264 + AAC
 - Bron van waarheid voor stijl/personages/stemmen: `channel/channel.json`
 
@@ -25,9 +26,9 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
 ## Personages (vast; componenten in `renderer/characters.js`)
 | id | Naam | Uiterlijk | Stem edge-tts | Stem Piper (fallback) |
 |---|---|---|---|---|
-| `verteller` | Verteller | niet in beeld (faceless) | nl-NL-MaartenNeural, +6%, -4Hz | nl_NL-miro-high, 0.92 |
-| `henk` | Boer Henk | groot en rond, strohoed met rode band, dikke bruine snor, grote neus, rode wangen, rood geruit hemd, groene tuinbroek, gele knopen, bruine laarzen. Opvliegend, trots op zijn pompoenen | nl-BE-ArnaudNeural, +4%, -10Hz | nl_NL-ronnie-medium, 0.9 |
-| `truus` | Truus | lang en dun, grijze knot, ronde bril, puntneus, paars vest, donkergroene rok, parelketting, rode schoentjes. Sluw en poeslief | nl-NL-FennaNeural, +6%, +2Hz | nl_NL-dii-high, 0.9 |
+| `verteller` | Narrator | niet in beeld (faceless) | en-US-ChristopherNeural, +6%, -4Hz | en_US-ryan-high, 0.92 |
+| `henk` | Farmer Henk | groot en rond, strohoed met rode band, dikke bruine snor, grote neus, rode wangen, rood geruit hemd, groene tuinbroek, gele knopen, bruine laarzen. Opvliegend, trots op zijn pompoenen | en-GB-RyanNeural, +4%, -10Hz | en_GB-northern_english_male-medium, 0.85 |
+| `truus` | Truus | lang en dun, grijze knot, ronde bril, puntneus, paars vest, donkergroene rok, parelketting, rode schoentjes. Sluw en poeslief | en-GB-SoniaNeural, +6%, +2Hz | en_GB-jenny_dioco-medium, 0.9 |
 
 Regels voor consistentie:
 - **Pas `drawHenk`/`drawTruus` nooit aan voor één video.** Wijzigingen aan een personage gelden voor alle
@@ -35,14 +36,18 @@ Regels voor consistentie:
 - Nieuw personage = nieuwe `drawX()` in `characters.js` met dezelfde opbouw (voeten op 0,0, gedeelde
   `eyes/brows/mouthShape/bodyMotion`), een entry in `CHARACTERS`, `channel.json` en deze tabel.
 - Emoties (gedeeld door iedereen): neutraal, boos, blij, geschokt, sluw, bang, verdrietig, mysterieus.
-- Decors (`renderer/backgrounds.js`): `dorpsplein`, `moestuin`, `moestuin_nacht`. Props: `pompoen_henk`.
+- Decors (`renderer/backgrounds.js`): `dorpsplein` (village square), `moestuin` (vegetable garden), `moestuin_nacht` (garden at night). Props: `pompoen_henk`.
+- **Uitspraak:** `channel.json` → `pronunciation` vervangt namen alleen voor de stem (nu `Truus` → `Troose`).
+  Ondertitels tonen altijd de scripttekst. Nieuwe lastige naam? Test met Piper + Whisper en voeg toe.
+- Whisper krijgt de namen van de personages als `hotwords` (helpt bij Henk/Truus); geen `initial_prompt`
+  gebruiken, want dan slaat Whisper korte woorden over.
 - **Eén TTS-engine per kanaal.** edge-tts en Piper klinken anders; meng ze niet tussen video's.
   `audio/tts.json` per video zegt welke engine gebruikt is.
 
 ## Scriptregels (stap 1)
 - Hook in de eerste 2 seconden (eerste scène = verteller of uitroep, camera `punch`).
 - Korte zinnen (max ~8 woorden), 3–6 scènes, eindigen met cliffhanger of twist (vraag).
-- ~2,8 woorden per seconde. 15 s ≈ 38 woorden, 45 s ≈ 115 woorden (pauzes tellen mee).
+- Engels, ~2,6 woorden per seconde incl. pauzes. 15 s ≈ 38 woorden, 45 s ≈ 110 woorden.
 - Opslaan als `videos/video_NN/script.json`:
   ```json
   {"video_id":"video_02","title":"...","topic":"...","music":{"mood":"mysterious"},

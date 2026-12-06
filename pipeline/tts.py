@@ -5,6 +5,7 @@ Fallback: Piper (gratis, volledig lokaal, modellen in models/).
 """
 import asyncio
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -45,6 +46,14 @@ def to_wav48(src: Path, dst: Path) -> None:
         "-ar", "48000", "-ac", "1", str(dst)], check=True)
 
 
+def apply_pronunciation(text: str, lexicon: dict) -> str:
+    """Vervang namen door een fonetische spelling, alleen voor de stem (bv. Truus -> Troose)."""
+    for word, say in lexicon.items():
+        if not word.startswith("_"):
+            text = re.sub(rf"\b{re.escape(word)}\b", say, text)
+    return text
+
+
 def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
     channel = json.loads((ROOT / "channel" / "channel.json").read_text())
     script = json.loads((video_dir / "script.json").read_text())
@@ -54,12 +63,13 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
     edge_ok = engine in ("auto", "edge")
     for sc in script["scenes"]:
         voice = channel["characters"][sc["speaker"]]["voice"]
+        spoken = apply_pronunciation(sc["text"], channel.get("pronunciation", {}))
         out = audio_dir / f"scene_{sc['id']:02d}.wav"
         used = None
         if edge_ok:
             tmp = audio_dir / f"scene_{sc['id']:02d}.edge.mp3"
             try:
-                _edge(sc["text"], voice["edge"], tmp)
+                _edge(spoken, voice["edge"], tmp)
                 to_wav48(tmp, out)
                 used = "edge-tts:" + voice["edge"]["voice"]
             except Exception as e:  # netwerk geblokkeerd/offline -> Piper
@@ -71,7 +81,7 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
                 tmp.unlink(missing_ok=True)
         if used is None:
             tmp = audio_dir / f"scene_{sc['id']:02d}.piper.wav"
-            _piper(sc["text"], voice["piper"], tmp)
+            _piper(spoken, voice["piper"], tmp)
             to_wav48(tmp, out)
             tmp.unlink(missing_ok=True)
             used = "piper:" + voice["piper"]["model"]

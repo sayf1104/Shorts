@@ -1,13 +1,17 @@
 {
   "channel": {
     "name": "Dorpsdrama",
-    "language": "nl",
-    "genre": "fictief verhaal / dorpsrivalen",
-    "format": { "width": 1080, "height": 1920, "fps": 30, "max_seconds": 45 }
+    "language": "en",
+    "genre": "fictional stories / village rivals",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "max_seconds": 45
+    }
   },
-
   "style": {
-    "description": "Platte 2D cartoon (vector), dikke donkerbruine contourlijnen, ronde vormen, warm herfstpalet, gezellig-komisch met een vleugje mysterie.",
+    "description": "Flat 2D cartoon (vector), thick dark-brown outlines, rounded shapes, warm autumn palette, cozy-comic with a hint of mystery.",
     "outline": "#2B1D14",
     "outline_width": 9,
     "palette": {
@@ -37,40 +41,85 @@
       "y": 1300,
       "mode": "one-word-pop"
     },
-    "music": { "volume": 0.11, "duck_under_voice": true }
+    "music": {
+      "volume": 0.11,
+      "duck_under_voice": true
+    }
   },
-
   "characters": {
     "verteller": {
-      "display": "Verteller",
+      "display": "Narrator",
       "on_screen": false,
-      "look": "Niet zichtbaar (faceless). Alleen stem.",
+      "look": "Not visible (faceless). Voice only.",
       "voice": {
-        "edge": { "voice": "nl-NL-MaartenNeural", "rate": "+6%", "pitch": "-4Hz" },
-        "piper": { "model": "nl_NL-miro-high", "length_scale": 0.92 }
+        "edge": {
+          "voice": "en-US-ChristopherNeural",
+          "rate": "+6%",
+          "pitch": "-4Hz"
+        },
+        "piper": {
+          "model": "en_US-ryan-high",
+          "length_scale": 0.92
+        }
       }
     },
     "henk": {
-      "display": "Boer Henk",
+      "display": "Farmer Henk",
       "on_screen": true,
-      "look": "Groot en rond. Roze huid, rode wangen, grote neus, dikke bruine snor, strohoed met rode band, rood geruit hemd, groene tuinbroek met gele knopen, bruine laarzen. Opvliegend en trots op zijn pompoenen.",
+      "look": "Big and round. Pink skin, red cheeks, big nose, thick brown mustache, straw hat with red band, red plaid shirt, green overalls with yellow buttons, brown boots. Hot-headed, proud of his pumpkins.",
       "voice": {
-        "edge": { "voice": "nl-BE-ArnaudNeural", "rate": "+4%", "pitch": "-10Hz" },
-        "piper": { "model": "nl_NL-ronnie-medium", "length_scale": 0.9 }
+        "edge": {
+          "voice": "en-GB-RyanNeural",
+          "rate": "+4%",
+          "pitch": "-10Hz"
+        },
+        "piper": {
+          "model": "en_GB-northern_english_male-medium",
+          "length_scale": 0.85
+        }
       }
     },
     "truus": {
       "display": "Truus",
       "on_screen": true,
-      "look": "Lang en dun. Grijs haar in een knot, ronde bril, puntige neus, paars vest, lange donkergroene rok, parelketting, rode schoentjes. Sluw en altijd net iets te poeslief.",
+      "look": "Tall and thin. Grey hair in a bun, round glasses, pointy nose, purple cardigan, long dark-green skirt, pearl necklace, red shoes. Sly and a little too sweet.",
       "voice": {
-        "edge": { "voice": "nl-NL-FennaNeural", "rate": "+6%", "pitch": "+2Hz" },
-        "piper": { "model": "nl_NL-dii-high", "length_scale": 0.9 }
+        "edge": {
+          "voice": "en-GB-SoniaNeural",
+          "rate": "+6%",
+          "pitch": "+2Hz"
+        },
+        "piper": {
+          "model": "en_GB-jenny_dioco-medium",
+          "length_scale": 0.9
+        }
       }
     }
   },
-
-  "emotions": ["neutraal", "boos", "blij", "geschokt", "sluw", "bang", "verdrietig", "mysterieus"],
-  "backgrounds": ["dorpsplein", "moestuin", "moestuin_nacht"],
-  "cameras": ["zoom_in", "zoom_out", "punch", "pan", "static"]
+  "emotions": [
+    "neutraal",
+    "boos",
+    "blij",
+    "geschokt",
+    "sluw",
+    "bang",
+    "verdrietig",
+    "mysterieus"
+  ],
+  "backgrounds": [
+    "dorpsplein",
+    "moestuin",
+    "moestuin_nacht"
+  ],
+  "cameras": [
+    "zoom_in",
+    "zoom_out",
+    "punch",
+    "pan",
+    "static"
+  ],
+  "pronunciation": {
+    "_note": "Alleen voor de TTS-stem; ondertitels gebruiken de scripttekst.",
+    "Truus": "Troose"
+  }
 }

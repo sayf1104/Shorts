@@ -127,7 +127,7 @@ function garden(night, stolen) {
           <path d="M600 1745 q-40 -30 -10 -50 M930 1750 q40 -40 5 -55" stroke="#3E7A2E" stroke-width="14" fill="none" stroke-linecap="round"/>
           <rect x="925" y="1530" width="16" height="200" fill="${P.woodDark}" stroke="${O}" stroke-width="6"/>
           <rect x="850" y="1500" width="170" height="80" rx="8" fill="${P.wood}" stroke="${O}" stroke-width="7" transform="rotate(-6 935 1540)"/>
-          <text x="935" y="1555" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="36" fill="${O}" transform="rotate(-6 935 1540)">NR. 1</text>`;
+          <text x="935" y="1555" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="36" fill="${O}" transform="rotate(-6 935 1540)">NO. 1</text>`;
   }
   return s;
 }

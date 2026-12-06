@@ -2,21 +2,21 @@
   {
     "id": 1,
     "file": "audio/scene_01.wav",
-    "engine": "piper:nl_NL-miro-high"
+    "engine": "piper:en_US-ryan-high"
   },
   {
     "id": 2,
     "file": "audio/scene_02.wav",
-    "engine": "piper:nl_NL-ronnie-medium"
+    "engine": "piper:en_GB-northern_english_male-medium"
   },
   {
     "id": 3,
     "file": "audio/scene_03.wav",
-    "engine": "piper:nl_NL-dii-high"
+    "engine": "piper:en_GB-jenny_dioco-medium"
   },
   {
     "id": 4,
     "file": "audio/scene_04.wav",
-    "engine": "piper:nl_NL-miro-high"
+    "engine": "piper:en_US-ryan-high"
   }
 ]

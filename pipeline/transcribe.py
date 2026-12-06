@@ -34,7 +34,7 @@ def load_audio16k(path: Path) -> np.ndarray:
 
 
 def norm(w: str) -> str:
-    return re.sub(r"[^\wà-ÿ]", "", w.lower())
+    return re.sub(r"[^\w]", "", w.lower().replace("’", "").replace("\'", ""))
 
 
 def align(script_words: list[str], whisper_words: list[dict], duration: float) -> list[dict]:
@@ -83,6 +83,10 @@ def align(script_words: list[str], whisper_words: list[dict], duration: float) -
 
 def transcribe(video_dir: Path) -> dict:
     script = json.loads((video_dir / "script.json").read_text())
+    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    lang = channel["channel"]["language"]
+    # Namen van personages als hotwords: helpt Whisper bij niet-Engelse namen (Henk, Truus).
+    hot = " ".join(c["display"].split()[-1] for k, c in channel["characters"].items() if c.get("on_screen"))
     out = {}
     m = model()
     for sc in script["scenes"]:
@@ -90,7 +94,8 @@ def transcribe(video_dir: Path) -> dict:
         audio = load_audio16k(wav)
         # Geen initial_prompt: die laat Whisper soms korte woorden ('Ik?') overslaan.
         # De spelling komt toch uit het script via align().
-        segs, _ = m.transcribe(audio, language="nl", word_timestamps=True, beam_size=5)
+        segs, _ = m.transcribe(audio, language=lang, word_timestamps=True, beam_size=5,
+                               hotwords=hot)
         ww = [{"word": w.word.strip(), "start": w.start, "end": w.end} for s in segs for w in s.words]
         heard = " ".join(w["word"] for w in ww)
         words = align(sc["text"].split(), ww, len(audio) / 16000)

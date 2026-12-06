@@ -1,7 +1,7 @@
 {
   "video_id": "video_01",
-  "title": "De verdwenen pompoen",
-  "topic": "Iemand steelt de reuzenpompoen van Boer Henk vlak voor de dorpskeuring",
+  "title": "The Missing Pumpkin",
+  "topic": "Someone steals Farmer Henk's giant pumpkin right before the village fair",
   "target_seconds": 15,
   "music": {
     "mood": "mysterious"
@@ -11,7 +11,7 @@
       "id": 1,
       "speaker": "verteller",
       "emotion": "geschokt",
-      "text": "Vannacht is de reuzenpompoen van Henk gestolen. Eén dag voor de keuring.",
+      "text": "Last night, someone stole Henk's giant pumpkin. Just one day before the village fair.",
       "background": "moestuin_nacht",
       "cast": [
         "henk"
@@ -25,7 +25,7 @@
       "id": 2,
       "speaker": "henk",
       "emotion": "boos",
-      "text": "Dit was Truus. Dat weet ik honderd procent zeker!",
+      "text": "This was Truus. I'm one hundred percent sure of it!",
       "background": "moestuin",
       "cast": [
         "henk"
@@ -36,7 +36,7 @@
       "id": 3,
       "speaker": "truus",
       "emotion": "sluw",
-      "text": "Ik? Mijn pompoen is toch veel groter, Henkie.",
+      "text": "Me? Oh please. My pumpkin is way bigger, Henky.",
       "background": "dorpsplein",
       "cast": [
         "henk",
@@ -51,7 +51,7 @@
       "id": 4,
       "speaker": "verteller",
       "emotion": "mysterieus",
-      "text": "Maar waarom staat er dan Henk op haar pompoen?",
+      "text": "So why does her pumpkin say Henk?",
       "background": "dorpsplein",
       "cast": [
         "truus"
