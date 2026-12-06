@@ -25,7 +25,7 @@ GAP = 0.10       # pauze tussen scènes: strak, geen dode lucht
 JCUT = 0.07      # beeld wisselt net vóór de nieuwe zin begint (J-cut)
 TAIL = 1.6       # uitloop na de twist (sting laten landen)
 SR = 48000
-STEPS = ["tts", "whisper", "timeline", "render"]
+STEPS = ["tts", "whisper", "timeline", "render", "post"]
 
 
 def read_wav(p: Path) -> np.ndarray:
@@ -137,22 +137,58 @@ def render(video_dir: Path, workers: int) -> Path:
     out_dir.mkdir(exist_ok=True)
     out = out_dir / f"{vid}.mp4"
     # Muziek laag + automatisch 'ducken' onder de stem (sidechain), daarna licht limiter.
-    fc = (f"[2:a]volume={vol},aformat=channel_layouts=mono[m];"
-          f"[1:a]aformat=channel_layouts=mono,asplit[v][sc];"
+    fc = (f"[0:a]aformat=channel_layouts=mono,asplit[v][sc];"
+          f"[1:a]volume={vol},aformat=channel_layouts=mono[m];"
           f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[md];"
-          f"[3:a]volume=0.55,aformat=channel_layouts=mono[fx];"
+          f"[2:a]volume=0.55,aformat=channel_layouts=mono[fx];"
           f"[v][md][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95,"
           f"aformat=channel_layouts=stereo[a]")
+    mix = video_dir / "audio" / "mix.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus),
+                    "-i", str(fx), "-filter_complex", fc, "-map", "[a]", "-ar", "48000", str(mix)], check=True)
+    # Loudness voor social: -14 LUFS, true peak -1 dBTP (twee passes: meten, dan lineair corrigeren).
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mix), "-af",
+                           "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+    ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats",
-                    "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.jpg"),
-                    "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus), "-i", str(fx),
-                    "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
+                    "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.jpg"), "-i", str(mix),
+                    "-map", "0:v", "-map", "1:a", "-af", ln + ",aresample=48000",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-                    "-r", str(tl["fps"]), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-profile:v", "high", "-r", str(tl["fps"]), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-t", str(tl["duration"]), str(out)], check=True)
     stills(tl, out, out_dir / f"{vid}_stills")
     shutil.rmtree(frames, ignore_errors=True)
+    make_post(video_dir, tl, out)
     return out
+
+
+def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
+    """Upload-klare map: video, cover (thumbnail) en captions per platform als losse tekstbestanden."""
+    script = json.loads((video_dir / "script.json").read_text())
+    post = ROOT / "output" / "post" / tl["video_id"]
+    shutil.rmtree(post, ignore_errors=True)
+    post.mkdir(parents=True)
+    shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
+    # Cover: schoon frame (zonder ondertitels) + grote titel. Standaard 1 s na de eerste transformatie, anders de hook.
+    poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
+    t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
+    subprocess.run(["node", str(ROOT / "renderer" / "cover.js"), str(video_dir / "timeline.json"), str(post / "cover.png"),
+                    str(int(t_cover * tl["fps"])), script.get("cover_text", tl.get("headline", tl["title"])),
+                    script.get("series", "")], check=True)
+    cap = video_dir / "captions.md"
+    if cap.exists():
+        import re
+        blocks = re.findall(r"```\n(.*?)\n```", cap.read_text(), re.S)
+        names = ["youtube_title.txt", "youtube_description.txt", "reels_caption.txt", "tiktok_caption.txt", "tiktok_pinned_comment.txt"]
+        for name, text in zip(names, blocks):
+            (post / name).write_text(text.strip() + "\n")
+        if len(blocks) >= 1 and len(blocks[0]) > 100:
+            print(f"  LET OP: YouTube-titel is {len(blocks[0])} tekens (max 100)")
+    print(f"  post-map -> {post}")
+    return post
 
 
 def stills(tl: dict, mp4: Path, dst: Path) -> None:
@@ -192,6 +228,10 @@ def main():
     if "timeline" in todo:
         print("[4a] Tijdlijn")
         build_timeline(vd)
+    if a.start == "post":  # alleen de post-map opnieuw (cover/captions), video blijft
+        tl = json.loads((vd / "timeline.json").read_text())
+        make_post(vd, tl, ROOT / "output" / f"{tl['video_id']}.mp4")
+        return
     print("[4b+5] Render + ffmpeg")
     out = render(vd, a.workers)
     print(f"Klaar: {out}")

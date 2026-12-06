@@ -152,7 +152,7 @@ function renderFrame(n) {
     if (e.type === "whoosh") flash = Math.max(flash, 0.45 * decay(t - e.t, 0.1));
     if (e.type === "sting") { red = Math.max(red, decay(t - e.t - 0.56, 1.2)); lines = Math.max(lines, decay(t - e.t, 0.7)); }
   }
-  const subY = sc.subtitle_y || (cam.shot.type === "extreme" ? 1560 : TL.style.subtitles.y);
+  const subY = sc.subtitle_y || (cam.shot.type === "extreme" ? 1400 : TL.style.subtitles.y);
 
   document.getElementById("stage").innerHTML = `
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">

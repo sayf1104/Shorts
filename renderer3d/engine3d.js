@@ -122,7 +122,7 @@ function placeCamera(sc, t) {
   if (shot.type === "wide" || !shot.target) {
     const cx = sc.items.length ? sc.items.reduce((a, b) => a + b.x, 0) / sc.items.length : 0;
     const tall = sc.items.some((i) => i.kind === "char" && modelFor(i, t).height > 2);
-    if (shot.type === "twist") { pos = new THREE.Vector3(cx, 1.25, 6.6); look = new THREE.Vector3(cx, 0.85, 0); }
+    if (shot.type === "twist") { pos = new THREE.Vector3(cx, 1.3, 8.4); look = new THREE.Vector3(cx, 0.8, 0); }
     else { pos = new THREE.Vector3(cx + side * 0.6, tall ? 1.8 : 1.3, tall ? 8.6 : 5.6); look = new THREE.Vector3(cx, tall ? 1.35 : 0.75, 0); }
   } else {
     const h = headWorld(shot.target, t);
@@ -199,7 +199,7 @@ function renderFrame(n) {
     const hw = headWorld(it, t);
     const [hx, hy, hz] = project(hw);
     const [, ty] = project(hw.clone().add(new THREE.Vector3(0, 0.4, 0)));
-    if (hz < 1 && it.kind === "char") fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
+    if (hz < 1 && isFinite(hx) && isFinite(hy) && isFinite(ty) && it.kind === "char") fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
   }
   if (!TLd.events.some((e) => e.type === "poof" && t - e.t >= 0 && t - e.t < 0.7)) puffs.forEach((pf) => (pf.visible = false));
 
@@ -224,7 +224,7 @@ function renderFrame(n) {
     if (e.type === "poof") flash = Math.max(flash, 0.7 * decay(t - e.t, 0.12));
     if (e.type === "sting") { red = Math.max(red, decay(t - e.t - 0.56, 1.2)); lines = Math.max(lines, decay(t - e.t, 0.7)); }
   }
-  const subY = sc.subtitle_y || (shot.type === "twist" ? 1560 : TLd.style.subtitles.y);
+  const subY = sc.subtitle_y || (shot.type === "twist" ? 1400 : TLd.style.subtitles.y);
   document.getElementById("ov").innerHTML = `
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       ${fx}

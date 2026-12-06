@@ -53,9 +53,15 @@
     "speech_tempo": 1.08,
     "headline": {
       "font": "Luckiest Guy",
-      "y": 250,
+      "y": 300,
       "bg": "#FFFFFF",
       "color": "#111111"
+    },
+    "safe_zones": {
+      "_note": "TikTok/Shorts/Reels UI: niets belangrijks hier",
+      "top": 200,
+      "bottom_from": 1500,
+      "right_from_x": 940
     }
   },
   "characters": {

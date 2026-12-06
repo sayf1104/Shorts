@@ -31,8 +31,8 @@ function headline(t) {
   let bump = 0;
   for (const e of TL.events) if (e.type === "whoosh" || e.type === "sting") bump += 0.06 * decay(t - e.t, 0.2);
   const txt = TL.headline.toUpperCase();
-  const size = Math.min(80, 900 / (txt.length * 0.56));
-  const w = Math.min(1000, txt.length * size * 0.58 + 70);
+  const size = Math.min(80, 800 / (txt.length * 0.56));
+  const w = Math.min(880, txt.length * size * 0.58 + 70);
   return `<g transform="translate(540 ${hl.y}) rotate(-2) scale(${(p * (1 + bump)).toFixed(3)})">
     <rect x="${ov1(-w / 2 + 8)}" y="${ov1(-size * 0.75 + 10)}" width="${ov1(w)}" height="${ov1(size * 1.5)}" rx="22" fill="#000" opacity="0.35"/>
     <rect x="${ov1(-w / 2)}" y="${ov1(-size * 0.75)}" width="${ov1(w)}" height="${ov1(size * 1.5)}" rx="22" fill="${hl.bg || "#fff"}" stroke="${OV}" stroke-width="8"/>
@@ -41,6 +41,7 @@ function headline(t) {
 }
 
 function progressBar(t) {
+  if (TL.cover) return "";
   const u = clamp(t / TL.duration, 0, 1);
   return `<rect x="0" y="0" width="${OW}" height="16" fill="#000" opacity="0.35"/>
           <rect x="0" y="0" width="${ov1(OW * u)}" height="16" fill="#FFD60A"/>
@@ -62,7 +63,8 @@ function subtitle(sc, t, y) {
   const colors = st.keyword_colors || ["#FF3B3B"];
   const fill = kw ? colors[cur.kwIndex % colors.length] : st.color;
   const base = kw ? st.size * 1.3 : st.size;
-  const size = Math.min(base, 960 / (word.length * 0.6));
+  // max ~800 px breed: blijft buiten de knoppenbalk rechts (TikTok/Shorts/Reels)
+  const size = Math.min(base, 800 / (word.length * 0.6));
   const p = clamp((t - cur.start + 0.03) / 0.14, 0, 1);
   const sc2 = (kw ? 0.3 : 0.55) + (kw ? 0.7 : 0.45) * easeOutBack(p);
   const rot = kw ? Math.sin(t * 30) * 3 * (1 - p) - 4 : ((word.length * 7) % 5) - 2;

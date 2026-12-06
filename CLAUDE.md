@@ -18,7 +18,7 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
   heuvels `#9CC06A`/`#6E9E45`, aarde `#8A5A3B`, pompoen `#F28C28`, daken `#C2523C`/`#8E4A6B`.
 - Sfeer: gezellig-komisch met een vleugje mysterie. Lichte vignettering, nachtscènes donkerder.
 - **Ondertitels:** één woord tegelijk, Luckiest Guy, geel `#FFD60A`, zwarte rand 22px, ~150px,
-  pop-animatie, y=1300 (y=1560 bij extreme close-up, of per scène `subtitle_y`).
+  pop-animatie, y=1300 (y=1400 bij extreme close-up/twist, of per scène `subtitle_y`), max 800 px breed.
   Spelling komt altijd uit het script; Whisper levert alleen de timing.
 - **Muziek:** zelf gegenereerd (`pipeline/music.py`, rechtenvrij), volume 0.13, duikt automatisch weg onder de stem.
   Moods: `mysterious`, `playful`.
@@ -39,7 +39,7 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
   Daarna blijft het personage eten in alle volgende scènes.
 - `"tail"` in script.json = uitloop na de laatste zin (standaard 1,6 s; 2,6 s bij de vork-eindgag).
 - Camera (staand 9:16 is smal: zichtbare breedte ≈ 0,37 × afstand): close 4,2 m (mens) / 3,7 m (eten),
-  medium 6 / 5 m, totaal 8,6 m, twist-shot 6,6 m. Hoofd staat altijd onder de kopregel.
+  medium 6 / 5 m, totaal 8,6 m, twist-shot 8,4 m. Hoofd staat altijd onder de kopregel.
 - Rendertijd 3D: ~0,35 s per frame met 4 workers (30 s video ≈ 5 min). Pagina's worden via een lokale
   webserver geladen (`renderer/serve.js`), want ES-modules werken niet via file://.
 
@@ -58,7 +58,7 @@ en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verande
   geschokt = uitroeptekens, sluw = sterretjes, bang/mysterieus = zwevende vraagtekens.
 - **Ambient beweging:** vallende herfstbladeren (dag), vuurvliegjes (nacht).
 - **Geluid:** `pipeline/sfx.py` (whoosh bij scènewissel, pop op keyword, impact, riser, sting), muziek 118 bpm met drums.
-- Framing: in close-ups staat het hoofd onder de kopregel; ondertitels op y=1300, bij extreme close-up y=1560.
+- Framing: in close-ups staat het hoofd onder de kopregel; ondertitels op y=1300, bij extreme close-up y=1400.
 
 ## Personages (vast; componenten in `renderer/characters.js`)
 | id | Naam | Uiterlijk | Stem edge-tts | Stem Piper (fallback) |
@@ -101,6 +101,19 @@ Regels voor consistentie:
 - Reeksnaam: **Village Feud**, genummerd: YouTube `Village Feud #N`, Reels `Part N`, TikTok `pt. N`.
 - Hashtags: YouTube 3–5, Reels 6–10, TikTok 4–5. Vast: #animation #storytime #plottwist, aangevuld per onderwerp.
 - Geen clickbait die de video niet waarmaakt; de caption verklapt de twist niet volledig.
+
+## Post-klaar (automatisch na elke render → `output/post/video_NN/`)
+- `video_NN.mp4`: H.264 High, 1080x1920, 30 fps, AAC 192k 48 kHz stereo, faststart,
+  **audio -14 LUFS / -1 dBTP** (twee-pass loudnorm, de norm van TikTok/YouTube/Instagram).
+- `cover.png`: schoon frame (geen ondertitels/kopregel) + grote titel (geel/rood, Luckiest Guy) + reekslabel.
+  Script-velden: `"cover_time"` (seconden; standaard 1 s na de eerste transformatie), `"cover_text"`
+  (standaard de headline), `"series"` (bv. "Village Feud #2"). Kies een frame dat het concept toont
+  zonder de twist te verklappen; titel bovenin, label op y≈1540 (binnen de 3:4-uitsnede van het TikTok-raster).
+- Captions als losse bestanden uit `captions.md` (codeblokken in vaste volgorde): `youtube_title.txt`,
+  `youtube_description.txt`, `reels_caption.txt`, `tiktok_caption.txt`, `tiktok_pinned_comment.txt`.
+- **Veilige zones** (UI van de apps): boven 0–200 px, onder vanaf y=1500, rechts vanaf x=940 (y 700–1500).
+  Ondertitels max 800 px breed, y=1300 (twist/extreme close-up y=1400), kopregel y=300.
+- Alleen post-map opnieuw (cover/captions aangepast): `python make_video.py videos/video_NN --from post`.
 
 ## Pipeline
 ```bash
