@@ -1,0 +1,723 @@
+{
+  "id": "episode-001",
+  "channel": "FATE OVERRIDE",
+  "series": "TOP 5 BIZARRE STORIES",
+  "episode": 1,
+  "title": "5 Robbers Who Practically Arrested Themselves",
+  "alt_title": "The 5 Dumbest Robbers in History",
+  "format": {"width": 1920, "height": 1080, "fps": 30},
+  "voice": {"engine": "kokoro", "model": "kokoro-multi-lang-v1_0", "speaker": "am_michael", "sid": 16, "speed": 1.04},
+  "say": {"1995": "nineteen ninety-five", "1996": "nineteen ninety-six", "1999": "nineteen ninety-nine", "2010": "twenty ten", "2008": "two thousand eight", "2003": "two thousand three", "2011": "twenty eleven", "911": "nine one one", "26th": "twenty-sixth", "6th": "sixth", "£700,000": "seven hundred thousand pounds", "$397": "three hundred and ninety-seven dollars", "Dunning-Kruger": "Dunning Kruger", "Fifth Third": "Fifth Third", "McArthur": "Mac Arthur", "Cheapside": "Cheap side"},
+  "chapters": [
+    {
+      "id": "cold_open",
+      "title": "Cold open",
+      "mood": "cold_open",
+      "grade": "noir",
+      "beats": [
+        {
+          "text": "In 1995, a man believed he had discovered a way to become invisible.",
+          "pause": 0.45,
+          "shots": [
+            {"set": "void_lemon", "cam": "macro", "mv": "push", "p": {"drip": true}},
+            {"at": "believed", "set": "void_figure", "cam": "back", "mv": "push", "cast": {"wheeler": "confident:smug"}},
+            {"at": "invisible", "set": "void_figure", "cam": "low", "mv": "crane_up", "cast": {"wheeler": "confident:smug"}}
+          ],
+          "sfx": [{"type": "impact_low", "at": 0}]
+        },
+        {"text": "Not with technology.", "pause": 0.3, "shots": [{"set": "cctv", "cam": "cu", "mv": "push"}], "sfx": [{"type": "servo", "at": 0}]},
+        {"text": "Not with a secret invention.", "pause": 0.3, "shots": [{"set": "monitor_room", "cam": "wide", "mv": "push", "p": {"feed": "static"}}], "sfx": [{"type": "static", "at": 0}]},
+        {"text": "With something you probably have in your kitchen.", "pause": 0.55, "shots": [{"set": "void_lemon", "cam": "top", "mv": "orbit_r", "p": {"drip": false}}]},
+        {
+          "text": "The police eventually proved him wrong.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "monitor_room", "cam": "main", "mv": "push", "p": {"feed": "bank_wheeler"}},
+            {"at": "wrong", "set": "void_figure", "cam": "cu", "mv": "snap_zoom", "cast": {"wheeler": "shock:shock"}}
+          ],
+          "sfx": [{"type": "hit", "at": "wrong"}]
+        },
+        {
+          "text": "But somehow, his story is only one of five robberies that sound too ridiculous to be real.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "countdown", "cam": "row", "mv": "truck_r", "p": {"n": 0}},
+            {"at": "ridiculous", "set": "bank_int:us", "cam": "phone_macro", "mv": "push", "p": {"ring": true}}
+          ],
+          "sfx": [{"type": "phone_ring", "at": "ridiculous"}]
+        },
+        {"text": "One criminal gave away his own identity.", "pause": 0.3, "shots": [{"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "stub_front", "hl": "name"}}], "sfx": [{"type": "paper", "at": 0}]},
+        {"text": "Another accidentally surrendered his own weapon.", "pause": 0.3, "shots": [{"set": "bank_int:uk", "cam": "teller_cu", "mv": "push", "cast": {"cashier": "freeze:shock"}}], "sfx": [{"type": "shutter", "at": "weapon"}]},
+        {
+          "text": "And another discovered that stolen money can sometimes make you impossible to miss.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "taxi_int", "cam": "front", "mv": "drift", "cast": {"tolliver": "sit_pass:smug", "driver": "sit_drive:neutral"}},
+            {"at": "impossible", "set": "taxi_int", "cam": "front", "mv": "shake", "p": {"dye": 0.0}, "cast": {"tolliver": "shock:shock", "driver": "shock:shock"}}
+          ],
+          "sfx": [{"type": "dye_pop", "at": "impossible"}]
+        },
+        {"text": "These are five robbers who practically arrested themselves.", "pause": 0.8, "shots": [{"set": "void_lemon", "cam": "wide", "mv": "pull", "p": {"title": true}}], "g": [{"type": "title", "l1": "5 ROBBERS WHO", "l2": "PRACTICALLY ARRESTED THEMSELVES", "at": "five", "dur": 4.2}], "sfx": [{"type": "boom", "at": "five"}], "music": "lift"}
+      ]
+    },
+    {
+      "id": "countdown",
+      "title": "The countdown",
+      "mood": "countdown",
+      "grade": "noir",
+      "beats": [
+        {"text": "Every case here was reported by police or the press at the time.", "pause": 0.25, "shots": [{"set": "countdown", "cam": "row", "mv": "truck_l", "p": {"n": 0}}]},
+        {
+          "text": "The ranking is ours. The mistakes are entirely theirs.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "countdown", "cam": "row_low", "mv": "push", "p": {"n": 0}},
+            {"at": "mistakes", "set": "void_figure", "cam": "ms", "mv": "orbit_l", "cast": {"london": "nervous:nervous"}}
+          ]
+        },
+        {
+          "text": "How do you plan a serious crime, and still make the one mistake that hands you to the police?",
+          "pause": 0.6,
+          "shots": [
+            {"set": "cctv", "cam": "side", "mv": "orbit_r"},
+            {"at": "How", "set": "monitor_room", "cam": "wide", "mv": "pull", "p": {"feed": "bank_generic"}},
+            {"at": "mistake", "set": "void_figure", "cam": "cu", "mv": "push", "cast": {"infante": "think:worried"}}
+          ],
+          "g": [{"type": "question", "text": "HOW DO YOU HAND YOURSELF TO THE POLICE?", "at": "How", "dur": 4.5}]
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "title": "#5 — THE WORST PHONE CALL",
+      "num": 5,
+      "name": "THE WORST PHONE CALL",
+      "mood": "comic_suspense",
+      "grade": "day_cool",
+      "beats": [
+        {"text": "Number five.", "pause": 0.5, "shots": [{"set": "countdown", "cam": "num", "mv": "push", "p": {"n": 5}}], "g": [{"type": "chapter", "num": 5, "name": "THE WORST PHONE CALL", "at": 0, "dur": 3.0}], "sfx": [{"type": "countdown_hit", "at": 0}], "music": "section"},
+        {"text": "Most people call ahead when they want to order food.", "pause": 0.3, "shots": [{"set": "bank_int:us", "cam": "phone_macro", "mv": "rack", "p": {"ring": false}}]},
+        {
+          "text": "But in 2010, two men in Connecticut reportedly decided to apply that same idea to a bank robbery.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "town:fairfield", "cam": "est", "mv": "crane_down"},
+            {"at": "decided", "set": "town:fairfield", "cam": "street", "mv": "track", "cast": {"fair_a": "walk:smug@street_l>sidewalk", "fair_b": "walk:nervous@street_l2>sidewalk2"}}
+          ],
+          "g": [
+            {"type": "lower_third", "l1": "FAIRFIELD, CONNECTICUT", "l2": "MARCH 2010", "at": 0.3, "dur": 4.0},
+            {"type": "reenact", "at": 0.3, "dur": 3.5}
+          ]
+        },
+        {
+          "text": "And the person answering the telephone was about to receive one of the strangest requests imaginable.",
+          "pause": 0.45,
+          "shots": [
+            {"set": "bank_int:us", "cam": "phone_macro", "mv": "push", "p": {"ring": true}},
+            {"at": "receive", "set": "bank_int:us", "cam": "teller_ms", "mv": "push", "p": {"ring": true}, "cast": {"teller": "phone_pickup:neutral"}}
+          ],
+          "sfx": [{"type": "phone_ring", "at": 0}, {"type": "phone_ring", "at": "receive"}]
+        },
+        {
+          "text": "According to police, the callers phoned a People's United Bank branch and told an employee to get a bag of cash ready.",
+          "pause": 0.2,
+          "shots": [
+            {"set": "bank_int:us", "cam": "teller_cu", "mv": "push", "cast": {"teller": "phone_talk:neutral"}},
+            {"at": "bag", "set": "bank_int:us", "cam": "teller_cu", "mv": "snap_zoom", "cast": {"teller": "phone_talk:shock"}}
+          ],
+          "sfx": [{"type": "comic_sting", "at": "bag"}]
+        },
+        {
+          "text": "Because they would be showing up to collect it. Soon.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "bank_int:us", "cam": "clock", "mv": "push"},
+            {"at": "Soon.", "set": "bank_int:us", "cam": "teller_ms", "mv": "static", "cast": {"teller": "freeze:shock"}}
+          ],
+          "sfx": [{"type": "tick", "at": 0}]
+        },
+        {
+          "text": "It's a warning. With plenty of time to call the police.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "bank_int:us", "cam": "wide", "mv": "pull", "cast": {"teller": "phone_talk:worried", "teller2": "look:worried"}},
+            {"at": "police.", "set": "bank_int:us", "cam": "teller_cu", "mv": "push", "cast": {"teller": "phone_talk:worried"}}
+          ]
+        },
+        {
+          "text": "Which is exactly what the employee did. They hung up and called 911.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "bank_int:us", "cam": "teller_ms", "mv": "push", "cast": {"teller": "hangup:determined"}},
+            {"at": "called", "set": "bank_int:us", "cam": "phone_macro", "mv": "snap_zoom", "p": {"dial": true}}
+          ],
+          "g": [{"type": "kw", "text": "911", "at": "911", "color": "red", "dur": 1.4}],
+          "sfx": [{"type": "hangup", "at": "hung"}, {"type": "dial", "at": "called"}]
+        },
+        {
+          "text": "About ten minutes later, the callers actually showed up.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "town:fairfield", "cam": "door", "mv": "track", "cast": {"fair_a": "walk:smug@sidewalk>door", "fair_b": "walk:nervous@sidewalk2>door2"}},
+            {"at": "up.", "set": "town:fairfield", "cam": "bank", "mv": "snap_zoom", "p": {"police": "on"}, "cast": {"fair_a": "shock:shock@door", "fair_b": "shock:shock@door2"}}
+          ],
+          "g": [{"type": "kw", "text": "+10 MINUTES", "at": "ten", "color": "yellow", "dur": 1.6}],
+          "sfx": [{"type": "siren", "at": "up."}]
+        },
+        {
+          "text": "Police arrested two suspects at the bank. A twenty-seven-year-old man and a sixteen-year-old boy, on robbery and threatening charges.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "town:fairfield", "cam": "police", "mv": "orbit_r", "p": {"police": "on"}, "cast": {"fair_a": "arrested:sad@police_a", "fair_b": "arrested:sad@police_b", "officer": "stand:stern@police_o"}},
+            {"at": "twenty-seven-year-old", "set": "town:fairfield", "cam": "police_cu", "mv": "push", "p": {"police": "on"}, "cast": {"fair_a": "arrested:sad@police_a", "fair_b": "arrested:sad@police_b", "officer": "stand:stern@police_o"}}
+          ]
+        },
+        {
+          "text": "And a Fairfield police lieutenant told reporters he had never had somebody call ahead and say: get the money, we're coming.",
+          "pause": 0.45,
+          "shots": [{"set": "bank_int:us", "cam": "phone_macro", "mv": "push", "p": {"ring": false}}],
+          "g": [
+            {"type": "quote", "text": "“I’ve never had somebody call ahead and say, ‘Get the money, we’re coming.’”", "who": "Lt. Michael Gagner, Fairfield Police (AP, March 2010)", "at": "never", "dur": 5.6}
+          ]
+        },
+        {
+          "text": "There was one more detail. One of the men was reportedly already on probation, for robbing a bank in Bridgeport in 2003.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "office", "cam": "board", "mv": "push"},
+            {"at": "probation,", "set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "file_2003"}}
+          ],
+          "g": [{"type": "kw", "text": "ON PROBATION", "at": "probation,", "color": "red", "dur": 1.8}]
+        },
+        {
+          "text": "They called ahead expecting money. What they got instead was police attention.",
+          "pause": 0.7,
+          "shots": [
+            {"set": "void_figure", "cam": "ms", "mv": "push", "cast": {"fair_a": "smug_wait:smug"}},
+            {"at": "What", "set": "town:fairfield", "cam": "police_lights", "mv": "pull", "p": {"police": "on"}}
+          ],
+          "sfx": [{"type": "comic_hit", "at": "police"}]
+        },
+        {"text": "But at least they didn't hand the bank a document containing their own identity.", "pause": 0.2, "shots": [{"set": "office", "cam": "desk_top", "mv": "rack", "p": {"doc": "stub_back"}}]},
+        {"text": "Our next robber did something remarkably close to exactly that.", "pause": 0.7, "shots": [{"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "stub_back", "shadow": true}}], "music": "out"}
+      ]
+    },
+    {
+      "id": "n4",
+      "title": "#4 — HIS OWN BUSINESS CARD",
+      "num": 4,
+      "name": "HIS OWN BUSINESS CARD",
+      "mood": "investigative",
+      "grade": "winter",
+      "beats": [
+        {"text": "Number four.", "pause": 0.5, "shots": [{"set": "countdown", "cam": "num", "mv": "push", "p": {"n": 4}}], "g": [{"type": "chapter", "num": 4, "name": "HIS OWN BUSINESS CARD", "at": 0, "dur": 3.0}], "sfx": [{"type": "countdown_hit", "at": 0}], "music": "section"},
+        {
+          "text": "In Chicago, a bank robber reportedly made an investigator's job unusually easy.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "skyline:chicago", "cam": "pan", "mv": "truck_r"},
+            {"at": "investigator's", "set": "office", "cam": "detective_cu", "mv": "push", "cast": {"detective": "examine:focused"}}
+          ]
+        },
+        {"text": "He left behind a piece of paper.", "pause": 0.3, "shots": [{"set": "town:chicago", "cam": "sidewalk_low", "mv": "push", "p": {"paper": true}}], "sfx": [{"type": "paper", "at": "paper."}]},
+        {
+          "text": "That piece of paper contained something far more valuable to the police than the money he wanted.",
+          "pause": 0.45,
+          "shots": [
+            {"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "stub_back", "shadow": true}},
+            {"at": "valuable", "set": "office", "cam": "detective_cu", "mv": "push", "cast": {"detective": "examine:focused"}}
+          ]
+        },
+        {
+          "text": "It was December 26th, 2008. The day after Christmas.",
+          "pause": 0.3,
+          "shots": [{"set": "town:chicago", "cam": "est", "mv": "crane_down"}],
+          "g": [
+            {"type": "lower_third", "l1": "CHICAGO, ILLINOIS", "l2": "DECEMBER 26, 2008", "at": 0.2, "dur": 4.0},
+            {"type": "reenact", "at": 0.2, "dur": 3.5}
+          ]
+        },
+        {
+          "text": "A man walked into a Fifth Third Bank branch on West Lawrence Avenue and passed the teller a demand note.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "town:chicago", "cam": "door", "mv": "track", "cast": {"infante": "walk:nervous@sidewalk>door"}},
+            {"at": "passed", "set": "bank_int:us", "cam": "counter_macro", "mv": "push", "p": {"counter": "note"}, "cast": {"infante": "hand_over:nervous@window", "teller": "stand:neutral"}}
+          ]
+        },
+        {"text": "But this one was written on the back of something.", "pause": 0.55, "shots": [{"set": "office", "cam": "doc_macro", "mv": "orbit_r", "p": {"doc": "stub_back"}}], "music": "drop"},
+        {"text": "His own pay stub.", "pause": 0.6, "speed": 0.94, "shots": [{"set": "office", "cam": "doc_macro", "mv": "snap_zoom", "p": {"doc": "stub_flip"}}], "g": [{"type": "kw", "text": "HIS OWN PAY STUB", "at": "His", "color": "yellow", "dur": 2.0}], "sfx": [{"type": "reveal", "at": "His"}, {"type": "paper", "at": "His"}], "music": "hit"},
+        {
+          "text": "His name. His address.",
+          "pause": 0.35,
+          "speed": 0.96,
+          "shots": [
+            {"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "stub_front", "hl": "name"}},
+            {"at": "address.", "set": "office", "cam": "doc_macro2", "mv": "push", "p": {"doc": "stub_front", "hl": "address"}}
+          ],
+          "g": [
+            {"type": "doc_label", "text": "NAME", "at": "name.", "dur": 1.2, "x": 0.5, "y": 0.42},
+            {"type": "doc_label", "text": "ADDRESS", "at": "address.", "dur": 1.4, "x": 0.5, "y": 0.42}
+          ],
+          "sfx": [{"type": "marker", "at": "name."}, {"type": "marker", "at": "address."}]
+        },
+        {"text": "The kind of information investigators normally have to work to discover.", "pause": 0.2, "shots": [{"set": "office", "cam": "wide", "mv": "push", "cast": {"detective": "examine:surprised"}}]},
+        {"text": "This time, it was reportedly already on the paper.", "pause": 0.45, "shots": [{"set": "office", "cam": "magnifier", "mv": "push", "p": {"doc": "stub_front", "hl": "both"}}]},
+        {
+          "text": "According to reports, he had torn the stub. But investigators found the other half, just outside the bank.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "town:chicago", "cam": "sidewalk_low", "mv": "push", "p": {"paper": true}},
+            {"at": "investigators", "set": "office", "cam": "desk_top", "mv": "push", "p": {"doc": "stub_join"}}
+          ],
+          "sfx": [{"type": "paper", "at": "torn"}]
+        },
+        {
+          "text": "He had reportedly walked out with $397.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "town:chicago", "cam": "street", "mv": "track", "cast": {"infante": "walk_fast:nervous@door>street_r"}}
+          ],
+          "g": [{"type": "money", "text": "$397", "at": "$397", "dur": 2.0}]
+        },
+        {
+          "text": "Agents traced the name to Thomas Infante, from the suburb of Cary, Illinois. According to the FBI, he confessed.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "office", "cam": "board", "mv": "push", "cast": {"detective": "point:focused"}},
+            {"at": "confessed.", "set": "void_figure", "cam": "cu", "mv": "push", "cast": {"infante": "slump:sad"}}
+          ],
+          "g": [{"type": "name_tag", "l1": "THOMAS INFANTE", "l2": "CARY, ILLINOIS", "at": "Thomas", "dur": 3.0}]
+        },
+        {"text": "He later pleaded guilty. The Daily Herald reported a sentence of forty-six months in federal prison.", "pause": 0.45, "shots": [{"set": "void_figure", "cam": "wide", "mv": "pull", "p": {"bars": true}, "cast": {"infante": "slump:sad"}}], "g": [{"type": "kw", "text": "46 MONTHS", "at": "forty-six", "color": "white", "dur": 1.8}]},
+        {"text": "Most people hand out business cards because they want someone to contact them.", "pause": 0.2, "shots": [{"set": "office", "cam": "doc_macro2", "mv": "orbit_l", "p": {"doc": "stub_front"}}]},
+        {"text": "This was probably not the kind of contact he was hoping for.", "pause": 0.6, "shots": [{"set": "void_figure", "cam": "cu", "mv": "snap_zoom", "cast": {"infante": "facepalm:sad"}}], "sfx": [{"type": "comic_hit", "at": "contact"}]},
+        {"text": "But leaving behind evidence is one thing.", "pause": 0.2, "shots": [{"set": "taxi_ext:norwalk", "cam": "follow", "mv": "track", "p": {"taxi": "drive"}}]},
+        {
+          "text": "Our next robber didn't just leave evidence behind. He practically became the evidence.",
+          "pause": 0.7,
+          "shots": [
+            {"set": "taxi_int", "cam": "rear_pass", "mv": "push", "cast": {"tolliver": "sit_pass:smug", "driver": "sit_drive:neutral"}},
+            {"at": "became", "set": "taxi_int", "cam": "bag_macro", "mv": "push", "cast": {"tolliver": "sit_pass:smug"}}
+          ],
+          "music": "out"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "title": "#3 — THE HUMAN EVIDENCE",
+      "num": 3,
+      "name": "THE HUMAN EVIDENCE",
+      "mood": "chaos",
+      "grade": "day_warm",
+      "beats": [
+        {"text": "Number three.", "pause": 0.5, "shots": [{"set": "countdown", "cam": "num", "mv": "push", "p": {"n": 3}}], "g": [{"type": "chapter", "num": 3, "name": "THE HUMAN EVIDENCE", "at": 0, "dur": 3.0}], "sfx": [{"type": "countdown_hit", "at": 0}], "music": "section"},
+        {
+          "text": "Imagine believing the hardest part of a robbery is already behind you.",
+          "pause": 0.2,
+          "shots": [
+            {"set": "taxi_int", "cam": "rear_pass", "mv": "push", "cast": {"tolliver": "relief:smug", "driver": "sit_drive:neutral"}}
+          ]
+        },
+        {"text": "Then discovering that the money itself is about to become your biggest problem.", "pause": 0.45, "shots": [{"set": "taxi_int", "cam": "bag_macro", "mv": "push", "cast": {"tolliver": "sit_pass:smug"}}], "sfx": [{"type": "riser_short", "at": "biggest"}]},
+        {
+          "text": "Norwalk, Connecticut. September 2010.",
+          "pause": 0.35,
+          "shots": [{"set": "taxi_ext:norwalk", "cam": "est", "mv": "crane_down", "p": {"taxi": "drive"}}],
+          "g": [
+            {"type": "lower_third", "l1": "NORWALK, CONNECTICUT", "l2": "SEPTEMBER 2010", "at": 0, "dur": 3.6},
+            {"type": "reenact", "at": 0, "dur": 3.5}
+          ]
+        },
+        {
+          "text": "Police said Curtis Tolliver, who was fifty-one, climbed into a taxi and told the driver he needed cash for the fare.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "taxi_ext:norwalk", "cam": "curb", "mv": "push", "p": {"taxi": "parked"}, "cast": {"tolliver": "walk:neutral@curb_far>taxi_door"}},
+            {"at": "told", "set": "taxi_int", "cam": "front", "mv": "push", "cast": {"tolliver": "sit_pass:neutral", "driver": "look_back:neutral"}}
+          ],
+          "g": [{"type": "name_tag", "l1": "CURTIS TOLLIVER", "l2": "AGE 51", "at": "Curtis", "dur": 3.0}]
+        },
+        {"text": "So he asked to be taken to a nearby Webster Bank.", "pause": 0.3, "shots": [{"set": "taxi_ext:norwalk", "cam": "follow", "mv": "track", "p": {"taxi": "drive"}}], "sfx": [{"type": "car_pass", "at": 0}]},
+        {
+          "text": "Police say he came out carrying a bag. And got right back into the same cab.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "taxi_ext:norwalk", "cam": "bank", "mv": "push", "p": {"taxi": "parked_bank"}, "cast": {"tolliver": "walk_bag:smug@bank_door>taxi_door2"}},
+            {"at": "got", "set": "taxi_int", "cam": "side", "mv": "drift", "cast": {"tolliver": "sit_pass:smug", "driver": "sit_drive:neutral"}}
+          ]
+        },
+        {
+          "text": "His getaway vehicle, in other words, was a taxi he had hired to take him to the bank.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "taxi_int", "cam": "mirror", "mv": "push", "cast": {"driver": "sit_drive:neutral", "tolliver": "sit_pass:smug"}}
+          ]
+        },
+        {
+          "text": "If anything was going to stop him now, you'd expect sirens. Flashing lights. A chase through the streets.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "taxi_ext:norwalk", "cam": "follow", "mv": "track", "p": {"taxi": "drive"}},
+            {"at": "Flashing", "set": "taxi_ext:norwalk", "cam": "low_road", "mv": "track", "p": {"taxi": "drive"}}
+          ]
+        },
+        {"text": "Instead, the problem was sitting right there in the bag.", "pause": 0.6, "shots": [{"set": "taxi_int", "cam": "bag_macro", "mv": "push", "cast": {"tolliver": "sit_pass:smug"}}], "sfx": [{"type": "riser", "at": "Instead,"}], "music": "drop"},
+        {
+          "text": "Shortly after he got back in, a dye pack hidden with the cash went off. Inside the cab.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "taxi_int", "cam": "front", "mv": "drift", "cast": {"tolliver": "sit_pass:smug", "driver": "sit_drive:neutral"}},
+            {"at": "off.", "set": "taxi_int", "cam": "front", "mv": "shake", "p": {"dye": 0.0}, "cast": {"tolliver": "shock:shock", "driver": "shock:shock"}},
+            {"at": "Inside", "set": "taxi_ext:norwalk", "cam": "side_stop", "mv": "push", "p": {"taxi": "stop", "smoke": true}}
+          ],
+          "sfx": [{"type": "dye_pop", "at": "off."}],
+          "music": "hit"
+        },
+        {
+          "text": "Red dye. Everywhere.",
+          "pause": 0.6,
+          "speed": 0.95,
+          "shots": [
+            {"set": "taxi_int", "cam": "rear_pass", "mv": "snap_zoom", "p": {"dye": -2.0, "red": 1}, "cast": {"tolliver": "shock:shock"}}
+          ],
+          "g": [{"type": "kw", "text": "RED DYE", "at": "Red", "color": "red", "dur": 1.5}]
+        },
+        {
+          "text": "The driver forced him out of the taxi, across the street from a shopping plaza.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "taxi_int", "cam": "driver_cu", "mv": "push", "p": {"dye": -3.0, "red": 1}, "cast": {"driver": "point_out:angry"}},
+            {"at": "across", "set": "taxi_ext:norwalk", "cam": "plaza", "mv": "pull", "p": {"taxi": "leave", "red": 1}, "cast": {"tolliver": "stand_red:shock@plaza_curb"}}
+          ],
+          "sfx": [{"type": "door_slam", "at": "out"}, {"type": "car_away", "at": "across"}]
+        },
+        {
+          "text": "A man trying not to be noticed, now standing in the street, covered in bright red dye.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "taxi_ext:norwalk", "cam": "plaza_wide", "mv": "pull", "p": {"red": 1}, "cast": {"tolliver": "nervous:nervous@plaza_curb", "pedestrian": "walk_stare:surprised@ped_a>ped_b"}},
+            {"at": "covered", "set": "void_figure", "cam": "ms", "mv": "orbit_l", "p": {"red": 1}, "cast": {"tolliver": "nervous:nervous"}}
+          ]
+        },
+        {
+          "text": "Police found him in a store on Connecticut Avenue, still covered in some of the dye, and arrested him.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "taxi_ext:norwalk", "cam": "store", "mv": "push", "p": {"police": "on", "red": 1}},
+            {"at": "arrested", "set": "taxi_ext:norwalk", "cam": "store_cu", "mv": "push", "p": {"police": "on", "red": 1}, "cast": {"tolliver": "arrested:sad@store_door", "officer": "stand:stern@store_off"}}
+          ],
+          "sfx": [{"type": "siren_short", "at": 0}]
+        },
+        {
+          "text": "The money wasn't making him rich. It was making him red.",
+          "pause": 0.7,
+          "shots": [
+            {"set": "void_figure", "cam": "ms", "mv": "push", "p": {"red": 1, "cash": true}, "cast": {"tolliver": "shrug:sad"}},
+            {"at": "red.", "set": "void_figure", "cam": "cu", "mv": "snap_zoom", "p": {"red": 1}, "cast": {"tolliver": "shrug:sad"}}
+          ],
+          "sfx": [{"type": "comic_hit", "at": "red."}]
+        },
+        {"text": "At least this robber's biggest mistake involved something he didn't expect.", "pause": 0.2, "shots": [{"set": "town:london", "cam": "est", "mv": "crane_down"}]},
+        {"text": "The next criminal reportedly gave away the very thing he was relying on.", "pause": 0.7, "shots": [{"set": "bank_int:uk", "cam": "counter_macro", "mv": "push", "p": {"counter": "empty"}}], "music": "out"}
+      ]
+    },
+    {
+      "id": "n2",
+      "title": "#2 — THE £700,000 MISTAKE",
+      "num": 2,
+      "name": "THE £700,000 MISTAKE",
+      "mood": "tension",
+      "grade": "london",
+      "beats": [
+        {"text": "Number two.", "pause": 0.5, "shots": [{"set": "countdown", "cam": "num", "mv": "push", "p": {"n": 2}}], "g": [{"type": "chapter", "num": 2, "name": "THE £700,000 MISTAKE", "at": 0, "dur": 3.0}], "sfx": [{"type": "countdown_hit", "at": 0}], "music": "section"},
+        {
+          "text": "In London, one man reportedly walked into a bank and demanded £700,000.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "town:london", "cam": "door", "mv": "track", "cast": {"london": "walk:stern@sidewalk>door"}},
+            {"at": "demanded", "set": "bank_int:uk", "cam": "robber_ms", "mv": "push", "cast": {"london": "demand:angry@window", "cashier": "stand:worried"}}
+          ],
+          "g": [{"type": "money", "text": "£700,000", "at": "£700,000", "dur": 2.4}]
+        },
+        {"text": "It was an enormous demand.", "pause": 0.2, "shots": [{"set": "bank_int:uk", "cam": "teller_cu", "mv": "push", "cast": {"cashier": "stand:worried"}}]},
+        {
+          "text": "But the amount of money quickly became the least interesting part of the story.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "wide", "mv": "orbit_r", "cast": {"london": "demand:angry@window", "cashier": "stand:worried"}}
+          ]
+        },
+        {
+          "text": "This was a Halifax branch on Cheapside, in the City of London, in 2011, according to reports.",
+          "pause": 0.3,
+          "shots": [{"set": "town:london", "cam": "bank", "mv": "push"}],
+          "g": [
+            {"type": "lower_third", "l1": "CITY OF LONDON, UK", "l2": "2011 (AS REPORTED)", "at": 0.2, "dur": 4.0},
+            {"type": "reenact", "at": 0.2, "dur": 3.5}
+          ]
+        },
+        {
+          "text": "He made his demand to the cashier. Then he handed something over.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "ots_teller", "mv": "push", "cast": {"london": "demand:angry@window", "cashier": "stand:worried"}},
+            {"at": "handed", "set": "bank_int:uk", "cam": "counter_macro", "mv": "push", "p": {"counter": "slot"}, "cast": {"london": "hand_over:angry@window"}}
+          ]
+        },
+        {"text": "You might expect a bag. Something to carry £700,000 in.", "pause": 0.55, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "bag"}}], "g": [{"type": "expect", "label": "EXPECTED", "text": "A BAG FOR THE CASH", "at": "bag.", "dur": 2.8}], "music": "drop"},
+        {
+          "text": "Instead, he reportedly handed the cashier his gun.",
+          "pause": 1.1,
+          "speed": 0.94,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "teller_cu", "mv": "static", "cast": {"cashier": "freeze:shock"}},
+            {"at": "gun.", "set": "bank_int:uk", "cam": "teller_ecu", "mv": "snap_zoom", "cast": {"cashier": "freeze:shock"}}
+          ],
+          "g": [{"type": "expect", "label": "REPORTED", "text": "HIS OWN WEAPON", "at": "gun.", "dur": 2.2, "red": true}],
+          "sfx": [{"type": "reveal", "at": "gun."}],
+          "music": "silence"
+        },
+        {
+          "text": "The person making the threat had reportedly handed away the very object behind that threat.",
+          "pause": 0.8,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "robber_cu", "mv": "push", "cast": {"london": "realize:shock@window"}},
+            {"at": "behind", "set": "bank_int:uk", "cam": "wide", "mv": "static", "cast": {"london": "realize:shock@window", "cashier": "freeze:shock"}}
+          ]
+        },
+        {
+          "text": "He reportedly grabbed for it. But by then, the security shutters were coming down.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "robber_ms", "mv": "shake", "cast": {"london": "grab:angry@window", "cashier": "duck:shock"}},
+            {"at": "shutters", "set": "bank_int:uk", "cam": "shutter", "mv": "static", "p": {"shutter": 1}}
+          ],
+          "sfx": [{"type": "shutter", "at": "shutters"}],
+          "music": "resume"
+        },
+        {
+          "text": "No money. And the man who demanded £700,000 left on a bicycle, reportedly taken from a bank worker.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "bank_int:uk", "cam": "robber_cu", "mv": "push", "p": {"shutter": 1.5}, "cast": {"london": "realize:sad@window"}},
+            {"at": "bicycle,", "set": "town:london", "cam": "street", "mv": "track", "p": {"bike": true}, "cast": {"london": "bike:nervous@street_l>street_r"}}
+          ],
+          "sfx": [{"type": "bike_bell", "at": "bicycle,"}, {"type": "comic_hit", "at": "bicycle,"}]
+        },
+        {
+          "text": "Police appealed for help identifying him. In the reports we could find, no arrest was ever announced.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "monitor_room", "cam": "main", "mv": "push", "p": {"feed": "bank_london"}},
+            {"at": "no", "set": "town:london", "cam": "street_empty", "mv": "pull"}
+          ],
+          "g": [{"type": "kw", "text": "NO ARREST REPORTED", "at": "no", "color": "white", "dur": 2.2}]
+        },
+        {"text": "Four robbers. Four extraordinary mistakes.", "pause": 0.3, "shots": [{"set": "countdown", "cam": "row", "mv": "truck_r", "p": {"n": 0, "lit": [5, 4, 3, 2]}}]},
+        {"text": "But our final robber made his biggest mistake before the cameras even recorded him.", "pause": 0.3, "shots": [{"set": "cctv", "cam": "cu", "mv": "push"}]},
+        {"text": "He believed he had discovered a way to become invisible.", "pause": 0.3, "shots": [{"set": "void_figure", "cam": "back", "mv": "push", "cast": {"wheeler": "confident:smug"}}]},
+        {"text": "And his secret was something you can buy at almost any supermarket.", "pause": 0.8, "shots": [{"set": "void_lemon", "cam": "macro", "mv": "push", "p": {"drip": true}}], "sfx": [{"type": "boom", "at": "supermarket."}], "music": "out"}
+      ]
+    },
+    {
+      "id": "n1",
+      "title": "#1 — THE MAN WHO THOUGHT HE WAS INVISIBLE",
+      "num": 1,
+      "name": "THE MAN WHO THOUGHT HE WAS INVISIBLE",
+      "mood": "mystery",
+      "grade": "noir",
+      "beats": [
+        {"text": "Number one.", "pause": 0.6, "shots": [{"set": "countdown", "cam": "num", "mv": "push", "p": {"n": 1}}], "g": [{"type": "chapter", "num": 1, "name": "THE MAN WHO THOUGHT HE WAS INVISIBLE", "at": 0, "dur": 3.2}], "sfx": [{"type": "countdown_hit", "at": 0}], "music": "section"},
+        {
+          "text": "Pittsburgh. 1995.",
+          "pause": 0.4,
+          "shots": [{"set": "skyline:pittsburgh", "cam": "pan", "mv": "truck_l"}],
+          "g": [
+            {"type": "lower_third", "l1": "PITTSBURGH, PENNSYLVANIA", "l2": "JANUARY 1995", "at": 0, "dur": 3.6},
+            {"type": "reenact", "at": 0, "dur": 3.5}
+          ]
+        },
+        {"text": "A man named McArthur Wheeler believed he had discovered something extraordinary.", "pause": 0.3, "shots": [{"set": "void_figure", "cam": "low", "mv": "push", "cast": {"wheeler": "confident:smug"}}], "g": [{"type": "name_tag", "l1": "McARTHUR WHEELER", "l2": "PITTSBURGH, 1995", "at": "McArthur", "dur": 3.0}]},
+        {"text": "A way to prevent security cameras from seeing his face.", "pause": 0.3, "shots": [{"set": "cctv", "cam": "side", "mv": "orbit_l"}]},
+        {"text": "His secret wasn't a disguise.", "pause": 0.25, "shots": [{"set": "void_figure", "cam": "ms", "mv": "push", "cast": {"wheeler": "stand:smug"}}]},
+        {"text": "It wasn't advanced technology.", "pause": 0.5, "shots": [{"set": "monitor_room", "cam": "wide", "mv": "push", "p": {"feed": "static"}}], "music": "drop"},
+        {"text": "It was lemon juice.", "pause": 1.2, "speed": 0.92, "shots": [{"set": "void_lemon", "cam": "slice", "mv": "push", "p": {"drip": true, "cut": true}}], "g": [{"type": "kw", "text": "LEMON JUICE", "at": "lemon", "color": "yellow", "dur": 2.2}], "sfx": [{"type": "reveal", "at": "lemon"}], "music": "hit"},
+        {
+          "text": "On January 6th, 1995, Wheeler and an accomplice, Clifton Earl Johnson, robbed two banks in the Pittsburgh area.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "town:pittsburgh", "cam": "est", "mv": "crane_down"},
+            {"at": "robbed", "set": "town:pittsburgh", "cam": "door", "mv": "track", "cast": {"wheeler": "walk:smug@sidewalk>door", "johnson": "walk:nervous@sidewalk2>door2"}}
+          ]
+        },
+        {"text": "According to reports, Wheeler walked in without a mask. No disguise at all.", "pause": 0.3, "shots": [{"set": "bank_int:us", "cam": "robber_ms", "mv": "push", "cast": {"wheeler": "confident:smug@lobby"}}]},
+        {
+          "text": "He had covered his face in lemon juice instead.",
+          "pause": 0.45,
+          "shots": [
+            {"set": "void_figure", "cam": "cu", "mv": "push", "p": {"shine": true}, "cast": {"wheeler": "rub_face:smug"}}
+          ],
+          "sfx": [{"type": "squish", "at": "lemon"}]
+        },
+        {
+          "text": "Why lemon juice? The idea reportedly came from a classic science trick. Lemon juice can be used as invisible ink.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "ink", "ink": "write"}},
+            {"at": "invisible", "set": "office", "cam": "desk_top", "mv": "push", "p": {"doc": "ink", "ink": "reveal", "lamp": true}}
+          ]
+        },
+        {
+          "text": "Wheeler apparently took the idea one step further. If lemon juice could hide writing, maybe it could hide a face from a camera.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "void_figure", "cam": "ms", "mv": "orbit_r", "cast": {"wheeler": "think:smug"}},
+            {"at": "maybe", "set": "science", "cam": "wide", "mv": "push", "p": {"rays": false}}
+          ]
+        },
+        {
+          "text": "But a camera doesn't care what is on your skin. It records the light bouncing off your face.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "science", "cam": "wide", "mv": "drift", "p": {"rays": true}},
+            {"at": "light", "set": "science", "cam": "lens", "mv": "push", "p": {"rays": true}}
+          ],
+          "g": [{"type": "callout", "text": "LIGHT REFLECTS → LENS RECORDS", "at": "light", "dur": 2.6}]
+        },
+        {
+          "text": "And according to accounts of the case, he had even tested it. He took a Polaroid of himself, and his face did not appear in the photo.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "void_figure", "cam": "ms", "mv": "push", "cast": {"wheeler": "polaroid:smug"}},
+            {"at": "face", "set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "polaroid"}}
+          ],
+          "sfx": [{"type": "camera_click", "at": "Polaroid"}, {"type": "polaroid", "at": "Polaroid"}]
+        },
+        {"text": "Why it failed was never established.", "pause": 0.3, "shots": [{"set": "office", "cam": "desk_top", "mv": "orbit_l", "p": {"doc": "polaroid"}}]},
+        {
+          "text": "But to him, it was proof. So he walked into the banks, faced the cameras, and reportedly even smiled.",
+          "pause": 0.5,
+          "shots": [
+            {"set": "bank_int:us", "cam": "robber_cu", "mv": "push", "cast": {"wheeler": "smile_cam:smug@lobby"}},
+            {"at": "smiled.", "set": "cctv", "cam": "pov", "mv": "static", "p": {"feed": "bank_wheeler"}}
+          ]
+        },
+        {"text": "There was just one problem.", "pause": 0.4, "shots": [{"set": "monitor_room", "cam": "wide", "mv": "push", "p": {"feed": "bank_wheeler"}}], "music": "drop"},
+        {"text": "The cameras didn't agree.", "pause": 0.9, "speed": 0.94, "shots": [{"set": "monitor_room", "cam": "screen", "mv": "push", "p": {"feed": "bank_wheeler_cu"}}], "g": [{"type": "kw", "text": "CLEARLY VISIBLE", "at": "agree.", "color": "red", "dur": 1.8}], "sfx": [{"type": "reveal", "at": "agree."}], "music": "hit"},
+        {
+          "text": "In April, that footage was broadcast on a local television crime segment.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "living_room", "cam": "wide", "mv": "push", "p": {"feed": "bank_wheeler"}, "cast": {"viewer": "watch_tv:neutral"}},
+            {"at": "television", "set": "living_room", "cam": "tv", "mv": "push", "p": {"feed": "bank_wheeler"}}
+          ],
+          "sfx": [{"type": "tv_news", "at": 0}]
+        },
+        {
+          "text": "Viewers recognized him. Tips came in almost immediately.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "living_room", "cam": "viewer_cu", "mv": "snap_zoom", "p": {"feed": "bank_wheeler"}, "cast": {"viewer": "point_tv:surprised"}},
+            {"at": "Tips", "set": "bank_int:us", "cam": "phone_macro", "mv": "push", "p": {"ring": true, "phones": true}}
+          ],
+          "sfx": [{"type": "phone_ring", "at": "Tips"}]
+        },
+        {
+          "text": "Police arrested Wheeler shortly after midnight. Less than an hour after the broadcast.",
+          "pause": 0.4,
+          "shots": [
+            {"set": "town:pittsburgh", "cam": "police", "mv": "orbit_r", "p": {"police": "on", "night": true}, "cast": {"wheeler": "arrested:shock@police_a", "officer": "stand:stern@police_o"}},
+            {"at": "Less", "set": "town:pittsburgh", "cam": "police_lights", "mv": "push", "p": {"police": "on", "night": true}}
+          ],
+          "g": [{"type": "kw", "text": "UNDER 1 HOUR", "at": "Less", "color": "yellow", "dur": 1.8}],
+          "sfx": [{"type": "siren", "at": 0}]
+        },
+        {
+          "text": "When officers showed him the footage, according to widely repeated accounts, he told them: but I wore the juice.",
+          "pause": 0.8,
+          "shots": [
+            {"set": "office", "cam": "interrogation", "mv": "push", "p": {"interrogation": true}, "cast": {"wheeler": "sit_table:confused", "detective": "show:stern"}},
+            {"at": "but", "set": "void_figure", "cam": "cu", "mv": "push", "cast": {"wheeler": "confused:confused"}}
+          ],
+          "g": [
+            {"type": "quote", "text": "“But I wore the juice.”", "who": "Attributed to McArthur Wheeler (widely reported)", "at": "but", "dur": 3.2}
+          ]
+        },
+        {"text": "His accomplice pleaded guilty, and testified against him. Wheeler was sent to prison.", "pause": 0.4, "shots": [{"set": "void_figure", "cam": "wide", "mv": "pull", "p": {"bars": true}, "cast": {"wheeler": "slump:sad"}}]},
+        {"text": "But the strangest part of this story isn't the robbery itself.", "pause": 0.2, "shots": [{"set": "void_lemon", "cam": "wide", "mv": "orbit_l", "p": {"drip": false}}]},
+        {"text": "It's what happened to the story afterward.", "pause": 0.5, "shots": [{"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "almanac"}}], "music": "section_soft"},
+        {
+          "text": "In 1996, the case was featured in the World Almanac. That's where it reportedly caught the attention of Cornell psychologist David Dunning.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "office", "cam": "desk_top", "mv": "push", "p": {"doc": "almanac"}},
+            {"at": "Cornell", "set": "office", "cam": "wide", "mv": "push", "p": {"lamp": true}, "cast": {"professor": "read:focused@desk"}}
+          ],
+          "g": [
+            {"type": "name_tag", "l1": "DAVID DUNNING", "l2": "PSYCHOLOGIST, CORNELL UNIVERSITY", "at": "David", "dur": 3.0}
+          ]
+        },
+        {
+          "text": "Dunning wondered whether the same lack of knowledge that leads to a mistake can also make that mistake hard to see.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "office", "cam": "detective_cu", "mv": "push", "p": {"lamp": true}, "cast": {"professor": "think:focused@desk"}}
+          ]
+        },
+        {
+          "text": "With his graduate student Justin Kruger, he ran a series of studies, published in 1999. The paper opens with Wheeler's story.",
+          "pause": 0.35,
+          "shots": [
+            {"set": "office", "cam": "board", "mv": "push", "p": {"lamp": true}, "cast": {"professor": "point:focused@board"}},
+            {"at": "paper", "set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "paper1999"}}
+          ],
+          "g": [
+            {"type": "citation", "text": "Kruger & Dunning (1999). “Unskilled and Unaware of It.” Journal of Personality and Social Psychology, 77(6), 1121–1134.", "at": "paper", "dur": 4.2}
+          ]
+        },
+        {"text": "The case became associated with research into how people assess their own abilities.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "dk", "step": 0}}], "g": [{"type": "dk", "step": 0, "at": 0, "dur": 30}]},
+        {"text": "In certain situations, people with limited knowledge or skill can struggle to recognize the limitations of their own performance.", "pause": 0.35, "shots": [{"set": "explainer", "cam": "static", "mv": "drift", "p": {"panel": "dk", "step": 1}}]},
+        {"text": "In their studies, people who scored lowest on tests of logic, grammar and humor rated their own performance, on average, as above average.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "push", "p": {"panel": "dk", "step": 2}}]},
+        {"text": "It became known as the Dunning-Kruger effect. Researchers still debate how strong it is, and how best to measure it.", "pause": 0.3, "shots": [{"set": "explainer", "cam": "static", "mv": "pull", "p": {"panel": "dk", "step": 3}}]},
+        {"text": "And it is not a label for every confident beginner, or a diagnosis of any one person.", "pause": 0.5, "shots": [{"set": "explainer", "cam": "static", "mv": "drift", "p": {"panel": "dk", "step": 4}}]},
+        {"text": "The lemon never made him invisible.", "pause": 0.3, "speed": 0.96, "shots": [{"set": "void_lemon", "cam": "macro", "mv": "push", "p": {"drip": true}}], "music": "swell"},
+        {"text": "But his mistake helped make his story famous.", "pause": 1.0, "shots": [{"set": "monitor_room", "cam": "wide", "mv": "pull", "p": {"feed": "bank_wheeler"}}]}
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "Ending",
+      "mood": "ending",
+      "grade": "warm_end",
+      "beats": [
+        {"text": "Five robberies. Five extraordinary mistakes.", "pause": 0.3, "shots": [{"set": "countdown", "cam": "row", "mv": "truck_l", "p": {"n": 0, "lit": [5, 4, 3, 2, 1]}}], "music": "section"},
+        {"text": "A phone call.", "pause": 0.15, "shots": [{"set": "bank_int:us", "cam": "phone_macro", "mv": "push", "p": {"ring": true}}], "g": [{"type": "recap", "n": 5, "text": "THE PHONE CALL", "at": 0, "dur": 1.3}]},
+        {"text": "A paycheck.", "pause": 0.15, "shots": [{"set": "office", "cam": "doc_macro", "mv": "push", "p": {"doc": "stub_front"}}], "g": [{"type": "recap", "n": 4, "text": "THE PAY STUB", "at": 0, "dur": 1.2}]},
+        {
+          "text": "A taxi covered in red dye.",
+          "pause": 0.15,
+          "shots": [
+            {"set": "taxi_int", "cam": "front", "mv": "push", "p": {"dye": -3.0, "red": 1}, "cast": {"tolliver": "shock:shock", "driver": "shock:shock"}}
+          ],
+          "g": [{"type": "recap", "n": 3, "text": "THE RED DYE", "at": 0, "dur": 1.5}]
+        },
+        {"text": "A disastrous handover.", "pause": 0.15, "shots": [{"set": "bank_int:uk", "cam": "teller_cu", "mv": "push", "cast": {"cashier": "freeze:shock"}}], "g": [{"type": "recap", "n": 2, "text": "THE HANDOVER", "at": 0, "dur": 1.4}]},
+        {"text": "And one very ordinary lemon.", "pause": 0.5, "shots": [{"set": "void_lemon", "cam": "top", "mv": "orbit_r", "p": {"drip": false}}], "g": [{"type": "recap", "n": 1, "text": "THE LEMON", "at": 0, "dur": 1.8}]},
+        {"text": "Different people. Different situations. But one thing connects every story.", "pause": 0.4, "shots": [{"set": "void_figure", "cam": "lineup", "mv": "truck_r", "cast": {"lineup": "lineup:neutral"}}]},
+        {"text": "Confidence is not the same thing as competence.", "pause": 0.9, "speed": 0.95, "shots": [{"set": "void_figure", "cam": "lineup_wide", "mv": "pull", "cast": {"lineup": "lineup:smug"}}], "g": [{"type": "thesis", "l1": "CONFIDENCE", "l2": "≠ COMPETENCE", "at": "Confidence", "dur": 3.6}], "sfx": [{"type": "boom", "at": "Confidence"}]},
+        {
+          "text": "Now imagine the complete opposite. People who made unbelievable mistakes, but somehow ended up becoming millionaires.",
+          "pause": 0.3,
+          "shots": [
+            {"set": "money", "cam": "wide", "mv": "push"},
+            {"at": "millionaires.", "set": "money", "cam": "up", "mv": "crane_up"}
+          ]
+        },
+        {"text": "That's another story entirely.", "pause": 0.6, "shots": [{"set": "money", "cam": "wide", "mv": "pull"}], "g": [{"type": "next", "text": "NEXT: 5 ACCIDENTAL MILLIONAIRES", "at": 0, "dur": 3.0}]},
+        {"text": "Until then: which of these five robbers deserves first place?", "pause": 12.0, "shots": [{"set": "endscreen", "cam": "static", "mv": "drift"}], "g": [{"type": "endscreen", "at": 0, "dur": 30}], "music": "outro"}
+      ]
+    }
+  ]
+}

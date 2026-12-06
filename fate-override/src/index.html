@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FATE OVERRIDE renderer</title>
+<style>
+  @font-face { font-family: "Anton"; font-weight: 400; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Anton"; font-weight: 700; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Oswald"; font-weight: 500; src: url("fonts/oswald-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Oswald"; font-weight: 700; src: url("fonts/oswald-latin-700-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 400; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 600; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 800; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); }
+  html, body { margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #c, #ov { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #ov { overflow: hidden; }
+  .preload { position: absolute; left: -9999px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <div id="ov"></div>
+  <span class="preload" style="font-family:Anton">A</span><span class="preload" style="font-family:Oswald;font-weight:700">A</span><span class="preload" style="font-family:Oswald;font-weight:500">A</span><span class="preload" style="font-family:Inter;font-weight:600">A</span><span class="preload" style="font-family:Inter;font-weight:400">A</span>
+  <script type="module" src="engine.js"></script>
+</body>
+</html>

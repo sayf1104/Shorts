@@ -1,0 +1,26 @@
+{
+ "pass1": {
+  "input_i": "-25.29",
+  "input_tp": "-7.33",
+  "input_lra": "1.70",
+  "input_thresh": "-35.54",
+  "output_i": "-14.16",
+  "output_tp": "-1.50",
+  "output_lra": "1.70",
+  "output_thresh": "-24.37",
+  "normalization_type": "dynamic",
+  "target_offset": "0.16"
+ },
+ "pass2": {
+  "input_i": "-25.29",
+  "input_tp": "-7.33",
+  "input_lra": "1.70",
+  "input_thresh": "-35.54",
+  "output_i": "-14.01",
+  "output_tp": "-1.50",
+  "output_lra": "1.80",
+  "output_thresh": "-24.23",
+  "normalization_type": "dynamic",
+  "target_offset": "0.01"
+ }
+}

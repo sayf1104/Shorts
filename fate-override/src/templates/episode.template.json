@@ -1,0 +1,14 @@
+{
+ "id": "episode-NNN", "channel": "FATE OVERRIDE", "series": "Top 5 Bizarre Stories", "episode": 0,
+ "title": "", "alt_title": "",
+ "format": {"width": 1920, "height": 1080, "fps": 30},
+ "voice": {"engine": "kokoro", "model": "kokoro-multi-lang-v1_0", "speaker": "am_michael", "sid": 16, "speed": 1.04},
+ "say": {"display text": "spoken text"},
+ "chapters": [
+  {"id": "cold_open", "title": "Cold open", "mood": "cold_open", "grade": "noir",
+   "beats": [{"text": "First line of narration.", "pause": 0.35,
+              "shots": [{"set": "void_lemon", "cam": "macro", "mv": "push", "p": {}, "cast": {}}],
+              "g": [{"type": "kw", "text": "KEYWORD", "at": "word", "dur": 1.6}],
+              "sfx": [{"type": "impact_low", "at": 0}], "music": "section"}]}
+ ]
+}

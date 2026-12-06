@@ -1,0 +1,21 @@
+{
+ "ids": [
+  "wheeler",
+  "johnson",
+  "fair_a",
+  "fair_b",
+  "infante",
+  "tolliver",
+  "driver",
+  "pedestrian",
+  "london",
+  "cashier",
+  "teller",
+  "teller2",
+  "officer",
+  "detective",
+  "professor",
+  "viewer"
+ ],
+ "source": "src/components/characters.js + rig.js (procedural rig, generic designs, no likenesses)"
+}

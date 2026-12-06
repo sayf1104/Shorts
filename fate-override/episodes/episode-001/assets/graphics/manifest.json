@@ -1,0 +1,27 @@
+{
+ "overlay_types": [
+  "callout",
+  "chapter",
+  "citation",
+  "dk",
+  "doc_label",
+  "endscreen",
+  "expect",
+  "kw",
+  "lower_third",
+  "money",
+  "name_tag",
+  "next",
+  "pop",
+  "question",
+  "quote",
+  "recap",
+  "reenact",
+  "slide",
+  "slideup",
+  "tag",
+  "thesis",
+  "title"
+ ],
+ "source": "src/graphics/overlay.js (HTML/CSS, fonts: Anton/Oswald/Inter, OFL)"
+}

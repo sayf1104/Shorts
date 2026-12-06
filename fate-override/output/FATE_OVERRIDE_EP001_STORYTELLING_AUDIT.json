@@ -1,0 +1,99 @@
+{
+  "episode": "episode-001",
+  "engine": "STAKES -> BIG QUESTION -> HEAD FAKE (expected outcome) -> PAYOFF (verified twist) -> RE-HOOK",
+  "overarching_question": "How can someone attempt a serious crime while making a mistake so obvious that it helps expose them?",
+  "overarching_answer": "Every case shows the same gap: the robbers were confident in a plan they did not understand well enough to see its flaw. The ending states it plainly ('Confidence is not the same thing as competence') and #1 links it to the Kruger & Dunning (1999) research, with the caveat that it is debated and is not a diagnosis of anyone.",
+  "chapters": [
+    {
+      "chapter": "cold_open",
+      "stakes": "A man believed he could become invisible to cameras with a household item.",
+      "big_question": "What kitchen item, and how could anyone believe that?",
+      "expected_outcome": "Not technology, not an invention (two deliberate head fakes).",
+      "verified_twist": "Held back until #1 (lemon juice). The cold open only promises it.",
+      "payoff": "Previews three of the five mistakes without giving the answers.",
+      "rehook": "'These are five robbers who practically arrested themselves.'",
+      "supporting_sources": ["#1 table in sources.md"]
+    },
+    {
+      "chapter": "countdown",
+      "stakes": "All five cases were reported at the time; the ranking is editorial.",
+      "big_question": "The overarching question is stated aloud.",
+      "expected_outcome": "n/a",
+      "verified_twist": "n/a",
+      "payoff": "Sets the rules: real cases, honest ranking.",
+      "rehook": "Hard cut to 'Number five.'",
+      "supporting_sources": []
+    },
+    {
+      "chapter": "n5",
+      "stakes": "Two men plan a bank robbery in Connecticut (2010).",
+      "big_question": "What 'strange request' did the bank employee receive?",
+      "expected_outcome": "Calling ahead, like ordering food: the viewer expects the money to be waiting.",
+      "verified_twist": "The employee hung up and called 911; the callers arrived about ten minutes later and were arrested at the bank. One was reportedly on probation for a 2003 Bridgeport bank robbery.",
+      "payoff": "Police lieutenant quote: never had somebody call ahead.",
+      "rehook": "'At least they didn't hand the bank a document containing their own identity.'",
+      "supporting_sources": ["Natchez Democrat / AP 2010-03-25", "Bdaily 2010-03-26", "windypundit 2010-03"]
+    },
+    {
+      "chapter": "n4",
+      "stakes": "A Chicago robber leaves a piece of paper behind.",
+      "big_question": "What could be more valuable to police than the money?",
+      "expected_outcome": "An ordinary demand note.",
+      "verified_twist": "The note was written on the back of his own pay stub (name, address). He tore it, but investigators found the other half outside the bank.",
+      "payoff": "Traced to Thomas Infante of Cary, IL; confessed (FBI); pleaded guilty; 46 months reported by the Daily Herald.",
+      "rehook": "'He practically became the evidence.'",
+      "supporting_sources": ["FBI 'This Week' podcast", "Daily Herald", "The Register 2008-12-30", "NBC Bay Area", "Irish Times"]
+    },
+    {
+      "chapter": "n3",
+      "stakes": "A man takes a taxi to a bank to get cash for the fare.",
+      "big_question": "If not sirens or a chase, what stops him?",
+      "expected_outcome": "Sirens, flashing lights, a chase (explicit head fake).",
+      "verified_twist": "A dye pack went off inside the same cab; the driver forced him out; police found him in a store, still stained.",
+      "payoff": "'The money wasn't making him rich. It was making him red.'",
+      "rehook": "'The next criminal reportedly gave away the very thing he was relying on.'",
+      "supporting_sources": ["UPI 2010-09-14", "CBS News 'dumb criminals' gallery"],
+      "safety_note": "No explanation of how dye packs work or how to avoid them; the device is shown only as a cloud of red smoke."
+    },
+    {
+      "chapter": "n2",
+      "stakes": "A man demands GBP 700,000 at a London bank (2011).",
+      "big_question": "What did he hand over?",
+      "expected_outcome": "A bag to carry the money (shown as an 'EXPECTED' card).",
+      "verified_twist": "He reportedly handed the cashier his gun; the shutters came down; he fled on a bicycle reportedly taken from a bank worker.",
+      "payoff": "No money; police appeal; no arrest found in reports (stated honestly on screen).",
+      "rehook": "'Our final robber made his biggest mistake before the cameras even recorded him.'",
+      "supporting_sources": ["ShortList", "arbroath (citing UK press)", "thisistrue"],
+      "confidence": "weakest-sourced case; worded with 'reportedly' throughout and flagged in sources.md"
+    },
+    {
+      "chapter": "n1",
+      "stakes": "Pittsburgh 1995: a man robs two banks without a mask.",
+      "big_question": "Why did he think he was invisible?",
+      "expected_outcome": "A disguise or technology (head fake), then the cold-open promise is paid off: lemon juice.",
+      "verified_twist": "He reportedly tested it with a Polaroid; the footage aired on a Crime Stoppers TV segment in April 1995 and he was arrested less than an hour later ('But I wore the juice').",
+      "payoff": "The case opens Kruger & Dunning (1999) and became associated with the Dunning-Kruger effect.",
+      "rehook": "'The lemon never made him invisible. But his mistake helped make his story famous.'",
+      "supporting_sources": ["Kruger & Dunning 1999, JPSP 77(6)", "Wikipedia: 1995 Greater Pittsburgh bank robberies", "Officer.com", "Britannica / Quartz (Poundstone)", "IFLScience"],
+      "safety_note": "No diagnosis of Wheeler; explicit caveat that the effect is debated and not a label for any one person."
+    },
+    {
+      "chapter": "ending",
+      "stakes": "Recap of all five.",
+      "big_question": "Answered: confidence is not the same thing as competence.",
+      "expected_outcome": "n/a",
+      "verified_twist": "n/a",
+      "payoff": "Resolves the overarching question.",
+      "rehook": "Teases a future topic generically (no unresearched specific stories) + comment question.",
+      "supporting_sources": []
+    }
+  ],
+  "checks": {
+    "no_invented_dialogue": "Only two quoted lines, both reported: the Fairfield lieutenant (AP) and 'But I wore the juice' (widely repeated accounts, attributed as such).",
+    "no_invented_thoughts_or_motives": "Motives are attributed ('told the driver he needed cash for the fare', 'reportedly came from'); none invented.",
+    "amounts": "$397 (Daily Herald), GBP 700,000 (UK reports), 46 months (Daily Herald).",
+    "non_graphic": "No violence or weapon handling is shown; the London handover is shown as an empty-handed gesture at the window plus a text keyword and the cashier's shocked face; the project contains no weapon model at all.",
+    "word_count": 1488,
+    "target_word_count": "1150-1350 (exceeded; see QUALITY_REPORT)"
+  }
+}

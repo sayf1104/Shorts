@@ -1,0 +1,4 @@
+{
+ "file": "music/score.wav",
+ "source": "scripts/generate-audio.py (numpy synthesis, original)"
+}

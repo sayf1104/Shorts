@@ -1,0 +1,8608 @@
+{
+ "0": {
+  "key": "a783974d45d0",
+  "say": "In nineteen ninety-five, a man believed he had discovered a way to become invisible.",
+  "heard": "In 1995, man believed he had discovered a way to become invisible.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "nineteen",
+    "start": 0.12,
+    "end": 0.518
+   },
+   {
+    "word": "ninety-five,",
+    "start": 0.518,
+    "end": 1.065
+   },
+   {
+    "word": "a",
+    "start": 1.065,
+    "end": 1.185
+   },
+   {
+    "word": "man",
+    "start": 1.42,
+    "end": 1.66
+   },
+   {
+    "word": "believed",
+    "start": 1.66,
+    "end": 2.12
+   },
+   {
+    "word": "he",
+    "start": 2.12,
+    "end": 2.38
+   },
+   {
+    "word": "had",
+    "start": 2.38,
+    "end": 2.5
+   },
+   {
+    "word": "discovered",
+    "start": 2.5,
+    "end": 2.92
+   },
+   {
+    "word": "a",
+    "start": 2.92,
+    "end": 3.14
+   },
+   {
+    "word": "way",
+    "start": 3.14,
+    "end": 3.32
+   },
+   {
+    "word": "to",
+    "start": 3.32,
+    "end": 3.46
+   },
+   {
+    "word": "become",
+    "start": 3.46,
+    "end": 3.76
+   },
+   {
+    "word": "invisible.",
+    "start": 3.76,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.492
+ },
+ "1": {
+  "key": "cac43295617f",
+  "say": "Not with technology.",
+  "heard": "not with technology.",
+  "words": [
+   {
+    "word": "Not",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "with",
+    "start": 0.16,
+    "end": 0.34
+   },
+   {
+    "word": "technology.",
+    "start": 0.34,
+    "end": 0.66
+   }
+  ],
+  "dur": 1.211
+ },
+ "2": {
+  "key": "2092a81da18a",
+  "say": "Not with a secret invention.",
+  "heard": "not with a secret invention.",
+  "words": [
+   {
+    "word": "Not",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "with",
+    "start": 0.16,
+    "end": 0.34
+   },
+   {
+    "word": "a",
+    "start": 0.34,
+    "end": 0.46
+   },
+   {
+    "word": "secret",
+    "start": 0.46,
+    "end": 0.84
+   },
+   {
+    "word": "invention.",
+    "start": 0.84,
+    "end": 1.16
+   }
+  ],
+  "dur": 1.588
+ },
+ "3": {
+  "key": "228e5acb8d00",
+  "say": "With something you probably have in your kitchen.",
+  "heard": "with something you probably have in your kitchen.",
+  "words": [
+   {
+    "word": "With",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "something",
+    "start": 0.12,
+    "end": 0.5
+   },
+   {
+    "word": "you",
+    "start": 0.5,
+    "end": 0.9
+   },
+   {
+    "word": "probably",
+    "start": 0.9,
+    "end": 1.24
+   },
+   {
+    "word": "have",
+    "start": 1.24,
+    "end": 1.7
+   },
+   {
+    "word": "in",
+    "start": 1.7,
+    "end": 1.86
+   },
+   {
+    "word": "your",
+    "start": 1.86,
+    "end": 1.98
+   },
+   {
+    "word": "kitchen.",
+    "start": 1.98,
+    "end": 2.2
+   }
+  ],
+  "dur": 2.505
+ },
+ "4": {
+  "key": "987c643ff527",
+  "say": "The police eventually proved him wrong.",
+  "heard": "The police eventually proved him wrong.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "police",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "word": "eventually",
+    "start": 0.46,
+    "end": 1.04
+   },
+   {
+    "word": "proved",
+    "start": 1.04,
+    "end": 1.54
+   },
+   {
+    "word": "him",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "word": "wrong.",
+    "start": 1.78,
+    "end": 2.0
+   }
+  ],
+  "dur": 2.193
+ },
+ "5": {
+  "key": "c0cb217b6f56",
+  "say": "But somehow, his story is only one of five robberies that sound too ridiculous to be real.",
+  "heard": "But somehow, his story is only one of five robberies that sound too ridiculous to be real.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "somehow,",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "word": "his",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "word": "story",
+    "start": 0.8,
+    "end": 1.12
+   },
+   {
+    "word": "is",
+    "start": 1.12,
+    "end": 1.34
+   },
+   {
+    "word": "only",
+    "start": 1.34,
+    "end": 1.68
+   },
+   {
+    "word": "one",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "word": "of",
+    "start": 1.88,
+    "end": 2.0
+   },
+   {
+    "word": "five",
+    "start": 2.0,
+    "end": 2.3
+   },
+   {
+    "word": "robberies",
+    "start": 2.3,
+    "end": 2.92
+   },
+   {
+    "word": "that",
+    "start": 2.92,
+    "end": 3.1
+   },
+   {
+    "word": "sound",
+    "start": 3.1,
+    "end": 3.46
+   },
+   {
+    "word": "too",
+    "start": 3.46,
+    "end": 3.74
+   },
+   {
+    "word": "ridiculous",
+    "start": 3.74,
+    "end": 4.26
+   },
+   {
+    "word": "to",
+    "start": 4.26,
+    "end": 4.6
+   },
+   {
+    "word": "be",
+    "start": 4.6,
+    "end": 4.74
+   },
+   {
+    "word": "real.",
+    "start": 4.74,
+    "end": 5.02
+   }
+  ],
+  "dur": 5.145
+ },
+ "6": {
+  "key": "496e8ad96e6d",
+  "say": "One criminal gave away his own identity.",
+  "heard": "one criminal gave away his own identity.",
+  "words": [
+   {
+    "word": "One",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "criminal",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "word": "gave",
+    "start": 0.56,
+    "end": 0.86
+   },
+   {
+    "word": "away",
+    "start": 0.86,
+    "end": 1.16
+   },
+   {
+    "word": "his",
+    "start": 1.16,
+    "end": 1.34
+   },
+   {
+    "word": "own",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "word": "identity.",
+    "start": 1.58,
+    "end": 1.9
+   }
+  ],
+  "dur": 2.237
+ },
+ "7": {
+  "key": "5caf34ccaca5",
+  "say": "Another accidentally surrendered his own weapon.",
+  "heard": "Another accidentally surrendered his own weapon.",
+  "words": [
+   {
+    "word": "Another",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "accidentally",
+    "start": 0.26,
+    "end": 1.02
+   },
+   {
+    "word": "surrendered",
+    "start": 1.02,
+    "end": 1.64
+   },
+   {
+    "word": "his",
+    "start": 1.64,
+    "end": 1.94
+   },
+   {
+    "word": "own",
+    "start": 1.94,
+    "end": 2.2
+   },
+   {
+    "word": "weapon.",
+    "start": 2.2,
+    "end": 2.48
+   }
+  ],
+  "dur": 2.645
+ },
+ "8": {
+  "key": "db4890e2ab9e",
+  "say": "And another discovered that stolen money can sometimes make you impossible to miss.",
+  "heard": "and another discovered that stolen money can sometimes make you impossible to miss.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "another",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "word": "discovered",
+    "start": 0.36,
+    "end": 0.92
+   },
+   {
+    "word": "that",
+    "start": 0.92,
+    "end": 1.18
+   },
+   {
+    "word": "stolen",
+    "start": 1.18,
+    "end": 1.56
+   },
+   {
+    "word": "money",
+    "start": 1.56,
+    "end": 1.98
+   },
+   {
+    "word": "can",
+    "start": 1.98,
+    "end": 2.2
+   },
+   {
+    "word": "sometimes",
+    "start": 2.2,
+    "end": 2.64
+   },
+   {
+    "word": "make",
+    "start": 2.64,
+    "end": 3.02
+   },
+   {
+    "word": "you",
+    "start": 3.02,
+    "end": 3.22
+   },
+   {
+    "word": "impossible",
+    "start": 3.22,
+    "end": 3.8
+   },
+   {
+    "word": "to",
+    "start": 3.8,
+    "end": 4.18
+   },
+   {
+    "word": "miss.",
+    "start": 4.18,
+    "end": 4.38
+   }
+  ],
+  "dur": 4.576
+ },
+ "9": {
+  "key": "2f7311148d6c",
+  "say": "These are five robbers who practically arrested themselves.",
+  "heard": "These are five robbers who practically arrested themselves.",
+  "words": [
+   {
+    "word": "These",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "are",
+    "start": 0.16,
+    "end": 0.42
+   },
+   {
+    "word": "five",
+    "start": 0.42,
+    "end": 0.8
+   },
+   {
+    "word": "robbers",
+    "start": 0.8,
+    "end": 1.34
+   },
+   {
+    "word": "who",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "word": "practically",
+    "start": 1.5,
+    "end": 1.98
+   },
+   {
+    "word": "arrested",
+    "start": 1.98,
+    "end": 2.5
+   },
+   {
+    "word": "themselves.",
+    "start": 2.5,
+    "end": 2.86
+   }
+  ],
+  "dur": 3.307
+ },
+ "10": {
+  "key": "54af6330154b",
+  "say": "Every case here was reported by police or the press at the time.",
+  "heard": "Every case here was reported by police or the press at the time.",
+  "words": [
+   {
+    "word": "Every",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "word": "case",
+    "start": 0.2,
+    "end": 0.54
+   },
+   {
+    "word": "here",
+    "start": 0.54,
+    "end": 0.82
+   },
+   {
+    "word": "was",
+    "start": 0.82,
+    "end": 1.0
+   },
+   {
+    "word": "reported",
+    "start": 1.0,
+    "end": 1.4
+   },
+   {
+    "word": "by",
+    "start": 1.4,
+    "end": 1.66
+   },
+   {
+    "word": "police",
+    "start": 1.66,
+    "end": 2.04
+   },
+   {
+    "word": "or",
+    "start": 2.04,
+    "end": 2.36
+   },
+   {
+    "word": "the",
+    "start": 2.36,
+    "end": 2.5
+   },
+   {
+    "word": "press",
+    "start": 2.5,
+    "end": 2.8
+   },
+   {
+    "word": "at",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "word": "the",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "word": "time.",
+    "start": 3.16,
+    "end": 3.42
+   }
+  ],
+  "dur": 3.567
+ },
+ "11": {
+  "key": "3d3afa8e8cff",
+  "say": "The ranking is ours. The mistakes are entirely theirs.",
+  "heard": "The ranking is ours. The mistakes are entirely theirs.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "ranking",
+    "start": 0.12,
+    "end": 0.4
+   },
+   {
+    "word": "is",
+    "start": 0.4,
+    "end": 0.68
+   },
+   {
+    "word": "ours.",
+    "start": 0.68,
+    "end": 1.02
+   },
+   {
+    "word": "The",
+    "start": 1.5,
+    "end": 1.62
+   },
+   {
+    "word": "mistakes",
+    "start": 1.62,
+    "end": 1.9
+   },
+   {
+    "word": "are",
+    "start": 1.9,
+    "end": 2.18
+   },
+   {
+    "word": "entirely",
+    "start": 2.18,
+    "end": 2.68
+   },
+   {
+    "word": "theirs.",
+    "start": 2.68,
+    "end": 3.08
+   }
+  ],
+  "dur": 3.311
+ },
+ "12": {
+  "key": "c154fc305477",
+  "say": "How do you plan a serious crime, and still make the one mistake that hands you to the police?",
+  "heard": "How do you plan a serious crime and still make the one mistake that hands you to the police?",
+  "words": [
+   {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "do",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "you",
+    "start": 0.21,
+    "end": 0.33
+   },
+   {
+    "word": "plan",
+    "start": 0.33,
+    "end": 0.54
+   },
+   {
+    "word": "a",
+    "start": 0.54,
+    "end": 0.72
+   },
+   {
+    "word": "serious",
+    "start": 0.72,
+    "end": 1.1
+   },
+   {
+    "word": "crime,",
+    "start": 1.1,
+    "end": 1.52
+   },
+   {
+    "word": "and",
+    "start": 1.52,
+    "end": 1.88
+   },
+   {
+    "word": "still",
+    "start": 1.88,
+    "end": 2.1
+   },
+   {
+    "word": "make",
+    "start": 2.1,
+    "end": 2.36
+   },
+   {
+    "word": "the",
+    "start": 2.36,
+    "end": 2.52
+   },
+   {
+    "word": "one",
+    "start": 2.52,
+    "end": 2.76
+   },
+   {
+    "word": "mistake",
+    "start": 2.76,
+    "end": 3.16
+   },
+   {
+    "word": "that",
+    "start": 3.16,
+    "end": 3.42
+   },
+   {
+    "word": "hands",
+    "start": 3.42,
+    "end": 3.74
+   },
+   {
+    "word": "you",
+    "start": 3.74,
+    "end": 3.92
+   },
+   {
+    "word": "to",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "word": "the",
+    "start": 4.04,
+    "end": 4.16
+   },
+   {
+    "word": "police?",
+    "start": 4.16,
+    "end": 4.38
+   }
+  ],
+  "dur": 4.689
+ },
+ "13": {
+  "key": "8518f65c7c11",
+  "say": "Number five.",
+  "heard": "Number 5.",
+  "words": [
+   {
+    "word": "Number",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "five.",
+    "start": 0.26,
+    "end": 0.66
+   }
+  ],
+  "dur": 0.909
+ },
+ "14": {
+  "key": "f652e7020416",
+  "say": "Most people call ahead when they want to order food.",
+  "heard": "Most people call ahead when they want to order food.",
+  "words": [
+   {
+    "word": "Most",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "people",
+    "start": 0.16,
+    "end": 0.54
+   },
+   {
+    "word": "call",
+    "start": 0.54,
+    "end": 0.84
+   },
+   {
+    "word": "ahead",
+    "start": 0.84,
+    "end": 1.18
+   },
+   {
+    "word": "when",
+    "start": 1.18,
+    "end": 1.48
+   },
+   {
+    "word": "they",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "word": "want",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "word": "to",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "word": "order",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "word": "food.",
+    "start": 2.16,
+    "end": 2.54
+   }
+  ],
+  "dur": 2.743
+ },
+ "15": {
+  "key": "5be43041a0f6",
+  "say": "But in twenty ten, two men in Connecticut reportedly decided to apply that same idea to a bank robbery.",
+  "heard": "But in 2010, two men in Connecticut reportedly decided to apply that same idea to a bank robbery.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "in",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "twenty",
+    "start": 0.23,
+    "end": 0.547
+   },
+   {
+    "word": "ten,",
+    "start": 0.547,
+    "end": 0.74
+   },
+   {
+    "word": "two",
+    "start": 1.02,
+    "end": 1.16
+   },
+   {
+    "word": "men",
+    "start": 1.16,
+    "end": 1.46
+   },
+   {
+    "word": "in",
+    "start": 1.46,
+    "end": 1.6
+   },
+   {
+    "word": "Connecticut",
+    "start": 1.6,
+    "end": 2.12
+   },
+   {
+    "word": "reportedly",
+    "start": 2.12,
+    "end": 2.76
+   },
+   {
+    "word": "decided",
+    "start": 2.76,
+    "end": 3.34
+   },
+   {
+    "word": "to",
+    "start": 3.34,
+    "end": 3.66
+   },
+   {
+    "word": "apply",
+    "start": 3.66,
+    "end": 4.02
+   },
+   {
+    "word": "that",
+    "start": 4.02,
+    "end": 4.32
+   },
+   {
+    "word": "same",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "word": "idea",
+    "start": 4.64,
+    "end": 5.1
+   },
+   {
+    "word": "to",
+    "start": 5.1,
+    "end": 5.36
+   },
+   {
+    "word": "a",
+    "start": 5.36,
+    "end": 5.48
+   },
+   {
+    "word": "bank",
+    "start": 5.48,
+    "end": 5.7
+   },
+   {
+    "word": "robbery.",
+    "start": 5.7,
+    "end": 5.98
+   }
+  ],
+  "dur": 6.265
+ },
+ "16": {
+  "key": "19c00b0286e8",
+  "say": "And the person answering the telephone was about to receive one of the strangest requests imaginable.",
+  "heard": "and the person answering the telephone was about to receive one of the strangest requests imaginable.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "the",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "person",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "word": "answering",
+    "start": 0.52,
+    "end": 1.12
+   },
+   {
+    "word": "the",
+    "start": 1.12,
+    "end": 1.34
+   },
+   {
+    "word": "telephone",
+    "start": 1.34,
+    "end": 1.9
+   },
+   {
+    "word": "was",
+    "start": 1.9,
+    "end": 2.24
+   },
+   {
+    "word": "about",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "word": "to",
+    "start": 2.46,
+    "end": 2.72
+   },
+   {
+    "word": "receive",
+    "start": 2.72,
+    "end": 3.22
+   },
+   {
+    "word": "one",
+    "start": 3.22,
+    "end": 3.48
+   },
+   {
+    "word": "of",
+    "start": 3.48,
+    "end": 3.6
+   },
+   {
+    "word": "the",
+    "start": 3.6,
+    "end": 3.72
+   },
+   {
+    "word": "strangest",
+    "start": 3.72,
+    "end": 4.32
+   },
+   {
+    "word": "requests",
+    "start": 4.32,
+    "end": 4.76
+   },
+   {
+    "word": "imaginable.",
+    "start": 4.76,
+    "end": 5.68
+   }
+  ],
+  "dur": 5.773
+ },
+ "17": {
+  "key": "5be4de21cce8",
+  "say": "According to police, the callers phoned a People's United Bank branch and told an employee to get a bag of cash ready.",
+  "heard": "According to police, the callers phoned a people's United Bank branch and told an employee to get a bag of cash ready.",
+  "words": [
+   {
+    "word": "According",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "to",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "word": "police,",
+    "start": 0.5,
+    "end": 0.84
+   },
+   {
+    "word": "the",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "word": "callers",
+    "start": 1.28,
+    "end": 1.66
+   },
+   {
+    "word": "phoned",
+    "start": 1.66,
+    "end": 2.04
+   },
+   {
+    "word": "a",
+    "start": 2.04,
+    "end": 2.16
+   },
+   {
+    "word": "People's",
+    "start": 2.16,
+    "end": 2.58
+   },
+   {
+    "word": "United",
+    "start": 2.58,
+    "end": 2.8
+   },
+   {
+    "word": "Bank",
+    "start": 2.8,
+    "end": 3.24
+   },
+   {
+    "word": "branch",
+    "start": 3.24,
+    "end": 3.74
+   },
+   {
+    "word": "and",
+    "start": 3.74,
+    "end": 4.0
+   },
+   {
+    "word": "told",
+    "start": 4.0,
+    "end": 4.26
+   },
+   {
+    "word": "an",
+    "start": 4.26,
+    "end": 4.44
+   },
+   {
+    "word": "employee",
+    "start": 4.44,
+    "end": 4.82
+   },
+   {
+    "word": "to",
+    "start": 4.82,
+    "end": 5.1
+   },
+   {
+    "word": "get",
+    "start": 5.1,
+    "end": 5.26
+   },
+   {
+    "word": "a",
+    "start": 5.26,
+    "end": 5.4
+   },
+   {
+    "word": "bag",
+    "start": 5.4,
+    "end": 5.76
+   },
+   {
+    "word": "of",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "word": "cash",
+    "start": 5.96,
+    "end": 6.3
+   },
+   {
+    "word": "ready.",
+    "start": 6.3,
+    "end": 6.68
+   }
+  ],
+  "dur": 6.914
+ },
+ "18": {
+  "key": "d37d3f9a4c4b",
+  "say": "Because they would be showing up to collect it. Soon.",
+  "heard": "because they would be showing up to collect it. Soon.",
+  "words": [
+   {
+    "word": "Because",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "word": "they",
+    "start": 0.22,
+    "end": 0.52
+   },
+   {
+    "word": "would",
+    "start": 0.52,
+    "end": 0.66
+   },
+   {
+    "word": "be",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "word": "showing",
+    "start": 0.82,
+    "end": 1.1
+   },
+   {
+    "word": "up",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "word": "to",
+    "start": 1.34,
+    "end": 1.48
+   },
+   {
+    "word": "collect",
+    "start": 1.48,
+    "end": 1.8
+   },
+   {
+    "word": "it.",
+    "start": 1.8,
+    "end": 2.06
+   },
+   {
+    "word": "Soon.",
+    "start": 2.16,
+    "end": 2.5
+   }
+  ],
+  "dur": 2.795
+ },
+ "19": {
+  "key": "b76c95dc7646",
+  "say": "It's a warning. With plenty of time to call the police.",
+  "heard": "It's a warning with plenty of time to call the police.",
+  "words": [
+   {
+    "word": "It's",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "a",
+    "start": 0.16,
+    "end": 0.28
+   },
+   {
+    "word": "warning.",
+    "start": 0.28,
+    "end": 0.66
+   },
+   {
+    "word": "With",
+    "start": 0.66,
+    "end": 1.02
+   },
+   {
+    "word": "plenty",
+    "start": 1.02,
+    "end": 1.32
+   },
+   {
+    "word": "of",
+    "start": 1.32,
+    "end": 1.48
+   },
+   {
+    "word": "time",
+    "start": 1.48,
+    "end": 1.84
+   },
+   {
+    "word": "to",
+    "start": 1.84,
+    "end": 2.04
+   },
+   {
+    "word": "call",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "word": "the",
+    "start": 2.26,
+    "end": 2.38
+   },
+   {
+    "word": "police.",
+    "start": 2.38,
+    "end": 2.64
+   }
+  ],
+  "dur": 2.969
+ },
+ "20": {
+  "key": "85ac06bf6742",
+  "say": "Which is exactly what the employee did. They hung up and called nine one one.",
+  "heard": "which is exactly what the employee did. They hung up and called 911.",
+  "words": [
+   {
+    "word": "Which",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "word": "is",
+    "start": 0.14,
+    "end": 0.28
+   },
+   {
+    "word": "exactly",
+    "start": 0.28,
+    "end": 0.84
+   },
+   {
+    "word": "what",
+    "start": 0.84,
+    "end": 1.14
+   },
+   {
+    "word": "the",
+    "start": 1.14,
+    "end": 1.28
+   },
+   {
+    "word": "employee",
+    "start": 1.28,
+    "end": 1.7
+   },
+   {
+    "word": "did.",
+    "start": 1.7,
+    "end": 2.08
+   },
+   {
+    "word": "They",
+    "start": 2.34,
+    "end": 2.46
+   },
+   {
+    "word": "hung",
+    "start": 2.46,
+    "end": 2.68
+   },
+   {
+    "word": "up",
+    "start": 2.68,
+    "end": 2.9
+   },
+   {
+    "word": "and",
+    "start": 2.9,
+    "end": 3.06
+   },
+   {
+    "word": "called",
+    "start": 3.06,
+    "end": 3.3
+   },
+   {
+    "word": "nine",
+    "start": 3.3,
+    "end": 3.508
+   },
+   {
+    "word": "one",
+    "start": 3.508,
+    "end": 3.664
+   },
+   {
+    "word": "one.",
+    "start": 3.664,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.228
+ },
+ "21": {
+  "key": "1cc414c2b2d2",
+  "say": "About ten minutes later, the callers actually showed up.",
+  "heard": "About 10 minutes later, the callers actually showed up.",
+  "words": [
+   {
+    "word": "About",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "word": "ten",
+    "start": 0.14,
+    "end": 0.48
+   },
+   {
+    "word": "minutes",
+    "start": 0.48,
+    "end": 0.68
+   },
+   {
+    "word": "later,",
+    "start": 0.68,
+    "end": 1.12
+   },
+   {
+    "word": "the",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "word": "callers",
+    "start": 1.44,
+    "end": 1.88
+   },
+   {
+    "word": "actually",
+    "start": 1.88,
+    "end": 2.26
+   },
+   {
+    "word": "showed",
+    "start": 2.26,
+    "end": 2.58
+   },
+   {
+    "word": "up.",
+    "start": 2.58,
+    "end": 2.78
+   }
+  ],
+  "dur": 2.896
+ },
+ "22": {
+  "key": "eb458f0d7353",
+  "say": "Police arrested two suspects at the bank. A twenty-seven-year-old man and a sixteen-year-old boy, on robbery and threatening charges.",
+  "heard": "Police arrested two suspects of the bank, a 27 -year -old man and a 16 -year -old boy on robbery and threatening charges.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "arrested",
+    "start": 0.24,
+    "end": 0.86
+   },
+   {
+    "word": "two",
+    "start": 0.86,
+    "end": 1.14
+   },
+   {
+    "word": "suspects",
+    "start": 1.14,
+    "end": 1.6
+   },
+   {
+    "word": "at",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "word": "the",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "word": "bank.",
+    "start": 1.96,
+    "end": 2.24
+   },
+   {
+    "word": "A",
+    "start": 2.52,
+    "end": 2.64
+   },
+   {
+    "word": "twenty-seven-year-old",
+    "start": 2.64,
+    "end": 3.54
+   },
+   {
+    "word": "man",
+    "start": 3.54,
+    "end": 3.84
+   },
+   {
+    "word": "and",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "word": "a",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "word": "sixteen-year-old",
+    "start": 4.24,
+    "end": 5.16
+   },
+   {
+    "word": "boy,",
+    "start": 5.16,
+    "end": 5.52
+   },
+   {
+    "word": "on",
+    "start": 5.52,
+    "end": 5.92
+   },
+   {
+    "word": "robbery",
+    "start": 5.92,
+    "end": 6.34
+   },
+   {
+    "word": "and",
+    "start": 6.34,
+    "end": 6.72
+   },
+   {
+    "word": "threatening",
+    "start": 6.72,
+    "end": 7.12
+   },
+   {
+    "word": "charges.",
+    "start": 7.12,
+    "end": 7.56
+   }
+  ],
+  "dur": 7.862
+ },
+ "23": {
+  "key": "50638341fb65",
+  "say": "And a Fairfield police lieutenant told reporters he had never had somebody call ahead and say: get the money, we're coming.",
+  "heard": "and a Fairfield police lieutenant told reporters he had never had somebody call ahead and say, get the money, we're coming.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "a",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "Fairfield",
+    "start": 0.23,
+    "end": 0.68
+   },
+   {
+    "word": "police",
+    "start": 0.68,
+    "end": 1.1
+   },
+   {
+    "word": "lieutenant",
+    "start": 1.1,
+    "end": 1.7
+   },
+   {
+    "word": "told",
+    "start": 1.7,
+    "end": 2.0
+   },
+   {
+    "word": "reporters",
+    "start": 2.0,
+    "end": 2.66
+   },
+   {
+    "word": "he",
+    "start": 2.66,
+    "end": 2.94
+   },
+   {
+    "word": "had",
+    "start": 2.94,
+    "end": 3.06
+   },
+   {
+    "word": "never",
+    "start": 3.06,
+    "end": 3.34
+   },
+   {
+    "word": "had",
+    "start": 3.34,
+    "end": 3.56
+   },
+   {
+    "word": "somebody",
+    "start": 3.56,
+    "end": 3.92
+   },
+   {
+    "word": "call",
+    "start": 3.92,
+    "end": 4.22
+   },
+   {
+    "word": "ahead",
+    "start": 4.22,
+    "end": 4.56
+   },
+   {
+    "word": "and",
+    "start": 4.56,
+    "end": 4.78
+   },
+   {
+    "word": "say:",
+    "start": 4.78,
+    "end": 5.08
+   },
+   {
+    "word": "get",
+    "start": 5.42,
+    "end": 5.54
+   },
+   {
+    "word": "the",
+    "start": 5.54,
+    "end": 5.66
+   },
+   {
+    "word": "money,",
+    "start": 5.66,
+    "end": 5.96
+   },
+   {
+    "word": "we're",
+    "start": 6.22,
+    "end": 6.34
+   },
+   {
+    "word": "coming.",
+    "start": 6.34,
+    "end": 6.56
+   }
+  ],
+  "dur": 6.739
+ },
+ "24": {
+  "key": "80b24efca780",
+  "say": "There was one more detail. One of the men was reportedly already on probation, for robbing a bank in Bridgeport in two thousand three.",
+  "heard": "There was one more detail. One of the men was reportedly already on probation for robbing a bank in Bridgeport in 2003.",
+  "words": [
+   {
+    "word": "There",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "one",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "word": "more",
+    "start": 0.46,
+    "end": 0.68
+   },
+   {
+    "word": "detail.",
+    "start": 0.68,
+    "end": 1.16
+   },
+   {
+    "word": "One",
+    "start": 1.58,
+    "end": 1.7
+   },
+   {
+    "word": "of",
+    "start": 1.7,
+    "end": 1.82
+   },
+   {
+    "word": "the",
+    "start": 1.79,
+    "end": 1.91
+   },
+   {
+    "word": "men",
+    "start": 1.91,
+    "end": 2.12
+   },
+   {
+    "word": "was",
+    "start": 2.12,
+    "end": 2.42
+   },
+   {
+    "word": "reportedly",
+    "start": 2.42,
+    "end": 3.0
+   },
+   {
+    "word": "already",
+    "start": 3.0,
+    "end": 3.58
+   },
+   {
+    "word": "on",
+    "start": 3.58,
+    "end": 3.9
+   },
+   {
+    "word": "probation,",
+    "start": 3.9,
+    "end": 4.34
+   },
+   {
+    "word": "for",
+    "start": 4.34,
+    "end": 4.88
+   },
+   {
+    "word": "robbing",
+    "start": 4.88,
+    "end": 5.24
+   },
+   {
+    "word": "a",
+    "start": 5.24,
+    "end": 5.36
+   },
+   {
+    "word": "bank",
+    "start": 5.36,
+    "end": 5.62
+   },
+   {
+    "word": "in",
+    "start": 5.62,
+    "end": 5.78
+   },
+   {
+    "word": "Bridgeport",
+    "start": 5.78,
+    "end": 6.32
+   },
+   {
+    "word": "in",
+    "start": 6.32,
+    "end": 6.58
+   },
+   {
+    "word": "two",
+    "start": 6.58,
+    "end": 6.7
+   },
+   {
+    "word": "thousand",
+    "start": 6.7,
+    "end": 6.924
+   },
+   {
+    "word": "three.",
+    "start": 6.924,
+    "end": 7.08
+   }
+  ],
+  "dur": 7.597
+ },
+ "25": {
+  "key": "f1b7a129d3f0",
+  "say": "They called ahead expecting money. What they got instead was police attention.",
+  "heard": "They called ahead expecting money. What they got instead was police attention.",
+  "words": [
+   {
+    "word": "They",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "called",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "word": "ahead",
+    "start": 0.36,
+    "end": 0.68
+   },
+   {
+    "word": "expecting",
+    "start": 0.68,
+    "end": 1.1
+   },
+   {
+    "word": "money.",
+    "start": 1.1,
+    "end": 1.64
+   },
+   {
+    "word": "What",
+    "start": 1.94,
+    "end": 2.06
+   },
+   {
+    "word": "they",
+    "start": 2.06,
+    "end": 2.18
+   },
+   {
+    "word": "got",
+    "start": 2.18,
+    "end": 2.36
+   },
+   {
+    "word": "instead",
+    "start": 2.36,
+    "end": 2.78
+   },
+   {
+    "word": "was",
+    "start": 2.78,
+    "end": 3.24
+   },
+   {
+    "word": "police",
+    "start": 3.24,
+    "end": 3.58
+   },
+   {
+    "word": "attention.",
+    "start": 3.58,
+    "end": 3.98
+   }
+  ],
+  "dur": 4.304
+ },
+ "26": {
+  "key": "5dc548582388",
+  "say": "But at least they didn't hand the bank a document containing their own identity.",
+  "heard": "but at least they didn't hand the bank a document containing their own identity.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "at",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "least",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "word": "they",
+    "start": 0.46,
+    "end": 0.8
+   },
+   {
+    "word": "didn't",
+    "start": 0.8,
+    "end": 1.1
+   },
+   {
+    "word": "hand",
+    "start": 1.1,
+    "end": 1.28
+   },
+   {
+    "word": "the",
+    "start": 1.28,
+    "end": 1.42
+   },
+   {
+    "word": "bank",
+    "start": 1.42,
+    "end": 1.7
+   },
+   {
+    "word": "a",
+    "start": 1.7,
+    "end": 1.82
+   },
+   {
+    "word": "document",
+    "start": 1.82,
+    "end": 2.32
+   },
+   {
+    "word": "containing",
+    "start": 2.32,
+    "end": 2.78
+   },
+   {
+    "word": "their",
+    "start": 2.78,
+    "end": 3.12
+   },
+   {
+    "word": "own",
+    "start": 3.12,
+    "end": 3.38
+   },
+   {
+    "word": "identity.",
+    "start": 3.38,
+    "end": 3.68
+   }
+  ],
+  "dur": 4.094
+ },
+ "27": {
+  "key": "2f9f41ffacb9",
+  "say": "Our next robber did something remarkably close to exactly that.",
+  "heard": "Our next robber did something remarkably close to exactly that.",
+  "words": [
+   {
+    "word": "Our",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "next",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "word": "robber",
+    "start": 0.34,
+    "end": 0.84
+   },
+   {
+    "word": "did",
+    "start": 0.84,
+    "end": 1.06
+   },
+   {
+    "word": "something",
+    "start": 1.06,
+    "end": 1.4
+   },
+   {
+    "word": "remarkably",
+    "start": 1.4,
+    "end": 2.08
+   },
+   {
+    "word": "close",
+    "start": 2.08,
+    "end": 2.54
+   },
+   {
+    "word": "to",
+    "start": 2.54,
+    "end": 2.8
+   },
+   {
+    "word": "exactly",
+    "start": 2.8,
+    "end": 3.26
+   },
+   {
+    "word": "that.",
+    "start": 3.26,
+    "end": 3.58
+   }
+  ],
+  "dur": 3.655
+ },
+ "28": {
+  "key": "11d435a15ebc",
+  "say": "Number four.",
+  "heard": "Number four.",
+  "words": [
+   {
+    "word": "Number",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "four.",
+    "start": 0.24,
+    "end": 0.6
+   }
+  ],
+  "dur": 0.814
+ },
+ "29": {
+  "key": "807e25d89ab2",
+  "say": "In Chicago, a bank robber reportedly made an investigator's job unusually easy.",
+  "heard": "In Chicago, bank robber reportedly made an investigator's job unusually easy.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "Chicago,",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "word": "a",
+    "start": 0.52,
+    "end": 0.82
+   },
+   {
+    "word": "bank",
+    "start": 0.82,
+    "end": 0.98
+   },
+   {
+    "word": "robber",
+    "start": 0.98,
+    "end": 1.44
+   },
+   {
+    "word": "reportedly",
+    "start": 1.44,
+    "end": 1.98
+   },
+   {
+    "word": "made",
+    "start": 1.98,
+    "end": 2.34
+   },
+   {
+    "word": "an",
+    "start": 2.34,
+    "end": 2.46
+   },
+   {
+    "word": "investigator's",
+    "start": 2.46,
+    "end": 3.34
+   },
+   {
+    "word": "job",
+    "start": 3.34,
+    "end": 3.7
+   },
+   {
+    "word": "unusually",
+    "start": 3.7,
+    "end": 4.52
+   },
+   {
+    "word": "easy.",
+    "start": 4.52,
+    "end": 4.9
+   }
+  ],
+  "dur": 5.046
+ },
+ "30": {
+  "key": "e05bb5d59b57",
+  "say": "He left behind a piece of paper.",
+  "heard": "he left behind a piece of paper.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "left",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "word": "behind",
+    "start": 0.28,
+    "end": 0.64
+   },
+   {
+    "word": "a",
+    "start": 0.64,
+    "end": 0.86
+   },
+   {
+    "word": "piece",
+    "start": 0.86,
+    "end": 1.04
+   },
+   {
+    "word": "of",
+    "start": 1.04,
+    "end": 1.22
+   },
+   {
+    "word": "paper.",
+    "start": 1.22,
+    "end": 1.46
+   }
+  ],
+  "dur": 1.704
+ },
+ "31": {
+  "key": "778775347e7f",
+  "say": "That piece of paper contained something far more valuable to the police than the money he wanted.",
+  "heard": "That piece of paper contained something far more valuable to the police than the money he wanted.",
+  "words": [
+   {
+    "word": "That",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "piece",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "word": "of",
+    "start": 0.36,
+    "end": 0.5
+   },
+   {
+    "word": "paper",
+    "start": 0.5,
+    "end": 0.82
+   },
+   {
+    "word": "contained",
+    "start": 0.82,
+    "end": 1.24
+   },
+   {
+    "word": "something",
+    "start": 1.24,
+    "end": 1.76
+   },
+   {
+    "word": "far",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "word": "more",
+    "start": 2.2,
+    "end": 2.42
+   },
+   {
+    "word": "valuable",
+    "start": 2.42,
+    "end": 2.94
+   },
+   {
+    "word": "to",
+    "start": 2.94,
+    "end": 3.22
+   },
+   {
+    "word": "the",
+    "start": 3.22,
+    "end": 3.36
+   },
+   {
+    "word": "police",
+    "start": 3.36,
+    "end": 3.84
+   },
+   {
+    "word": "than",
+    "start": 3.84,
+    "end": 4.06
+   },
+   {
+    "word": "the",
+    "start": 4.06,
+    "end": 4.18
+   },
+   {
+    "word": "money",
+    "start": 4.18,
+    "end": 4.4
+   },
+   {
+    "word": "he",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "word": "wanted.",
+    "start": 4.6,
+    "end": 4.92
+   }
+  ],
+  "dur": 5.133
+ },
+ "32": {
+  "key": "de9e4f89e80a",
+  "say": "It was December twenty-sixth, two thousand eight. The day after Christmas.",
+  "heard": "It was December 26th, 2008, the day after Christmas.",
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "December",
+    "start": 0.24,
+    "end": 0.58
+   },
+   {
+    "word": "twenty-sixth,",
+    "start": 0.58,
+    "end": 1.256
+   },
+   {
+    "word": "two",
+    "start": 1.256,
+    "end": 1.441
+   },
+   {
+    "word": "thousand",
+    "start": 1.441,
+    "end": 1.933
+   },
+   {
+    "word": "eight.",
+    "start": 1.933,
+    "end": 2.24
+   },
+   {
+    "word": "The",
+    "start": 2.54,
+    "end": 2.66
+   },
+   {
+    "word": "day",
+    "start": 2.66,
+    "end": 2.9
+   },
+   {
+    "word": "after",
+    "start": 2.9,
+    "end": 3.22
+   },
+   {
+    "word": "Christmas.",
+    "start": 3.22,
+    "end": 3.52
+   }
+  ],
+  "dur": 3.842
+ },
+ "33": {
+  "key": "70093561e636",
+  "say": "A man walked into a Fifth Third Bank branch on West Lawrence Avenue and passed the teller a demand note.",
+  "heard": "Man walked into a fifth third bank branch on West Lawrence Avenue and passed the tellery demand. Note.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "man",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "walked",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "word": "into",
+    "start": 0.5,
+    "end": 0.76
+   },
+   {
+    "word": "a",
+    "start": 0.76,
+    "end": 0.98
+   },
+   {
+    "word": "Fifth",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "word": "Third",
+    "start": 1.22,
+    "end": 1.56
+   },
+   {
+    "word": "Bank",
+    "start": 1.56,
+    "end": 1.84
+   },
+   {
+    "word": "branch",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "word": "on",
+    "start": 2.24,
+    "end": 2.44
+   },
+   {
+    "word": "West",
+    "start": 2.44,
+    "end": 2.68
+   },
+   {
+    "word": "Lawrence",
+    "start": 2.68,
+    "end": 3.02
+   },
+   {
+    "word": "Avenue",
+    "start": 3.02,
+    "end": 3.58
+   },
+   {
+    "word": "and",
+    "start": 3.58,
+    "end": 3.82
+   },
+   {
+    "word": "passed",
+    "start": 3.82,
+    "end": 4.12
+   },
+   {
+    "word": "the",
+    "start": 4.12,
+    "end": 4.32
+   },
+   {
+    "word": "teller",
+    "start": 4.32,
+    "end": 4.68
+   },
+   {
+    "word": "a",
+    "start": 4.68,
+    "end": 4.8
+   },
+   {
+    "word": "demand",
+    "start": 4.8,
+    "end": 5.14
+   },
+   {
+    "word": "note.",
+    "start": 5.46,
+    "end": 5.7
+   }
+  ],
+  "dur": 5.987
+ },
+ "34": {
+  "key": "36b0d8cc757f",
+  "say": "But this one was written on the back of something.",
+  "heard": "but this one was written on the back of something.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "this",
+    "start": 0.12,
+    "end": 0.26
+   },
+   {
+    "word": "one",
+    "start": 0.26,
+    "end": 0.52
+   },
+   {
+    "word": "was",
+    "start": 0.52,
+    "end": 0.74
+   },
+   {
+    "word": "written",
+    "start": 0.74,
+    "end": 1.08
+   },
+   {
+    "word": "on",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "word": "the",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "word": "back",
+    "start": 1.4,
+    "end": 1.64
+   },
+   {
+    "word": "of",
+    "start": 1.64,
+    "end": 1.78
+   },
+   {
+    "word": "something.",
+    "start": 1.78,
+    "end": 2.02
+   }
+  ],
+  "dur": 2.305
+ },
+ "35": {
+  "key": "db304e9a4054",
+  "say": "His own pay stub.",
+  "heard": "his own pay stub.",
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "own",
+    "start": 0.12,
+    "end": 0.38
+   },
+   {
+    "word": "pay",
+    "start": 0.38,
+    "end": 0.7
+   },
+   {
+    "word": "stub.",
+    "start": 0.7,
+    "end": 0.98
+   }
+  ],
+  "dur": 1.244
+ },
+ "36": {
+  "key": "d8991e92b4ce",
+  "say": "His name. His address.",
+  "heard": "his name, his address.",
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "name.",
+    "start": 0.12,
+    "end": 0.42
+   },
+   {
+    "word": "His",
+    "start": 0.66,
+    "end": 0.8
+   },
+   {
+    "word": "address.",
+    "start": 0.8,
+    "end": 1.0
+   }
+  ],
+  "dur": 1.396
+ },
+ "37": {
+  "key": "1c9e8f648413",
+  "say": "The kind of information investigators normally have to work to discover.",
+  "heard": "The kind of information investigators normally have to work to discover.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "kind",
+    "start": 0.12,
+    "end": 0.3
+   },
+   {
+    "word": "of",
+    "start": 0.3,
+    "end": 0.42
+   },
+   {
+    "word": "information",
+    "start": 0.42,
+    "end": 1.0
+   },
+   {
+    "word": "investigators",
+    "start": 1.0,
+    "end": 1.94
+   },
+   {
+    "word": "normally",
+    "start": 1.94,
+    "end": 2.52
+   },
+   {
+    "word": "have",
+    "start": 2.52,
+    "end": 2.92
+   },
+   {
+    "word": "to",
+    "start": 2.92,
+    "end": 3.1
+   },
+   {
+    "word": "work",
+    "start": 3.1,
+    "end": 3.3
+   },
+   {
+    "word": "to",
+    "start": 3.3,
+    "end": 3.54
+   },
+   {
+    "word": "discover.",
+    "start": 3.54,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.123
+ },
+ "38": {
+  "key": "f9be316591be",
+  "say": "This time, it was reportedly already on the paper.",
+  "heard": "This time, it was reportedly already on the paper.",
+  "words": [
+   {
+    "word": "This",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "time,",
+    "start": 0.16,
+    "end": 0.54
+   },
+   {
+    "word": "it",
+    "start": 0.7,
+    "end": 0.82
+   },
+   {
+    "word": "was",
+    "start": 0.82,
+    "end": 0.94
+   },
+   {
+    "word": "reportedly",
+    "start": 0.94,
+    "end": 1.42
+   },
+   {
+    "word": "already",
+    "start": 1.42,
+    "end": 1.9
+   },
+   {
+    "word": "on",
+    "start": 1.9,
+    "end": 2.16
+   },
+   {
+    "word": "the",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "word": "paper.",
+    "start": 2.28,
+    "end": 2.56
+   }
+  ],
+  "dur": 2.747
+ },
+ "39": {
+  "key": "45654a9c5bd5",
+  "say": "According to reports, he had torn the stub. But investigators found the other half, just outside the bank.",
+  "heard": "According to reports, he had torn the stub, but investigators found the other half, just outside the bank.",
+  "words": [
+   {
+    "word": "According",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "to",
+    "start": 0.26,
+    "end": 0.52
+   },
+   {
+    "word": "reports,",
+    "start": 0.52,
+    "end": 1.02
+   },
+   {
+    "word": "he",
+    "start": 1.22,
+    "end": 1.34
+   },
+   {
+    "word": "had",
+    "start": 1.34,
+    "end": 1.46
+   },
+   {
+    "word": "torn",
+    "start": 1.46,
+    "end": 1.6
+   },
+   {
+    "word": "the",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "word": "stub.",
+    "start": 1.76,
+    "end": 2.08
+   },
+   {
+    "word": "But",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "word": "investigators",
+    "start": 2.52,
+    "end": 3.02
+   },
+   {
+    "word": "found",
+    "start": 3.02,
+    "end": 3.56
+   },
+   {
+    "word": "the",
+    "start": 3.56,
+    "end": 3.76
+   },
+   {
+    "word": "other",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "word": "half,",
+    "start": 3.92,
+    "end": 4.34
+   },
+   {
+    "word": "just",
+    "start": 4.62,
+    "end": 4.74
+   },
+   {
+    "word": "outside",
+    "start": 4.74,
+    "end": 5.16
+   },
+   {
+    "word": "the",
+    "start": 5.16,
+    "end": 5.4
+   },
+   {
+    "word": "bank.",
+    "start": 5.4,
+    "end": 5.66
+   }
+  ],
+  "dur": 5.819
+ },
+ "40": {
+  "key": "ceb2e929a255",
+  "say": "He had reportedly walked out with three hundred and ninety-seven dollars.",
+  "heard": "He had reportedly walked out with $397.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "had",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "reportedly",
+    "start": 0.23,
+    "end": 0.62
+   },
+   {
+    "word": "walked",
+    "start": 0.62,
+    "end": 1.04
+   },
+   {
+    "word": "out",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "word": "with",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "word": "three",
+    "start": 1.6,
+    "end": 1.836
+   },
+   {
+    "word": "hundred",
+    "start": 1.836,
+    "end": 2.167
+   },
+   {
+    "word": "and",
+    "start": 2.167,
+    "end": 2.309
+   },
+   {
+    "word": "ninety-seven",
+    "start": 2.309,
+    "end": 2.829
+   },
+   {
+    "word": "dollars.",
+    "start": 2.829,
+    "end": 3.16
+   }
+  ],
+  "dur": 3.847
+ },
+ "41": {
+  "key": "4c6f477d81fd",
+  "say": "Agents traced the name to Thomas Infante, from the suburb of Cary, Illinois. According to the FBI, he confessed.",
+  "heard": "Agents traced the name to Thomas Infante. From the suburb of Cary, Illinois, according to the FBI, he confessed.",
+  "words": [
+   {
+    "word": "Agents",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "traced",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "word": "the",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "word": "name",
+    "start": 0.76,
+    "end": 1.02
+   },
+   {
+    "word": "to",
+    "start": 1.02,
+    "end": 1.16
+   },
+   {
+    "word": "Thomas",
+    "start": 1.16,
+    "end": 1.48
+   },
+   {
+    "word": "Infante,",
+    "start": 1.48,
+    "end": 2.1
+   },
+   {
+    "word": "from",
+    "start": 2.46,
+    "end": 2.58
+   },
+   {
+    "word": "the",
+    "start": 2.58,
+    "end": 2.7
+   },
+   {
+    "word": "suburb",
+    "start": 2.7,
+    "end": 3.08
+   },
+   {
+    "word": "of",
+    "start": 3.08,
+    "end": 3.2
+   },
+   {
+    "word": "Cary,",
+    "start": 3.2,
+    "end": 3.58
+   },
+   {
+    "word": "Illinois.",
+    "start": 3.88,
+    "end": 4.16
+   },
+   {
+    "word": "According",
+    "start": 4.48,
+    "end": 4.66
+   },
+   {
+    "word": "to",
+    "start": 4.66,
+    "end": 4.9
+   },
+   {
+    "word": "the",
+    "start": 4.9,
+    "end": 5.02
+   },
+   {
+    "word": "FBI,",
+    "start": 5.02,
+    "end": 5.46
+   },
+   {
+    "word": "he",
+    "start": 5.88,
+    "end": 6.0
+   },
+   {
+    "word": "confessed.",
+    "start": 6.0,
+    "end": 6.4
+   }
+  ],
+  "dur": 6.742
+ },
+ "42": {
+  "key": "bfa8e55c2b17",
+  "say": "He later pleaded guilty. The Daily Herald reported a sentence of forty-six months in federal prison.",
+  "heard": "He later pleaded guilty. The Daily Herald reported sentence of 46 months in federal prison.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "later",
+    "start": 0.12,
+    "end": 0.4
+   },
+   {
+    "word": "pleaded",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "word": "guilty.",
+    "start": 0.88,
+    "end": 1.22
+   },
+   {
+    "word": "The",
+    "start": 1.66,
+    "end": 1.78
+   },
+   {
+    "word": "Daily",
+    "start": 1.78,
+    "end": 2.0
+   },
+   {
+    "word": "Herald",
+    "start": 2.0,
+    "end": 2.48
+   },
+   {
+    "word": "reported",
+    "start": 2.48,
+    "end": 2.96
+   },
+   {
+    "word": "a",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "word": "sentence",
+    "start": 3.08,
+    "end": 3.46
+   },
+   {
+    "word": "of",
+    "start": 3.46,
+    "end": 3.82
+   },
+   {
+    "word": "forty-six",
+    "start": 3.82,
+    "end": 4.32
+   },
+   {
+    "word": "months",
+    "start": 4.32,
+    "end": 4.9
+   },
+   {
+    "word": "in",
+    "start": 4.9,
+    "end": 5.34
+   },
+   {
+    "word": "federal",
+    "start": 5.34,
+    "end": 5.7
+   },
+   {
+    "word": "prison.",
+    "start": 5.7,
+    "end": 6.06
+   }
+  ],
+  "dur": 6.198
+ },
+ "43": {
+  "key": "c7f3d38fa1fd",
+  "say": "Most people hand out business cards because they want someone to contact them.",
+  "heard": "Most people hand out business cards because they want someone to contact them.",
+  "words": [
+   {
+    "word": "Most",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "word": "people",
+    "start": 0.2,
+    "end": 0.56
+   },
+   {
+    "word": "hand",
+    "start": 0.56,
+    "end": 0.94
+   },
+   {
+    "word": "out",
+    "start": 0.94,
+    "end": 1.28
+   },
+   {
+    "word": "business",
+    "start": 1.28,
+    "end": 1.62
+   },
+   {
+    "word": "cards",
+    "start": 1.62,
+    "end": 2.1
+   },
+   {
+    "word": "because",
+    "start": 2.1,
+    "end": 2.46
+   },
+   {
+    "word": "they",
+    "start": 2.46,
+    "end": 2.7
+   },
+   {
+    "word": "want",
+    "start": 2.7,
+    "end": 2.9
+   },
+   {
+    "word": "someone",
+    "start": 2.9,
+    "end": 3.22
+   },
+   {
+    "word": "to",
+    "start": 3.22,
+    "end": 3.38
+   },
+   {
+    "word": "contact",
+    "start": 3.38,
+    "end": 3.84
+   },
+   {
+    "word": "them.",
+    "start": 3.84,
+    "end": 4.22
+   }
+  ],
+  "dur": 4.249
+ },
+ "44": {
+  "key": "8cc07bbf7ab1",
+  "say": "This was probably not the kind of contact he was hoping for.",
+  "heard": "This was probably not the kind of contact he was hoping for.",
+  "words": [
+   {
+    "word": "This",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "was",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "word": "probably",
+    "start": 0.4,
+    "end": 0.86
+   },
+   {
+    "word": "not",
+    "start": 0.86,
+    "end": 1.16
+   },
+   {
+    "word": "the",
+    "start": 1.16,
+    "end": 1.36
+   },
+   {
+    "word": "kind",
+    "start": 1.36,
+    "end": 1.54
+   },
+   {
+    "word": "of",
+    "start": 1.54,
+    "end": 1.66
+   },
+   {
+    "word": "contact",
+    "start": 1.66,
+    "end": 2.14
+   },
+   {
+    "word": "he",
+    "start": 2.14,
+    "end": 2.46
+   },
+   {
+    "word": "was",
+    "start": 2.46,
+    "end": 2.6
+   },
+   {
+    "word": "hoping",
+    "start": 2.6,
+    "end": 2.86
+   },
+   {
+    "word": "for.",
+    "start": 2.86,
+    "end": 3.24
+   }
+  ],
+  "dur": 3.341
+ },
+ "45": {
+  "key": "f3df01ffccdf",
+  "say": "But leaving behind evidence is one thing.",
+  "heard": "but leaving behind evidence is one thing.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "leaving",
+    "start": 0.12,
+    "end": 0.38
+   },
+   {
+    "word": "behind",
+    "start": 0.38,
+    "end": 0.78
+   },
+   {
+    "word": "evidence",
+    "start": 0.78,
+    "end": 1.34
+   },
+   {
+    "word": "is",
+    "start": 1.34,
+    "end": 1.62
+   },
+   {
+    "word": "one",
+    "start": 1.62,
+    "end": 1.88
+   },
+   {
+    "word": "thing.",
+    "start": 1.88,
+    "end": 2.18
+   }
+  ],
+  "dur": 2.301
+ },
+ "46": {
+  "key": "49b7146e7e7c",
+  "say": "Our next robber didn't just leave evidence behind. He practically became the evidence.",
+  "heard": "Our next robber didn't just leave evidence behind. He practically became the evidence.",
+  "words": [
+   {
+    "word": "Our",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "next",
+    "start": 0.12,
+    "end": 0.32
+   },
+   {
+    "word": "robber",
+    "start": 0.32,
+    "end": 0.82
+   },
+   {
+    "word": "didn't",
+    "start": 0.82,
+    "end": 1.16
+   },
+   {
+    "word": "just",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "word": "leave",
+    "start": 1.32,
+    "end": 1.64
+   },
+   {
+    "word": "evidence",
+    "start": 1.64,
+    "end": 2.06
+   },
+   {
+    "word": "behind.",
+    "start": 2.06,
+    "end": 2.54
+   },
+   {
+    "word": "He",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "word": "practically",
+    "start": 3.08,
+    "end": 3.6
+   },
+   {
+    "word": "became",
+    "start": 3.6,
+    "end": 4.08
+   },
+   {
+    "word": "the",
+    "start": 4.08,
+    "end": 4.34
+   },
+   {
+    "word": "evidence.",
+    "start": 4.34,
+    "end": 4.66
+   }
+  ],
+  "dur": 4.957
+ },
+ "47": {
+  "key": "d1307722b172",
+  "say": "Number three.",
+  "heard": "Number three.",
+  "words": [
+   {
+    "word": "Number",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "word": "three.",
+    "start": 0.3,
+    "end": 0.68
+   }
+  ],
+  "dur": 0.884
+ },
+ "48": {
+  "key": "605a2ddfe1c2",
+  "say": "Imagine believing the hardest part of a robbery is already behind you.",
+  "heard": "Imagine believing the hardest part of a robbery is already behind you.",
+  "words": [
+   {
+    "word": "Imagine",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "word": "believing",
+    "start": 0.4,
+    "end": 0.82
+   },
+   {
+    "word": "the",
+    "start": 0.82,
+    "end": 1.08
+   },
+   {
+    "word": "hardest",
+    "start": 1.08,
+    "end": 1.4
+   },
+   {
+    "word": "part",
+    "start": 1.4,
+    "end": 1.76
+   },
+   {
+    "word": "of",
+    "start": 1.76,
+    "end": 1.9
+   },
+   {
+    "word": "a",
+    "start": 1.9,
+    "end": 2.02
+   },
+   {
+    "word": "robbery",
+    "start": 2.02,
+    "end": 2.36
+   },
+   {
+    "word": "is",
+    "start": 2.36,
+    "end": 2.66
+   },
+   {
+    "word": "already",
+    "start": 2.66,
+    "end": 3.02
+   },
+   {
+    "word": "behind",
+    "start": 3.02,
+    "end": 3.4
+   },
+   {
+    "word": "you.",
+    "start": 3.4,
+    "end": 3.76
+   }
+  ],
+  "dur": 3.781
+ },
+ "49": {
+  "key": "d912c6f88ba9",
+  "say": "Then discovering that the money itself is about to become your biggest problem.",
+  "heard": "then discovering that the money itself is about to become your biggest problem.",
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "discovering",
+    "start": 0.16,
+    "end": 0.66
+   },
+   {
+    "word": "that",
+    "start": 0.66,
+    "end": 1.06
+   },
+   {
+    "word": "the",
+    "start": 1.06,
+    "end": 1.22
+   },
+   {
+    "word": "money",
+    "start": 1.22,
+    "end": 1.52
+   },
+   {
+    "word": "itself",
+    "start": 1.52,
+    "end": 2.0
+   },
+   {
+    "word": "is",
+    "start": 2.0,
+    "end": 2.34
+   },
+   {
+    "word": "about",
+    "start": 2.34,
+    "end": 2.56
+   },
+   {
+    "word": "to",
+    "start": 2.56,
+    "end": 2.76
+   },
+   {
+    "word": "become",
+    "start": 2.76,
+    "end": 3.1
+   },
+   {
+    "word": "your",
+    "start": 3.1,
+    "end": 3.36
+   },
+   {
+    "word": "biggest",
+    "start": 3.36,
+    "end": 3.66
+   },
+   {
+    "word": "problem.",
+    "start": 3.66,
+    "end": 4.18
+   }
+  ],
+  "dur": 4.31
+ },
+ "50": {
+  "key": "818f82638fd5",
+  "say": "Norwalk, Connecticut. September twenty ten.",
+  "heard": "Norwalk, Connecticut, September 2010.",
+  "words": [
+   {
+    "word": "Norwalk,",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "word": "Connecticut.",
+    "start": 0.5,
+    "end": 0.9
+   },
+   {
+    "word": "September",
+    "start": 1.12,
+    "end": 1.34
+   },
+   {
+    "word": "twenty",
+    "start": 1.34,
+    "end": 1.767
+   },
+   {
+    "word": "ten.",
+    "start": 1.767,
+    "end": 1.98
+   }
+  ],
+  "dur": 2.325
+ },
+ "51": {
+  "key": "3f640975e7d7",
+  "say": "Police said Curtis Tolliver, who was fifty-one, climbed into a taxi and told the driver he needed cash for the fare.",
+  "heard": "Police said Curtis Toliver, who was 51, climbed into a taxi and told the driver he needed cash for the fare.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "word": "said",
+    "start": 0.22,
+    "end": 0.56
+   },
+   {
+    "word": "Curtis",
+    "start": 0.56,
+    "end": 0.84
+   },
+   {
+    "word": "Tolliver,",
+    "start": 0.84,
+    "end": 1.36
+   },
+   {
+    "word": "who",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "word": "was",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "word": "fifty-one,",
+    "start": 1.76,
+    "end": 2.14
+   },
+   {
+    "word": "climbed",
+    "start": 2.6,
+    "end": 2.86
+   },
+   {
+    "word": "into",
+    "start": 2.86,
+    "end": 3.18
+   },
+   {
+    "word": "a",
+    "start": 3.18,
+    "end": 3.36
+   },
+   {
+    "word": "taxi",
+    "start": 3.36,
+    "end": 3.76
+   },
+   {
+    "word": "and",
+    "start": 3.76,
+    "end": 4.08
+   },
+   {
+    "word": "told",
+    "start": 4.08,
+    "end": 4.3
+   },
+   {
+    "word": "the",
+    "start": 4.3,
+    "end": 4.46
+   },
+   {
+    "word": "driver",
+    "start": 4.46,
+    "end": 4.86
+   },
+   {
+    "word": "he",
+    "start": 4.86,
+    "end": 5.1
+   },
+   {
+    "word": "needed",
+    "start": 5.1,
+    "end": 5.36
+   },
+   {
+    "word": "cash",
+    "start": 5.36,
+    "end": 5.76
+   },
+   {
+    "word": "for",
+    "start": 5.76,
+    "end": 5.98
+   },
+   {
+    "word": "the",
+    "start": 5.98,
+    "end": 6.1
+   },
+   {
+    "word": "fare.",
+    "start": 6.1,
+    "end": 6.32
+   }
+  ],
+  "dur": 6.486
+ },
+ "52": {
+  "key": "b1d1197c82a6",
+  "say": "So he asked to be taken to a nearby Webster Bank.",
+  "heard": "so he asked to be taken to a nearby Webster Bank.",
+  "words": [
+   {
+    "word": "So",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "he",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "asked",
+    "start": 0.24,
+    "end": 0.42
+   },
+   {
+    "word": "to",
+    "start": 0.42,
+    "end": 0.6
+   },
+   {
+    "word": "be",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "word": "taken",
+    "start": 0.72,
+    "end": 0.94
+   },
+   {
+    "word": "to",
+    "start": 0.94,
+    "end": 1.18
+   },
+   {
+    "word": "a",
+    "start": 1.18,
+    "end": 1.38
+   },
+   {
+    "word": "nearby",
+    "start": 1.38,
+    "end": 1.74
+   },
+   {
+    "word": "Webster",
+    "start": 1.74,
+    "end": 2.3
+   },
+   {
+    "word": "Bank.",
+    "start": 2.3,
+    "end": 2.52
+   }
+  ],
+  "dur": 2.599
+ },
+ "53": {
+  "key": "79cf1a7af2aa",
+  "say": "Police say he came out carrying a bag. And got right back into the same cab.",
+  "heard": "Police say he came out carrying a bag and got right back into the same cab.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "word": "say",
+    "start": 0.2,
+    "end": 0.5
+   },
+   {
+    "word": "he",
+    "start": 0.5,
+    "end": 0.62
+   },
+   {
+    "word": "came",
+    "start": 0.62,
+    "end": 0.76
+   },
+   {
+    "word": "out",
+    "start": 0.76,
+    "end": 0.94
+   },
+   {
+    "word": "carrying",
+    "start": 0.94,
+    "end": 1.3
+   },
+   {
+    "word": "a",
+    "start": 1.3,
+    "end": 1.52
+   },
+   {
+    "word": "bag.",
+    "start": 1.52,
+    "end": 1.78
+   },
+   {
+    "word": "And",
+    "start": 1.78,
+    "end": 2.18
+   },
+   {
+    "word": "got",
+    "start": 2.18,
+    "end": 2.36
+   },
+   {
+    "word": "right",
+    "start": 2.36,
+    "end": 2.6
+   },
+   {
+    "word": "back",
+    "start": 2.6,
+    "end": 2.9
+   },
+   {
+    "word": "into",
+    "start": 2.9,
+    "end": 3.12
+   },
+   {
+    "word": "the",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "word": "same",
+    "start": 3.28,
+    "end": 3.54
+   },
+   {
+    "word": "cab.",
+    "start": 3.54,
+    "end": 3.88
+   }
+  ],
+  "dur": 4.054
+ },
+ "54": {
+  "key": "cf7fd1c36dc7",
+  "say": "His getaway vehicle, in other words, was a taxi he had hired to take him to the bank.",
+  "heard": "His getaway vehicle, in other words, was a taxi he had hired to take him to the bank.",
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "getaway",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "word": "vehicle,",
+    "start": 0.52,
+    "end": 0.96
+   },
+   {
+    "word": "in",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "word": "other",
+    "start": 1.36,
+    "end": 1.58
+   },
+   {
+    "word": "words,",
+    "start": 1.58,
+    "end": 2.0
+   },
+   {
+    "word": "was",
+    "start": 2.24,
+    "end": 2.38
+   },
+   {
+    "word": "a",
+    "start": 2.38,
+    "end": 2.52
+   },
+   {
+    "word": "taxi",
+    "start": 2.52,
+    "end": 2.9
+   },
+   {
+    "word": "he",
+    "start": 2.9,
+    "end": 3.2
+   },
+   {
+    "word": "had",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "word": "hired",
+    "start": 3.32,
+    "end": 3.66
+   },
+   {
+    "word": "to",
+    "start": 3.66,
+    "end": 3.88
+   },
+   {
+    "word": "take",
+    "start": 3.88,
+    "end": 4.08
+   },
+   {
+    "word": "him",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "word": "to",
+    "start": 4.2,
+    "end": 4.34
+   },
+   {
+    "word": "the",
+    "start": 4.34,
+    "end": 4.46
+   },
+   {
+    "word": "bank.",
+    "start": 4.46,
+    "end": 4.66
+   }
+  ],
+  "dur": 4.814
+ },
+ "55": {
+  "key": "b4f862564918",
+  "say": "If anything was going to stop him now, you'd expect sirens. Flashing lights. A chase through the streets.",
+  "heard": "If anything was going to stop him now, you'd expect sirens flashing lights chased through the streets.",
+  "words": [
+   {
+    "word": "If",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "anything",
+    "start": 0.12,
+    "end": 0.5
+   },
+   {
+    "word": "was",
+    "start": 0.5,
+    "end": 0.92
+   },
+   {
+    "word": "going",
+    "start": 0.92,
+    "end": 1.14
+   },
+   {
+    "word": "to",
+    "start": 1.14,
+    "end": 1.3
+   },
+   {
+    "word": "stop",
+    "start": 1.3,
+    "end": 1.56
+   },
+   {
+    "word": "him",
+    "start": 1.56,
+    "end": 1.72
+   },
+   {
+    "word": "now,",
+    "start": 1.72,
+    "end": 2.0
+   },
+   {
+    "word": "you'd",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "word": "expect",
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "word": "sirens.",
+    "start": 2.66,
+    "end": 3.22
+   },
+   {
+    "word": "Flashing",
+    "start": 3.22,
+    "end": 3.64
+   },
+   {
+    "word": "lights.",
+    "start": 3.64,
+    "end": 4.22
+   },
+   {
+    "word": "A",
+    "start": 4.22,
+    "end": 4.34
+   },
+   {
+    "word": "chase",
+    "start": 4.34,
+    "end": 4.68
+   },
+   {
+    "word": "through",
+    "start": 4.68,
+    "end": 5.06
+   },
+   {
+    "word": "the",
+    "start": 5.06,
+    "end": 5.22
+   },
+   {
+    "word": "streets.",
+    "start": 5.22,
+    "end": 5.5
+   }
+  ],
+  "dur": 5.833
+ },
+ "56": {
+  "key": "58ef1e25c8f7",
+  "say": "Instead, the problem was sitting right there in the bag.",
+  "heard": "Instead, the problem was sitting right there in the back.",
+  "words": [
+   {
+    "word": "Instead,",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "word": "the",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "word": "problem",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "word": "was",
+    "start": 1.08,
+    "end": 1.26
+   },
+   {
+    "word": "sitting",
+    "start": 1.26,
+    "end": 1.46
+   },
+   {
+    "word": "right",
+    "start": 1.46,
+    "end": 1.76
+   },
+   {
+    "word": "there",
+    "start": 1.76,
+    "end": 2.02
+   },
+   {
+    "word": "in",
+    "start": 2.02,
+    "end": 2.14
+   },
+   {
+    "word": "the",
+    "start": 2.14,
+    "end": 2.26
+   },
+   {
+    "word": "bag.",
+    "start": 2.26,
+    "end": 2.5
+   }
+  ],
+  "dur": 2.627
+ },
+ "57": {
+  "key": "59961abd1797",
+  "say": "Shortly after he got back in, a dye pack hidden with the cash went off. Inside the cab.",
+  "heard": "Shortly after he got back in, a die pack hidden with the cash went off, inside the cab.",
+  "words": [
+   {
+    "word": "Shortly",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "word": "after",
+    "start": 0.3,
+    "end": 0.7
+   },
+   {
+    "word": "he",
+    "start": 0.7,
+    "end": 0.84
+   },
+   {
+    "word": "got",
+    "start": 0.84,
+    "end": 1.02
+   },
+   {
+    "word": "back",
+    "start": 1.02,
+    "end": 1.28
+   },
+   {
+    "word": "in,",
+    "start": 1.28,
+    "end": 1.58
+   },
+   {
+    "word": "a",
+    "start": 1.86,
+    "end": 1.98
+   },
+   {
+    "word": "dye",
+    "start": 1.98,
+    "end": 2.1
+   },
+   {
+    "word": "pack",
+    "start": 2.1,
+    "end": 2.32
+   },
+   {
+    "word": "hidden",
+    "start": 2.32,
+    "end": 2.68
+   },
+   {
+    "word": "with",
+    "start": 2.68,
+    "end": 2.86
+   },
+   {
+    "word": "the",
+    "start": 2.86,
+    "end": 2.98
+   },
+   {
+    "word": "cash",
+    "start": 2.98,
+    "end": 3.26
+   },
+   {
+    "word": "went",
+    "start": 3.26,
+    "end": 3.5
+   },
+   {
+    "word": "off.",
+    "start": 3.5,
+    "end": 3.82
+   },
+   {
+    "word": "Inside",
+    "start": 4.06,
+    "end": 4.38
+   },
+   {
+    "word": "the",
+    "start": 4.38,
+    "end": 4.64
+   },
+   {
+    "word": "cab.",
+    "start": 4.64,
+    "end": 4.94
+   }
+  ],
+  "dur": 5.133
+ },
+ "58": {
+  "key": "0623c7c0270b",
+  "say": "Red dye. Everywhere.",
+  "heard": "Red dye everywhere.",
+  "words": [
+   {
+    "word": "Red",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "dye.",
+    "start": 0.16,
+    "end": 0.48
+   },
+   {
+    "word": "Everywhere.",
+    "start": 0.48,
+    "end": 0.88
+   }
+  ],
+  "dur": 1.262
+ },
+ "59": {
+  "key": "902b42eadf38",
+  "say": "The driver forced him out of the taxi, across the street from a shopping plaza.",
+  "heard": "The driver forced him out of the taxi, across the street from a shopping plaza.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "driver",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "word": "forced",
+    "start": 0.46,
+    "end": 0.86
+   },
+   {
+    "word": "him",
+    "start": 0.86,
+    "end": 1.06
+   },
+   {
+    "word": "out",
+    "start": 1.06,
+    "end": 1.24
+   },
+   {
+    "word": "of",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "word": "the",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "word": "taxi,",
+    "start": 1.48,
+    "end": 1.88
+   },
+   {
+    "word": "across",
+    "start": 2.18,
+    "end": 2.48
+   },
+   {
+    "word": "the",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "word": "street",
+    "start": 2.76,
+    "end": 3.06
+   },
+   {
+    "word": "from",
+    "start": 3.06,
+    "end": 3.24
+   },
+   {
+    "word": "a",
+    "start": 3.24,
+    "end": 3.36
+   },
+   {
+    "word": "shopping",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "word": "plaza.",
+    "start": 3.68,
+    "end": 4.18
+   }
+  ],
+  "dur": 4.293
+ },
+ "60": {
+  "key": "d98844f27b07",
+  "say": "A man trying not to be noticed, now standing in the street, covered in bright red dye.",
+  "heard": "man trying not to be noticed, now standing in the street, covered in bright red dye.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "man",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "trying",
+    "start": 0.24,
+    "end": 0.54
+   },
+   {
+    "word": "not",
+    "start": 0.54,
+    "end": 0.8
+   },
+   {
+    "word": "to",
+    "start": 0.8,
+    "end": 0.98
+   },
+   {
+    "word": "be",
+    "start": 0.98,
+    "end": 1.1
+   },
+   {
+    "word": "noticed,",
+    "start": 1.1,
+    "end": 1.44
+   },
+   {
+    "word": "now",
+    "start": 1.84,
+    "end": 1.98
+   },
+   {
+    "word": "standing",
+    "start": 1.98,
+    "end": 2.4
+   },
+   {
+    "word": "in",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "word": "the",
+    "start": 2.6,
+    "end": 2.72
+   },
+   {
+    "word": "street,",
+    "start": 2.72,
+    "end": 3.06
+   },
+   {
+    "word": "covered",
+    "start": 3.3,
+    "end": 3.56
+   },
+   {
+    "word": "in",
+    "start": 3.56,
+    "end": 3.82
+   },
+   {
+    "word": "bright",
+    "start": 3.82,
+    "end": 4.14
+   },
+   {
+    "word": "red",
+    "start": 4.14,
+    "end": 4.4
+   },
+   {
+    "word": "dye.",
+    "start": 4.4,
+    "end": 4.7
+   }
+  ],
+  "dur": 4.804
+ },
+ "61": {
+  "key": "20a3ea47324c",
+  "say": "Police found him in a store on Connecticut Avenue, still covered in some of the dye, and arrested him.",
+  "heard": "Police found him in a store on Connecticut Avenue, still covered in some of the dye and arrested him.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "word": "found",
+    "start": 0.22,
+    "end": 0.64
+   },
+   {
+    "word": "him",
+    "start": 0.64,
+    "end": 0.82
+   },
+   {
+    "word": "in",
+    "start": 0.82,
+    "end": 0.94
+   },
+   {
+    "word": "a",
+    "start": 0.93,
+    "end": 1.05
+   },
+   {
+    "word": "store",
+    "start": 1.05,
+    "end": 1.32
+   },
+   {
+    "word": "on",
+    "start": 1.32,
+    "end": 1.62
+   },
+   {
+    "word": "Connecticut",
+    "start": 1.62,
+    "end": 2.08
+   },
+   {
+    "word": "Avenue,",
+    "start": 2.08,
+    "end": 2.62
+   },
+   {
+    "word": "still",
+    "start": 2.88,
+    "end": 3.16
+   },
+   {
+    "word": "covered",
+    "start": 3.16,
+    "end": 3.56
+   },
+   {
+    "word": "in",
+    "start": 3.56,
+    "end": 3.82
+   },
+   {
+    "word": "some",
+    "start": 3.82,
+    "end": 3.98
+   },
+   {
+    "word": "of",
+    "start": 3.98,
+    "end": 4.12
+   },
+   {
+    "word": "the",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "word": "dye,",
+    "start": 4.24,
+    "end": 4.52
+   },
+   {
+    "word": "and",
+    "start": 4.52,
+    "end": 4.9
+   },
+   {
+    "word": "arrested",
+    "start": 4.9,
+    "end": 5.34
+   },
+   {
+    "word": "him.",
+    "start": 5.34,
+    "end": 5.68
+   }
+  ],
+  "dur": 5.796
+ },
+ "62": {
+  "key": "7bccd090b4a1",
+  "say": "The money wasn't making him rich. It was making him red.",
+  "heard": "The money wasn't making him rich, it was making him red.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "money",
+    "start": 0.12,
+    "end": 0.32
+   },
+   {
+    "word": "wasn't",
+    "start": 0.32,
+    "end": 0.78
+   },
+   {
+    "word": "making",
+    "start": 0.78,
+    "end": 1.0
+   },
+   {
+    "word": "him",
+    "start": 1.0,
+    "end": 1.24
+   },
+   {
+    "word": "rich.",
+    "start": 1.24,
+    "end": 1.5
+   },
+   {
+    "word": "It",
+    "start": 1.9,
+    "end": 2.02
+   },
+   {
+    "word": "was",
+    "start": 2.02,
+    "end": 2.14
+   },
+   {
+    "word": "making",
+    "start": 2.14,
+    "end": 2.44
+   },
+   {
+    "word": "him",
+    "start": 2.44,
+    "end": 2.66
+   },
+   {
+    "word": "red.",
+    "start": 2.66,
+    "end": 2.92
+   }
+  ],
+  "dur": 3.111
+ },
+ "63": {
+  "key": "ea7c496d473d",
+  "say": "At least this robber's biggest mistake involved something he didn't expect.",
+  "heard": "At least this robber's biggest mistake involved something he didn't expect.",
+  "words": [
+   {
+    "word": "At",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "least",
+    "start": 0.12,
+    "end": 0.3
+   },
+   {
+    "word": "this",
+    "start": 0.3,
+    "end": 0.52
+   },
+   {
+    "word": "robber's",
+    "start": 0.52,
+    "end": 1.04
+   },
+   {
+    "word": "biggest",
+    "start": 1.04,
+    "end": 1.3
+   },
+   {
+    "word": "mistake",
+    "start": 1.3,
+    "end": 1.9
+   },
+   {
+    "word": "involved",
+    "start": 1.9,
+    "end": 2.36
+   },
+   {
+    "word": "something",
+    "start": 2.36,
+    "end": 2.94
+   },
+   {
+    "word": "he",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "word": "didn't",
+    "start": 3.18,
+    "end": 3.48
+   },
+   {
+    "word": "expect.",
+    "start": 3.48,
+    "end": 3.68
+   }
+  ],
+  "dur": 3.966
+ },
+ "64": {
+  "key": "e0da4183ef2c",
+  "say": "The next criminal reportedly gave away the very thing he was relying on.",
+  "heard": "The next criminal reportedly gave away the very thing he was relying on.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "next",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "word": "criminal",
+    "start": 0.34,
+    "end": 0.74
+   },
+   {
+    "word": "reportedly",
+    "start": 0.74,
+    "end": 1.46
+   },
+   {
+    "word": "gave",
+    "start": 1.46,
+    "end": 1.82
+   },
+   {
+    "word": "away",
+    "start": 1.82,
+    "end": 2.16
+   },
+   {
+    "word": "the",
+    "start": 2.16,
+    "end": 2.42
+   },
+   {
+    "word": "very",
+    "start": 2.42,
+    "end": 2.74
+   },
+   {
+    "word": "thing",
+    "start": 2.74,
+    "end": 3.12
+   },
+   {
+    "word": "he",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "word": "was",
+    "start": 3.32,
+    "end": 3.48
+   },
+   {
+    "word": "relying",
+    "start": 3.48,
+    "end": 3.86
+   },
+   {
+    "word": "on.",
+    "start": 3.86,
+    "end": 4.18
+   }
+  ],
+  "dur": 4.275
+ },
+ "65": {
+  "key": "243b245ee78a",
+  "say": "Number two.",
+  "heard": "Number two.",
+  "words": [
+   {
+    "word": "Number",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "word": "two.",
+    "start": 0.3,
+    "end": 0.64
+   }
+  ],
+  "dur": 0.869
+ },
+ "66": {
+  "key": "a73cdd7c460f",
+  "say": "In London, one man reportedly walked into a bank and demanded seven hundred thousand pounds.",
+  "heard": "In London, one man reportedly walked into a bank and demanded 700 ,000 pounds.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "London,",
+    "start": 0.12,
+    "end": 0.42
+   },
+   {
+    "word": "one",
+    "start": 0.66,
+    "end": 0.8
+   },
+   {
+    "word": "man",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "word": "reportedly",
+    "start": 1.08,
+    "end": 1.62
+   },
+   {
+    "word": "walked",
+    "start": 1.62,
+    "end": 2.04
+   },
+   {
+    "word": "into",
+    "start": 2.04,
+    "end": 2.3
+   },
+   {
+    "word": "a",
+    "start": 2.3,
+    "end": 2.48
+   },
+   {
+    "word": "bank",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "word": "and",
+    "start": 2.76,
+    "end": 2.94
+   },
+   {
+    "word": "demanded",
+    "start": 2.94,
+    "end": 3.32
+   },
+   {
+    "word": "seven",
+    "start": 3.32,
+    "end": 3.64
+   },
+   {
+    "word": "hundred",
+    "start": 3.64,
+    "end": 4.088
+   },
+   {
+    "word": "thousand",
+    "start": 4.088,
+    "end": 4.6
+   },
+   {
+    "word": "pounds.",
+    "start": 4.6,
+    "end": 4.92
+   }
+  ],
+  "dur": 5.261
+ },
+ "67": {
+  "key": "99325a35e8a0",
+  "say": "It was an enormous demand.",
+  "heard": "it was an enormous demand.",
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.26
+   },
+   {
+    "word": "an",
+    "start": 0.26,
+    "end": 0.4
+   },
+   {
+    "word": "enormous",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "word": "demand.",
+    "start": 0.88,
+    "end": 1.18
+   }
+  ],
+  "dur": 1.607
+ },
+ "68": {
+  "key": "462d3b492be7",
+  "say": "But the amount of money quickly became the least interesting part of the story.",
+  "heard": "but the amount of money quickly became the least interesting part of the story.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "the",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "amount",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "word": "of",
+    "start": 0.48,
+    "end": 0.62
+   },
+   {
+    "word": "money",
+    "start": 0.62,
+    "end": 0.94
+   },
+   {
+    "word": "quickly",
+    "start": 0.94,
+    "end": 1.36
+   },
+   {
+    "word": "became",
+    "start": 1.36,
+    "end": 1.8
+   },
+   {
+    "word": "the",
+    "start": 1.8,
+    "end": 2.06
+   },
+   {
+    "word": "least",
+    "start": 2.06,
+    "end": 2.38
+   },
+   {
+    "word": "interesting",
+    "start": 2.38,
+    "end": 2.94
+   },
+   {
+    "word": "part",
+    "start": 2.94,
+    "end": 3.28
+   },
+   {
+    "word": "of",
+    "start": 3.28,
+    "end": 3.42
+   },
+   {
+    "word": "the",
+    "start": 3.42,
+    "end": 3.54
+   },
+   {
+    "word": "story.",
+    "start": 3.54,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.016
+ },
+ "69": {
+  "key": "c365ce379c4f",
+  "say": "This was a Halifax branch on Cheap side, in the City of London, in twenty eleven, according to reports.",
+  "heard": "This was a Halifax branch on Cheapside in the City of London in 2011, according to reports.",
+  "words": [
+   {
+    "word": "This",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.3
+   },
+   {
+    "word": "a",
+    "start": 0.3,
+    "end": 0.42
+   },
+   {
+    "word": "Halifax",
+    "start": 0.42,
+    "end": 0.94
+   },
+   {
+    "word": "branch",
+    "start": 0.94,
+    "end": 1.24
+   },
+   {
+    "word": "on",
+    "start": 1.24,
+    "end": 1.5
+   },
+   {
+    "word": "Cheap",
+    "start": 1.5,
+    "end": 1.856
+   },
+   {
+    "word": "side,",
+    "start": 1.856,
+    "end": 2.14
+   },
+   {
+    "word": "in",
+    "start": 2.14,
+    "end": 2.52
+   },
+   {
+    "word": "the",
+    "start": 2.52,
+    "end": 2.64
+   },
+   {
+    "word": "City",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "word": "of",
+    "start": 2.92,
+    "end": 3.1
+   },
+   {
+    "word": "London,",
+    "start": 3.1,
+    "end": 3.52
+   },
+   {
+    "word": "in",
+    "start": 3.52,
+    "end": 3.9
+   },
+   {
+    "word": "twenty",
+    "start": 3.9,
+    "end": 4.25
+   },
+   {
+    "word": "eleven,",
+    "start": 4.25,
+    "end": 4.6
+   },
+   {
+    "word": "according",
+    "start": 4.72,
+    "end": 5.02
+   },
+   {
+    "word": "to",
+    "start": 5.02,
+    "end": 5.32
+   },
+   {
+    "word": "reports.",
+    "start": 5.32,
+    "end": 5.64
+   }
+  ],
+  "dur": 6.004
+ },
+ "70": {
+  "key": "8d682bdf817c",
+  "say": "He made his demand to the cashier. Then he handed something over.",
+  "heard": "He made his demand to the cashier, then he handed something over.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "made",
+    "start": 0.12,
+    "end": 0.26
+   },
+   {
+    "word": "his",
+    "start": 0.26,
+    "end": 0.44
+   },
+   {
+    "word": "demand",
+    "start": 0.44,
+    "end": 0.82
+   },
+   {
+    "word": "to",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "word": "the",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "word": "cashier.",
+    "start": 1.16,
+    "end": 1.7
+   },
+   {
+    "word": "Then",
+    "start": 1.94,
+    "end": 2.06
+   },
+   {
+    "word": "he",
+    "start": 2.06,
+    "end": 2.2
+   },
+   {
+    "word": "handed",
+    "start": 2.2,
+    "end": 2.54
+   },
+   {
+    "word": "something",
+    "start": 2.54,
+    "end": 2.98
+   },
+   {
+    "word": "over.",
+    "start": 2.98,
+    "end": 3.42
+   }
+  ],
+  "dur": 3.584
+ },
+ "71": {
+  "key": "75c9900ccb3d",
+  "say": "You might expect a bag. Something to carry seven hundred thousand pounds in.",
+  "heard": "You might expect a bag, something to carry 700 ,000 pounds in.",
+  "words": [
+   {
+    "word": "You",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "might",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "word": "expect",
+    "start": 0.28,
+    "end": 0.62
+   },
+   {
+    "word": "a",
+    "start": 0.62,
+    "end": 0.86
+   },
+   {
+    "word": "bag.",
+    "start": 0.86,
+    "end": 1.14
+   },
+   {
+    "word": "Something",
+    "start": 1.48,
+    "end": 1.72
+   },
+   {
+    "word": "to",
+    "start": 1.72,
+    "end": 1.94
+   },
+   {
+    "word": "carry",
+    "start": 1.94,
+    "end": 2.3
+   },
+   {
+    "word": "seven",
+    "start": 2.3,
+    "end": 2.625
+   },
+   {
+    "word": "hundred",
+    "start": 2.625,
+    "end": 3.08
+   },
+   {
+    "word": "thousand",
+    "start": 3.08,
+    "end": 3.6
+   },
+   {
+    "word": "pounds",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "word": "in.",
+    "start": 3.92,
+    "end": 4.28
+   }
+  ],
+  "dur": 4.31
+ },
+ "72": {
+  "key": "4c68df8c55ec",
+  "say": "Instead, he reportedly handed the cashier his gun.",
+  "heard": "Instead, he reportedly handed the cashier his gun.",
+  "words": [
+   {
+    "word": "Instead,",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "word": "he",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "word": "reportedly",
+    "start": 0.72,
+    "end": 1.1
+   },
+   {
+    "word": "handed",
+    "start": 1.1,
+    "end": 1.58
+   },
+   {
+    "word": "the",
+    "start": 1.58,
+    "end": 1.78
+   },
+   {
+    "word": "cashier",
+    "start": 1.78,
+    "end": 2.32
+   },
+   {
+    "word": "his",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "word": "gun.",
+    "start": 2.52,
+    "end": 2.78
+   }
+  ],
+  "dur": 2.944
+ },
+ "73": {
+  "key": "2f968fa3f1be",
+  "say": "The person making the threat had reportedly handed away the very object behind that threat.",
+  "heard": "The person making the threat had reportedly handed away the very object behind that threat.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "person",
+    "start": 0.12,
+    "end": 0.44
+   },
+   {
+    "word": "making",
+    "start": 0.44,
+    "end": 0.78
+   },
+   {
+    "word": "the",
+    "start": 0.78,
+    "end": 1.02
+   },
+   {
+    "word": "threat",
+    "start": 1.02,
+    "end": 1.36
+   },
+   {
+    "word": "had",
+    "start": 1.36,
+    "end": 1.54
+   },
+   {
+    "word": "reportedly",
+    "start": 1.54,
+    "end": 2.04
+   },
+   {
+    "word": "handed",
+    "start": 2.04,
+    "end": 2.54
+   },
+   {
+    "word": "away",
+    "start": 2.54,
+    "end": 2.9
+   },
+   {
+    "word": "the",
+    "start": 2.9,
+    "end": 3.22
+   },
+   {
+    "word": "very",
+    "start": 3.22,
+    "end": 3.48
+   },
+   {
+    "word": "object",
+    "start": 3.48,
+    "end": 4.0
+   },
+   {
+    "word": "behind",
+    "start": 4.0,
+    "end": 4.38
+   },
+   {
+    "word": "that",
+    "start": 4.38,
+    "end": 4.7
+   },
+   {
+    "word": "threat.",
+    "start": 4.7,
+    "end": 4.96
+   }
+  ],
+  "dur": 5.022
+ },
+ "74": {
+  "key": "aee2c466d179",
+  "say": "He reportedly grabbed for it. But by then, the security shutters were coming down.",
+  "heard": "He reportedly grabbed for it, but by then the security shutters were coming down.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "reportedly",
+    "start": 0.12,
+    "end": 0.5
+   },
+   {
+    "word": "grabbed",
+    "start": 0.5,
+    "end": 0.98
+   },
+   {
+    "word": "for",
+    "start": 0.98,
+    "end": 1.3
+   },
+   {
+    "word": "it.",
+    "start": 1.3,
+    "end": 1.48
+   },
+   {
+    "word": "But",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "word": "by",
+    "start": 1.72,
+    "end": 1.88
+   },
+   {
+    "word": "then,",
+    "start": 1.88,
+    "end": 2.14
+   },
+   {
+    "word": "the",
+    "start": 2.14,
+    "end": 2.34
+   },
+   {
+    "word": "security",
+    "start": 2.34,
+    "end": 2.82
+   },
+   {
+    "word": "shutters",
+    "start": 2.82,
+    "end": 3.32
+   },
+   {
+    "word": "were",
+    "start": 3.32,
+    "end": 3.48
+   },
+   {
+    "word": "coming",
+    "start": 3.48,
+    "end": 3.72
+   },
+   {
+    "word": "down.",
+    "start": 3.72,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.225
+ },
+ "75": {
+  "key": "ba2a0c2b17f9",
+  "say": "No money. And the man who demanded seven hundred thousand pounds left on a bicycle, reportedly taken from a bank worker.",
+  "heard": "No money, and the man who demanded 700 ,000 pounds left on a bicycle, reportedly taken from a bank worker.",
+  "words": [
+   {
+    "word": "No",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "money.",
+    "start": 0.16,
+    "end": 0.44
+   },
+   {
+    "word": "And",
+    "start": 0.62,
+    "end": 0.74
+   },
+   {
+    "word": "the",
+    "start": 0.73,
+    "end": 0.85
+   },
+   {
+    "word": "man",
+    "start": 0.85,
+    "end": 1.08
+   },
+   {
+    "word": "who",
+    "start": 1.08,
+    "end": 1.26
+   },
+   {
+    "word": "demanded",
+    "start": 1.26,
+    "end": 1.66
+   },
+   {
+    "word": "seven",
+    "start": 1.66,
+    "end": 2.005
+   },
+   {
+    "word": "hundred",
+    "start": 2.005,
+    "end": 2.488
+   },
+   {
+    "word": "thousand",
+    "start": 2.488,
+    "end": 3.04
+   },
+   {
+    "word": "pounds",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "word": "left",
+    "start": 3.44,
+    "end": 3.86
+   },
+   {
+    "word": "on",
+    "start": 3.86,
+    "end": 4.14
+   },
+   {
+    "word": "a",
+    "start": 4.14,
+    "end": 4.26
+   },
+   {
+    "word": "bicycle,",
+    "start": 4.26,
+    "end": 4.74
+   },
+   {
+    "word": "reportedly",
+    "start": 5.04,
+    "end": 5.42
+   },
+   {
+    "word": "taken",
+    "start": 5.42,
+    "end": 5.96
+   },
+   {
+    "word": "from",
+    "start": 5.96,
+    "end": 6.2
+   },
+   {
+    "word": "a",
+    "start": 6.2,
+    "end": 6.32
+   },
+   {
+    "word": "bank",
+    "start": 6.32,
+    "end": 6.54
+   },
+   {
+    "word": "worker.",
+    "start": 6.54,
+    "end": 6.82
+   }
+  ],
+  "dur": 7.036
+ },
+ "76": {
+  "key": "ce67ef90e507",
+  "say": "Police appealed for help identifying him. In the reports we could find, no arrest was ever announced.",
+  "heard": "Police appealed for help identifying him. In the reports we could find, no arrest was ever announced.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "appealed",
+    "start": 0.24,
+    "end": 0.88
+   },
+   {
+    "word": "for",
+    "start": 0.88,
+    "end": 1.02
+   },
+   {
+    "word": "help",
+    "start": 1.02,
+    "end": 1.24
+   },
+   {
+    "word": "identifying",
+    "start": 1.24,
+    "end": 1.8
+   },
+   {
+    "word": "him.",
+    "start": 1.8,
+    "end": 2.22
+   },
+   {
+    "word": "In",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "word": "the",
+    "start": 2.57,
+    "end": 2.69
+   },
+   {
+    "word": "reports",
+    "start": 2.69,
+    "end": 3.0
+   },
+   {
+    "word": "we",
+    "start": 3.0,
+    "end": 3.26
+   },
+   {
+    "word": "could",
+    "start": 3.26,
+    "end": 3.42
+   },
+   {
+    "word": "find,",
+    "start": 3.42,
+    "end": 3.82
+   },
+   {
+    "word": "no",
+    "start": 4.24,
+    "end": 4.36
+   },
+   {
+    "word": "arrest",
+    "start": 4.36,
+    "end": 4.74
+   },
+   {
+    "word": "was",
+    "start": 4.74,
+    "end": 4.96
+   },
+   {
+    "word": "ever",
+    "start": 4.96,
+    "end": 5.22
+   },
+   {
+    "word": "announced.",
+    "start": 5.22,
+    "end": 5.62
+   }
+  ],
+  "dur": 5.801
+ },
+ "77": {
+  "key": "987afbce4956",
+  "say": "Four robbers. Four extraordinary mistakes.",
+  "heard": "for robbers, for extraordinary mistakes.",
+  "words": [
+   {
+    "word": "Four",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "word": "robbers.",
+    "start": 0.18,
+    "end": 0.72
+   },
+   {
+    "word": "Four",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "word": "extraordinary",
+    "start": 1.0,
+    "end": 1.56
+   },
+   {
+    "word": "mistakes.",
+    "start": 1.56,
+    "end": 2.0
+   }
+  ],
+  "dur": 2.404
+ },
+ "78": {
+  "key": "1af2ea378e9c",
+  "say": "But our final robber made his biggest mistake before the cameras even recorded him.",
+  "heard": "but our final robber made his biggest mistake before the cameras even recorded him.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "our",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "final",
+    "start": 0.24,
+    "end": 0.58
+   },
+   {
+    "word": "robber",
+    "start": 0.58,
+    "end": 1.1
+   },
+   {
+    "word": "made",
+    "start": 1.1,
+    "end": 1.3
+   },
+   {
+    "word": "his",
+    "start": 1.3,
+    "end": 1.46
+   },
+   {
+    "word": "biggest",
+    "start": 1.46,
+    "end": 1.78
+   },
+   {
+    "word": "mistake",
+    "start": 1.78,
+    "end": 2.34
+   },
+   {
+    "word": "before",
+    "start": 2.34,
+    "end": 2.68
+   },
+   {
+    "word": "the",
+    "start": 2.68,
+    "end": 2.86
+   },
+   {
+    "word": "cameras",
+    "start": 2.86,
+    "end": 3.3
+   },
+   {
+    "word": "even",
+    "start": 3.3,
+    "end": 3.7
+   },
+   {
+    "word": "recorded",
+    "start": 3.7,
+    "end": 4.18
+   },
+   {
+    "word": "him.",
+    "start": 4.18,
+    "end": 4.46
+   }
+  ],
+  "dur": 4.48
+ },
+ "79": {
+  "key": "7a08dbab84a7",
+  "say": "He believed he had discovered a way to become invisible.",
+  "heard": "He believed he had discovered a way to become invisible.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "believed",
+    "start": 0.12,
+    "end": 0.42
+   },
+   {
+    "word": "he",
+    "start": 0.42,
+    "end": 0.68
+   },
+   {
+    "word": "had",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "word": "discovered",
+    "start": 0.8,
+    "end": 1.26
+   },
+   {
+    "word": "a",
+    "start": 1.26,
+    "end": 1.52
+   },
+   {
+    "word": "way",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "word": "to",
+    "start": 1.64,
+    "end": 1.78
+   },
+   {
+    "word": "become",
+    "start": 1.78,
+    "end": 2.06
+   },
+   {
+    "word": "invisible.",
+    "start": 2.06,
+    "end": 2.46
+   }
+  ],
+  "dur": 2.865
+ },
+ "80": {
+  "key": "f5c840daf9fc",
+  "say": "And his secret was something you can buy at almost any supermarket.",
+  "heard": "and his secret was something you can buy at almost any supermarket.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "his",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "secret",
+    "start": 0.24,
+    "end": 0.58
+   },
+   {
+    "word": "was",
+    "start": 0.58,
+    "end": 0.86
+   },
+   {
+    "word": "something",
+    "start": 0.86,
+    "end": 1.18
+   },
+   {
+    "word": "you",
+    "start": 1.18,
+    "end": 1.44
+   },
+   {
+    "word": "can",
+    "start": 1.44,
+    "end": 1.62
+   },
+   {
+    "word": "buy",
+    "start": 1.62,
+    "end": 1.92
+   },
+   {
+    "word": "at",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "word": "almost",
+    "start": 2.1,
+    "end": 2.48
+   },
+   {
+    "word": "any",
+    "start": 2.48,
+    "end": 2.82
+   },
+   {
+    "word": "supermarket.",
+    "start": 2.82,
+    "end": 3.26
+   }
+  ],
+  "dur": 3.665
+ },
+ "81": {
+  "key": "dc6605687518",
+  "say": "Number one.",
+  "heard": "Number one.",
+  "words": [
+   {
+    "word": "Number",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "word": "one.",
+    "start": 0.28,
+    "end": 0.62
+   }
+  ],
+  "dur": 0.807
+ },
+ "82": {
+  "key": "81d1f3280bc0",
+  "say": "Pittsburgh. nineteen ninety-five.",
+  "heard": "Pittsburgh, 1995.",
+  "words": [
+   {
+    "word": "Pittsburgh.",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "word": "nineteen",
+    "start": 0.56,
+    "end": 0.764
+   },
+   {
+    "word": "ninety-five.",
+    "start": 0.764,
+    "end": 1.02
+   }
+  ],
+  "dur": 1.707
+ },
+ "83": {
+  "key": "754899fdcafe",
+  "say": "A man named Mac Arthur Wheeler believed he had discovered something extraordinary.",
+  "heard": "A man named Mac Arthur Wheeler believed he had discovered something extraordinary.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "man",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "word": "named",
+    "start": 0.28,
+    "end": 0.64
+   },
+   {
+    "word": "Mac",
+    "start": 0.64,
+    "end": 1.02
+   },
+   {
+    "word": "Arthur",
+    "start": 1.02,
+    "end": 1.46
+   },
+   {
+    "word": "Wheeler",
+    "start": 1.46,
+    "end": 1.96
+   },
+   {
+    "word": "believed",
+    "start": 1.96,
+    "end": 2.3
+   },
+   {
+    "word": "he",
+    "start": 2.3,
+    "end": 2.58
+   },
+   {
+    "word": "had",
+    "start": 2.58,
+    "end": 2.7
+   },
+   {
+    "word": "discovered",
+    "start": 2.7,
+    "end": 3.1
+   },
+   {
+    "word": "something",
+    "start": 3.1,
+    "end": 3.48
+   },
+   {
+    "word": "extraordinary.",
+    "start": 3.48,
+    "end": 3.9
+   }
+  ],
+  "dur": 4.48
+ },
+ "84": {
+  "key": "5fe5c876356b",
+  "say": "A way to prevent security cameras from seeing his face.",
+  "heard": "way to prevent security cameras from seeing his face.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "way",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "to",
+    "start": 0.23,
+    "end": 0.36
+   },
+   {
+    "word": "prevent",
+    "start": 0.36,
+    "end": 0.72
+   },
+   {
+    "word": "security",
+    "start": 0.72,
+    "end": 1.3
+   },
+   {
+    "word": "cameras",
+    "start": 1.3,
+    "end": 1.76
+   },
+   {
+    "word": "from",
+    "start": 1.76,
+    "end": 2.06
+   },
+   {
+    "word": "seeing",
+    "start": 2.06,
+    "end": 2.36
+   },
+   {
+    "word": "his",
+    "start": 2.36,
+    "end": 2.6
+   },
+   {
+    "word": "face.",
+    "start": 2.6,
+    "end": 2.84
+   }
+  ],
+  "dur": 3.076
+ },
+ "85": {
+  "key": "e073af0b8715",
+  "say": "His secret wasn't a disguise.",
+  "heard": "His secret wasn't a disguise.",
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "secret",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "word": "wasn't",
+    "start": 0.46,
+    "end": 0.96
+   },
+   {
+    "word": "a",
+    "start": 0.96,
+    "end": 1.08
+   },
+   {
+    "word": "disguise.",
+    "start": 1.08,
+    "end": 1.22
+   }
+  ],
+  "dur": 1.635
+ },
+ "86": {
+  "key": "f477387f2f34",
+  "say": "It wasn't advanced technology.",
+  "heard": "it was an advanced technology.",
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "wasn't",
+    "start": 0.12,
+    "end": 0.38
+   },
+   {
+    "word": "advanced",
+    "start": 0.38,
+    "end": 0.8
+   },
+   {
+    "word": "technology.",
+    "start": 0.8,
+    "end": 1.16
+   }
+  ],
+  "dur": 1.661
+ },
+ "87": {
+  "key": "8c88a0e24b57",
+  "say": "It was lemon juice.",
+  "heard": "It was lemon juice.",
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "lemon",
+    "start": 0.24,
+    "end": 0.62
+   },
+   {
+    "word": "juice.",
+    "start": 0.62,
+    "end": 0.92
+   }
+  ],
+  "dur": 1.278
+ },
+ "88": {
+  "key": "e2b409a8325a",
+  "say": "On January sixth, nineteen ninety-five, Wheeler and an accomplice, Clifton Earl Johnson, robbed two banks in the Pittsburgh area.",
+  "heard": "On January 6, 1995, Wheeler and an accomplice Clifton Earl Johnson robbed two banks in the Pittsburgh area.",
+  "words": [
+   {
+    "word": "On",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "January",
+    "start": 0.12,
+    "end": 0.48
+   },
+   {
+    "word": "sixth,",
+    "start": 0.48,
+    "end": 0.832
+   },
+   {
+    "word": "nineteen",
+    "start": 0.832,
+    "end": 1.396
+   },
+   {
+    "word": "ninety-five,",
+    "start": 1.396,
+    "end": 2.1
+   },
+   {
+    "word": "Wheeler",
+    "start": 2.52,
+    "end": 2.92
+   },
+   {
+    "word": "and",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "word": "an",
+    "start": 3.12,
+    "end": 3.24
+   },
+   {
+    "word": "accomplice,",
+    "start": 3.24,
+    "end": 3.8
+   },
+   {
+    "word": "Clifton",
+    "start": 3.8,
+    "end": 4.24
+   },
+   {
+    "word": "Earl",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "word": "Johnson,",
+    "start": 4.48,
+    "end": 5.08
+   },
+   {
+    "word": "robbed",
+    "start": 5.08,
+    "end": 5.58
+   },
+   {
+    "word": "two",
+    "start": 5.58,
+    "end": 5.92
+   },
+   {
+    "word": "banks",
+    "start": 5.92,
+    "end": 6.26
+   },
+   {
+    "word": "in",
+    "start": 6.26,
+    "end": 6.44
+   },
+   {
+    "word": "the",
+    "start": 6.44,
+    "end": 6.56
+   },
+   {
+    "word": "Pittsburgh",
+    "start": 6.56,
+    "end": 6.84
+   },
+   {
+    "word": "area.",
+    "start": 6.84,
+    "end": 7.36
+   }
+  ],
+  "dur": 7.504
+ },
+ "89": {
+  "key": "c0dce2c39936",
+  "say": "According to reports, Wheeler walked in without a mask. No disguise at all.",
+  "heard": "According to reports, Wheeler walked in without a mask. No disguise at all.",
+  "words": [
+   {
+    "word": "According",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "to",
+    "start": 0.26,
+    "end": 0.52
+   },
+   {
+    "word": "reports,",
+    "start": 0.52,
+    "end": 1.0
+   },
+   {
+    "word": "Wheeler",
+    "start": 1.26,
+    "end": 1.56
+   },
+   {
+    "word": "walked",
+    "start": 1.56,
+    "end": 1.88
+   },
+   {
+    "word": "in",
+    "start": 1.88,
+    "end": 2.08
+   },
+   {
+    "word": "without",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "word": "a",
+    "start": 2.4,
+    "end": 2.54
+   },
+   {
+    "word": "mask.",
+    "start": 2.54,
+    "end": 2.98
+   },
+   {
+    "word": "No",
+    "start": 3.26,
+    "end": 3.38
+   },
+   {
+    "word": "disguise",
+    "start": 3.38,
+    "end": 3.72
+   },
+   {
+    "word": "at",
+    "start": 3.72,
+    "end": 4.06
+   },
+   {
+    "word": "all.",
+    "start": 4.06,
+    "end": 4.26
+   }
+  ],
+  "dur": 4.371
+ },
+ "90": {
+  "key": "1f0a3249fcb3",
+  "say": "He had covered his face in lemon juice instead.",
+  "heard": "He had covered his face in lemon juice instead.",
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "had",
+    "start": 0.09,
+    "end": 0.21
+   },
+   {
+    "word": "covered",
+    "start": 0.21,
+    "end": 0.4
+   },
+   {
+    "word": "his",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "word": "face",
+    "start": 0.6,
+    "end": 0.9
+   },
+   {
+    "word": "in",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "word": "lemon",
+    "start": 1.2,
+    "end": 1.46
+   },
+   {
+    "word": "juice",
+    "start": 1.46,
+    "end": 1.8
+   },
+   {
+    "word": "instead.",
+    "start": 1.8,
+    "end": 2.22
+   }
+  ],
+  "dur": 2.481
+ },
+ "91": {
+  "key": "e05219e0ebc1",
+  "say": "Why lemon juice? The idea reportedly came from a classic science trick. Lemon juice can be used as invisible ink.",
+  "heard": "Why lemon juice? The idea reportedly came from a classic science trick. Lemon juice can be used as invisible ink.",
+  "words": [
+   {
+    "word": "Why",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "lemon",
+    "start": 0.12,
+    "end": 0.4
+   },
+   {
+    "word": "juice?",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "word": "The",
+    "start": 1.02,
+    "end": 1.14
+   },
+   {
+    "word": "idea",
+    "start": 1.14,
+    "end": 1.48
+   },
+   {
+    "word": "reportedly",
+    "start": 1.48,
+    "end": 1.98
+   },
+   {
+    "word": "came",
+    "start": 1.98,
+    "end": 2.38
+   },
+   {
+    "word": "from",
+    "start": 2.38,
+    "end": 2.6
+   },
+   {
+    "word": "a",
+    "start": 2.6,
+    "end": 2.72
+   },
+   {
+    "word": "classic",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "word": "science",
+    "start": 3.0,
+    "end": 3.48
+   },
+   {
+    "word": "trick.",
+    "start": 3.48,
+    "end": 3.84
+   },
+   {
+    "word": "Lemon",
+    "start": 4.04,
+    "end": 4.26
+   },
+   {
+    "word": "juice",
+    "start": 4.26,
+    "end": 4.58
+   },
+   {
+    "word": "can",
+    "start": 4.58,
+    "end": 4.84
+   },
+   {
+    "word": "be",
+    "start": 4.84,
+    "end": 5.0
+   },
+   {
+    "word": "used",
+    "start": 5.0,
+    "end": 5.28
+   },
+   {
+    "word": "as",
+    "start": 5.28,
+    "end": 5.52
+   },
+   {
+    "word": "invisible",
+    "start": 5.52,
+    "end": 6.08
+   },
+   {
+    "word": "ink.",
+    "start": 6.08,
+    "end": 6.46
+   }
+  ],
+  "dur": 6.605
+ },
+ "92": {
+  "key": "efe58b27826c",
+  "say": "Wheeler apparently took the idea one step further. If lemon juice could hide writing, maybe it could hide a face from a camera.",
+  "heard": "Wheeler apparently took the idea one step further. If lemon juice could hide writing, maybe it could hide a face from a camera.",
+  "words": [
+   {
+    "word": "Wheeler",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "apparently",
+    "start": 0.32,
+    "end": 0.74
+   },
+   {
+    "word": "took",
+    "start": 0.74,
+    "end": 1.02
+   },
+   {
+    "word": "the",
+    "start": 1.02,
+    "end": 1.22
+   },
+   {
+    "word": "idea",
+    "start": 1.22,
+    "end": 1.6
+   },
+   {
+    "word": "one",
+    "start": 1.6,
+    "end": 1.98
+   },
+   {
+    "word": "step",
+    "start": 1.98,
+    "end": 2.22
+   },
+   {
+    "word": "further.",
+    "start": 2.22,
+    "end": 2.62
+   },
+   {
+    "word": "If",
+    "start": 2.94,
+    "end": 3.06
+   },
+   {
+    "word": "lemon",
+    "start": 3.06,
+    "end": 3.32
+   },
+   {
+    "word": "juice",
+    "start": 3.32,
+    "end": 3.62
+   },
+   {
+    "word": "could",
+    "start": 3.62,
+    "end": 3.88
+   },
+   {
+    "word": "hide",
+    "start": 3.88,
+    "end": 4.14
+   },
+   {
+    "word": "writing,",
+    "start": 4.14,
+    "end": 4.54
+   },
+   {
+    "word": "maybe",
+    "start": 4.84,
+    "end": 5.04
+   },
+   {
+    "word": "it",
+    "start": 5.04,
+    "end": 5.22
+   },
+   {
+    "word": "could",
+    "start": 5.22,
+    "end": 5.34
+   },
+   {
+    "word": "hide",
+    "start": 5.34,
+    "end": 5.56
+   },
+   {
+    "word": "a",
+    "start": 5.56,
+    "end": 5.68
+   },
+   {
+    "word": "face",
+    "start": 5.68,
+    "end": 6.0
+   },
+   {
+    "word": "from",
+    "start": 6.0,
+    "end": 6.18
+   },
+   {
+    "word": "a",
+    "start": 6.18,
+    "end": 6.3
+   },
+   {
+    "word": "camera.",
+    "start": 6.3,
+    "end": 6.64
+   }
+  ],
+  "dur": 6.824
+ },
+ "93": {
+  "key": "57a30991c2c0",
+  "say": "But a camera doesn't care what is on your skin. It records the light bouncing off your face.",
+  "heard": "but a camera doesn't care what is on your skin. It records the light bouncing off your face.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "a",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "camera",
+    "start": 0.23,
+    "end": 0.56
+   },
+   {
+    "word": "doesn't",
+    "start": 0.56,
+    "end": 1.0
+   },
+   {
+    "word": "care",
+    "start": 1.0,
+    "end": 1.24
+   },
+   {
+    "word": "what",
+    "start": 1.24,
+    "end": 1.56
+   },
+   {
+    "word": "is",
+    "start": 1.56,
+    "end": 1.7
+   },
+   {
+    "word": "on",
+    "start": 1.7,
+    "end": 1.88
+   },
+   {
+    "word": "your",
+    "start": 1.88,
+    "end": 2.02
+   },
+   {
+    "word": "skin.",
+    "start": 2.02,
+    "end": 2.36
+   },
+   {
+    "word": "It",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "word": "records",
+    "start": 2.76,
+    "end": 3.08
+   },
+   {
+    "word": "the",
+    "start": 3.08,
+    "end": 3.32
+   },
+   {
+    "word": "light",
+    "start": 3.32,
+    "end": 3.6
+   },
+   {
+    "word": "bouncing",
+    "start": 3.6,
+    "end": 4.06
+   },
+   {
+    "word": "off",
+    "start": 4.06,
+    "end": 4.3
+   },
+   {
+    "word": "your",
+    "start": 4.3,
+    "end": 4.48
+   },
+   {
+    "word": "face.",
+    "start": 4.48,
+    "end": 4.76
+   }
+  ],
+  "dur": 4.957
+ },
+ "94": {
+  "key": "4b30dbb05d16",
+  "say": "And according to accounts of the case, he had even tested it. He took a Polaroid of himself, and his face did not appear in the photo.",
+  "heard": "and according to accounts of the case, he had even tested it. He took a Polaroid of himself and his face did not appear in the photo.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "according",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "word": "to",
+    "start": 0.36,
+    "end": 0.66
+   },
+   {
+    "word": "accounts",
+    "start": 0.66,
+    "end": 1.04
+   },
+   {
+    "word": "of",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "word": "the",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "word": "case,",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "word": "he",
+    "start": 1.96,
+    "end": 2.1
+   },
+   {
+    "word": "had",
+    "start": 2.1,
+    "end": 2.24
+   },
+   {
+    "word": "even",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "word": "tested",
+    "start": 2.48,
+    "end": 2.96
+   },
+   {
+    "word": "it.",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "word": "He",
+    "start": 3.38,
+    "end": 3.5
+   },
+   {
+    "word": "took",
+    "start": 3.5,
+    "end": 3.66
+   },
+   {
+    "word": "a",
+    "start": 3.66,
+    "end": 3.8
+   },
+   {
+    "word": "Polaroid",
+    "start": 3.8,
+    "end": 4.4
+   },
+   {
+    "word": "of",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "word": "himself,",
+    "start": 4.52,
+    "end": 4.8
+   },
+   {
+    "word": "and",
+    "start": 4.8,
+    "end": 5.34
+   },
+   {
+    "word": "his",
+    "start": 5.34,
+    "end": 5.48
+   },
+   {
+    "word": "face",
+    "start": 5.48,
+    "end": 5.82
+   },
+   {
+    "word": "did",
+    "start": 5.82,
+    "end": 6.08
+   },
+   {
+    "word": "not",
+    "start": 6.08,
+    "end": 6.24
+   },
+   {
+    "word": "appear",
+    "start": 6.24,
+    "end": 6.54
+   },
+   {
+    "word": "in",
+    "start": 6.54,
+    "end": 6.7
+   },
+   {
+    "word": "the",
+    "start": 6.7,
+    "end": 6.82
+   },
+   {
+    "word": "photo.",
+    "start": 6.82,
+    "end": 7.08
+   }
+  ],
+  "dur": 7.335
+ },
+ "95": {
+  "key": "c3481008b877",
+  "say": "Why it failed was never established.",
+  "heard": "why it failed was never established.",
+  "words": [
+   {
+    "word": "Why",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "word": "it",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "word": "failed",
+    "start": 0.3,
+    "end": 0.68
+   },
+   {
+    "word": "was",
+    "start": 0.68,
+    "end": 0.94
+   },
+   {
+    "word": "never",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "word": "established.",
+    "start": 1.22,
+    "end": 1.56
+   }
+  ],
+  "dur": 1.98
+ },
+ "96": {
+  "key": "8c38c9f7f3fa",
+  "say": "But to him, it was proof. So he walked into the banks, faced the cameras, and reportedly even smiled.",
+  "heard": "But to him it was proof. So he walked into the banks, faced the cameras and reportedly even smiled.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "to",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "him,",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "word": "it",
+    "start": 0.52,
+    "end": 0.74
+   },
+   {
+    "word": "was",
+    "start": 0.74,
+    "end": 0.9
+   },
+   {
+    "word": "proof.",
+    "start": 0.9,
+    "end": 1.22
+   },
+   {
+    "word": "So",
+    "start": 1.56,
+    "end": 1.74
+   },
+   {
+    "word": "he",
+    "start": 1.74,
+    "end": 1.88
+   },
+   {
+    "word": "walked",
+    "start": 1.88,
+    "end": 2.14
+   },
+   {
+    "word": "into",
+    "start": 2.14,
+    "end": 2.36
+   },
+   {
+    "word": "the",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "word": "banks,",
+    "start": 2.48,
+    "end": 2.82
+   },
+   {
+    "word": "faced",
+    "start": 3.12,
+    "end": 3.34
+   },
+   {
+    "word": "the",
+    "start": 3.34,
+    "end": 3.52
+   },
+   {
+    "word": "cameras,",
+    "start": 3.52,
+    "end": 3.94
+   },
+   {
+    "word": "and",
+    "start": 3.94,
+    "end": 4.26
+   },
+   {
+    "word": "reportedly",
+    "start": 4.26,
+    "end": 4.7
+   },
+   {
+    "word": "even",
+    "start": 4.7,
+    "end": 5.06
+   },
+   {
+    "word": "smiled.",
+    "start": 5.06,
+    "end": 5.4
+   }
+  ],
+  "dur": 5.758
+ },
+ "97": {
+  "key": "85912a06d2ee",
+  "say": "There was just one problem.",
+  "heard": "there was just one problem.",
+  "words": [
+   {
+    "word": "There",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "was",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "just",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "word": "one",
+    "start": 0.52,
+    "end": 0.82
+   },
+   {
+    "word": "problem.",
+    "start": 0.82,
+    "end": 1.3
+   }
+  ],
+  "dur": 1.483
+ },
+ "98": {
+  "key": "f1da5f3f4ed0",
+  "say": "The cameras didn't agree.",
+  "heard": "the cameras didn't agree.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "cameras",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "word": "didn't",
+    "start": 0.52,
+    "end": 1.0
+   },
+   {
+    "word": "agree.",
+    "start": 1.0,
+    "end": 1.14
+   }
+  ],
+  "dur": 1.412
+ },
+ "99": {
+  "key": "7290ab074656",
+  "say": "In April, that footage was broadcast on a local television crime segment.",
+  "heard": "In April, that footage was broadcast on a local television crime segment.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "April,",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "word": "that",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "word": "footage",
+    "start": 0.8,
+    "end": 1.06
+   },
+   {
+    "word": "was",
+    "start": 1.06,
+    "end": 1.34
+   },
+   {
+    "word": "broadcast",
+    "start": 1.34,
+    "end": 1.82
+   },
+   {
+    "word": "on",
+    "start": 1.82,
+    "end": 2.34
+   },
+   {
+    "word": "a",
+    "start": 2.34,
+    "end": 2.46
+   },
+   {
+    "word": "local",
+    "start": 2.46,
+    "end": 2.66
+   },
+   {
+    "word": "television",
+    "start": 2.66,
+    "end": 3.26
+   },
+   {
+    "word": "crime",
+    "start": 3.26,
+    "end": 3.62
+   },
+   {
+    "word": "segment.",
+    "start": 3.62,
+    "end": 4.0
+   }
+  ],
+  "dur": 4.145
+ },
+ "100": {
+  "key": "eda47e952dce",
+  "say": "Viewers recognized him. Tips came in almost immediately.",
+  "heard": "Viewers recognized him. Tips came in almost immediately.",
+  "words": [
+   {
+    "word": "Viewers",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "word": "recognized",
+    "start": 0.38,
+    "end": 0.86
+   },
+   {
+    "word": "him.",
+    "start": 0.86,
+    "end": 1.24
+   },
+   {
+    "word": "Tips",
+    "start": 1.38,
+    "end": 1.5
+   },
+   {
+    "word": "came",
+    "start": 1.5,
+    "end": 1.8
+   },
+   {
+    "word": "in",
+    "start": 1.8,
+    "end": 1.98
+   },
+   {
+    "word": "almost",
+    "start": 1.98,
+    "end": 2.3
+   },
+   {
+    "word": "immediately.",
+    "start": 2.3,
+    "end": 2.82
+   }
+  ],
+  "dur": 3.173
+ },
+ "101": {
+  "key": "f2154814dc9a",
+  "say": "Police arrested Wheeler shortly after midnight. Less than an hour after the broadcast.",
+  "heard": "Police arrested Wheeler shortly after midnight, less than an hour after the broadcast.",
+  "words": [
+   {
+    "word": "Police",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "arrested",
+    "start": 0.26,
+    "end": 0.9
+   },
+   {
+    "word": "Wheeler",
+    "start": 0.9,
+    "end": 1.38
+   },
+   {
+    "word": "shortly",
+    "start": 1.38,
+    "end": 1.84
+   },
+   {
+    "word": "after",
+    "start": 1.84,
+    "end": 2.18
+   },
+   {
+    "word": "midnight.",
+    "start": 2.18,
+    "end": 2.62
+   },
+   {
+    "word": "Less",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "word": "than",
+    "start": 3.0,
+    "end": 3.2
+   },
+   {
+    "word": "an",
+    "start": 3.2,
+    "end": 3.34
+   },
+   {
+    "word": "hour",
+    "start": 3.34,
+    "end": 3.66
+   },
+   {
+    "word": "after",
+    "start": 3.66,
+    "end": 4.04
+   },
+   {
+    "word": "the",
+    "start": 4.04,
+    "end": 4.18
+   },
+   {
+    "word": "broadcast.",
+    "start": 4.18,
+    "end": 4.52
+   }
+  ],
+  "dur": 4.898
+ },
+ "102": {
+  "key": "a50760335d26",
+  "say": "When officers showed him the footage, according to widely repeated accounts, he told them: but I wore the juice.",
+  "heard": "when officers showed him the footage, according to widely repeated accounts. He told them, but I wore the juice.",
+  "words": [
+   {
+    "word": "When",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "officers",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "word": "showed",
+    "start": 0.52,
+    "end": 0.9
+   },
+   {
+    "word": "him",
+    "start": 0.9,
+    "end": 1.08
+   },
+   {
+    "word": "the",
+    "start": 1.08,
+    "end": 1.22
+   },
+   {
+    "word": "footage,",
+    "start": 1.22,
+    "end": 1.7
+   },
+   {
+    "word": "according",
+    "start": 1.92,
+    "end": 2.22
+   },
+   {
+    "word": "to",
+    "start": 2.22,
+    "end": 2.5
+   },
+   {
+    "word": "widely",
+    "start": 2.5,
+    "end": 2.88
+   },
+   {
+    "word": "repeated",
+    "start": 2.88,
+    "end": 3.44
+   },
+   {
+    "word": "accounts,",
+    "start": 3.44,
+    "end": 3.92
+   },
+   {
+    "word": "he",
+    "start": 4.26,
+    "end": 4.38
+   },
+   {
+    "word": "told",
+    "start": 4.38,
+    "end": 4.6
+   },
+   {
+    "word": "them:",
+    "start": 4.6,
+    "end": 4.88
+   },
+   {
+    "word": "but",
+    "start": 4.98,
+    "end": 5.1
+   },
+   {
+    "word": "I",
+    "start": 5.1,
+    "end": 5.34
+   },
+   {
+    "word": "wore",
+    "start": 5.34,
+    "end": 5.56
+   },
+   {
+    "word": "the",
+    "start": 5.56,
+    "end": 5.74
+   },
+   {
+    "word": "juice.",
+    "start": 5.74,
+    "end": 5.96
+   }
+  ],
+  "dur": 6.236
+ },
+ "103": {
+  "key": "ee1c6840d47f",
+  "say": "His accomplice pleaded guilty, and testified against him. Wheeler was sent to prison.",
+  "heard": "his accomplice pleaded guilty and testified against him. Wheeler was sent to prison.",
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "accomplice",
+    "start": 0.12,
+    "end": 0.76
+   },
+   {
+    "word": "pleaded",
+    "start": 0.76,
+    "end": 1.14
+   },
+   {
+    "word": "guilty,",
+    "start": 1.14,
+    "end": 1.52
+   },
+   {
+    "word": "and",
+    "start": 1.52,
+    "end": 1.82
+   },
+   {
+    "word": "testified",
+    "start": 1.82,
+    "end": 2.28
+   },
+   {
+    "word": "against",
+    "start": 2.28,
+    "end": 2.74
+   },
+   {
+    "word": "him.",
+    "start": 2.74,
+    "end": 3.08
+   },
+   {
+    "word": "Wheeler",
+    "start": 3.26,
+    "end": 3.58
+   },
+   {
+    "word": "was",
+    "start": 3.58,
+    "end": 3.78
+   },
+   {
+    "word": "sent",
+    "start": 3.78,
+    "end": 4.0
+   },
+   {
+    "word": "to",
+    "start": 4.0,
+    "end": 4.16
+   },
+   {
+    "word": "prison.",
+    "start": 4.16,
+    "end": 4.42
+   }
+  ],
+  "dur": 4.658
+ },
+ "104": {
+  "key": "fdb9e0dbc83d",
+  "say": "But the strangest part of this story isn't the robbery itself.",
+  "heard": "But the strangest part of this story isn't the robbery itself.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "the",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "strangest",
+    "start": 0.24,
+    "end": 0.74
+   },
+   {
+    "word": "part",
+    "start": 0.74,
+    "end": 0.96
+   },
+   {
+    "word": "of",
+    "start": 0.96,
+    "end": 1.1
+   },
+   {
+    "word": "this",
+    "start": 1.1,
+    "end": 1.28
+   },
+   {
+    "word": "story",
+    "start": 1.28,
+    "end": 1.64
+   },
+   {
+    "word": "isn't",
+    "start": 1.64,
+    "end": 2.06
+   },
+   {
+    "word": "the",
+    "start": 2.06,
+    "end": 2.18
+   },
+   {
+    "word": "robbery",
+    "start": 2.18,
+    "end": 2.48
+   },
+   {
+    "word": "itself.",
+    "start": 2.48,
+    "end": 2.78
+   }
+  ],
+  "dur": 3.05
+ },
+ "105": {
+  "key": "b6416d769eb4",
+  "say": "It's what happened to the story afterward.",
+  "heard": "It's what happened to the story afterward.",
+  "words": [
+   {
+    "word": "It's",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "word": "what",
+    "start": 0.14,
+    "end": 0.28
+   },
+   {
+    "word": "happened",
+    "start": 0.28,
+    "end": 0.62
+   },
+   {
+    "word": "to",
+    "start": 0.62,
+    "end": 0.8
+   },
+   {
+    "word": "the",
+    "start": 0.8,
+    "end": 0.92
+   },
+   {
+    "word": "story",
+    "start": 0.92,
+    "end": 1.22
+   },
+   {
+    "word": "afterward.",
+    "start": 1.22,
+    "end": 1.58
+   }
+  ],
+  "dur": 1.91
+ },
+ "106": {
+  "key": "f3d83cc43f15",
+  "say": "In nineteen ninety-six, the case was featured in the World Almanac. That's where it reportedly caught the attention of Cornell psychologist David Dunning.",
+  "heard": "In 1996, the case was featured in the World Almanac. That's where it reportedly caught the attention of Cornell psychologist David Dunning.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "nineteen",
+    "start": 0.12,
+    "end": 0.447
+   },
+   {
+    "word": "ninety-six,",
+    "start": 0.447,
+    "end": 0.86
+   },
+   {
+    "word": "the",
+    "start": 1.4,
+    "end": 1.52
+   },
+   {
+    "word": "case",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "word": "was",
+    "start": 1.76,
+    "end": 1.94
+   },
+   {
+    "word": "featured",
+    "start": 1.94,
+    "end": 2.32
+   },
+   {
+    "word": "in",
+    "start": 2.32,
+    "end": 2.58
+   },
+   {
+    "word": "the",
+    "start": 2.58,
+    "end": 2.7
+   },
+   {
+    "word": "World",
+    "start": 2.7,
+    "end": 2.94
+   },
+   {
+    "word": "Almanac.",
+    "start": 2.94,
+    "end": 3.72
+   },
+   {
+    "word": "That's",
+    "start": 3.96,
+    "end": 4.22
+   },
+   {
+    "word": "where",
+    "start": 4.22,
+    "end": 4.38
+   },
+   {
+    "word": "it",
+    "start": 4.38,
+    "end": 4.54
+   },
+   {
+    "word": "reportedly",
+    "start": 4.54,
+    "end": 5.04
+   },
+   {
+    "word": "caught",
+    "start": 5.04,
+    "end": 5.44
+   },
+   {
+    "word": "the",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "word": "attention",
+    "start": 5.68,
+    "end": 6.08
+   },
+   {
+    "word": "of",
+    "start": 6.08,
+    "end": 6.36
+   },
+   {
+    "word": "Cornell",
+    "start": 6.36,
+    "end": 6.76
+   },
+   {
+    "word": "psychologist",
+    "start": 6.76,
+    "end": 7.54
+   },
+   {
+    "word": "David",
+    "start": 7.54,
+    "end": 8.0
+   },
+   {
+    "word": "Dunning.",
+    "start": 8.0,
+    "end": 8.44
+   }
+  ],
+  "dur": 8.471
+ },
+ "107": {
+  "key": "6b4170891e5d",
+  "say": "Dunning wondered whether the same lack of knowledge that leads to a mistake can also make that mistake hard to see.",
+  "heard": "Dunning wondered whether the same lack of knowledge that leads to a mistake can also make that mistake hard too. See.",
+  "words": [
+   {
+    "word": "Dunning",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "wondered",
+    "start": 0.32,
+    "end": 0.7
+   },
+   {
+    "word": "whether",
+    "start": 0.7,
+    "end": 0.98
+   },
+   {
+    "word": "the",
+    "start": 0.98,
+    "end": 1.16
+   },
+   {
+    "word": "same",
+    "start": 1.16,
+    "end": 1.44
+   },
+   {
+    "word": "lack",
+    "start": 1.44,
+    "end": 1.74
+   },
+   {
+    "word": "of",
+    "start": 1.74,
+    "end": 1.9
+   },
+   {
+    "word": "knowledge",
+    "start": 1.9,
+    "end": 2.32
+   },
+   {
+    "word": "that",
+    "start": 2.32,
+    "end": 2.58
+   },
+   {
+    "word": "leads",
+    "start": 2.58,
+    "end": 2.84
+   },
+   {
+    "word": "to",
+    "start": 2.84,
+    "end": 3.08
+   },
+   {
+    "word": "a",
+    "start": 3.08,
+    "end": 3.2
+   },
+   {
+    "word": "mistake",
+    "start": 3.2,
+    "end": 3.54
+   },
+   {
+    "word": "can",
+    "start": 3.54,
+    "end": 3.86
+   },
+   {
+    "word": "also",
+    "start": 3.86,
+    "end": 4.2
+   },
+   {
+    "word": "make",
+    "start": 4.2,
+    "end": 4.46
+   },
+   {
+    "word": "that",
+    "start": 4.46,
+    "end": 4.66
+   },
+   {
+    "word": "mistake",
+    "start": 4.66,
+    "end": 5.0
+   },
+   {
+    "word": "hard",
+    "start": 5.0,
+    "end": 5.34
+   },
+   {
+    "word": "to",
+    "start": 5.34,
+    "end": 5.66
+   },
+   {
+    "word": "see.",
+    "start": 5.88,
+    "end": 6.16
+   }
+  ],
+  "dur": 6.418
+ },
+ "108": {
+  "key": "fe5c46108cbb",
+  "say": "With his graduate student Justin Kruger, he ran a series of studies, published in nineteen ninety-nine. The paper opens with Wheeler's story.",
+  "heard": "With his graduate student Justin Kruger, he ran a series of studies published in 1999. The paper opens with Wheeler's story.",
+  "words": [
+   {
+    "word": "With",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "his",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "graduate",
+    "start": 0.24,
+    "end": 0.7
+   },
+   {
+    "word": "student",
+    "start": 0.7,
+    "end": 1.2
+   },
+   {
+    "word": "Justin",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "word": "Kruger,",
+    "start": 1.56,
+    "end": 2.14
+   },
+   {
+    "word": "he",
+    "start": 2.42,
+    "end": 2.54
+   },
+   {
+    "word": "ran",
+    "start": 2.54,
+    "end": 2.74
+   },
+   {
+    "word": "a",
+    "start": 2.74,
+    "end": 2.94
+   },
+   {
+    "word": "series",
+    "start": 2.94,
+    "end": 3.26
+   },
+   {
+    "word": "of",
+    "start": 3.26,
+    "end": 3.46
+   },
+   {
+    "word": "studies,",
+    "start": 3.46,
+    "end": 3.84
+   },
+   {
+    "word": "published",
+    "start": 3.84,
+    "end": 4.42
+   },
+   {
+    "word": "in",
+    "start": 4.42,
+    "end": 4.72
+   },
+   {
+    "word": "nineteen",
+    "start": 4.72,
+    "end": 5.058
+   },
+   {
+    "word": "ninety-nine.",
+    "start": 5.058,
+    "end": 5.48
+   },
+   {
+    "word": "The",
+    "start": 6.14,
+    "end": 6.26
+   },
+   {
+    "word": "paper",
+    "start": 6.26,
+    "end": 6.5
+   },
+   {
+    "word": "opens",
+    "start": 6.5,
+    "end": 7.02
+   },
+   {
+    "word": "with",
+    "start": 7.02,
+    "end": 7.26
+   },
+   {
+    "word": "Wheeler's",
+    "start": 7.26,
+    "end": 7.78
+   },
+   {
+    "word": "story.",
+    "start": 7.78,
+    "end": 8.02
+   }
+  ],
+  "dur": 8.204
+ },
+ "109": {
+  "key": "9d279d366ba7",
+  "say": "The case became associated with research into how people assess their own abilities.",
+  "heard": "The case became associated with research into how people assess their own abilities.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "case",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "word": "became",
+    "start": 0.36,
+    "end": 0.7
+   },
+   {
+    "word": "associated",
+    "start": 0.7,
+    "end": 1.34
+   },
+   {
+    "word": "with",
+    "start": 1.34,
+    "end": 1.78
+   },
+   {
+    "word": "research",
+    "start": 1.78,
+    "end": 2.3
+   },
+   {
+    "word": "into",
+    "start": 2.3,
+    "end": 2.66
+   },
+   {
+    "word": "how",
+    "start": 2.66,
+    "end": 2.88
+   },
+   {
+    "word": "people",
+    "start": 2.88,
+    "end": 3.24
+   },
+   {
+    "word": "assess",
+    "start": 3.24,
+    "end": 3.62
+   },
+   {
+    "word": "their",
+    "start": 3.62,
+    "end": 3.94
+   },
+   {
+    "word": "own",
+    "start": 3.94,
+    "end": 4.2
+   },
+   {
+    "word": "abilities.",
+    "start": 4.2,
+    "end": 4.6
+   }
+  ],
+  "dur": 4.914
+ },
+ "110": {
+  "key": "dc03362bce72",
+  "say": "In certain situations, people with limited knowledge or skill can struggle to recognize the limitations of their own performance.",
+  "heard": "In certain situations, people with limited knowledge or skill can struggle to recognize the limitations of their own performance.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "certain",
+    "start": 0.12,
+    "end": 0.4
+   },
+   {
+    "word": "situations,",
+    "start": 0.4,
+    "end": 1.06
+   },
+   {
+    "word": "people",
+    "start": 1.4,
+    "end": 1.62
+   },
+   {
+    "word": "with",
+    "start": 1.62,
+    "end": 1.88
+   },
+   {
+    "word": "limited",
+    "start": 1.88,
+    "end": 2.22
+   },
+   {
+    "word": "knowledge",
+    "start": 2.22,
+    "end": 2.76
+   },
+   {
+    "word": "or",
+    "start": 2.76,
+    "end": 2.98
+   },
+   {
+    "word": "skill",
+    "start": 2.98,
+    "end": 3.38
+   },
+   {
+    "word": "can",
+    "start": 3.38,
+    "end": 3.68
+   },
+   {
+    "word": "struggle",
+    "start": 3.68,
+    "end": 4.1
+   },
+   {
+    "word": "to",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "word": "recognize",
+    "start": 4.32,
+    "end": 4.86
+   },
+   {
+    "word": "the",
+    "start": 4.86,
+    "end": 5.16
+   },
+   {
+    "word": "limitations",
+    "start": 5.16,
+    "end": 5.7
+   },
+   {
+    "word": "of",
+    "start": 5.7,
+    "end": 6.06
+   },
+   {
+    "word": "their",
+    "start": 6.06,
+    "end": 6.22
+   },
+   {
+    "word": "own",
+    "start": 6.22,
+    "end": 6.46
+   },
+   {
+    "word": "performance.",
+    "start": 6.46,
+    "end": 6.78
+   }
+  ],
+  "dur": 7.264
+ },
+ "111": {
+  "key": "f020e1eec27c",
+  "say": "In their studies, people who scored lowest on tests of logic, grammar and humor rated their own performance, on average, as above average.",
+  "heard": "In their studies, people who scored lowest on tests of logic, grammar and humor rated their own performance, on average as above average.",
+  "words": [
+   {
+    "word": "In",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "their",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "studies,",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "word": "people",
+    "start": 0.88,
+    "end": 1.08
+   },
+   {
+    "word": "who",
+    "start": 1.08,
+    "end": 1.26
+   },
+   {
+    "word": "scored",
+    "start": 1.26,
+    "end": 1.6
+   },
+   {
+    "word": "lowest",
+    "start": 1.6,
+    "end": 2.02
+   },
+   {
+    "word": "on",
+    "start": 2.02,
+    "end": 2.28
+   },
+   {
+    "word": "tests",
+    "start": 2.28,
+    "end": 2.56
+   },
+   {
+    "word": "of",
+    "start": 2.56,
+    "end": 2.76
+   },
+   {
+    "word": "logic,",
+    "start": 2.76,
+    "end": 3.12
+   },
+   {
+    "word": "grammar",
+    "start": 3.38,
+    "end": 3.68
+   },
+   {
+    "word": "and",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "word": "humor",
+    "start": 3.88,
+    "end": 4.22
+   },
+   {
+    "word": "rated",
+    "start": 4.22,
+    "end": 4.58
+   },
+   {
+    "word": "their",
+    "start": 4.58,
+    "end": 4.8
+   },
+   {
+    "word": "own",
+    "start": 4.8,
+    "end": 5.06
+   },
+   {
+    "word": "performance,",
+    "start": 5.06,
+    "end": 5.62
+   },
+   {
+    "word": "on",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "word": "average,",
+    "start": 6.16,
+    "end": 6.54
+   },
+   {
+    "word": "as",
+    "start": 6.54,
+    "end": 6.96
+   },
+   {
+    "word": "above",
+    "start": 6.96,
+    "end": 7.26
+   },
+   {
+    "word": "average.",
+    "start": 7.26,
+    "end": 7.68
+   }
+  ],
+  "dur": 7.971
+ },
+ "112": {
+  "key": "ac319178d1d8",
+  "say": "It became known as the Dunning Kruger effect. Researchers still debate how strong it is, and how best to measure it.",
+  "heard": "It became known as the Dunning -Kruger effect. Researchers still debate how strong it is and how best to measure it.",
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "became",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "word": "known",
+    "start": 0.34,
+    "end": 0.68
+   },
+   {
+    "word": "as",
+    "start": 0.68,
+    "end": 1.0
+   },
+   {
+    "word": "the",
+    "start": 1.0,
+    "end": 1.12
+   },
+   {
+    "word": "Dunning",
+    "start": 1.12,
+    "end": 1.5
+   },
+   {
+    "word": "Kruger",
+    "start": 1.5,
+    "end": 1.9
+   },
+   {
+    "word": "effect.",
+    "start": 1.9,
+    "end": 2.22
+   },
+   {
+    "word": "Researchers",
+    "start": 2.62,
+    "end": 2.98
+   },
+   {
+    "word": "still",
+    "start": 2.98,
+    "end": 3.32
+   },
+   {
+    "word": "debate",
+    "start": 3.32,
+    "end": 3.6
+   },
+   {
+    "word": "how",
+    "start": 3.6,
+    "end": 3.84
+   },
+   {
+    "word": "strong",
+    "start": 3.84,
+    "end": 4.14
+   },
+   {
+    "word": "it",
+    "start": 4.14,
+    "end": 4.38
+   },
+   {
+    "word": "is,",
+    "start": 4.38,
+    "end": 4.64
+   },
+   {
+    "word": "and",
+    "start": 4.64,
+    "end": 4.94
+   },
+   {
+    "word": "how",
+    "start": 4.94,
+    "end": 5.08
+   },
+   {
+    "word": "best",
+    "start": 5.08,
+    "end": 5.38
+   },
+   {
+    "word": "to",
+    "start": 5.38,
+    "end": 5.56
+   },
+   {
+    "word": "measure",
+    "start": 5.56,
+    "end": 5.84
+   },
+   {
+    "word": "it.",
+    "start": 5.84,
+    "end": 6.06
+   }
+  ],
+  "dur": 6.095
+ },
+ "113": {
+  "key": "8faf7fd5ad5d",
+  "say": "And it is not a label for every confident beginner, or a diagnosis of any one person.",
+  "heard": "and it is not a label for every confident beginner or a diagnosis of any one person.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "it",
+    "start": 0.11,
+    "end": 0.23
+   },
+   {
+    "word": "is",
+    "start": 0.23,
+    "end": 0.35
+   },
+   {
+    "word": "not",
+    "start": 0.35,
+    "end": 0.48
+   },
+   {
+    "word": "a",
+    "start": 0.48,
+    "end": 0.62
+   },
+   {
+    "word": "label",
+    "start": 0.62,
+    "end": 0.96
+   },
+   {
+    "word": "for",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "word": "every",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "word": "confident",
+    "start": 1.56,
+    "end": 2.1
+   },
+   {
+    "word": "beginner,",
+    "start": 2.1,
+    "end": 2.62
+   },
+   {
+    "word": "or",
+    "start": 2.62,
+    "end": 2.98
+   },
+   {
+    "word": "a",
+    "start": 2.98,
+    "end": 3.1
+   },
+   {
+    "word": "diagnosis",
+    "start": 3.1,
+    "end": 3.66
+   },
+   {
+    "word": "of",
+    "start": 3.66,
+    "end": 4.18
+   },
+   {
+    "word": "any",
+    "start": 4.18,
+    "end": 4.36
+   },
+   {
+    "word": "one",
+    "start": 4.36,
+    "end": 4.58
+   },
+   {
+    "word": "person.",
+    "start": 4.58,
+    "end": 4.98
+   }
+  ],
+  "dur": 5.127
+ },
+ "114": {
+  "key": "921969e63d2e",
+  "say": "The lemon never made him invisible.",
+  "heard": "The lemon never made him invisible.",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "lemon",
+    "start": 0.12,
+    "end": 0.38
+   },
+   {
+    "word": "never",
+    "start": 0.38,
+    "end": 0.92
+   },
+   {
+    "word": "made",
+    "start": 0.92,
+    "end": 1.24
+   },
+   {
+    "word": "him",
+    "start": 1.24,
+    "end": 1.36
+   },
+   {
+    "word": "invisible.",
+    "start": 1.36,
+    "end": 1.74
+   }
+  ],
+  "dur": 2.083
+ },
+ "115": {
+  "key": "670e26a8e435",
+  "say": "But his mistake helped make his story famous.",
+  "heard": "but his mistake helped make his story famous.",
+  "words": [
+   {
+    "word": "But",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "his",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "mistake",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "word": "helped",
+    "start": 0.6,
+    "end": 0.92
+   },
+   {
+    "word": "make",
+    "start": 0.92,
+    "end": 1.2
+   },
+   {
+    "word": "his",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "word": "story",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "word": "famous.",
+    "start": 1.68,
+    "end": 1.98
+   }
+  ],
+  "dur": 2.319
+ },
+ "116": {
+  "key": "927f2639ac1d",
+  "say": "Five robberies. Five extraordinary mistakes.",
+  "heard": "five robberies, five extraordinary mistakes.",
+  "words": [
+   {
+    "word": "Five",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "word": "robberies.",
+    "start": 0.22,
+    "end": 0.84
+   },
+   {
+    "word": "Five",
+    "start": 0.94,
+    "end": 1.08
+   },
+   {
+    "word": "extraordinary",
+    "start": 1.08,
+    "end": 1.68
+   },
+   {
+    "word": "mistakes.",
+    "start": 1.68,
+    "end": 2.08
+   }
+  ],
+  "dur": 2.487
+ },
+ "117": {
+  "key": "c333afe39716",
+  "say": "A phone call.",
+  "heard": "phone call.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "phone",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "word": "call.",
+    "start": 0.28,
+    "end": 0.62
+   }
+  ],
+  "dur": 0.813
+ },
+ "118": {
+  "key": "32e2bedc220e",
+  "say": "A paycheck.",
+  "heard": "a paycheck.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "paycheck.",
+    "start": 0.12,
+    "end": 0.42
+   }
+  ],
+  "dur": 0.812
+ },
+ "119": {
+  "key": "c5ccff109241",
+  "say": "A taxi covered in red dye.",
+  "heard": "taxi covered in red dye.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "taxi",
+    "start": 0.12,
+    "end": 0.3
+   },
+   {
+    "word": "covered",
+    "start": 0.3,
+    "end": 0.7
+   },
+   {
+    "word": "in",
+    "start": 0.7,
+    "end": 0.96
+   },
+   {
+    "word": "red",
+    "start": 0.96,
+    "end": 1.18
+   },
+   {
+    "word": "dye.",
+    "start": 1.18,
+    "end": 1.48
+   }
+  ],
+  "dur": 1.616
+ },
+ "120": {
+  "key": "b6b527497795",
+  "say": "A disastrous handover.",
+  "heard": "disastrous handover.",
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "disastrous",
+    "start": 0.12,
+    "end": 0.64
+   },
+   {
+    "word": "handover.",
+    "start": 0.64,
+    "end": 1.28
+   }
+  ],
+  "dur": 1.429
+ },
+ "121": {
+  "key": "c10e1b77b637",
+  "say": "And one very ordinary lemon.",
+  "heard": "and one very ordinary lemon.",
+  "words": [
+   {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "word": "one",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "word": "very",
+    "start": 0.28,
+    "end": 0.68
+   },
+   {
+    "word": "ordinary",
+    "start": 0.68,
+    "end": 1.2
+   },
+   {
+    "word": "lemon.",
+    "start": 1.2,
+    "end": 1.56
+   }
+  ],
+  "dur": 1.711
+ },
+ "122": {
+  "key": "d4599c816ae3",
+  "say": "Different people. Different situations. But one thing connects every story.",
+  "heard": "Different people, different situations, but one thing connects every story.",
+  "words": [
+   {
+    "word": "Different",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "people.",
+    "start": 0.26,
+    "end": 0.62
+   },
+   {
+    "word": "Different",
+    "start": 0.98,
+    "end": 1.18
+   },
+   {
+    "word": "situations.",
+    "start": 1.18,
+    "end": 1.84
+   },
+   {
+    "word": "But",
+    "start": 2.26,
+    "end": 2.4
+   },
+   {
+    "word": "one",
+    "start": 2.4,
+    "end": 2.62
+   },
+   {
+    "word": "thing",
+    "start": 2.62,
+    "end": 2.86
+   },
+   {
+    "word": "connects",
+    "start": 2.86,
+    "end": 3.24
+   },
+   {
+    "word": "every",
+    "start": 3.24,
+    "end": 3.62
+   },
+   {
+    "word": "story.",
+    "start": 3.62,
+    "end": 4.0
+   }
+  ],
+  "dur": 4.223
+ },
+ "123": {
+  "key": "ea0567e1ef42",
+  "say": "Confidence is not the same thing as competence.",
+  "heard": "Confidence is not the same thing as confidence.",
+  "words": [
+   {
+    "word": "Confidence",
+    "start": 0.0,
+    "end": 0.5
+   },
+   {
+    "word": "is",
+    "start": 0.5,
+    "end": 0.82
+   },
+   {
+    "word": "not",
+    "start": 0.82,
+    "end": 1.0
+   },
+   {
+    "word": "the",
+    "start": 1.0,
+    "end": 1.2
+   },
+   {
+    "word": "same",
+    "start": 1.2,
+    "end": 1.48
+   },
+   {
+    "word": "thing",
+    "start": 1.48,
+    "end": 1.74
+   },
+   {
+    "word": "as",
+    "start": 1.74,
+    "end": 1.94
+   },
+   {
+    "word": "competence.",
+    "start": 1.94,
+    "end": 2.3
+   }
+  ],
+  "dur": 2.639
+ },
+ "124": {
+  "key": "372df9bc259a",
+  "say": "Now imagine the complete opposite. People who made unbelievable mistakes, but somehow ended up becoming millionaires.",
+  "heard": "Now imagine the complete opposite, people who made unbelievable mistakes, but somehow ended up becoming millionaires.",
+  "words": [
+   {
+    "word": "Now",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "word": "imagine",
+    "start": 0.18,
+    "end": 0.72
+   },
+   {
+    "word": "the",
+    "start": 0.72,
+    "end": 0.92
+   },
+   {
+    "word": "complete",
+    "start": 0.92,
+    "end": 1.24
+   },
+   {
+    "word": "opposite.",
+    "start": 1.24,
+    "end": 1.72
+   },
+   {
+    "word": "People",
+    "start": 2.06,
+    "end": 2.3
+   },
+   {
+    "word": "who",
+    "start": 2.3,
+    "end": 2.48
+   },
+   {
+    "word": "made",
+    "start": 2.48,
+    "end": 2.7
+   },
+   {
+    "word": "unbelievable",
+    "start": 2.7,
+    "end": 3.3
+   },
+   {
+    "word": "mistakes,",
+    "start": 3.3,
+    "end": 4.06
+   },
+   {
+    "word": "but",
+    "start": 4.46,
+    "end": 4.58
+   },
+   {
+    "word": "somehow",
+    "start": 4.58,
+    "end": 5.02
+   },
+   {
+    "word": "ended",
+    "start": 5.02,
+    "end": 5.42
+   },
+   {
+    "word": "up",
+    "start": 5.42,
+    "end": 5.64
+   },
+   {
+    "word": "becoming",
+    "start": 5.64,
+    "end": 6.0
+   },
+   {
+    "word": "millionaires.",
+    "start": 6.0,
+    "end": 6.82
+   }
+  ],
+  "dur": 7.001
+ },
+ "125": {
+  "key": "19f3b1bee9bc",
+  "say": "That's another story entirely.",
+  "heard": "That's another story entirely.",
+  "words": [
+   {
+    "word": "That's",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "word": "another",
+    "start": 0.26,
+    "end": 0.46
+   },
+   {
+    "word": "story",
+    "start": 0.46,
+    "end": 0.94
+   },
+   {
+    "word": "entirely.",
+    "start": 0.94,
+    "end": 1.24
+   }
+  ],
+  "dur": 1.749
+ },
+ "126": {
+  "key": "9f459637f03c",
+  "say": "Until then: which of these five robbers deserves first place?",
+  "heard": "Until then, which of these five robbers deserves first place?",
+  "words": [
+   {
+    "word": "Until",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "word": "then:",
+    "start": 0.22,
+    "end": 0.52
+   },
+   {
+    "word": "which",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "word": "of",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "word": "these",
+    "start": 1.0,
+    "end": 1.18
+   },
+   {
+    "word": "five",
+    "start": 1.18,
+    "end": 1.52
+   },
+   {
+    "word": "robbers",
+    "start": 1.52,
+    "end": 1.98
+   },
+   {
+    "word": "deserves",
+    "start": 1.98,
+    "end": 2.32
+   },
+   {
+    "word": "first",
+    "start": 2.32,
+    "end": 2.74
+   },
+   {
+    "word": "place?",
+    "start": 2.74,
+    "end": 3.06
+   }
+  ],
+  "dur": 3.302
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "builders": [
+  "buildTown",
+  "buildTaxiInt",
+  "buildSkyline",
+  "buildVoidLemon",
+  "buildVoidFigure",
+  "buildCCTV",
+  "buildCountdown",
+  "buildExplainer",
+  "buildScience",
+  "buildMoney",
+  "buildEndscreen",
+  "buildBank",
+  "buildMonitorRoom",
+  "buildLivingRoom",
+  "buildOffice"
+ ],
+ "source": "src/scenes/sets_*.js (procedural geometry + canvas textures)"
+}
