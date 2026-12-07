@@ -119,8 +119,53 @@ def whirr(dur=1.4):
     return 0.8 * x / np.abs(x).max()
 
 
-MAKERS = {"crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
-GAIN = {"crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
+def scratch(dur=0.55):
+    """Plaat-kras: het moment dat alles misgaat (muziek stopt)."""
+    t = _t(dur)
+    # heen-en-weer 'wikka-wikka': toonhoogte volgt een snelle zaagtand
+    f = 500 + 1400 * np.abs(np.sin(2 * np.pi * 3.2 * t)) * np.exp(-t * 1.5)
+    tone = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.25
+    noise = _rng.standard_normal(len(t))
+    noise = noise - _lowpass(noise, 0.2)
+    x = (tone + 0.8 * noise * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 3.2 * t)))) * np.exp(-t * 2.5)
+    return 0.9 * x / np.abs(x).max()
+
+
+def clink(dur=0.5):
+    """Metalen deksel van een blik: korte heldere tonen."""
+    t = _t(dur)
+    x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in [(1870, 14), (2930, 18), (4410, 26), (980, 10)])
+    x += 0.5 * _rng.standard_normal(len(t)) * np.exp(-t * 90)
+    return 0.8 * x / np.abs(x).max()
+
+
+def crunch(dur=0.7):
+    """Koekje: drie knapperige hapjes."""
+    t = _t(dur)
+    x = np.zeros(len(t))
+    for d in (0.0, 0.22, 0.43):
+        m = t > d
+        n = _rng.standard_normal(m.sum())
+        n = n - _lowpass(n, 0.3)
+        x[m] += n * np.exp(-(t[m] - d) * 30) * (_rng.random(m.sum()) > 0.55)
+    return 0.8 * x / (np.abs(x).max() + 1e-9)
+
+
+def sparkle(dur=1.4):
+    """Schat-glinstering ('aaah'): opstijgende belletjes, voor de opbouw."""
+    t = _t(dur)
+    x = np.zeros(len(t))
+    for k, f in enumerate([1318, 1568, 1976, 2349, 2637, 3136, 3951]):
+        d = k * 0.12
+        m = t > d
+        x[m] += np.sin(2 * np.pi * f * (t[m] - d)) * np.exp(-(t[m] - d) * 5)
+    pad = sum(np.sin(2 * np.pi * f * t) for f in (523, 659, 784)) * np.minimum(1, t / 0.6) * np.exp(-np.maximum(0, t - 0.9) * 6)
+    x = x + 0.35 * pad
+    return 0.7 * x / np.abs(x).max()
+
+
+MAKERS = {"scratch": scratch, "clink": clink, "crunch": crunch, "sparkle": sparkle, "crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
+GAIN = {"scratch": 0.85, "clink": 0.5, "crunch": 0.6, "sparkle": 0.45, "crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
 def build_track(events: list[dict], duration: float) -> np.ndarray:

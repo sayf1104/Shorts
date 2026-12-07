@@ -106,7 +106,7 @@ function planShots(sc) {
     if (!e.shot || e.t < sc.start || e.t >= sc.end) continue;
     const t0 = e.t - (e.lead || 0), t1 = t0 + (e.hold || 1.2);
     for (let k = shots.length - 1; k > 0; k--) if (shots[k].t >= t0 && shots[k].t < t1) shots.splice(k, 1);
-    shots.push({ t: t0, type: e.shot, target: null, hold: true });
+    shots.push({ t: t0, type: e.shot, target: null, hold: true, focus: e.focus, angle: e.angle });
     if (t1 < sc.end - 0.3) shots.push({ t: t1, type: "close", target: speaker || main });
   }
   if (sc.twist) {
@@ -140,7 +140,13 @@ function placeCamera(sc, t) {
   const dt = t - shot.t;
   let pos, look;
   const side = shot.side || 0;
-  if (shot.type === "wide" || !shot.target) {
+  if (shot.type === "insert" && WORLD.focus) {
+    // insert: close-up op een voorwerp uit het pack (bv. het blik). angle "top" = erin kijken, "front" = etiket lezen
+    const f = WORLD.focus(shot.focus, MODELS);
+    // front = etiket/voorkant, high = schuin van boven (kier van het deksel), top = erin kijken
+    const off = { front: [0.05, 0.28, 1.35], high: [0, 0.5, 0.95], top: [0, 0.75, 0.62] }[shot.angle || "top"];
+    pos = f.clone().add(new THREE.Vector3(...off)); look = f.clone().add(new THREE.Vector3(0, shot.angle === "top" ? -0.04 : 0.02, 0));
+  } else if (shot.type === "wide" || !shot.target) {
     const cx = sc.items.length ? sc.items.reduce((a, b) => a + b.x, 0) / sc.items.length : 0;
     const tall = sc.items.some((i) => i.kind === "char" && modelFor(i, t).height > 2);
     if (shot.type === "twist") { pos = new THREE.Vector3(cx, 1.3, 8.4); look = new THREE.Vector3(cx, 0.8, 0); }
@@ -198,7 +204,8 @@ function renderFrame(n) {
     const look = other ? Math.sign(other.x - it.x) * (sc.speaker !== it.id && sc.speaker !== "verteller" ? 0.8 : 0.5) : 0;
     const seed = { henk: 3, truus: 11, pepe: 7, lola: 13 }[it.id] || 5;
     const pose = (sc.cast_pose && sc.cast_pose[it.id]) || "stand";
-    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start, pose });
+    const hold = (sc.hold && sc.hold[it.id]) || null;   // voorwerp in de handen (bv. "tin", "cookie")
+    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start, pose, hold });
     // POOF: plat drukken, wolk, nieuwe vorm springt tevoorschijn
     const p = it.kind === "char" && poofOf(it.id);
     let s = 1;

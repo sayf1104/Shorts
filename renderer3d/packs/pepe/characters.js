@@ -108,13 +108,19 @@ export function buildPepe() {
                            browY: 0.2, mouthY: -0.24, mouthZ: 0.32, mouthW: 0.17 });
   head.add(face);
 
+  // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
+  const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
   const model = {
-    group, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
+    group, slot, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
       if (st.pose === "sit") root.position.y += 0.03;
       poseArms(armL, armR, st);
+      if (st.hold) {
+        const shake = st.emotion === "geschokt" ? Math.sin(st.t * 40) * 0.04 : 0;
+        armL.rotation.set(-1.15 + shake, 0, 0.62); armR.rotation.set(-1.15 - shake, 0, -0.62);
+      }
       head.position.y = 1.52 + (st.talking ? st.mouth * 0.025 : 0);
       head.rotation.z = st.talking ? Math.sin(st.t * 7) * 0.05 : 0;
       head.rotation.y = st.look * 0.25;
@@ -169,8 +175,12 @@ export function buildLola() {
   for (const s of [-1, 1]) face.add(mesh(rbox(0.06, 0.012, 0.01, 0.005), mat(0x1a120c), [s * 0.13, 0.1, 0.27], [1, 1, 1], [0, 0, s * 0.35]));
   head.add(face);
 
+  const slot = new THREE.Group(); slot.position.set(0, -0.56, 0.04); armR.add(slot);   // koekje in de rechterhand
+  const crumbs = new THREE.Group();
+  for (let k = 0; k < 6; k++) crumbs.add(mesh(sph(0.012, 8, 6), mat(0xd9a05b), [Math.sin(k * 2.4) * 0.07, -0.21 - (k % 3) * 0.02, 0.24 + Math.cos(k) * 0.01]));
+  crumbs.visible = false; head.add(crumbs);
   const model = {
-    group, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
+    group, slot, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
     update(st) {
       bodyMotion(root, st);
       // handen in de zij bij boos, anders zoals Pepe
@@ -178,6 +188,11 @@ export function buildLola() {
       if (st.emotion === "boos") {
         armL.rotation.set(0, 0, -0.9); armR.rotation.set(-0.6, 0, 2.4 + Math.sin(t * 14) * 0.2);   // vinger wijzen/zwaaien
       } else poseArms(armL, armR, st);
+      crumbs.visible = st.hold === "cookie";
+      if (st.hold === "cookie") {
+        armR.rotation.set(-1.9 + Math.sin(t * 2) * 0.05, 0, -0.45);       // koekje bij de mond
+        if (!st.talking) st = { ...st, mouth: 0.35 * Math.abs(Math.sin(t * 8)) };   // kauwen
+      }
       head.position.y = 1.76 + (st.talking ? st.mouth * 0.02 : 0);
       head.rotation.z = st.talking ? Math.sin(t * 6) * 0.05 : (st.emotion === "boos" ? 0.12 : 0);
       head.rotation.y = st.look * 0.25;

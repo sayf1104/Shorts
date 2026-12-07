@@ -106,9 +106,15 @@ def make_events(scenes: list, duration: float):
             ev.append({"t": sc["start"] + 0.02, "type": "impact"})
         kws = [w for w in sc["words"] if w["kw"]]
         # extra geluid/beeld op een keyword: "fx": [{"type": "crash", "kw": 0, "dt": 1.0}]
+        # "at": "start" = begin van de scène, "end" = einde van de zin; "mute": true = muziek weg vanaf dit moment
         for f in sc.get("fx", []):
-            at = (kws[f.get("kw", 0)]["start"] if kws else sc["speech_start"]) + f.get("dt", 0)
+            base = {"start": sc["start"], "end": sc["speech_end"]}.get(f.get("at"))
+            if base is None:
+                base = kws[f.get("kw", 0)]["start"] if kws else sc["speech_start"]
+            at = max(0.0, base + f.get("dt", 0))
             ev.append({**f, "t": round(at, 3)})
+            if f.get("mute"):
+                mutes.append((at, duration + 1))
         tf = sc.get("transform")  # {"who": "henk", "into": "pumpkin_henk"}: liegen = eten worden
         if tf:
             at = kws[0]["start"] if kws else sc["speech_start"]

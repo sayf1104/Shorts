@@ -29,7 +29,7 @@ Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- 
 | id | Naam | Uiterlijk | Stem Piper | Stem edge-tts |
 |---|---|---|---|---|
 | `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
-| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_MX-ald-medium, 0.8, pitch 1.07 | es-MX-JorgeNeural +6Hz |
+| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_ES-sharvard-medium (speaker 0 = M), 0.9, pitch 1.05 (sinds video 2: duidelijker dan es_MX-ald) | es-MX-JorgeNeural +6Hz |
 | `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_AR-daniela-high, 0.9 | es-MX-DaliaNeural |
 - Eén TTS-engine per kanaal: in de cloud is dat Piper (edge-tts geblokkeerd). Blijf bij Piper, tenzij de gebruiker
   besluit alles opnieuw met edge-tts te doen.
@@ -67,3 +67,12 @@ Instagram-bio (max 150):
 Problemas de todos los días, soluciones absurdas.
 Animación 3D · ¿Genio o desastre? 👇
 ```
+
+## Sinds video 2
+- Gag `tin`: blauw koekjesblik (eigen generiek ontwerp, géén merk), inhoud `hilos`/`galletas`, ducttape-etiket "COSTURA",
+  deksel `open`: `kw0|start|slow|true`, `glow` = schatgloed. Vasthouden: `"hold": {"pepe": "tin"}`, Lola eet: `"hold": {"lola": "cookie"}`.
+- `"background": "sala_noche"` = nacht (donker, maanlicht, alleen de lamp aan).
+- Insert-shot: fx `{"type": "cam", "shot": "insert", "focus": "tin|label", "angle": "front|high|top", "at": "start", "hold": 1.5}`.
+- Geluiden: `scratch` (plaatkras, met `"mute": true` stopt de muziek = onderbroken resultaat), `clink`, `crunch`, `sparkle`.
+- Formule die werkt: herkenbare gedeelde ervaring uit de Spaanstalige wereld als hook → Pepe's plan → opbouw (nacht, gloed,
+  sparkle) → plaatkras → twist die "verklaart" waarom iets overal zo is.

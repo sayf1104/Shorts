@@ -76,9 +76,10 @@
           "pitch": "+6Hz"
         },
         "piper": {
-          "model": "es_MX-ald-medium",
-          "length_scale": 0.8,
-          "pitch": 1.07
+          "model": "es_ES-sharvard-medium",
+          "speaker": 0,
+          "length_scale": 0.9,
+          "pitch": 1.05
         }
       }
     },

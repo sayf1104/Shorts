@@ -7,7 +7,7 @@
   {
     "id": 2,
     "file": "audio/scene_02.wav",
-    "engine": "piper:es_MX-ald-medium"
+    "engine": "piper:es_ES-sharvard-medium"
   },
   {
     "id": 3,
@@ -17,7 +17,7 @@
   {
     "id": 4,
     "file": "audio/scene_04.wav",
-    "engine": "piper:es_MX-ald-medium"
+    "engine": "piper:es_ES-sharvard-medium"
   },
   {
     "id": 5,
@@ -27,7 +27,7 @@
   {
     "id": 6,
     "file": "audio/scene_06.wav",
-    "engine": "piper:es_MX-ald-medium"
+    "engine": "piper:es_ES-sharvard-medium"
   },
   {
     "id": 7,

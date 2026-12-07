@@ -46,6 +46,7 @@ function backWall(scene) {
 // buitenkant: lucht, gras, het roze huis van de buurman (met raam)
 function outside(scene) {
   const sky = mesh(new THREE.PlaneGeometry(40, 20), new THREE.MeshBasicMaterial({ map: skyTexture() }), [0, 6, -16]);
+  LIGHT.sky = sky.material;
   sky.castShadow = sky.receiveShadow = false; scene.add(sky);
   scene.add(mesh(new THREE.PlaneGeometry(40, 14), mat(0x7cc35a, { roughness: 1 }), [0, -0.3, -9], [1, 1, 1], [-Math.PI / 2, 0, 0]));
   const h = new THREE.Group(); h.position.set(-2.4, 0, -9); scene.add(h);
@@ -110,6 +111,7 @@ function decor(scene) {
 
 // ---------- ventilator + afstandsbediening (gag "fan_remote") ----------
 const fanParts = {};
+const LIGHT = {};
 function ceilingFan(scene) {
   const { x, y, z } = ROOM.fan;
   const g = new THREE.Group(); g.position.set(x, y, z); scene.add(g);
@@ -221,6 +223,7 @@ export function buildWorld(scene) {
   const fill = new THREE.DirectionalLight(0xcfe6ff, 0.55); fill.position.set(-4, 3, 5);
   const lamp = new THREE.PointLight(0xffc77a, 6, 6, 1.6); lamp.position.set(-2.3, 1.8, -1.6);
   scene.add(hemi, key, fill, lamp);
+  Object.assign(LIGHT, { scene, hemi, key, fill, lamp });
 
   const { backZ, ceilY } = ROOM;
   // houten vloer in planken
@@ -232,13 +235,16 @@ export function buildWorld(scene) {
   scene.add(sofa(), coffeeTable());
   decor(scene);
   buildGag(scene);
+  buildTin(scene);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); };
 
-export function updateWorld({ t, tl }) {
+export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
+  applyNight(sc);
+  updateTin(t, sc, models);
   const gag = tl.gag === "fan_remote";
   const rot = plan.phiAt(t);
   fanParts.rotor.rotation.y = -rot;
@@ -286,3 +292,176 @@ export function updateWorld({ t, tl }) {
 }
 
 export const SET_PROPS = {};
+
+// =====================================================================
+//  NACHT ("background": "sala_noche"): donker, blauw maanlicht, alleen de staande lamp aan
+// =====================================================================
+function applyNight(sc) {
+  const night = sc.background === "sala_noche";
+  const L = LIGHT;
+  L.hemi.intensity = night ? 0.14 : 1.5; L.hemi.color.set(night ? 0x6070b0 : 0xfff4e0);
+  L.key.intensity = night ? 0.32 : 2.4; L.key.color.set(night ? 0x7f95ff : 0xfff0d6);
+  L.fill.intensity = night ? 0.12 : 0.55;
+  L.lamp.intensity = night ? 9 : 6;
+  L.sky.color.set(night ? 0x1a2150 : 0xffffff);
+  L.scene.background.set(night ? 0x141a38 : 0xffd6b0);
+}
+
+// =====================================================================
+//  HET BLAUWE KOEKJESBLIK (generiek ontwerp, geen merk). Inhoud: "hilos" (naaigerei) of "galletas".
+//  Scèneveld "tin": {"contents": "hilos|galletas", "label": true, "open": "kw0|start|slow|true", "dt": 0, "glow": true}
+//  Vastgehouden met "hold": {"pepe": "tin"}; Lola eet met "hold": {"lola": "cookie"}.
+// =====================================================================
+const TIN = {};
+function canvasTex(w, h, draw) {
+  const c = document.createElement("canvas"); c.width = w; c.height = h;
+  draw(c.getContext("2d"), w, h);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  return tex;
+}
+const TIN_BLUE = "#1d4f9c";
+function lidTexture() {
+  return canvasTex(512, 512, (g, w) => {
+    g.fillStyle = TIN_BLUE; g.fillRect(0, 0, w, w);
+    g.strokeStyle = "#ffffff"; g.fillStyle = "#ffffff"; g.lineWidth = 7;
+    g.beginPath(); g.arc(256, 256, 236, 0, Math.PI * 2); g.stroke();
+    g.beginPath(); g.arc(256, 256, 214, 0, Math.PI * 2); g.lineWidth = 3; g.stroke();
+    for (let k = 0; k < 16; k++) {           // krullen langs de rand
+      const a = (k / 16) * Math.PI * 2, x = 256 + Math.cos(a) * 180, y = 256 + Math.sin(a) * 180;
+      g.lineWidth = 5; g.beginPath(); g.arc(x, y, 18, a, a + Math.PI * 1.5); g.stroke();
+      g.beginPath(); g.arc(256 + Math.cos(a + 0.2) * 150, 256 + Math.sin(a + 0.2) * 150, 5, 0, Math.PI * 2); g.fill();
+    }
+    for (let k = 0; k < 8; k++) {            // rozet in het midden
+      g.save(); g.translate(256, 256); g.rotate((k / 8) * Math.PI * 2);
+      g.beginPath(); g.ellipse(0, -55, 18, 45, 0, 0, Math.PI * 2); g.lineWidth = 5; g.stroke(); g.restore();
+    }
+    g.beginPath(); g.arc(256, 256, 22, 0, Math.PI * 2); g.fill();
+  });
+}
+function sideTexture() {
+  return canvasTex(1024, 128, (g, w, h) => {
+    g.fillStyle = TIN_BLUE; g.fillRect(0, 0, w, h);
+    g.strokeStyle = "#ffffff"; g.fillStyle = "#ffffff"; g.lineWidth = 5;
+    g.fillRect(0, 10, w, 5); g.fillRect(0, h - 15, w, 5);
+    for (let x = 32; x < w; x += 64) { g.beginPath(); g.arc(x, h / 2, 16, 0, Math.PI * 2); g.stroke(); g.beginPath(); g.arc(x + 32, h / 2, 4, 0, Math.PI * 2); g.fill(); }
+  });
+}
+function labelTexture() {   // ducttape met stift: "COSTURA"
+  return canvasTex(512, 160, (g, w, h) => {
+    g.fillStyle = "#c9ced4"; g.fillRect(0, 0, w, h);
+    g.globalAlpha = 0.18; g.fillStyle = "#ffffff";
+    for (let y = 6; y < h; y += 12) g.fillRect(0, y, w, 3);
+    g.globalAlpha = 1; g.fillStyle = "#16120e";
+    g.font = "118px 'Luckiest Guy', 'Fredoka', sans-serif"; g.textAlign = "center"; g.textBaseline = "middle";
+    g.save(); g.translate(w / 2, h / 2 + 8); g.rotate(-0.04); g.fillText("COSTURA", 0, 0); g.restore();
+  });
+}
+
+function buildTin(scene) {
+  const R = 0.2, Ht = 0.13;
+  const tin = new THREE.Group(); tin.visible = false; scene.add(tin);
+  const metal = (o = {}) => new THREE.MeshStandardMaterial({ roughness: 0.32, metalness: 0.35, ...o });
+  const gold = mat(0xe0b44c, { metalness: 0.8, roughness: 0.28 });
+  const blue = metal({ color: 0x1d4f9c });
+  tin.add(mesh(new THREE.CylinderGeometry(R, R, Ht, 64, 1, true), metal({ map: sideTexture(), side: THREE.DoubleSide }), [0, Ht / 2, 0]));
+  tin.add(mesh(new THREE.CylinderGeometry(R, R, 0.01, 64), blue, [0, 0.005, 0]));
+  tin.add(mesh(new THREE.CylinderGeometry(R * 0.985, R * 0.985, 0.006, 64), mat(0xd8dde3, { metalness: 0.7, roughness: 0.3 }), [0, 0.02, 0]));   // binnenbodem
+  tin.add(mesh(new THREE.TorusGeometry(R, 0.008, 8, 64), gold, [0, Ht, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+  // deksel scharniert aan de achterkant
+  const hinge = new THREE.Group(); hinge.position.set(0, Ht, -R); tin.add(hinge);
+  const lid = new THREE.Group(); lid.position.set(0, 0, R); hinge.add(lid);
+  lid.add(mesh(new THREE.CylinderGeometry(R + 0.008, R + 0.008, 0.035, 64, 1, true), metal({ color: 0x1d4f9c, side: THREE.DoubleSide }), [0, 0.012, 0]));
+  const top = mesh(new THREE.CircleGeometry(R + 0.008, 64), metal({ map: lidTexture() }), [0, 0.03, 0], [1, 1, 1], [-Math.PI / 2, 0, 0]);
+  lid.add(top);
+  lid.add(mesh(new THREE.CircleGeometry(R + 0.006, 64), mat(0xd8dde3, { metalness: 0.7, roughness: 0.3, side: THREE.DoubleSide }), [0, -0.004, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+  lid.add(mesh(new THREE.TorusGeometry(R + 0.008, 0.009, 8, 64), gold, [0, 0.03, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+
+  // inhoud 1: naaigerei (klosjes garen, tomaat-speldenkussen, knopen, meetlint)
+  const hilos = new THREE.Group(); hilos.position.y = 0.02; tin.add(hilos);
+  const spool = (x, z, col, ry) => {
+    const g = new THREE.Group(); g.position.set(x, 0.035, z); g.rotation.set(Math.PI / 2, 0, ry);
+    g.add(mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.065, 20), mat(col, { roughness: 0.85 })));
+    for (const y of [-0.036, 0.036]) g.add(mesh(new THREE.CylinderGeometry(0.038, 0.038, 0.008, 20), mat(0xe8d2a8, { roughness: 0.7 }), [0, y, 0]));
+    hilos.add(g);
+  };
+  [[-0.09, -0.07, 0xe63946, 0.3], [0.0, -0.11, 0xffd166, -0.2], [0.1, -0.05, 0x2a9d8f, 0.9], [-0.11, 0.05, 0x9b5de5, -0.6], [0.07, 0.09, 0xffffff, 0.2]]
+    .forEach(([x, z, c, r]) => spool(x, z, c, r));
+  hilos.add(mesh(new THREE.SphereGeometry(0.055, 24, 16), mat(0xd62828, { roughness: 0.6 }), [0.0, 0.05, 0.03], [1, 0.8, 1]));          // tomaat
+  hilos.add(mesh(new THREE.ConeGeometry(0.03, 0.02, 6), mat(0x2d6a4f), [0.0, 0.095, 0.03]));
+  for (let k = 0; k < 5; k++) {
+    const a = k * 1.3;
+    hilos.add(mesh(new THREE.SphereGeometry(0.008, 10, 8), mat([0xffd166, 0x4cc9f0, 0xffffff, 0x06d6a0, 0xf72585][k], { roughness: 0.3 }), [Math.cos(a) * 0.04, 0.1, 0.03 + Math.sin(a) * 0.04]));
+    hilos.add(mesh(new THREE.CylinderGeometry(0.0025, 0.0025, 0.05, 6), mat(0xdddddd, { metalness: 0.9, roughness: 0.2 }), [Math.cos(a) * 0.03, 0.08, 0.03 + Math.sin(a) * 0.03], [1, 1, 1], [Math.sin(a) * 0.5, 0, Math.cos(a) * 0.5]));
+  }
+  for (let k = 0; k < 6; k++) hilos.add(mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.008, 16), mat([0xf4a261, 0x264653, 0xe9c46a, 0xffffff, 0xe76f51, 0x8ecae6][k], { roughness: 0.4 }), [-0.04 + (k % 3) * 0.05, 0.075 + (k % 2) * 0.005, 0.12 - Math.floor(k / 3) * 0.04], [1, 1, 1], [0.2 * k, 0, 0.15]));
+  hilos.add(mesh(new THREE.TorusGeometry(0.035, 0.012, 8, 24), mat(0xffd60a, { roughness: 0.5 }), [0.12, 0.03, 0.06], [1, 1, 1], [Math.PI / 2, 0, 0]));
+
+  // inhoud 2: koekjes in papieren cupjes
+  const galletas = new THREE.Group(); galletas.position.y = 0.02; tin.add(galletas);
+  const cookie = (x, z, kind) => {
+    const g = new THREE.Group(); g.position.set(x, 0.035, z);
+    g.add(mesh(new THREE.CylinderGeometry(0.05, 0.042, 0.03, 24, 1, true), mat(0xffffff, { roughness: 0.9, side: THREE.DoubleSide })));
+    if (kind === 0) {
+      g.add(mesh(new THREE.CylinderGeometry(0.043, 0.045, 0.022, 28), mat(0xe2a957, { roughness: 0.75 }), [0, 0.012, 0]));
+      for (let k = 0; k < 7; k++) g.add(mesh(new THREE.SphereGeometry(0.004, 6, 4), mat(0xffffff, { roughness: 0.3 }), [Math.cos(k) * 0.025, 0.024, Math.sin(k * 1.7) * 0.025]));
+    } else {
+      for (const s of [-1, 1]) g.add(mesh(new THREE.TorusGeometry(0.022, 0.009, 10, 24), mat(0xd18f3f, { roughness: 0.7 }), [s * 0.015, 0.02, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+    }
+    galletas.add(g);
+  };
+  [[-0.1, -0.06, 0], [0.0, -0.11, 1], [0.1, -0.06, 0], [-0.1, 0.06, 1], [0.0, 0.0, 0], [0.1, 0.06, 1], [0.0, 0.12, 0]].forEach(([x, z, k]) => cookie(x, z, k));
+
+  // etiket van ducttape aan de voorkant (tekst wordt pas getekend als het lettertype geladen is)
+  const label = mesh(new THREE.PlaneGeometry(0.27, 0.085), mat(0xc9ced4, { roughness: 0.5, metalness: 0.3 }), [0, 0.07, R + 0.004], [1, 1, 1], [0, 0, -0.04]);
+  label.castShadow = false; tin.add(label);
+  // schatglans uit het kiertje
+  const glow = new THREE.PointLight(0xffc24a, 0, 1.6, 1.5); glow.position.set(0, 0.2, 0.05); tin.add(glow);
+  const glowDisc = mesh(new THREE.CircleGeometry(R * 0.95, 48), new THREE.MeshBasicMaterial({ color: 0xffd36b, transparent: true, opacity: 0 }), [0, Ht - 0.004, 0], [1, 1, 1], [-Math.PI / 2, 0, 0]);
+  glowDisc.castShadow = false; tin.add(glowDisc);
+  Object.assign(TIN, { tin, hinge, hilos, galletas, label, glow, glowDisc });
+
+  // koekje met een hap eruit, voor Lola
+  const c = new THREE.Group();
+  c.add(mesh(new THREE.CylinderGeometry(0.055, 0.057, 0.022, 32, 1, false, 0.5, Math.PI * 2 - 1.0), mat(0xe2a957, { roughness: 0.75 }), [0, 0, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+  for (let k = 0; k < 6; k++) c.add(mesh(new THREE.SphereGeometry(0.005, 6, 4), mat(0xffffff), [Math.cos(k * 1.9) * 0.03, Math.sin(k * 1.9) * 0.03, 0.012]));
+  c.visible = false; scene.add(c);
+  TIN.cookie = c;
+}
+
+function sceneKw0(sc) { const w = sc.words.find((x) => x.kw); return w ? w.start : sc.speech_start; }
+
+function updateTin(t, sc, models) {
+  const { tin, hinge, hilos, galletas, label, glow, glowDisc, cookie } = TIN;
+  if (label && !label.userData.done && document.fonts && document.fonts.check("40px 'Luckiest Guy'")) {
+    label.material = new THREE.MeshStandardMaterial({ map: labelTexture(), roughness: 0.55, metalness: 0.25 });
+    label.userData.done = true;
+  }
+  const held = sc.hold && sc.hold.pepe === "tin" && models.pepe;
+  tin.visible = !!held;
+  if (held && tin.parent !== models.pepe.slot) models.pepe.slot.add(tin);
+  const st = sc.tin || {};
+  hilos.visible = (st.contents || "hilos") === "hilos";
+  galletas.visible = st.contents === "galletas";
+  label.visible = !!st.label;
+  let open = 0, gl = 0;
+  const t0 = (st.open === "start" ? sc.start + 0.05 : sceneKw0(sc)) + (st.dt || 0);
+  if (st.open === true) open = 1;
+  else if (st.open === "kw0" || st.open === "start") open = easeOutBack(clamp((t - t0) / 0.35, 0, 1));
+  else if (st.open === "slow") open = 0.13 * clamp((t - t0) / Math.max(0.5, sc.end - t0), 0, 1) ** 1.5;
+  if (st.glow) gl = st.open === "slow" ? clamp((t - t0) / 0.6, 0, 1) : 1;
+  hinge.rotation.x = -1.95 * open;
+  glow.intensity = gl * (2.2 + 0.4 * Math.sin(t * 13));
+  glowDisc.material.opacity = gl * 0.95;
+  glowDisc.visible = gl > 0.01;
+  // Lola's koekje
+  const eat = sc.hold && sc.hold.lola === "cookie" && models.lola;
+  cookie.visible = !!eat;
+  if (eat && cookie.parent !== models.lola.slot) models.lola.slot.add(cookie);
+}
+
+export function focus(name, models) {
+  const v = new THREE.Vector3();
+  if (name === "label") return TIN.label.getWorldPosition(v);
+  TIN.tin.getWorldPosition(v);
+  return v.add(new THREE.Vector3(0, 0.08, 0));
+}

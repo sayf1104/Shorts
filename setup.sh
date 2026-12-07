@@ -18,7 +18,7 @@ fi
 mkdir -p models
 echo "== Piper-stemmen (fallback-TTS, lokaal)"
 for v in en_US-ryan-high en_GB-northern_english_male-medium en_GB-jenny_dioco-medium en_US-kristin-medium \
-         es_MX-claude-high es_MX-ald-medium es_AR-daniela-high; do
+         es_MX-claude-high es_ES-sharvard-medium es_AR-daniela-high; do
   if [ ! -f "models/vits-piper-$v/$v.onnx" ]; then
     curl -fsSL "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-$v.tar.bz2" | tar xj -C models
     echo "   $v"

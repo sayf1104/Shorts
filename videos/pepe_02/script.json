@@ -1,0 +1,298 @@
+{
+  "video_id": "pepe_02",
+  "channel": "pepe_parche",
+  "title": "La lata azul",
+  "headline": "¿POR QUÉ NUNCA HAY GALLETAS?",
+  "topic": "La lata azul de galletas que siempre tiene hilos: Pepe esconde sus galletas en una lata de costura",
+  "renderer": "3d",
+  "series": "Lo Arreglo Yo #2",
+  "music": {
+    "mood": "playful"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Todas las casas tienen esta lata azul. Y *nunca* hay galletas.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "hilos"
+      },
+      "camera": "punch",
+      "fx": [
+        {
+          "type": "cam",
+          "at": "start",
+          "shot": "insert",
+          "angle": "front",
+          "focus": "tin",
+          "hold": 1.7
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "pepe",
+      "emotion": "geschokt",
+      "text": "¡Galletas! ¿*Hilos*? ¡¿Otra vez?!",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "hilos",
+        "open": "kw0",
+        "dt": -0.25
+      },
+      "fx": [
+        {
+          "type": "clink",
+          "kw": 0,
+          "dt": -0.25
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.2,
+          "shot": "insert",
+          "angle": "top",
+          "focus": "tin",
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "pepe",
+      "emotion": "sluw",
+      "text": "Tranquilo, Pepe. Tengo un plan *perfecto*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      }
+    },
+    {
+      "id": 4,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Escondió sus galletas en una lata que dice... *COSTURA*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "sluw"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "galletas",
+        "label": true
+      },
+      "fx": [
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.15,
+          "shot": "insert",
+          "angle": "front",
+          "focus": "label",
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "Nadie abre la lata de costura. ¡*Nadie*!",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "galletas",
+        "label": true
+      }
+    },
+    {
+      "id": 6,
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "Esa noche, Pepe fue por su *premio*.",
+      "background": "sala_noche",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "hilos",
+        "label": true,
+        "open": "slow",
+        "glow": true
+      },
+      "fx": [
+        {
+          "type": "sparkle",
+          "kw": 0,
+          "dt": 0.05
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": 0.1,
+          "shot": "insert",
+          "angle": "high",
+          "focus": "tin",
+          "hold": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "pepe",
+      "emotion": "geschokt",
+      "text": "¿*Hilos*? ¿Otra vez?",
+      "background": "sala_noche",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "hold": {
+        "pepe": "tin"
+      },
+      "tin": {
+        "contents": "hilos",
+        "label": true,
+        "open": "start"
+      },
+      "fx": [
+        {
+          "type": "scratch",
+          "at": "start",
+          "mute": true
+        },
+        {
+          "type": "cam",
+          "at": "start",
+          "shot": "insert",
+          "angle": "top",
+          "focus": "tin",
+          "hold": 0.75
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "lola",
+      "emotion": "blij",
+      "text": "Perdón, mi amor. Se me cayó un *botón*.",
+      "background": "sala_noche",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "geschokt"
+      },
+      "hold": {
+        "pepe": "tin",
+        "lola": "cookie"
+      },
+      "tin": {
+        "contents": "hilos",
+        "label": true,
+        "open": true
+      },
+      "fx": [
+        {
+          "type": "crunch",
+          "at": "end",
+          "dt": 0.05
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Y así nació cada lata de costura del *mundo*.",
+      "background": "sala_noche",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "verdrietig",
+        "lola": "blij"
+      },
+      "hold": {
+        "pepe": "tin",
+        "lola": "cookie"
+      },
+      "tin": {
+        "contents": "hilos",
+        "label": true,
+        "open": true
+      },
+      "twist": true
+    }
+  ],
+  "cover_time": 11.0
+}
