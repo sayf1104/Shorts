@@ -268,6 +268,7 @@ function renderFrame(n) {
       ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
       ${headline(t)}
       ${subtitle(sc, t, subY)}
+      ${callToAction(t)}
       ${progressBar(t)}
       ${flash > 0.01 ? `<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>` : ""}
     </svg>`;

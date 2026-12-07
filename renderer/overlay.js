@@ -40,6 +40,34 @@ function headline(t) {
   </g>`;
 }
 
+// Vraag aan de kijker aan het eind ("cta" in script.json): verschijnt na de laatste zin, blijft tot het eind.
+// Geen emoji (Chromium heeft hier geen kleuren-emojifont): de pijl is getekend. Valt binnen de veilige zone (x<940, y<1500).
+function callToAction(t) {
+  if (!TL.cta || TL.cover || t < TL.cta_start) return "";
+  const d = t - TL.cta_start;
+  const p = easeOutBack(clamp(d / 0.35, 0, 1));
+  const lines = TL.cta.toUpperCase().split("|");
+  const size = Math.min(118, 760 / (Math.max(...lines.map((l) => l.length)) * 0.6));
+  const lh = size * 1.08, h = lines.length * lh + 70, w = 860;
+  const wob = Math.sin(t * 5) * 1.5;
+  const bounce = Math.abs(Math.sin(t * 6)) * 26;
+  const y0 = 1120;
+  let txt = "";
+  lines.forEach((l, i) => {
+    const y = -h / 2 + 35 + lh * (i + 0.5) + size * 0.08;
+    txt += `<text x="0" y="${ov1(y)}" text-anchor="middle" dominant-baseline="middle" font-family="Luckiest Guy" font-size="${ov1(size)}"
+      fill="${i % 2 ? "#FF3B3B" : "#111"}">${l}</text>`;
+  });
+  return `<g transform="translate(470 ${y0}) rotate(${ov1(-3 + wob)}) scale(${p.toFixed(3)})">
+      <rect x="${-w / 2 + 10}" y="${ov1(-h / 2 + 14)}" width="${w}" height="${ov1(h)}" rx="34" fill="#000" opacity="0.4"/>
+      <rect x="${-w / 2}" y="${ov1(-h / 2)}" width="${w}" height="${ov1(h)}" rx="34" fill="#FFD60A" stroke="${OV}" stroke-width="10"/>
+      ${txt}
+    </g>
+    <g transform="translate(470 ${ov1(y0 + h / 2 + 70 + bounce)}) scale(${p.toFixed(3)})">
+      <path d="M-34 -60 L34 -60 L34 0 L78 0 L0 84 L-78 0 L-34 0Z" fill="#fff" stroke="${OV}" stroke-width="10" stroke-linejoin="round"/>
+    </g>`;
+}
+
 function progressBar(t) {
   if (TL.cover) return "";
   const u = clamp(t / TL.duration, 0, 1);

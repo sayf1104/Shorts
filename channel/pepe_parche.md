@@ -76,3 +76,6 @@ Animación 3D · ¿Genio o desastre? 👇
 - Geluiden: `scratch` (plaatkras, met `"mute": true` stopt de muziek = onderbroken resultaat), `clink`, `crunch`, `sparkle`.
 - Formule die werkt: herkenbare gedeelde ervaring uit de Spaanstalige wereld als hook → Pepe's plan → opbouw (nacht, gloed,
   sparkle) → plaatkras → twist die "verklaart" waarom iets overal zo is.
+- **Vraag aan de kijker aan het eind (standaard sinds video 2):** `"cta": "¿Qué hay en|tu lata?|¡Comenta!"` in script.json
+  (`|` = nieuwe regel). Geel blok + stuiterende pijl na de laatste zin; uitloop wordt dan 3,0 s. Kies een vraag over de kijker
+  zelf of een vraag waar mensen het oneens over zijn (video 1 kreeg 0 reacties zonder vraag).

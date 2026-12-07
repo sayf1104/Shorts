@@ -49,7 +49,8 @@ def build_timeline(video_dir: Path) -> dict:
     fmt = channel["channel"]["format"]
     fps = fmt["fps"]
 
-    tail = script.get("tail", TAIL)  # bv. langer bij een eindgag (vork)
+    # uitloop na de laatste zin; langer bij een eindgag (vork) of een vraag aan de kijker ("cta")
+    tail = script.get("tail", 3.0 if script.get("cta") else TAIL)
     parts, scenes, t = [np.zeros(int(LEAD_IN * SR))], [], LEAD_IN
     for i, sc in enumerate(script["scenes"]):
         a = read_wav(video_dir / "audio" / f"scene_{sc['id']:02d}.wav")
@@ -86,6 +87,7 @@ def build_timeline(video_dir: Path) -> dict:
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
           "renderer": script.get("renderer", "2d"), "ending": script.get("ending"),
           "pack": channel["channel"].get("pack", "dorp"), "gag": script.get("gag"),
+          "cta": script.get("cta"), "cta_start": round(scenes[-1]["speech_end"] + 0.9, 3),
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
           "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
