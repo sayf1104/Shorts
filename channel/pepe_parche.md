@@ -30,7 +30,7 @@ Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- 
 |---|---|---|---|---|
 | `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
 | `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_ES-sharvard-medium (speaker 0 = M), 0.9, pitch 1.05 (sinds video 2: duidelijker dan es_MX-ald) | es-MX-JorgeNeural +6Hz |
-| `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_AR-daniela-high, 0.9 | es-MX-DaliaNeural |
+| `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_ES-sharvard-medium (speaker 1 = F), 0.92 (sinds video 3; es_AR-daniela was onverstaanbaar bij 'llegó', 'helado') | es-MX-DaliaNeural |
 - Eén TTS-engine per kanaal: in de cloud is dat Piper (edge-tts geblokkeerd). Blijf bij Piper, tenzij de gebruiker
   besluit alles opnieuw met edge-tts te doen.
 - Pepe zit meestal op de bank: `"cast_pose": {"pepe": "sit"}`, `"cast_x": {"pepe": 0, "lola": 1.6}`.
@@ -79,3 +79,10 @@ Animación 3D · ¿Genio o desastre? 👇
 - **Vraag aan de kijker aan het eind (standaard sinds video 2):** `"cta": "¿Qué hay en|tu lata?|¡Comenta!"` in script.json
   (`|` = nieuwe regel). Geel blok + stuiterende pijl na de laatste zin; uitloop wordt dan 3,0 s. Kies een vraag over de kijker
   zelf of een vraag waar mensen het oneens over zijn (video 1 kreeg 0 reacties zonder vraag).
+
+## Sinds video 3
+- Gag `plastic`: scène met `"wrap": true` pakt bank, tafel, lamp en plant in op het eerste keyword (krimpt strak, `crinkle`).
+  Koffievlek op de bank; `"cast_pose": {"pepe": "stuck"}` = vastgeplakt (probeert op te staan, `squelch`);
+  `"age": {"pepe": "old"}` = witte baard + spinnenwebben; `"hold": {"lola": "icecream"}`.
+- `"background": "sala_calor"` + `"hot": true` = hittegolf (oranje licht, zweetdruppels, trillende lucht, thermometer 40°). `jingle` = eigen ijscodeuntje.
+- Lola heeft sinds video 3 de stem es_ES-sharvard F (video 2 is daarmee ook opnieuw gerenderd; video 1 staat al online met de oude stem).

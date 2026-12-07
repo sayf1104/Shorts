@@ -205,7 +205,8 @@ function renderFrame(n) {
     const seed = { henk: 3, truus: 11, pepe: 7, lola: 13 }[it.id] || 5;
     const pose = (sc.cast_pose && sc.cast_pose[it.id]) || "stand";
     const hold = (sc.hold && sc.hold[it.id]) || null;   // voorwerp in de handen (bv. "tin", "cookie")
-    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start, pose, hold });
+    const age = (sc.age && sc.age[it.id]) || null;
+    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start, pose, hold, age });
     // POOF: plat drukken, wolk, nieuwe vorm springt tevoorschijn
     const p = it.kind === "char" && poofOf(it.id);
     let s = 1;
@@ -229,7 +230,10 @@ function renderFrame(n) {
     const hw = headWorld(it, t);
     const [hx, hy, hz] = project(hw);
     const [, ty] = project(hw.clone().add(new THREE.Vector3(0, 0.4, 0)));
-    if (hz < 1 && isFinite(hx) && isFinite(hy) && isFinite(ty) && it.kind === "char") fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
+    if (hz < 1 && isFinite(hx) && isFinite(hy) && isFinite(ty) && it.kind === "char") {
+      fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
+      if (sc.hot) fx += sweatFx(hx, hy, t, clamp((hy - ty) / 150, 0.3, 2.5), seed);   // hitte: zweetdruppels
+    }
   }
   if (!TLd.events.some((e) => e.type === "poof" && t - e.t >= 0 && t - e.t < 0.7)) puffs.forEach((pf) => (pf.visible = false));
 
@@ -261,6 +265,7 @@ function renderFrame(n) {
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       ${fx}
       ${TLd.style.ambient === "none" ? "" : particles(TLd.style.ambient === "night", t)}
+      ${sc.hot ? heatHaze(t) : ""}
       ${speedLines(lines * 0.85, t)}
       <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.3"/></radialGradient>
       <rect width="${W}" height="${H}" fill="url(#vig)"/>

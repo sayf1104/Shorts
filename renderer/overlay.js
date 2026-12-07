@@ -149,6 +149,38 @@ function emotionFx(emotion, x, y, t, since, scale) {
   return "";
 }
 
+// hitte: zweetdruppels die van het hoofd vliegen en vallen
+function sweatFx(x, y, t, scale, seed) {
+  let s = "";
+  for (let k = 0; k < 4; k++) {
+    const ph = ((t * 1.3 + k / 4 + seed * 0.1) % 1), side = k % 2 ? 1 : -1;
+    const dx = side * (120 + ph * 90), dy = -110 + ph * ph * 260;
+    s += `<path transform="translate(${ov1(dx)} ${ov1(dy)}) rotate(${side * 25}) scale(${(1 - ph * 0.3).toFixed(2)})" d="M0 -26 Q16 0 0 14 Q-16 0 0 -26Z"
+      fill="#8ED8FF" stroke="${OV}" stroke-width="5" opacity="${(1 - ph).toFixed(2)}"/>`;
+  }
+  return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})">${s}</g>`;
+}
+
+// hitte: oranje gloed + trillende lucht + zon-thermometer
+function heatHaze(t) {
+  let s = `<rect width="${OW}" height="${OH}" fill="#FF8A2B" opacity="0.13"/>`;
+  for (let k = 0; k < 7; k++) {
+    const y = 420 + k * 170 + Math.sin(t * 2 + k) * 20;
+    let d = `M0 ${y}`;
+    for (let x = 0; x <= OW; x += 60) d += ` Q${x + 30} ${ov1(y + Math.sin(t * 6 + x * 0.02 + k) * 14)} ${x + 60} ${y}`;
+    s += `<path d="${d}" stroke="#fff" stroke-width="5" fill="none" opacity="0.13"/>`;
+  }
+  const g = 0.75 + 0.25 * Math.sin(t * 8);
+  s += `<g transform="translate(150 560) rotate(-8)">
+    <circle cx="0" cy="0" r="${ov1(70 * g + 40)}" fill="#FFD60A" opacity="0.25"/>
+    <rect x="-34" y="-170" width="68" height="230" rx="34" fill="#fff" stroke="${OV}" stroke-width="9"/>
+    <rect x="-16" y="-150" width="32" height="200" rx="16" fill="#FF3B3B"/>
+    <circle cx="0" cy="70" r="52" fill="#FF3B3B" stroke="${OV}" stroke-width="9"/>
+    <text x="80" y="-60" font-family="Luckiest Guy" font-size="96" fill="#FF3B3B" stroke="${OV}" stroke-width="12" paint-order="stroke">40°</text>
+  </g>`;
+  return s;
+}
+
 function particles(night, t) {
   let s = "";
   for (let k = 0; k < (night ? 18 : 10); k++) {

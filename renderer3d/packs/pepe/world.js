@@ -96,13 +96,15 @@ function decor(scene) {
   frame(2.05, 1.75, 0.5, 0.65, (x, y) => scene.add(mesh(new THREE.CircleGeometry(0.13, 24), mat(0xffb703), [x, y + 0.05, z + 0.08])));
   // staande lamp links, plant rechts
   const lx = -2.3;
-  scene.add(mesh(new THREE.CylinderGeometry(0.2, 0.22, 0.04, 24), mat(0x333333), [lx, 0.02, -1.8]));
-  scene.add(mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.7, 10), mat(0x333333, { metalness: 0.5 }), [lx, 0.87, -1.8]));
-  scene.add(mesh(new THREE.CylinderGeometry(0.18, 0.3, 0.36, 24, 1, true), mat(0xfff1c9, { emissive: 0xffd27a, emissiveIntensity: 0.5, side: THREE.DoubleSide }), [lx, 1.8, -1.8]));
-  scene.add(mesh(new THREE.CylinderGeometry(0.2, 0.15, 0.36, 20), mat(P.pot, { roughness: 0.6 }), [2.35, 0.18, -1.9]));
+  const lampG = new THREE.Group(), plantG = new THREE.Group(); scene.add(lampG, plantG);
+  GROUPS.lamp = lampG; GROUPS.plant = plantG;
+  lampG.add(mesh(new THREE.CylinderGeometry(0.2, 0.22, 0.04, 24), mat(0x333333), [lx, 0.02, -1.8]));
+  lampG.add(mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.7, 10), mat(0x333333, { metalness: 0.5 }), [lx, 0.87, -1.8]));
+  lampG.add(mesh(new THREE.CylinderGeometry(0.18, 0.3, 0.36, 24, 1, true), mat(0xfff1c9, { emissive: 0xffd27a, emissiveIntensity: 0.5, side: THREE.DoubleSide }), [lx, 1.8, -1.8]));
+  plantG.add(mesh(new THREE.CylinderGeometry(0.2, 0.15, 0.36, 20), mat(P.pot, { roughness: 0.6 }), [2.35, 0.18, -1.9]));
   for (let k = 0; k < 7; k++) {
     const a = k * 0.9;
-    scene.add(mesh(new THREE.SphereGeometry(0.22, 16, 12), mat(k % 2 ? P.plant : 0x3d8b40, { roughness: 0.8 }), [2.35 + Math.sin(a) * 0.18, 0.55 + (k % 3) * 0.16, -1.9 + Math.cos(a) * 0.14], [0.7, 1.3, 0.7]));
+    plantG.add(mesh(new THREE.SphereGeometry(0.22, 16, 12), mat(k % 2 ? P.plant : 0x3d8b40, { roughness: 0.8 }), [2.35 + Math.sin(a) * 0.18, 0.55 + (k % 3) * 0.16, -1.9 + Math.cos(a) * 0.14], [0.7, 1.3, 0.7]));
   }
   // vloerkleed
   scene.add(mesh(new THREE.CircleGeometry(1.9, 48), mat(P.rug, { roughness: 1 }), [0, 0.008, 0.7], [1.2, 1, 1], [-Math.PI / 2, 0, 0]));
@@ -112,6 +114,7 @@ function decor(scene) {
 // ---------- ventilator + afstandsbediening (gag "fan_remote") ----------
 const fanParts = {};
 const LIGHT = {};
+const GROUPS = {};   // sofa, table, lamp, plant: om in te pakken (gag "plastic")
 function ceilingFan(scene) {
   const { x, y, z } = ROOM.fan;
   const g = new THREE.Group(); g.position.set(x, y, z); scene.add(g);
@@ -232,10 +235,12 @@ export function buildWorld(scene) {
   for (const s of [-1, 1]) scene.add(mesh(new THREE.BoxGeometry(0.2, ceilY, 14), mat(P.wallSide, { roughness: 0.9 }), [s * 4.5, ceilY / 2, backZ + 7]));
   scene.add(mesh(new THREE.BoxGeometry(9.2, 0.1, 14), mat(P.ceiling, { roughness: 0.9 }), [0, ceilY + 0.05, backZ + 7]));
   outside(scene);
-  scene.add(sofa(), coffeeTable());
+  GROUPS.sofa = sofa(); GROUPS.table = coffeeTable();
+  scene.add(GROUPS.sofa, GROUPS.table);
   decor(scene);
   buildGag(scene);
   buildTin(scene);
+  buildPlastic(scene);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -245,6 +250,7 @@ export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
   applyNight(sc);
   updateTin(t, sc, models);
+  updatePlastic(t, sc, tl, models);
   const gag = tl.gag === "fan_remote";
   const rot = plan.phiAt(t);
   fanParts.rotor.rotation.y = -rot;
@@ -299,6 +305,13 @@ export const SET_PROPS = {};
 function applyNight(sc) {
   const night = sc.background === "sala_noche";
   const L = LIGHT;
+  if (sc.background === "sala_calor") {   // hittegolf: fel oranje zonlicht, alles warm
+    L.hemi.intensity = 1.6; L.hemi.color.set(0xffd2a0);
+    L.key.intensity = 3.4; L.key.color.set(0xffa860);
+    L.fill.intensity = 0.3; L.lamp.intensity = 0;
+    L.sky.color.set(0xffc890); L.scene.background.set(0xffb88a);
+    return;
+  }
   L.hemi.intensity = night ? 0.14 : 1.5; L.hemi.color.set(night ? 0x6070b0 : 0xfff4e0);
   L.key.intensity = night ? 0.32 : 2.4; L.key.color.set(night ? 0x7f95ff : 0xfff0d6);
   L.fill.intensity = night ? 0.12 : 0.55;
@@ -464,4 +477,98 @@ export function focus(name, models) {
   if (name === "label") return TIN.label.getWorldPosition(v);
   TIN.tin.getWorldPosition(v);
   return v.add(new THREE.Vector3(0, 0.08, 0));
+}
+
+// =====================================================================
+//  GAG "plastic": alles ingepakt in glimmend plastic (zoals bij oma).
+//  Inpakken op het eerste keyword van de scène met "wrap": true; daarna blijft het ingepakt.
+//  Vlek op de bank (koffie), Pepe "stuck" (vastgeplakt), "age": {"pepe": "old"} + spinnenwebben, Lola's ijsje.
+// =====================================================================
+const PL = { shells: [] };
+function buildPlastic(scene) {
+  const plastic = new THREE.MeshPhysicalMaterial({ color: 0xf2f8ff, transparent: true, opacity: 0.32, roughness: 0.06, metalness: 0,
+                                                   clearcoat: 1, clearcoatRoughness: 0.04, depthWrite: false, side: THREE.DoubleSide });
+  PL.mat = plastic;
+  for (const name of ["sofa", "table", "lamp", "plant"]) {
+    const src = GROUPS[name], shell = new THREE.Group();
+    src.updateMatrixWorld(true);
+    src.traverse((o) => {
+      if (!o.isMesh) return;
+      const m = new THREE.Mesh(o.geometry, plastic);
+      o.matrixWorld.decompose(m.position, m.quaternion, m.scale);
+      m.scale.multiplyScalar(1.035); m.castShadow = false; m.renderOrder = 2;
+      shell.add(m);
+    });
+    // middelpunt van de groep: daaromheen 'krimpt' het plastic
+    const box = new THREE.Box3().setFromObject(src), c = box.getCenter(new THREE.Vector3());
+    // glansstrepen: maakt meteen duidelijk dat er plastic omheen zit
+    if (name === "sofa") {
+      const gl = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.5, depthWrite: false });
+      for (const [x, y, z, w, h, r] of [[-0.75, 0.82, -0.29, 0.07, 0.5, 0.5], [-0.6, 0.8, -0.29, 0.03, 0.4, 0.5], [0.55, 0.82, -0.29, 0.07, 0.5, 0.5],
+                                        [0.7, 0.8, -0.29, 0.03, 0.4, 0.5], [-1.2, 0.5, 0.5, 0.05, 0.35, 0.3], [1.2, 0.5, 0.5, 0.05, 0.35, 0.3]]) {
+        const st = new THREE.Mesh(new THREE.PlaneGeometry(w, h), gl);
+        st.position.set(x, y, z); st.rotation.z = r; st.renderOrder = 3; shell.add(st);
+      }
+    }
+    const pivot = new THREE.Group(); pivot.position.copy(c); shell.position.sub(c); pivot.add(shell);
+    pivot.visible = false; scene.add(pivot); PL.shells.push(pivot);
+  }
+  // koffievlek op het linkerkussen
+  const stain = new THREE.Mesh(new THREE.CircleGeometry(0.17, 24), new THREE.MeshStandardMaterial({ color: 0x5a3416, roughness: 0.9, transparent: true, opacity: 0.85 }));
+  stain.rotation.x = -Math.PI / 2; stain.position.set(-0.55, 0.49, 0.0); stain.scale.set(1.2, 0.8, 1);
+  stain.visible = false; scene.add(stain); PL.stain = stain;
+  // plastic sliert tussen Pepe's broek en de bank als hij vastzit
+  const strand = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.3, 1, 24, 1, true), plastic);
+  strand.visible = false; scene.add(strand); PL.strand = strand;
+  // spinnenwebben (honderd jaar later)
+  const web = new THREE.Group(), wm = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.75 });
+  const addWeb = (cx, cy, cz, r, rot) => {
+    const g = new THREE.Group(); g.position.set(cx, cy, cz); g.rotation.set(...rot);
+    for (let k = 0; k < 7; k++) {
+      const a = (k / 6) * Math.PI / 2;
+      g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(Math.cos(a) * r, -Math.sin(a) * r, 0)]), wm));
+    }
+    for (let ring = 1; ring <= 4; ring++) {
+      const pts = [];
+      for (let k = 0; k <= 6; k++) { const a = (k / 6) * Math.PI / 2, rr = (ring / 4) * r * (0.9 + 0.1 * Math.sin(k)); pts.push(new THREE.Vector3(Math.cos(a) * rr, -Math.sin(a) * rr, 0)); }
+      g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), wm));
+    }
+    web.add(g);
+  };
+  addWeb(-1.33, 1.95, 0.2, 0.75, [0, 0, 0]);                 // van Pepe's hoofd naar de armleuning
+  addWeb(1.33, 1.95, 0.2, 0.75, [0, Math.PI, 0]);
+  addWeb(-0.3, 2.06, 0.05, 0.55, [0, 0, 0.6]);               // op zijn hoofd
+  web.visible = false; scene.add(web); PL.web = web;
+  // ijsje voor Lola
+  const ice = new THREE.Group();
+  ice.add(mesh(new THREE.ConeGeometry(0.05, 0.16, 20), mat(0xd9a05b, { roughness: 0.8 }), [0, -0.06, 0], [1, 1, 1], [Math.PI, 0, 0]));
+  ice.add(mesh(new THREE.SphereGeometry(0.055, 20, 14), mat(0xff9ec7, { roughness: 0.5 }), [0, 0.04, 0]));
+  ice.add(mesh(new THREE.SphereGeometry(0.05, 20, 14), mat(0xfff3d6, { roughness: 0.5 }), [0, 0.11, 0]));
+  ice.add(mesh(new THREE.SphereGeometry(0.012, 8, 6), mat(0xd62828), [0, 0.165, 0]));
+  ice.visible = false; scene.add(ice); PL.ice = ice;
+}
+
+function updatePlastic(t, sc, tl, models) {
+  const on = tl.gag === "plastic";
+  PL.stain.visible = on;
+  const wrapSc = on && tl.scenes.find((s) => s.wrap);
+  const tw = wrapSc ? sceneKw0(wrapSc) : Infinity;
+  const u = clamp((t - tw) / 0.45, 0, 1);
+  PL.shells.forEach((sh, k) => {
+    sh.visible = on && t >= tw - 0.02;
+    const d = clamp(u * 1.3 - k * 0.1, 0, 1);              // één voor één, krimpt strak om het voorwerp
+    sh.scale.setScalar(1.35 - 0.35 * easeOutBack(d));
+  });
+  PL.mat.opacity = 0.32 + 0.1 * Math.sin(t * 2);
+  // vastgeplakt
+  const pepe = models.pepe, stuck = on && sc.cast_pose && sc.cast_pose.pepe === "stuck" && pepe;
+  PL.strand.visible = false;
+  if (stuck && pepe.lift > 0.01) {
+    const h = pepe.lift + 0.04;
+    PL.strand.visible = true; PL.strand.position.set(0, 0.47 + h / 2, 0.02); PL.strand.scale.set(1 - pepe.lift, h, 1 - pepe.lift);
+  }
+  PL.web.visible = !!(on && sc.age && sc.age.pepe === "old");   // let op: three.js tekent alles behalve visible === false
+  const eat = sc.hold && sc.hold.lola === "icecream" && models.lola;
+  PL.ice.visible = !!eat;
+  if (eat && PL.ice.parent !== models.lola.slot) models.lola.slot.add(PL.ice);
 }

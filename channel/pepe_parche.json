@@ -94,8 +94,9 @@
           "pitch": "+0Hz"
         },
         "piper": {
-          "model": "es_AR-daniela-high",
-          "length_scale": 0.9
+          "model": "es_ES-sharvard-medium",
+          "speaker": 1,
+          "length_scale": 0.92
         }
       }
     }

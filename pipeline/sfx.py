@@ -164,8 +164,42 @@ def sparkle(dur=1.4):
     return 0.7 * x / np.abs(x).max()
 
 
-MAKERS = {"scratch": scratch, "clink": clink, "crunch": crunch, "sparkle": sparkle, "crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
-GAIN = {"scratch": 0.85, "clink": 0.5, "crunch": 0.6, "sparkle": 0.45, "crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
+def crinkle(dur=0.9):
+    """Plastic dat strak getrokken wordt: knisperende ruis-tikjes + 'zwiep'."""
+    t = _t(dur)
+    n = _rng.standard_normal(len(t))
+    n = n - _lowpass(n, 0.35)
+    ticks = (_rng.random(len(t)) > 0.985).astype(float) * _rng.uniform(0.3, 1, len(t))
+    tk = np.convolve(ticks, np.exp(-np.arange(200) / 25), mode="same")
+    env = np.minimum(1, t / 0.05) * np.exp(-t * 2.5)
+    x = (0.5 * n + 2.5 * tk * n) * env
+    return 0.85 * x / np.abs(x).max()
+
+
+def squelch(dur=0.6):
+    """Vastgeplakt aan plastic: rekkend, plakkerig 'squiek-plop'."""
+    t = _t(dur)
+    f = 180 + 900 * (t / dur) ** 2
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-((t - 0.35) / 0.18) ** 2)
+    n = _lowpass(_rng.standard_normal(len(t)), 0.08) * np.exp(-((t - 0.3) / 0.2) ** 2)
+    pop_ = np.sin(2 * np.pi * 300 * (t - 0.48)) * np.exp(-np.maximum(0, t - 0.48) * 40) * (t > 0.48)
+    x = 0.7 * tone + 2.0 * n / (np.abs(n).max() + 1e-9) * 0.4 + 0.8 * pop_
+    return 0.85 * x / np.abs(x).max()
+
+
+def jingle(dur=1.9):
+    """Eigen ijscokar-deuntje (speeldoos, zelf gecomponeerd)."""
+    out = np.zeros(int(dur * SR))
+    notes = [(0.0, 784), (0.18, 988), (0.36, 1175), (0.54, 988), (0.72, 1319), (0.9, 1175), (1.08, 988), (1.26, 1568)]
+    for at, f in notes:
+        t = _t(0.55)
+        h = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
+        i = int(at * SR); out[i:i + len(h)] += h[: len(out) - i]
+    return 0.7 * out / np.abs(out).max()
+
+
+MAKERS = {"crinkle": crinkle, "squelch": squelch, "jingle": jingle, "scratch": scratch, "clink": clink, "crunch": crunch, "sparkle": sparkle, "crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
+GAIN = {"crinkle": 0.6, "squelch": 0.7, "jingle": 0.5, "scratch": 0.85, "clink": 0.5, "crunch": 0.6, "sparkle": 0.45, "crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
 def build_track(events: list[dict], duration: float) -> np.ndarray:

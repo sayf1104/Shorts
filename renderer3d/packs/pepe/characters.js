@@ -45,7 +45,7 @@ function leg(skin, shortColor, sock, shoe, thigh, shin, r) {
 }
 
 function sitLegs(legs, st) {
-  const sit = st.pose === "sit";
+  const sit = st.pose === "sit" || st.pose === "stuck";
   const swing = sit ? Math.sin(st.t * 3 + st.seed) * 0.12 : 0;   // bungelende beentjes op de bank
   legs.forEach(({ hip, knee }, k) => {
     hip.rotation.x = sit ? -Math.PI / 2 + 0.05 : 0;
@@ -107,6 +107,13 @@ export function buildPepe() {
   const face = buildFace({ eyeR: 0.07, eyeGap: 0.135, eyeY: 0.07, eyeZ: 0.31, skin: c.skin, browColor: c.hair, browLen: 0.19,
                            browY: 0.2, mouthY: -0.24, mouthZ: 0.32, mouthW: 0.17 });
   head.add(face);
+  // oud (honderd jaar later): lange witte baard
+  const beard = new THREE.Group(); beard.visible = false; head.add(beard);
+  for (let k = 0; k < 9; k++) {
+    const a = (k / 8 - 0.5) * 2.2;
+    beard.add(mesh(sph(0.11 - Math.abs(a) * 0.02, 20, 14), mat(0xf2f2f2, { roughness: 0.95 }), [Math.sin(a) * 0.24, -0.27 - Math.cos(a) * 0.08, 0.22 + Math.cos(a) * 0.08]));
+  }
+  for (let k = 0; k < 5; k++) beard.add(mesh(sph(0.1 - k * 0.012, 20, 14), mat(0xf2f2f2, { roughness: 0.95 }), [Math.sin(k) * 0.03, -0.42 - k * 0.1, 0.3 - k * 0.01]));
 
   // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
   const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
@@ -115,7 +122,13 @@ export function buildPepe() {
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
-      if (st.pose === "sit") root.position.y += 0.03;
+      if (st.pose === "sit" || st.pose === "stuck") root.position.y += 0.03;
+      // vastgeplakt aan het plastic: probeert op te staan en schiet terug
+      model.lift = st.pose === "stuck" ? 0.16 * Math.max(0, Math.sin(st.t * 5.5)) ** 0.7 : 0;
+      root.position.y += model.lift;
+      const old = st.age === "old";
+      beard.visible = old;
+      mat(c.hair).color.set(old ? 0xeeeeee : c.hair);
       poseArms(armL, armR, st);
       if (st.hold) {
         const shake = st.emotion === "geschokt" ? Math.sin(st.t * 40) * 0.04 : 0;
@@ -189,9 +202,9 @@ export function buildLola() {
         armL.rotation.set(0, 0, -0.9); armR.rotation.set(-0.6, 0, 2.4 + Math.sin(t * 14) * 0.2);   // vinger wijzen/zwaaien
       } else poseArms(armL, armR, st);
       crumbs.visible = st.hold === "cookie";
-      if (st.hold === "cookie") {
+      if (st.hold === "cookie" || st.hold === "icecream") {
         armR.rotation.set(-1.9 + Math.sin(t * 2) * 0.05, 0, -0.45);       // koekje bij de mond
-        if (!st.talking) st = { ...st, mouth: 0.35 * Math.abs(Math.sin(t * 8)) };   // kauwen
+        if (!st.talking && st.hold === "cookie") st = { ...st, mouth: 0.35 * Math.abs(Math.sin(t * 8)) };   // kauwen
       }
       head.position.y = 1.76 + (st.talking ? st.mouth * 0.02 : 0);
       head.rotation.z = st.talking ? Math.sin(t * 6) * 0.05 : (st.emotion === "boos" ? 0.12 : 0);
