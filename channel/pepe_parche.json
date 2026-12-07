@@ -33,7 +33,7 @@
       "volume": 0.13,
       "duck_under_voice": true
     },
-    "speech_tempo": 1.08,
+    "speech_tempo": 1.0,
     "headline": {
       "font": "Luckiest Guy",
       "y": 300,
@@ -61,7 +61,7 @@
         },
         "piper": {
           "model": "es_MX-claude-high",
-          "length_scale": 0.9
+          "length_scale": 0.97
         }
       }
     },
@@ -78,7 +78,7 @@
         "piper": {
           "model": "es_ES-sharvard-medium",
           "speaker": 0,
-          "length_scale": 0.9,
+          "length_scale": 0.95,
           "pitch": 1.05
         }
       }
@@ -96,7 +96,7 @@
         "piper": {
           "model": "es_ES-sharvard-medium",
           "speaker": 1,
-          "length_scale": 0.92
+          "length_scale": 0.95
         }
       }
     }

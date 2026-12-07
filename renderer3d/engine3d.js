@@ -106,7 +106,8 @@ function planShots(sc) {
     if (!e.shot || e.t < sc.start || e.t >= sc.end) continue;
     const t0 = e.t - (e.lead || 0), t1 = t0 + (e.hold || 1.2);
     for (let k = shots.length - 1; k > 0; k--) if (shots[k].t >= t0 && shots[k].t < t1) shots.splice(k, 1);
-    shots.push({ t: t0, type: e.shot, target: null, hold: true, focus: e.focus, angle: e.angle });
+    const tgt = e.target ? sc.items.find((i) => i.id === e.target) || null : null;   // bv. close-up op wie een pluk verliest
+    shots.push({ t: t0, type: e.shot, target: tgt, hold: true, focus: e.focus, angle: e.angle });
     if (t1 < sc.end - 0.3) shots.push({ t: t1, type: "close", target: speaker || main });
   }
   if (sc.twist) {
@@ -251,6 +252,8 @@ function renderFrame(n) {
   // decor-gags van het pack (bv. ventilator met afstandsbediening)
   if (WORLD.updateWorld) WORLD.updateWorld({ t, sc, tl: TLd, items: sc.items, models: MODELS });
   const shot = placeCamera(sc, t);
+  // flashback ("flashback": true): warme sepia-look, zachtere kleuren
+  canvas.style.filter = sc.flashback ? "sepia(0.55) saturate(1.15) contrast(1.05)" : "";
   renderer.render(scene, camera);
 
   let lines = 0, flash = 0, red = 0;
@@ -272,6 +275,7 @@ function renderFrame(n) {
       <radialGradient id="redvig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.45" stop-color="#C00000" stop-opacity="0"/><stop offset="1" stop-color="#C00000" stop-opacity="0.75"/></radialGradient>
       ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
       ${headline(t)}
+      ${sticker(sc, t)}
       ${subtitle(sc, t, subY)}
       ${callToAction(t)}
       ${progressBar(t)}

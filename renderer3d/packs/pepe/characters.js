@@ -104,6 +104,14 @@ export function buildPepe() {
     band.add(mesh(rbox(0.34, 0.014, 0.085, 0.03), mat(c.bandaid, { roughness: 0.75 }), [0, 0, 0], [1, 1, 1], [0, a, 0]));
   }
   band.add(mesh(rbox(0.085, 0.016, 0.06, 0.02), mat(c.pad, { roughness: 0.9 }), [0, 0.002, 0]));
+  // vroeger had Pepe een flinke kuif: plukken haar die er één voor één af kunnen (gag "pelos", zie hair.js)
+  const tufts = [];
+  [[0.0, 0.36, 0.14, 0.15], [-0.14, 0.33, 0.1, 0.13], [0.14, 0.33, 0.1, 0.13], [0.0, 0.38, -0.02, 0.15],
+   [-0.17, 0.3, -0.08, 0.13], [0.17, 0.3, -0.08, 0.13], [0.0, 0.31, -0.18, 0.14]].forEach(([x, y, z, r]) => {
+    const tf = mesh(sph(r, 20, 14), mat(0x3a2618, { roughness: 0.9 }), [x, y, z], [1.15, 0.8, 1.1]);
+    tf.userData.base = tf.position.clone(); tf.visible = false;
+    head.add(tf); tufts.push(tf);
+  });
   const face = buildFace({ eyeR: 0.07, eyeGap: 0.135, eyeY: 0.07, eyeZ: 0.31, skin: c.skin, browColor: c.hair, browLen: 0.19,
                            browY: 0.2, mouthY: -0.24, mouthZ: 0.32, mouthW: 0.17 });
   head.add(face);
@@ -118,7 +126,7 @@ export function buildPepe() {
   // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
   const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
   const model = {
-    group, slot, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
+    group, slot, tufts, band, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
@@ -169,14 +177,16 @@ export function buildLola() {
   head.add(mesh(sph(0.27), mat(c.skin, { roughness: 0.45 }), [0, 0, 0], [1, 1.08, 1]));
   // krullenbos: bolletjes rondom en bovenop
   const hair = mat(c.hair, { roughness: 0.85 });
+  // de krullenbos is één groep: kan er in één keer af (gag "pelos": het blijkt een pruik)
+  const wig = new THREE.Group(); head.add(wig);
   for (let k = 0; k < 22; k++) {
     const a = (k / 22) * Math.PI * 2, ring = k % 2;
     const x = Math.sin(a) * (0.3 + ring * 0.04), z = Math.cos(a) * 0.26 - 0.08, y = 0.12 + Math.cos(a * 2) * 0.05 - ring * 0.12;
     if (z > 0.12 && y < 0.15) continue;   // gezicht vrij
-    head.add(mesh(sph(0.12 + (k % 3) * 0.015, 20, 14), hair, [x, y, z]));
+    wig.add(mesh(sph(0.12 + (k % 3) * 0.015, 20, 14), hair, [x, y, z]));
   }
-  for (let k = 0; k < 7; k++) head.add(mesh(sph(0.14, 20, 14), hair, [Math.sin(k * 0.9) * 0.18, 0.27 + (k % 2) * 0.05, Math.cos(k * 0.9) * 0.12 - 0.05]));
-  for (let k = 0; k < 4; k++) head.add(mesh(sph(0.08, 16, 12), hair, [-0.15 + k * 0.1, 0.23, 0.2]));   // pony-krulletjes
+  for (let k = 0; k < 7; k++) wig.add(mesh(sph(0.14, 20, 14), hair, [Math.sin(k * 0.9) * 0.18, 0.27 + (k % 2) * 0.05, Math.cos(k * 0.9) * 0.12 - 0.05]));
+  for (let k = 0; k < 4; k++) wig.add(mesh(sph(0.08, 16, 12), hair, [-0.15 + k * 0.1, 0.23, 0.2]));   // pony-krulletjes
   for (const s of [-1, 1]) {
     head.add(mesh(new THREE.TorusGeometry(0.06, 0.012, 10, 28), mat(c.gold, { metalness: 0.8, roughness: 0.25 }), [s * 0.26, -0.17, 0.02], [1, 1, 1], [0, Math.PI / 2, 0]));
     head.add(mesh(sph(0.05), mat(c.cheek, { transparent: true, opacity: 0.55 }), [s * 0.16, -0.09, 0.22], [1, 0.75, 0.4]));
@@ -193,7 +203,7 @@ export function buildLola() {
   for (let k = 0; k < 6; k++) crumbs.add(mesh(sph(0.012, 8, 6), mat(0xd9a05b), [Math.sin(k * 2.4) * 0.07, -0.21 - (k % 3) * 0.02, 0.24 + Math.cos(k) * 0.01]));
   crumbs.visible = false; head.add(crumbs);
   const model = {
-    group, slot, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
+    group, slot, wig, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
     update(st) {
       bodyMotion(root, st);
       // handen in de zij bij boos, anders zoals Pepe

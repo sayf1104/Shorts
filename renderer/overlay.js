@@ -68,6 +68,19 @@ function callToAction(t) {
     </g>`;
 }
 
+// sticker per scène ("sticker": "HACE 20 AÑOS"): schuin papiertje met plakband, links onder de kopregel
+function sticker(sc, t) {
+  if (!sc.sticker || TL.cover) return "";
+  const p = easeOutBack(clamp((t - sc.start) / 0.3, 0, 1));
+  const txt = sc.sticker.toUpperCase(), size = 62, w = txt.length * size * 0.6 + 60;
+  return `<g transform="translate(${ov1(60 + w / 2)} 470) rotate(-6) scale(${p.toFixed(3)})">
+    <rect x="${ov1(-w / 2 + 8)}" y="-38" width="${ov1(w)}" height="88" rx="10" fill="#000" opacity="0.35"/>
+    <rect x="${ov1(-w / 2)}" y="-46" width="${ov1(w)}" height="88" rx="10" fill="#FFF3D6" stroke="${OV}" stroke-width="7"/>
+    <rect x="-50" y="-66" width="100" height="34" fill="#FFFFFF" opacity="0.7" transform="rotate(4)"/>
+    <text x="0" y="2" text-anchor="middle" dominant-baseline="middle" font-family="Luckiest Guy" font-size="${size}" fill="#7A3E1D">${txt}</text>
+  </g>`;
+}
+
 function progressBar(t) {
   if (TL.cover) return "";
   const u = clamp(t / TL.duration, 0, 1);

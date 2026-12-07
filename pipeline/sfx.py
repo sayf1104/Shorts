@@ -198,8 +198,34 @@ def jingle(dur=1.9):
     return 0.7 * out / np.abs(out).max()
 
 
-MAKERS = {"crinkle": crinkle, "squelch": squelch, "jingle": jingle, "scratch": scratch, "clink": clink, "crunch": crunch, "sparkle": sparkle, "crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
-GAIN = {"crinkle": 0.6, "squelch": 0.7, "jingle": 0.5, "scratch": 0.85, "clink": 0.5, "crunch": 0.6, "sparkle": 0.45, "crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
+def pluck(dur=0.35):
+    """Pluk haar die eraf schiet: 'plink' + omhoog glijdende toon."""
+    t = _t(dur)
+    f = 600 * (2 ** (t * 9))
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11)
+    x += 0.6 * np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 40)
+    return 0.8 * x / np.abs(x).max()
+
+
+def wig(dur=0.9):
+    """Pruik vliegt eraf: 'fwoep' + cartoon-'boing'."""
+    t = _t(dur)
+    n = _lowpass(_rng.standard_normal(len(t)), 0.2) * np.exp(-((t - 0.12) / 0.12) ** 2)
+    f = 220 + 160 * np.sin(2 * np.pi * 6 * t) * np.exp(-t * 3)
+    boing = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3.5) * (t > 0.08)
+    x = 1.2 * n / (np.abs(n).max() + 1e-9) + 0.7 * boing
+    return 0.85 * x / np.abs(x).max()
+
+
+def ding(dur=0.8):
+    """Glim-'ting' (kale schedel die glanst)."""
+    t = _t(dur)
+    x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in [(2637, 6), (3951, 9), (5274, 14)])
+    return 0.6 * x / np.abs(x).max()
+
+
+MAKERS = {"pluck": pluck, "wig": wig, "ding": ding, "crinkle": crinkle, "squelch": squelch, "jingle": jingle, "scratch": scratch, "clink": clink, "crunch": crunch, "sparkle": sparkle, "crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
+GAIN = {"pluck": 0.55, "wig": 0.75, "ding": 0.45, "crinkle": 0.6, "squelch": 0.7, "jingle": 0.5, "scratch": 0.85, "clink": 0.5, "crunch": 0.6, "sparkle": 0.45, "crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
 def build_track(events: list[dict], duration: float) -> np.ndarray:

@@ -169,6 +169,7 @@ function renderFrame(n) {
       <radialGradient id="redvig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.45" stop-color="#C00000" stop-opacity="0"/><stop offset="1" stop-color="#C00000" stop-opacity="0.75"/></radialGradient>
       ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
       ${headline(t)}
+      ${sticker(sc, t)}
       ${subtitle(sc, t, subY)}
       ${callToAction(t)}
       ${progressBar(t)}

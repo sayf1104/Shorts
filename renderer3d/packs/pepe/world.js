@@ -6,6 +6,8 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "../../vendor/addons/RoundedBoxGeometry.js";
 import { mat, mesh } from "../../characters3d.js";
+import { buildPueblo, updatePueblo } from "./pueblo.js";
+import { updateHair } from "./hair.js";
 
 const P = {
   wall: 0xffd6b0, wallSide: 0xf5c49a, trim: 0xfff4e6, ceiling: 0xfff4e6, floor: [0xc98b55, 0xb97a46], rug: 0xe76f51, rug2: 0xf4a261,
@@ -115,6 +117,7 @@ function decor(scene) {
 const fanParts = {};
 const LIGHT = {};
 const GROUPS = {};   // sofa, table, lamp, plant: om in te pakken (gag "plastic")
+const SETS = {};     // room (woonkamer) en pueblo (dorpsplein)
 function ceilingFan(scene) {
   const { x, y, z } = ROOM.fan;
   const g = new THREE.Group(); g.position.set(x, y, z); scene.add(g);
@@ -228,19 +231,22 @@ export function buildWorld(scene) {
   scene.add(hemi, key, fill, lamp);
   Object.assign(LIGHT, { scene, hemi, key, fill, lamp });
 
+  // twee decors op dezelfde plek; per scène zichtbaar via "background": sala | sala_noche | sala_calor | pueblo
+  const room = new THREE.Group(); scene.add(room); SETS.room = room;
   const { backZ, ceilY } = ROOM;
   // houten vloer in planken
-  for (let k = 0; k < 18; k++) scene.add(mesh(new THREE.BoxGeometry(0.5, 0.04, 14), mat(P.floor[k % 2], { roughness: 0.7 }), [-4.25 + k * 0.5, -0.02, backZ + 7]));
-  backWall(scene);
-  for (const s of [-1, 1]) scene.add(mesh(new THREE.BoxGeometry(0.2, ceilY, 14), mat(P.wallSide, { roughness: 0.9 }), [s * 4.5, ceilY / 2, backZ + 7]));
-  scene.add(mesh(new THREE.BoxGeometry(9.2, 0.1, 14), mat(P.ceiling, { roughness: 0.9 }), [0, ceilY + 0.05, backZ + 7]));
-  outside(scene);
+  for (let k = 0; k < 18; k++) room.add(mesh(new THREE.BoxGeometry(0.5, 0.04, 14), mat(P.floor[k % 2], { roughness: 0.7 }), [-4.25 + k * 0.5, -0.02, backZ + 7]));
+  backWall(room);
+  for (const s of [-1, 1]) room.add(mesh(new THREE.BoxGeometry(0.2, ceilY, 14), mat(P.wallSide, { roughness: 0.9 }), [s * 4.5, ceilY / 2, backZ + 7]));
+  room.add(mesh(new THREE.BoxGeometry(9.2, 0.1, 14), mat(P.ceiling, { roughness: 0.9 }), [0, ceilY + 0.05, backZ + 7]));
+  outside(room);
   GROUPS.sofa = sofa(); GROUPS.table = coffeeTable();
-  scene.add(GROUPS.sofa, GROUPS.table);
-  decor(scene);
-  buildGag(scene);
+  room.add(GROUPS.sofa, GROUPS.table);
+  decor(room);
+  buildGag(room);
   buildTin(scene);
-  buildPlastic(scene);
+  buildPlastic(room);
+  SETS.pueblo = buildPueblo(); scene.add(SETS.pueblo);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -248,7 +254,16 @@ const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Ma
 
 export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
+  const outdoor = sc.background === "pueblo";
+  SETS.room.visible = !outdoor; SETS.pueblo.visible = outdoor;
   applyNight(sc);
+  if (outdoor) {   // zonnig dorpsplein
+    const L = LIGHT;
+    L.hemi.intensity = 1.35; L.hemi.color.set(0xdff1ff); L.key.intensity = 2.8; L.key.color.set(0xfff1dc);
+    L.fill.intensity = 0.5; L.lamp.intensity = 0; L.scene.background.set(0x8fd3f4);
+    updatePueblo(t);
+  }
+  updateHair(t, sc, tl, models);
   updateTin(t, sc, models);
   updatePlastic(t, sc, tl, models);
   const gag = tl.gag === "fan_remote";

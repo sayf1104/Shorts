@@ -58,15 +58,16 @@ def build_timeline(video_dir: Path) -> dict:
         start = t - (LEAD_IN if i == 0 else JCUT)
         speech_start = t
         t += dur
-        end = t + (tail if i == len(script["scenes"]) - 1 else GAP - JCUT)
-        parts += [a, np.zeros(int((tail if i == len(script["scenes"]) - 1 else GAP) * SR))]
+        gap = GAP + sc.get("pause", 0)   # "pause": extra stilte na de zin (komische timing)
+        end = t + (tail if i == len(script["scenes"]) - 1 else gap - JCUT)
+        parts += [a, np.zeros(int((tail if i == len(script["scenes"]) - 1 else gap) * SR))]
         # *woord* in het script = keyword (andere kleur, punch-in, pop-geluid)
         sw = [{"word": w["word"].replace("*", ""), "kw": w["word"].startswith("*"),
                "start": round(speech_start + w["start"], 3), "end": round(speech_start + w["end"], 3)}
               for w in words[str(sc["id"])]["words"]]
         scenes.append({**sc, "start": round(max(0, start), 3), "end": round(end, 3),
                        "speech_start": round(speech_start, 3), "speech_end": round(t, 3), "words": sw})
-        t += GAP
+        t += gap
     voice = np.concatenate(parts)
     duration = len(voice) / SR
     if duration > fmt["max_seconds"]:

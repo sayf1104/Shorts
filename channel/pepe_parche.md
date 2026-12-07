@@ -86,3 +86,13 @@ Animación 3D · ¿Genio o desastre? 👇
   `"age": {"pepe": "old"}` = witte baard + spinnenwebben; `"hold": {"lola": "icecream"}`.
 - `"background": "sala_calor"` + `"hot": true` = hittegolf (oranje licht, zweetdruppels, trillende lucht, thermometer 40°). `jingle` = eigen ijscodeuntje.
 - Lola heeft sinds video 3 de stem es_ES-sharvard F (video 2 is daarmee ook opnieuw gerenderd; video 1 staat al online met de oude stem).
+
+## Sinds video 3 ("Cada mentira, un pelo"), formaat "En este pueblo..."
+- Format: verteller opent met een absurde dorpsregel ("En este pueblo, cada mentira te arranca un pelo."),
+  dan meteen het bewijs ("Por eso Pepe está calvo."), flashback, en een twist die de regel omdraait.
+- Decor `pueblo` (`renderer3d/packs/pepe/pueblo.js`): plein met gekleurde gevels, kerk, jacaranda's, bankje
+  (zithoogte 0,43), wapperend papel picado. Buiten = daglicht, woonkamer wordt verborgen.
+- Haar-gag (`hair.js`): scène `"hair": "full"` = Pepe met kuif (7 plukken). Elk fx-event `pluck` laat één
+  pluk wegvliegen; pleister zichtbaar zodra ≤ 2 plukken over. fx `wig` = Lola's pruik vliegt eraf (blijft weg).
+- `"flashback": true` = sepia-filter; `"sticker": "Hace 20 años"` = papieren briefje linksboven.
+- `"pause": s` = extra stilte na een zin (komische timing). Tempo nu `speech_tempo` 1.0 (video 1–2: 1.08).

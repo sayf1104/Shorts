@@ -1,0 +1,204 @@
+{
+  "video_id": "pepe_plastico",
+  "channel": "pepe_parche",
+  "title": "El sofá con plástico",
+  "headline": "¿EL TRUCO DE LA ABUELA?",
+  "topic": "Pepe envuelve el sofá (y todo) en plástico para que dure cien años; en verano se queda pegado",
+  "renderer": "3d",
+  "gag": "plastic",
+  "series": "Lo Arreglo Yo #3",
+  "cta": "¿Plástico en el|sofá: sí o no?|¡Comenta!",
+  "music": {
+    "mood": "playful"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Lola manchó el sofá *nuevo* de Pepe.",
+      "background": "sala",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "geschokt",
+        "lola": "bang"
+      },
+      "camera": "punch"
+    },
+    {
+      "id": 2,
+      "speaker": "pepe",
+      "emotion": "boos",
+      "text": "¡Nunca más! Esto lo arreglo *yo*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      }
+    },
+    {
+      "id": 3,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Y lo envolvió todo en *plástico*. Todo.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "sluw"
+      },
+      "wrap": true,
+      "fx": [
+        {
+          "type": "crinkle",
+          "kw": 0,
+          "dt": 0
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.1,
+          "shot": "wide",
+          "hold": 1.8
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "¡Así dura cien *años*!",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      }
+    },
+    {
+      "id": 5,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Hasta que llegó el verano. *Cuarenta* grados.",
+      "background": "sala_calor",
+      "hot": true,
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "verdrietig"
+      }
+    },
+    {
+      "id": 6,
+      "speaker": "lola",
+      "emotion": "blij",
+      "text": "¡Pepe! ¡Llegó el *helado*!",
+      "background": "sala_calor",
+      "hot": true,
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "hold": {
+        "lola": "icecream"
+      },
+      "fx": [
+        {
+          "type": "jingle",
+          "at": "start",
+          "dt": 0.05
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "pepe",
+      "emotion": "geschokt",
+      "text": "¡Voy! ¿Eh? ¡Estoy *pegado*!",
+      "background": "sala_calor",
+      "hot": true,
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "stuck"
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      },
+      "hold": {
+        "lola": "icecream"
+      },
+      "fx": [
+        {
+          "type": "squelch",
+          "kw": 0,
+          "dt": -0.5
+        },
+        {
+          "type": "scratch",
+          "kw": 0,
+          "dt": -0.45,
+          "mute": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Cien años después... el sofá sigue como *nuevo*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "verdrietig"
+      },
+      "age": {
+        "pepe": "old"
+      },
+      "twist": true
+    }
+  ],
+  "cover_time": 9.5
+}
