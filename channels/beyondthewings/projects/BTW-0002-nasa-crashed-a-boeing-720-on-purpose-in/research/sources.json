@@ -1,0 +1,218 @@
+{
+  "topic": "NASA crashed a Boeing 720 on purpose in 1984 (Controlled Impact Demonstration)",
+  "researched_at": "2026-12-07",
+  "method": "WebFetch is blocked in this cloud environment; sources found and read via WebSearch result summaries (allowed_domains: nasa.gov, faa.gov, smithsonianmag.com) plus NASA Image Library photo descriptions.",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/09/315492main_fs-2009-02-003-cid.pdf",
+      "title": "Fact Sheet: Controlled Impact Demonstration (FS-2009-02-003)",
+      "publisher": "NASA Dryden Flight Research Center",
+      "published": "unknown",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nasa.gov/image-article/crash-test-dummies-aid-anti-misting-kerosene-experiment/",
+      "title": "Crash-Test Dummies Aid in Anti-Misting Kerosene Experiment",
+      "publisher": "NASA",
+      "published": "unknown",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S3",
+      "url": "https://ntrs.nasa.gov/citations/19850015486",
+      "title": "Remote control of an impact demonstration vehicle (NASA TM-85925)",
+      "publisher": "NASA Technical Reports Server",
+      "published": "1985",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S4",
+      "url": "https://images.nasa.gov/details/EC84-31809",
+      "title": "CID aircraft fireball after wing cutter impact (photo EC84-31809)",
+      "publisher": "NASA",
+      "published": "1984",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/gimme-the-good-old-days-151409145/",
+      "title": "Gimme the Good Old Days",
+      "publisher": "Smithsonian Air & Space Magazine",
+      "published": "unknown",
+      "accessed": "2026-12-07",
+      "type": "reference"
+    },
+    {
+      "id": "S6",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/crash-test-tv-62147157/",
+      "title": "Crash Test TV",
+      "publisher": "Smithsonian Air & Space Magazine",
+      "published": "unknown",
+      "accessed": "2026-12-07",
+      "type": "reference"
+    },
+    {
+      "id": "S7",
+      "url": "https://www.faa.gov/sites/faa.gov/files/about/history/historical_perspective/historical_perspective_ch6.pdf",
+      "title": "FAA: A Historical Perspective, 1903-2008, Chapter 6",
+      "publisher": "Federal Aviation Administration",
+      "published": "2008",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S8",
+      "url": "https://www.fire.tc.faa.gov/2004Conference/files/fuel/H.%20Willaue_Chemicals_for_reducing_fuel_flammabilty.pdf",
+      "title": "Chemical Methods for Decreasing Jet Fuel Flammability (FAA Fire Safety conference 2004)",
+      "publisher": "FAA William J. Hughes Technical Center",
+      "published": "2004",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S9",
+      "url": "https://images.nasa.gov/details/EC84-28307",
+      "title": "Controlled Impact Demonstration instrumented test dummies installed in plane (photo EC84-28307)",
+      "publisher": "NASA",
+      "published": "1984",
+      "accessed": "2026-12-07",
+      "type": "official"
+    },
+    {
+      "id": "S10",
+      "url": "https://images.nasa.gov/details/EC83-28021",
+      "title": "Pilot Fitz Fulton in CID simulator (photo EC83-28021)",
+      "publisher": "NASA",
+      "published": "1983-12-23",
+      "accessed": "2026-12-07",
+      "type": "official"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "On December 1, 1984, NASA and the FAA deliberately crashed a Boeing 720 airliner at Edwards Air Force Base (Rogers Dry Lake), California.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S5",
+        "S7",
+        "S6"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Nobody was on board during the crash: a pilot flew the jet remotely from a console on the ground.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S3",
+        "S5",
+        "S7"
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The seats were filled with instrumented crash-test dummies.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S2",
+        "S9",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The main goal was to test an anti-misting kerosene (AMK) fuel additive meant to suppress the fireball after a crash.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S7",
+        "S8",
+        "S6"
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The impact did not go as planned: the jet came down off the centerline (left wing first); the test was more severe than planned.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "Steel 'wing cutters' on the ground were meant to rip open the wings (fuel tanks) on impact.",
+      "status": "confirmed",
+      "importance": "minor",
+      "sources": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "The jet erupted in a large fireball; the additive did not prevent the fire.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S5",
+        "S8",
+        "S4"
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The FAA dropped its plans to require the fuel (announced 1985); major research on it was cancelled.",
+      "status": "confirmed",
+      "importance": "minor",
+      "sources": [
+        "S7",
+        "S8"
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "The crash still delivered valuable crashworthiness data (seats, restraints, dummies, structure, burn-resistant windows); 97% of sensors were active at impact.",
+      "status": "confirmed",
+      "importance": "key",
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "Before the crash the 720 made 14 flights with safety pilots aboard while controlled remotely from the ground.",
+      "status": "confirmed",
+      "importance": "minor",
+      "sources": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "Some argued the additive made the fire less hot and that some occupants might have escaped (FAA history estimate ~20%).",
+      "status": "disputed",
+      "importance": "minor",
+      "sources": [
+        "S7"
+      ]
+    }
+  ]
+}

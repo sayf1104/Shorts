@@ -2,6 +2,7 @@
 
 Bronnen (in volgorde van voorkeur):
   nasa:<nasa_id>        NASA Image and Video Library. Publiek domein, geen sleutel nodig.
+  nasa-image:<nasa_id>  NASA-foto (publiek domein), gemonteerd met push-in/pan.
   commons:<File:...>    Wikimedia Commons. Licentie per bestand (CC0/PD/CC BY/CC BY-SA): credits verplicht.
   pexels:<id>           Pexels (gratis licentie). Sleutel: env PEXELS_API_KEY, of netwerksecret op api.pexels.com.
   local:<pad>           Eigen beeld in assets/footage/ (zelf gefilmd of gekocht).
@@ -130,6 +131,18 @@ def _resolve(src: str, prefer: str = "orig") -> tuple[str, dict]:
         return url, {"source": "NASA", "title": d["title"], "id": ident, "license": "Public domain (NASA)",
                      "author": d.get("photographer") or d.get("center", "NASA"),
                      "url": "https://images.nasa.gov/details/" + urllib.parse.quote(ident)}
+    if kind == "nasa-image":  # NASA-foto (publiek domein); het beeld krijgt in de montage een camerabeweging
+        files = [i["href"].replace("http://", "https://") for i in
+                 _json("https://images-api.nasa.gov/asset/" + urllib.parse.quote(ident))["collection"]["items"]]
+        meta = _json("https://images-api.nasa.gov/search?nasa_id=" + urllib.parse.quote(ident))
+        d = meta["collection"]["items"][0]["data"][0]
+        jpg = {m.group(1): f for f in files if (m := re.search(r"~(\w+)\.jpe?g$", f, re.I))}
+        url = jpg.get("orig") or jpg.get("large") or next(iter(jpg.values()), None)
+        if not url:
+            raise ValueError(f"Geen foto gevonden voor NASA-id {ident}")
+        return url, {"source": "NASA", "title": d.get("title", ident), "id": ident, "license": "Public domain (NASA)",
+                     "author": d.get("photographer") or d.get("center", "NASA"),
+                     "url": "https://images.nasa.gov/details/" + urllib.parse.quote(ident)}
     if kind == "commons":
         q = urllib.parse.urlencode({"action": "query", "titles": ident, "prop": "imageinfo",
                                     "iiprop": "url|extmetadata", "format": "json"})
@@ -157,7 +170,8 @@ def local_path(src: str) -> Path:
             raise ValueError("bron 'project:' kan alleen binnen een project gebruikt worden")
         return (PROJECT_DIR / ident).resolve()
     safe = re.sub(r"[^\w.-]+", "_", ident)[:150]
-    ext = Path(urllib.parse.urlparse(ident).path).suffix if kind == "commons" else ".mp4"
+    ext = (Path(urllib.parse.urlparse(ident).path).suffix if kind == "commons"
+           else ".jpg" if kind == "nasa-image" else ".mp4")
     return CACHE / kind / (safe if safe.endswith(ext) else safe + (ext or ".mp4"))
 
 

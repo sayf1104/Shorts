@@ -35,3 +35,9 @@
 2026-12-07T17:21:50 [visuals] running 
 2026-12-07T17:21:50 [visuals] done alle shots hebben beeld
 2026-12-07T17:21:50 [edit] running 
+2026-12-07T17:27:11 [edit] done v2: 35.1s
+2026-12-07T17:27:11 [metadata] running 
+2026-12-07T17:27:11 [metadata] done This NASA jet has no front window ✈️ #shorts
+2026-12-07T17:27:11 [qc] running 
+2026-12-07T17:27:19 [qc] done goedgekeurd (0 waarschuwing(en))
+2026-12-07T17:27:19 === klaar: /home/user/Shorts/output/ready-to-upload/BTW-0001-why-nasa-s-x-59-has-no-front-window_v2 ===

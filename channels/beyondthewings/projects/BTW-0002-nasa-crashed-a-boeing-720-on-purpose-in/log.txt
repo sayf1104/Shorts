@@ -1,0 +1,12 @@
+2026-12-07T17:28:40 project aangemaakt: NASA crashed a Boeing 720 on purpose in 1984 [facts]
+2026-12-07T17:30:34 [research] done 11 beweringen met bronnen
+2026-12-07T17:30:34 [script] done 100 woorden
+2026-12-07T17:30:43 === productie gestart ===
+2026-12-07T17:30:43 [voice] pending 
+2026-12-07T17:30:43 [visuals] pending 
+2026-12-07T17:30:43 [edit] pending 
+2026-12-07T17:30:43 [qc] pending 
+2026-12-07T17:30:43 [metadata] pending 
+2026-12-07T17:30:43 [research] done 11 beweringen met bronnen
+2026-12-07T17:30:43 [script] done 100 woorden
+2026-12-07T17:30:43 [voice] running 

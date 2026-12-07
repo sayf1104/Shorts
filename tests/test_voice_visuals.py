@@ -66,3 +66,9 @@ def test_image_shot_renders(tmp_studio, tmp_path):
     footage.render_shot({"src": "project:visuals/images/S01_1.png", "move": "push"}, 1.5, out)
     info = footage.probe(out)
     assert (info["w"], info["h"]) == (1080, 1920) and 1.4 < info["dur"] < 1.7
+
+
+def test_nasa_image_source_is_jpg():
+    from pipeline import footage
+    assert footage.local_path("nasa-image:EC84-31809").suffix == ".jpg"
+    assert footage.local_path("nasa:AFRC-1").suffix == ".mp4"

@@ -1,0 +1,48 @@
+{
+  "id": "BTW-0002",
+  "folder": "BTW-0002-nasa-crashed-a-boeing-720-on-purpose-in",
+  "title": "NASA crashed a Boeing 720 on purpose in 1984",
+  "topic": "NASA crashed a Boeing 720 on purpose in 1984",
+  "category": "facts",
+  "voice": "af_bella",
+  "created": "2026-12-07T17:28:40",
+  "steps": {
+    "research": {
+      "state": "done",
+      "message": "11 beweringen met bronnen",
+      "at": "2026-12-07T17:30:43"
+    },
+    "script": {
+      "state": "done",
+      "message": "100 woorden",
+      "at": "2026-12-07T17:30:43"
+    },
+    "voice": {
+      "state": "running",
+      "message": "",
+      "at": "2026-12-07T17:30:43"
+    },
+    "visuals": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:30:43"
+    },
+    "edit": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:30:43"
+    },
+    "qc": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:30:43"
+    },
+    "metadata": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:30:43"
+    }
+  },
+  "versions": [],
+  "ready": null
+}

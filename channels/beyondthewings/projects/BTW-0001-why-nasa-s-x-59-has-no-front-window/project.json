@@ -28,19 +28,19 @@
       "at": "2026-12-07T17:21:50"
     },
     "edit": {
-      "state": "running",
-      "message": "",
-      "at": "2026-12-07T17:21:50"
+      "state": "done",
+      "message": "v2: 35.1s",
+      "at": "2026-12-07T17:27:11"
     },
     "qc": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:20:42"
+      "state": "done",
+      "message": "goedgekeurd (0 waarschuwing(en))",
+      "at": "2026-12-07T17:27:19"
     },
     "metadata": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:20:42"
+      "state": "done",
+      "message": "This NASA jet has no front window ✈️ #shorts",
+      "at": "2026-12-07T17:27:11"
     }
   },
   "versions": [
@@ -50,7 +50,14 @@
       "qc_passed": true,
       "errors": 0,
       "warnings": 0
+    },
+    {
+      "version": "v2",
+      "created": "2026-12-07T17:27:19",
+      "qc_passed": true,
+      "errors": 0,
+      "warnings": 0
     }
   ],
-  "ready": "output/ready-to-upload/BTW-0001-why-nasa-s-x-59-has-no-front-window_v1"
+  "ready": "output/ready-to-upload/BTW-0001-why-nasa-s-x-59-has-no-front-window_v2"
 }
