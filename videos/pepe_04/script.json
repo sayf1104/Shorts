@@ -42,7 +42,16 @@
       "cast_emotion": {
         "pepe": "neutraal",
         "lola": "blij"
-      }
+      },
+      "rap": [
+        0,
+        8
+      ],
+      "rap_who": [
+        "lola"
+      ],
+      "speaker": "lola",
+      "emotion": "blij"
     },
     {
       "id": 2,
@@ -56,7 +65,7 @@
       "cams": [
         [
           0,
-          "ots"
+          "lola_face"
         ],
         [
           2,
@@ -88,7 +97,16 @@
           "type": "sparkle",
           "beat": 2
         }
-      ]
+      ],
+      "rap": [
+        0,
+        4
+      ],
+      "rap_who": [
+        "lola"
+      ],
+      "speaker": "lola",
+      "emotion": "blij"
     },
     {
       "id": 3,
@@ -111,7 +129,7 @@
         ],
         [
           4,
-          "ots"
+          "lola_face"
         ],
         [
           6,
@@ -131,7 +149,7 @@
         ],
         [
           14,
-          "ots"
+          "lola_face"
         ]
       ],
       "dance": {
@@ -146,7 +164,11 @@
       },
       "cast_emotion": {
         "lola": "blij"
-      }
+      },
+      "rap_who": [
+        "pepe",
+        "lola"
+      ]
     },
     {
       "id": 4,
@@ -192,7 +214,11 @@
       },
       "cast_emotion": {
         "lola": "blij"
-      }
+      },
+      "rap_who": [
+        "pepe",
+        "lola"
+      ]
     },
     {
       "id": 5,

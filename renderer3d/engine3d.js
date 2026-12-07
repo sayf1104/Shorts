@@ -209,7 +209,7 @@ function renderFrame(n) {
     model.group.visible = true;
     model.group.position.set(it.x, 0, 0);
     model.group.rotation.y = it.rotY;
-    const talking = sc.speaker === it.id && t >= sc.speech_start && t <= sc.speech_end + 0.05;
+    const talking = (sc.speaker === it.id || (sc.rap_who || []).includes(it.id)) && t >= sc.speech_start && t <= sc.speech_end + 0.05;   // trend: meerdere playbackers
     const emotion = sc.speaker === it.id ? sc.emotion : (sc.cast_emotion && sc.cast_emotion[it.id]) || "neutraal";
     const other = sc.items.find((o) => o !== it);
     const look = other ? Math.sign(other.x - it.x) * (sc.speaker !== it.id && sc.speaker !== "verteller" ? 0.8 : 0.5) : 0;

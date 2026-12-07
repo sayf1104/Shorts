@@ -206,6 +206,7 @@ export function buildClub() {
   C.red2 = new THREE.PointLight(0xff3355, 2, 6, 1.6); C.red2.position.set(0, 1.4, 1.6); g.add(C.red2);
   C.warm = new THREE.PointLight(0xffc27a, 4, 9, 1.5); C.warm.position.set(-3.2, 3.4, 1.5); g.add(C.warm);
   C.warm2 = new THREE.PointLight(0xffc27a, 4, 9, 1.5); C.warm2.position.set(3.4, 3.4, 1.5); g.add(C.warm2);
+  C.face = new THREE.PointLight(0xfff0e6, 5, 4.5, 1.2); C.face.position.set(0.2, 2.3, -0.7); g.add(C.face);   // gezichtslicht voor wie naar de deur kijkt
   C.front = new THREE.SpotLight(0xfff2e8, 30, 14, 0.55, 0.6, 1.0); C.front.position.set(0.5, 3.2, 5); C.front.target.position.set(0, 1.2, 0); g.add(C.front, C.front.target);
 
   // bodyguards
@@ -379,6 +380,8 @@ export function clubCamera(sc, t, tl, models) {
       pos = new THREE.Vector3(-0.35, 1.55, 3.3 - 0.06 * sec).add(hh(0.012)); look = new THREE.Vector3(0, 1.3, -0.35); break;
     case "low":      // laag en schuin omhoog: Pepe als superster met de rode deur erachter
       pos = new THREE.Vector3(-1.3, 0.45, 3.8).add(hh(0.015)); look = new THREE.Vector3(0, 1.4, -0.35); break;
+    case "lola_face":   // over Pepe's kale hoofd heen, recht op Lola die meerapt
+      pos = new THREE.Vector3(-0.35, 2.75, -1.4).add(hh(0.015)); look = new THREE.Vector3(0.8, 1.6, 1.15); fov = 38; break;
     case "two":      // zijkant: beiden in beeld
       pos = new THREE.Vector3(-1.7, 1.85, 4.7).add(hh(0.02)); look = new THREE.Vector3(0.35, 1.15, 0.35); break;
     case "wide":
