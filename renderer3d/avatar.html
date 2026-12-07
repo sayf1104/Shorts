@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1080px; height: 1080px; overflow: hidden; }
+  /* zonnestralen achter het personage: valt op als klein rondje in de feed */
+  body { background: repeating-conic-gradient(from 0deg at 50% 46%, #FFD60A 0deg 12deg, #FFB703 12deg 24deg); }
+  #glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255,255,255,.55) 0, rgba(255,255,255,0) 46%); }
+  #c { position: absolute; left: 0; top: 0; width: 1080px; height: 1080px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<div id="glow"></div>
+<canvas id="c" width="1080" height="1080"></canvas>
+<script type="module">
+// Profielfoto van het kanaal: hoofd + schouders van het hoofdpersonage, geen tekst (te klein op mobiel).
+// Gebruik: node renderer3d/avatar.js <pack> <id> <emotion> <out.png>
+import * as THREE from "three";
+const q = new URLSearchParams(location.search);
+const { BUILDERS } = await import(`./packs/${q.get("pack")}/characters.js`);
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById("c"), antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(1080, 1080, false); r.toneMapping = THREE.NeutralToneMapping; r.outputColorSpace = THREE.SRGBColorSpace;
+r.shadowMap.enabled = true;
+const scene = new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0xb98a5f, 1.6));
+const key = new THREE.DirectionalLight(0xfff0d6, 2.6); key.position.set(2.5, 4, 6); key.castShadow = true; scene.add(key);
+const rim = new THREE.DirectionalLight(0xffffff, 1.4); rim.position.set(-4, 3, -3); scene.add(rim);
+const m = BUILDERS[q.get("id")](); scene.add(m.group);
+m.update({ t: 0.5, mouth: 0, emotion: q.get("emotion") || "blij", look: 0, talking: false, seed: 1, since: 2, pose: "stand" });
+m.group.rotation.y = -0.18;
+const cam = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
+cam.position.set(0.25, m.headY + 0.35, 3.1); cam.lookAt(0, m.headY - 0.12, 0);
+r.render(scene, cam);
+window.__done = true;
+</script>
+</body>
+</html>

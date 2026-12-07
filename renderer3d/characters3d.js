@@ -40,7 +40,7 @@ const EMO = {
   verdrietig: { brow: -0.35, browY: 0.01,   eye: 0.95, pupil: 1.0,  corner: -1,   open: 0,    lid: 0.25 },
   mysterieus: { brow: 0.15,  browY: 0,      eye: 1.0,  pupil: 1.0,  corner: 0.5,  open: 0,    lid: 0.35 },
 };
-const emo = (e) => EMO[e] || EMO.neutraal;
+export const emo = (e) => EMO[e] || EMO.neutraal;
 
 function blinkAmount(t, seed) {
   const period = 3.3 + (seed % 7) * 0.17;
@@ -113,7 +113,7 @@ export function buildFace(p) {
 }
 
 // ---------- lichaamsbeweging (ademen, emotiehouding) ----------
-function bodyMotion(root, st, baseScale = 1) {
+export function bodyMotion(root, st, baseScale = 1) {
   const t = st.t;
   const breath = Math.sin(t * 2 * Math.PI / 3.2 + st.seed);
   let sx = 1 + breath * 0.008, sy = 1 + breath * 0.016, dx = 0, dy = 0, rz = Math.sin(t * 1.3 + st.seed) * 0.012;
@@ -125,14 +125,14 @@ function bodyMotion(root, st, baseScale = 1) {
   root.position.x = dx; root.position.y = dy; root.rotation.z = rz;
 }
 
-function arm(color, handColor, len, r, handR) {
+export function arm(color, handColor, len, r, handR) {
   const pivot = new THREE.Group();
   pivot.add(mesh(new THREE.CapsuleGeometry(r, len, 8, 20), mat(color), [0, -len / 2 - r * 0.3, 0]));
   pivot.add(mesh(sph(handR), mat(handColor), [0, -len - r * 1.2, 0]));
   return pivot;
 }
 
-function poseArms(L, R, st, kind) {
+export function poseArms(L, R, st, kind) {
   const t = st.t, sw = Math.sin(t * 1.6) * 0.06;
   let l = { z: -0.25 - sw, x: 0 }, r = { z: 0.25 + sw, x: 0 };
   if (st.emotion === "boos") { l = { z: -2.6 + Math.sin(t * 22) * 0.15, x: 0 }; r = { z: 0.5, x: -0.4 }; }

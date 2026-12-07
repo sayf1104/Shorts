@@ -1,0 +1,46 @@
+# Kanaal 2: Pepe Parche (Spaans, 3D)
+
+Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- en post-regels staan in
+`CLAUDE.md` en gelden hier ook; dit bestand beschrijft alleen wat anders is.
+
+## Merk
+- **Naam:** Pepe Parche · handle `@PepeParche` · slogan *"Lo arreglo yo."*
+  (Dec 2026 gezocht: geen kanaal of creator met deze naam gevonden. Controleer de handle zelf bij aanmaken.)
+- **Niche:** 3D-sitcomshorts over alledaagse problemen met absurde "geniale" oplossingen.
+  Ragebait zit in de logica: de oplossing is lui/omslachtig/verspillend, de kijker ziet de echte oplossing
+  meteen (bv. de afstandsbediening ligt gewoon naast hem) en móét reageren. Altijd met een twist die het erger maakt.
+- **Waarom deze niche:** Spaanstalige Shorts met een terugkerend 3D-personage + absurde lifehacks zijn
+  nauwelijks bezet (wel 2D/stock "life hacks" en Engelstalige 3D-kanalen). Groot publiek (LatAm + Spanje).
+- **Taal:** neutraal Latijns-Amerikaans Spaans ("control remoto", geen vosotros/vos). Overleg met de gebruiker in het Nederlands.
+- **Profielfoto:** `node renderer3d/avatar.js pepe pepe sluw output/pepe_parche/profielfoto.png`
+  (Pepe op gele zonnestralen, 1080x1080, geschikt voor ronde uitsnede).
+- **Reeks:** `Lo Arreglo Yo #N` (YouTube), `Parte N` (Reels), `pt. N` (TikTok).
+  Captions in het Spaans; vaste hashtags `#animacion #humor #plottwist`, aangevuld per onderwerp.
+  Comment-bait: "¿Genio o desastre?", "¿Equipo Pepe o Equipo Lola?".
+
+## Formule per video (20–30 s)
+1. Hook (verteller, `punch`): het probleem + een detail waar de kijker zich aan ergert.
+2. Pepe: "¡Se acabó! Lo arreglo yo / tengo la solución perfecta."
+3. De absurde oplossing in beeld (gag in `world.js`), Pepe trots ("¡Genio!").
+4. Lola geeft de normale oplossing. Pepe wuift het weg en maakt het nog extremer.
+5. Twist (verteller, `twist: true`): het loopt uit de hand. Bij voorkeur een callback naar een eerdere zin (loop).
+
+## Personages (vast; `renderer3d/packs/pepe/characters.js`, nooit per video aanpassen)
+| id | Naam | Uiterlijk | Stem Piper | Stem edge-tts |
+|---|---|---|---|---|
+| `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
+| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_MX-ald-medium, 0.8, pitch 1.07 | es-MX-JorgeNeural +6Hz |
+| `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_AR-daniela-high, 0.9 | es-MX-DaliaNeural |
+- Eén TTS-engine per kanaal: in de cloud is dat Piper (edge-tts geblokkeerd). Blijf bij Piper, tenzij de gebruiker
+  besluit alles opnieuw met edge-tts te doen.
+- Pepe zit meestal op de bank: `"cast_pose": {"pepe": "sit"}`, `"cast_x": {"pepe": 0, "lola": 1.6}`.
+
+## Decor en gags (`renderer3d/packs/pepe/world.js`)
+- Woonkamer: perzik muren, petrolblauwe bank in het midden (x=0), salontafel, rood vloerkleed, raam links achter
+  met het roze huis van de buren erachter, plafondventilator, staande lamp, plant, ducttape-"kunst".
+- Gag per video met `"gag"` in script.json. Bestaand: `fan_remote` (scène `"fan": "attach"` = afstandsbediening aan
+  de ventilator op het eerste keyword, `"fan": "max"` = turbo; event `crash` = touwtje knapt, door het raam).
+- Nieuwe gag = nieuwe functie in `world.js`, aangestuurd vanuit scènevelden + `fx`-events.
+- `"fx": [{"type": "crash|whirr|cam", "kw": 0, "dt": 1.4, "shot": "wide", "lead": 0.05, "hold": 2}]` in een scène:
+  geluid op keyword + dt; `shot`/`hold` houdt de camera even in totaal zodat de gag goed te zien is.
+- Geen vallende blaadjes binnen (`style.ambient: "none"`). Kopregel geel kader.

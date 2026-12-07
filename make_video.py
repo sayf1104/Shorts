@@ -19,6 +19,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from pipeline import music, sfx, transcribe, tts  # noqa: E402
+from pipeline.channel import load_channel  # noqa: E402
 
 LEAD_IN = 0.08   # seconden stilte vóór de eerste zin (hook direct)
 GAP = 0.10       # pauze tussen scènes: strak, geen dode lucht
@@ -42,7 +43,7 @@ def write_wav(p: Path, x: np.ndarray) -> None:
 
 
 def build_timeline(video_dir: Path) -> dict:
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    channel = load_channel(video_dir)
     script = json.loads((video_dir / "script.json").read_text())
     words = json.loads((video_dir / "audio" / "words.json").read_text())
     fmt = channel["channel"]["format"]
@@ -84,6 +85,7 @@ def build_timeline(video_dir: Path) -> dict:
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
           "renderer": script.get("renderer", "2d"), "ending": script.get("ending"),
+          "pack": channel["channel"].get("pack", "dorp"), "gag": script.get("gag"),
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
           "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
@@ -103,6 +105,10 @@ def make_events(scenes: list, duration: float):
         if i > 0 and shocked:
             ev.append({"t": sc["start"] + 0.02, "type": "impact"})
         kws = [w for w in sc["words"] if w["kw"]]
+        # extra geluid/beeld op een keyword: "fx": [{"type": "crash", "kw": 0, "dt": 1.0}]
+        for f in sc.get("fx", []):
+            at = (kws[f.get("kw", 0)]["start"] if kws else sc["speech_start"]) + f.get("dt", 0)
+            ev.append({**f, "t": round(at, 3)})
         tf = sc.get("transform")  # {"who": "henk", "into": "pumpkin_henk"}: liegen = eten worden
         if tf:
             at = kws[0]["start"] if kws else sc["speech_start"]

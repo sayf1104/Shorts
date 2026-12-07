@@ -19,8 +19,9 @@ def _t(sec):
 def _lowpass(x, a):
     y = np.empty_like(x)
     acc = 0.0
+    a = np.broadcast_to(a, x.shape)  # vaste of per-sample (sweep) filtercoëfficiënt
     for i, v in enumerate(x):  # eenvoudige 1-pole; korte signalen dus snel genoeg
-        acc += a * (v - acc)
+        acc += a[i] * (v - acc)
         y[i] = acc
     return y
 
@@ -92,8 +93,34 @@ def poof(dur=0.6):
     return 0.9 * x / np.abs(x).max()
 
 
-MAKERS = {"poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
-GAIN = {"poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
+def crash(dur=1.2):
+    """Glas dat breekt: harde klap + rinkelende scherven (hoge, korte tonen)."""
+    t = _t(dur)
+    hit = _rng.standard_normal(len(t)) * np.exp(-t * 22)
+    hit = hit - _lowpass(hit, 0.08)  # alleen het scherpe deel
+    shards = np.zeros(len(t))
+    for _ in range(26):
+        d, f = _rng.uniform(0.02, 0.8), _rng.uniform(2500, 7000)
+        m = t > d
+        shards[m] += np.sin(2 * np.pi * f * (t[m] - d)) * np.exp(-(t[m] - d) * _rng.uniform(25, 60)) * _rng.uniform(0.3, 1)
+    x = 0.9 * hit / (np.abs(hit).max() + 1e-9) + 0.45 * shards / (np.abs(shards).max() + 1e-9) + 0.5 * impact(dur)[: len(t)] * 0.6
+    return 0.9 * x / np.abs(x).max()
+
+
+def whirr(dur=1.4):
+    """Motor die opjaagt (ventilator op max): stijgende zoem + windruis."""
+    t = _t(dur)
+    f = 60 + 260 * (t / dur) ** 1.5
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    buzz = np.tanh(2 * np.sin(ph)) * 0.6 + 0.3 * np.sin(3 * ph)
+    wind = _lowpass(_rng.standard_normal(len(t)), 0.05 + 0.25 * t / dur)
+    env = np.minimum(1, t / 0.15) * np.minimum(1, (dur - t) / 0.1 + 0.0)
+    x = (buzz + 1.5 * wind / (np.abs(wind).max() + 1e-9)) * env
+    return 0.8 * x / np.abs(x).max()
+
+
+MAKERS = {"crash": crash, "whirr": whirr, "poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser": riser, "sting": sting}
+GAIN = {"crash": 0.8, "whirr": 0.45, "poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
 def build_track(events: list[dict], duration: float) -> np.ndarray:
@@ -101,6 +128,8 @@ def build_track(events: list[dict], duration: float) -> np.ndarray:
     cache = {}
     for ev in events:
         k = ev["type"]
+        if k not in MAKERS:  # bv. "cam": alleen een camera-instructie, geen geluid
+            continue
         if k not in cache:
             cache[k] = MAKERS[k]()
         s = cache[k] * GAIN[k]

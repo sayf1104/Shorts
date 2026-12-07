@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "piper:es_MX-claude-high"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "piper:es_MX-ald-medium"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "piper:es_MX-claude-high"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "piper:es_MX-ald-medium"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
+    "engine": "piper:es_AR-daniela-high"
+  },
+  {
+    "id": 6,
+    "file": "audio/scene_06.wav",
+    "engine": "piper:es_MX-ald-medium"
+  },
+  {
+    "id": 7,
+    "file": "audio/scene_07.wav",
+    "engine": "piper:es_MX-claude-high"
+  }
+]

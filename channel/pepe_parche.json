@@ -1,0 +1,125 @@
+{
+  "channel": {
+    "name": "Pepe Parche",
+    "handle": "@PepeParche",
+    "tagline": "Lo arreglo yo.",
+    "language": "es",
+    "pack": "pepe",
+    "genre": "3D sitcom shorts: everyday problems, absurd 'genius' solutions (ragebait), twist at the end",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "max_seconds": 45
+    }
+  },
+  "style": {
+    "description": "3D toy/clay look, bright saturated sitcom palette, cozy living room. Absurd everyday 'solutions' that make viewers yell at the screen.",
+    "subtitles": {
+      "font": "Luckiest Guy",
+      "color": "#FFD60A",
+      "stroke": "#000000",
+      "stroke_width": 22,
+      "size": 150,
+      "y": 1300,
+      "mode": "one-word-pop",
+      "keyword_colors": [
+        "#FF3B3B",
+        "#3BFF7A",
+        "#FFFFFF"
+      ]
+    },
+    "music": {
+      "volume": 0.13,
+      "duck_under_voice": true
+    },
+    "speech_tempo": 1.08,
+    "headline": {
+      "font": "Luckiest Guy",
+      "y": 300,
+      "bg": "#FFD60A",
+      "color": "#111111"
+    },
+    "safe_zones": {
+      "_note": "TikTok/Shorts/Reels UI: niets belangrijks hier",
+      "top": 200,
+      "bottom_from": 1500,
+      "right_from_x": 940
+    },
+    "ambient": "none"
+  },
+  "characters": {
+    "verteller": {
+      "display": "Narrador",
+      "on_screen": false,
+      "look": "Not visible. Voice only.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-JorgeNeural",
+          "rate": "+8%",
+          "pitch": "-2Hz"
+        },
+        "piper": {
+          "model": "es_MX-claude-high",
+          "length_scale": 0.9
+        }
+      }
+    },
+    "pepe": {
+      "display": "Pepe",
+      "on_screen": true,
+      "look": "Short and round. Bald on top with dark side hair, bushy eyebrows, thin mustache, big nose, crossed band-aid on his head. Mustard tank top, blue shorts, white socks in brown sandals, tool belt with duct tape and a wrench. Lazy, proud, convinced he is a genius.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-JorgeNeural",
+          "rate": "+12%",
+          "pitch": "+6Hz"
+        },
+        "piper": {
+          "model": "es_MX-ald-medium",
+          "length_scale": 0.8,
+          "pitch": 1.07
+        }
+      }
+    },
+    "lola": {
+      "display": "Lola",
+      "on_screen": true,
+      "look": "Slim, big dark-red curly hair, gold hoop earrings, coral top, jeans, white sneakers. Pepe's wife: sensible, quickly annoyed.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-DaliaNeural",
+          "rate": "+8%",
+          "pitch": "+0Hz"
+        },
+        "piper": {
+          "model": "es_AR-daniela-high",
+          "length_scale": 0.9
+        }
+      }
+    }
+  },
+  "emotions": [
+    "neutraal",
+    "boos",
+    "blij",
+    "geschokt",
+    "sluw",
+    "bang",
+    "verdrietig",
+    "mysterieus"
+  ],
+  "backgrounds": [
+    "sala"
+  ],
+  "cameras": [
+    "zoom_in",
+    "zoom_out",
+    "punch",
+    "pan",
+    "static"
+  ],
+  "pronunciation": {
+    "_note": "Alleen voor de TTS-stem; ondertitels gebruiken de scripttekst."
+  }
+}

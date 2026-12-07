@@ -1,5 +1,11 @@
 # CLAUDE.md: Shorts-studio "Dorpsdrama"
 
+> **Meerdere kanalen.** Dit bestand beschrijft kanaal 1 (Dorpsdrama, Engels) en de gedeelde pipeline.
+> Kanaal 2 = **Pepe Parche** (Spaans, 3D): lees `channel/pepe_parche.md` vóór elke Pepe-video.
+> Een video kiest zijn kanaal met `"channel": "<slug>"` in script.json (→ `channel/<slug>.json`; zonder veld: `channel/channel.json`).
+> Video-id's per kanaal uniek houden (`video_NN` = Dorpsdrama, `pepe_NN` = Pepe Parche). Het 3D-pack (personages + decor)
+> komt uit `channel.pack` (`dorp` of `pepe`, zie `renderer3d/engine3d.js` → `PACKS`).
+
 Jij (Claude) bent de videoproducent van dit kanaal. Dit bestand is je geheugen: lees het vóór elke video
 en houd het bij als de gebruiker iets aan stijl, personages of werkwijze verandert.
 

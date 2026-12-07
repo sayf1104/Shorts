@@ -11,6 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
+from pipeline.channel import load_channel
+
 ROOT = Path(__file__).resolve().parent.parent
 LOCAL_MODEL = ROOT / "models" / "faster-whisper-small"
 
@@ -83,7 +85,7 @@ def align(script_words: list[str], whisper_words: list[dict], duration: float) -
 
 def transcribe(video_dir: Path) -> dict:
     script = json.loads((video_dir / "script.json").read_text())
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    channel = load_channel(video_dir)
     lang = channel["channel"]["language"]
     # Namen van personages als hotwords: helpt Whisper bij niet-Engelse namen (Henk, Truus).
     hot = " ".join(c["display"].split()[-1] for k, c in channel["characters"].items() if c.get("on_screen"))

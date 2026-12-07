@@ -10,6 +10,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from pipeline.channel import load_channel
+
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "models"
 
@@ -33,7 +35,18 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
         raise FileNotFoundError(f"Piper-model ontbreekt: {model} (draai ./setup.sh)")
     cmd = [sys.executable, "-m", "piper", "-m", str(model), "-f", str(out_wav),
            "--length-scale", str(cfg.get("length_scale", 1.0))]
+    if "speaker" in cfg:  # modellen met meerdere sprekers (bv. es_ES-sharvard: 0=M, 1=F)
+        cmd += ["--speaker", str(cfg["speaker"])]
     subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
+    if cfg.get("pitch", 1.0) != 1.0:  # toonhoogte (factor) zonder tempo te veranderen: karakterstem
+        f = cfg["pitch"]
+        raw = out_wav.with_suffix(".raw.wav")
+        out_wav.rename(raw)
+        sr = int(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=sample_rate", "-of", "csv=p=0", str(raw)],
+                                capture_output=True, text=True, check=True).stdout.strip())
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
+                        f"asetrate={sr * f:.0f},aresample={sr},atempo={1 / f:.4f}", str(out_wav)], check=True)
+        raw.unlink()
 
 
 TEMPO = 1.0  # wordt gezet uit channel.json -> style.speech_tempo
@@ -58,7 +71,7 @@ def apply_pronunciation(text: str, lexicon: dict) -> str:
 
 
 def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    channel = load_channel(video_dir)
     script = json.loads((video_dir / "script.json").read_text())
     global TEMPO
     TEMPO = channel["style"].get("speech_tempo", 1.0)
