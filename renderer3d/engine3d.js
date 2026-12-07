@@ -136,6 +136,16 @@ function sceneAt(t) {
 }
 
 function placeCamera(sc, t) {
+  const cc = WORLD.cameraFor && WORLD.cameraFor(sc, t, TLd, MODELS);
+  if (cc) {   // het pack regelt de camera (trend-video op de beat): kleine punch op elke cut en elke maat
+    let shake = 0;
+    for (const e of TLd.events) if (e.type === "impact" || e.type === "crash") shake += 0.05 * decay(t - e.t, 0.35);
+    const bar = (t * (TLd.bpm || 118)) / 60 / 4;
+    const fov = cc.fov * (1 - 0.05 * decay((bar - Math.floor(bar)) * 4 * 60 / (TLd.bpm || 118), 0.15));
+    camera.position.copy(cc.pos).add(new THREE.Vector3(Math.sin(t * 71) * shake, Math.cos(t * 63) * shake, 0));
+    camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(cc.look);
+    return { type: cc.name };
+  }
   let shot = sc.shots[0];
   for (const s of sc.shots) if (t >= s.t) shot = s;
   const dt = t - shot.t;

@@ -131,7 +131,7 @@ export function buildPepe() {
   // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
   const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
   const model = {
-    group, slot, tufts, lone, band, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
+    group, slot, tufts, lone, band, parts: { root, head, armL, armR, face }, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
@@ -208,7 +208,7 @@ export function buildLola() {
   for (let k = 0; k < 6; k++) crumbs.add(mesh(sph(0.012, 8, 6), mat(0xd9a05b), [Math.sin(k * 2.4) * 0.07, -0.21 - (k % 3) * 0.02, 0.24 + Math.cos(k) * 0.01]));
   crumbs.visible = false; head.add(crumbs);
   const model = {
-    group, slot, wig, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
+    group, slot, wig, parts: { root, head, armL, armR, face }, headY: 1.76, height: 2.15, camScale: 1.2, lookLift: 0.22,
     update(st) {
       bodyMotion(root, st);
       // handen in de zij bij boos, anders zoals Pepe

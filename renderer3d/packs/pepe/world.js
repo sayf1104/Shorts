@@ -7,6 +7,7 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "../../vendor/addons/RoundedBoxGeometry.js";
 import { mat, mesh } from "../../characters3d.js";
 import { buildPueblo, updatePueblo } from "./pueblo.js";
+import { buildClub, updateClub, clubCamera, clubLights } from "./club.js";
 import { updateHair } from "./hair.js";
 
 const P = {
@@ -247,6 +248,7 @@ export function buildWorld(scene) {
   buildTin(scene);
   buildPlastic(room);
   SETS.pueblo = buildPueblo(); scene.add(SETS.pueblo);
+  SETS.club = buildClub(); scene.add(SETS.club);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -254,8 +256,8 @@ const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Ma
 
 export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
-  const outdoor = sc.background === "pueblo";
-  SETS.room.visible = !outdoor; SETS.pueblo.visible = outdoor;
+  const outdoor = sc.background === "pueblo", club = sc.background === "club";
+  SETS.room.visible = !outdoor && !club; SETS.pueblo.visible = outdoor; SETS.club.visible = club;
   applyNight(sc);
   if (outdoor) {   // zonnig dorpsplein
     const L = LIGHT;
@@ -266,6 +268,7 @@ export function updateWorld({ t, sc, tl, models }) {
   updateHair(t, sc, tl, models);
   updateTin(t, sc, models);
   updatePlastic(t, sc, tl, models);
+  if (club) { clubLights(LIGHT); updateClub(t, sc, tl, models); remote.visible = false; string.visible = false; return; }
   const gag = tl.gag === "fan_remote";
   const rot = plan.phiAt(t);
   fanParts.rotor.rotation.y = -rot;
@@ -313,6 +316,9 @@ export function updateWorld({ t, sc, tl, models }) {
 }
 
 export const SET_PROPS = {};
+
+// camera van het pack (trend-scènes met "cams"), anders null = automatische shots
+export function cameraFor(sc, t, tl, models) { return sc.background === "club" ? clubCamera(sc, t, tl, models) : null; }
 
 // =====================================================================
 //  NACHT ("background": "sala_noche"): donker, blauw maanlicht, alleen de staande lamp aan

@@ -101,3 +101,15 @@ Animación 3D · ¿Genio o desastre? 👇
   na 1,2 s, dwarrelt daarna als een veertje omlaag. Pas dán legt de verteller de regel uit.
 - Cover: `"cover_text"` met twee zinnen ("¡Cada mentira! ¡Un pelo!") = twee regels groot (geel/rood), leesbaarder dan de headline.
 - Analytics video 1 (28 dgn): 38% bleef kijken (hook = zwakke punt), maar gem. 16 van 21 s gekeken (verhaal werkt).
+
+## Sinds video 4: trend-video's op de beat ("mode": "trend")
+- Na-maken van een virale trend met Pepe en Lola. Geen stem: scènes duren `"bars"` maten op `"bpm"` (tel 1 op t=0).
+  `"rap": [van, tot]` = mond beweegt op zestienden (playback), `"pops": [[tel, "WOORD"]]` = eigen tekst in beeld,
+  `"fx": [{"type": "...", "beat": n, "mute": true}]`. Muziek `"mood": "dembow"` = eigen rechtenvrije beat (118 BPM).
+- **Het originele nummer zit NIET in onze video** (auteursrecht, en Content ID zou hem claimen/dempen). De gebruiker zet het
+  in de app eronder (TikTok/Reels/Shorts-geluidsbibliotheek): daarvoor `output/post/<id>/<id>_sin_musica.mp4` (alleen SFX).
+  Ook geen songteksten in beeld of in de captions.
+- Decor `club` (`club.js`): rode club-ingang "LA RUMBA", loper, gouden paaltjes, 4 bodyguards, publiek met telefoons.
+  `"stage": push|meet|party|end`, `"cams": [[tel, "pov|ots|pepe|pepe_close|low|two|wide|guard|final"]]`,
+  `"dance": {"pepe": "cool|rap|dance|shades", "lola": "push|hype|dance"}`, `"outfit": {"pepe": "star"}` (zonnebril + ketting),
+  `"hold": {"lola": "speaker"}` (speaker + telefoon). Personages zelf ongewijzigd (alleen `parts` blootgesteld voor dansen).

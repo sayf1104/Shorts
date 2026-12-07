@@ -1,0 +1,232 @@
+{
+  "video_id": "pepe_04",
+  "channel": "pepe_parche",
+  "mode": "trend",
+  "bpm": 118,
+  "title": "Pepe, la estrella",
+  "headline": "LE PONES SU CANCIÓN A PEPE",
+  "topic": "Trend: una fan se cuela entre los guardaespaldas con un altavoz y le pone a la estrella su propia canción. Pepe (con gafas de sol y cadena de oro) la rapea y todos acaban bailando. Sonido: 'Dame Hombro' de Bulin 47 (se añade en la app).",
+  "renderer": "3d",
+  "series": "Lo Arreglo Yo #4",
+  "cta": "¿Pepe o Bulin?|¡Comenta!",
+  "music": {
+    "mood": "dembow"
+  },
+  "cover_text": "¡Le puse su canción!",
+  "scenes": [
+    {
+      "id": 1,
+      "bars": 2,
+      "background": "club",
+      "stage": "push",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cams": [
+        [
+          0,
+          "pov"
+        ]
+      ],
+      "dance": {
+        "lola": "push",
+        "pepe": "cool"
+      },
+      "outfit": {
+        "pepe": "star"
+      },
+      "hold": {
+        "lola": "speaker"
+      },
+      "cast_emotion": {
+        "pepe": "neutraal",
+        "lola": "blij"
+      }
+    },
+    {
+      "id": 2,
+      "bars": 1,
+      "background": "club",
+      "stage": "meet",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cams": [
+        [
+          0,
+          "ots"
+        ],
+        [
+          2,
+          "pepe"
+        ]
+      ],
+      "dance": {
+        "lola": "hype",
+        "pepe": "cool"
+      },
+      "outfit": {
+        "pepe": "star"
+      },
+      "hold": {
+        "lola": "speaker"
+      },
+      "cast_emotion": {
+        "pepe": "sluw",
+        "lola": "blij"
+      },
+      "pops": [
+        [
+          0,
+          "¡PEPE!"
+        ]
+      ],
+      "fx": [
+        {
+          "type": "sparkle",
+          "beat": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "bars": 4,
+      "background": "club",
+      "stage": "meet",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "rap": [
+        0,
+        16
+      ],
+      "emotion": "blij",
+      "cams": [
+        [
+          0,
+          "pepe"
+        ],
+        [
+          4,
+          "ots"
+        ],
+        [
+          6,
+          "pepe_close"
+        ],
+        [
+          8,
+          "low"
+        ],
+        [
+          10,
+          "two"
+        ],
+        [
+          12,
+          "pepe_close"
+        ],
+        [
+          14,
+          "ots"
+        ]
+      ],
+      "dance": {
+        "lola": "hype",
+        "pepe": "rap"
+      },
+      "outfit": {
+        "pepe": "star"
+      },
+      "hold": {
+        "lola": "speaker"
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      }
+    },
+    {
+      "id": 4,
+      "bars": 2,
+      "background": "club",
+      "stage": "party",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "rap": [
+        0,
+        8
+      ],
+      "emotion": "blij",
+      "cams": [
+        [
+          0,
+          "wide"
+        ],
+        [
+          2,
+          "guard"
+        ],
+        [
+          4,
+          "two"
+        ],
+        [
+          6,
+          "low"
+        ]
+      ],
+      "dance": {
+        "lola": "dance",
+        "pepe": "dance"
+      },
+      "outfit": {
+        "pepe": "star"
+      },
+      "hold": {
+        "lola": "speaker"
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      }
+    },
+    {
+      "id": 5,
+      "bars": 1.5,
+      "background": "club",
+      "stage": "end",
+      "cast": [
+        "pepe"
+      ],
+      "emotion": "sluw",
+      "speaker": "none",
+      "cams": [
+        [
+          0,
+          "final"
+        ]
+      ],
+      "dance": {
+        "pepe": "shades"
+      },
+      "outfit": {
+        "pepe": "star"
+      },
+      "cast_emotion": {
+        "pepe": "sluw"
+      },
+      "fx": [
+        {
+          "type": "scratch",
+          "beat": 0,
+          "mute": true
+        }
+      ]
+    }
+  ],
+  "cover_time": 12.7
+}

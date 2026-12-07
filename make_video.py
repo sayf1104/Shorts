@@ -98,6 +98,80 @@ def build_timeline(video_dir: Path) -> dict:
     return tl
 
 
+def build_trend_timeline(video_dir: Path) -> dict:
+    """Trend-video op de beat ("mode": "trend"): geen stem, scènes duren een aantal maten ("bars") op "bpm".
+    Tel 1 valt op t=0. "rap": [van_tel, tot_tel] = de spreker beweegt zijn mond op de beat (playback op het nummer).
+    "pops": [[tel, "WOORD"], ...] = grote woorden in beeld op de tel (eigen tekst, geen songtekst).
+    "fx": [{"type": "sparkle", "beat": 2}] = geluid/effect op een tel binnen de scène."""
+    channel = load_channel(video_dir)
+    script = json.loads((video_dir / "script.json").read_text())
+    fmt = channel["channel"]["format"]
+    fps = fmt["fps"]
+    bpm = script.get("bpm", 118)
+    beat = 60 / bpm
+    tail = script.get("tail", 3.0 if script.get("cta") else TAIL)
+    scenes, t = [], 0.0
+    rng = np.random.default_rng(4)
+    n_total = None
+    mouth_on = []
+    for i, sc in enumerate(script["scenes"]):
+        dur = sc["bars"] * 4 * beat
+        start, end = t, t + dur
+        last = i == len(script["scenes"]) - 1
+        words = [{"word": w, "kw": True, "start": round(start + b * beat, 3), "end": round(start + b * beat + 0.45, 3)}
+                 for b, w in sc.get("pops", [])]
+        rap = sc.get("rap")
+        ss, se = (start + rap[0] * beat, start + rap[1] * beat) if rap else (-1, -1)
+        if rap:
+            mouth_on.append((ss, se))
+        scenes.append({**sc, "speaker": sc.get("speaker", "pepe" if rap else "none"), "emotion": sc.get("emotion", "neutraal"),
+                       "text": "", "start": round(start, 3), "end": round(end + (tail if last else 0), 3),
+                       "speech_start": round(ss, 3), "speech_end": round(se, 3), "words": words})
+        t = end
+    music_end = t
+    duration = t + tail
+    if duration > fmt["max_seconds"]:
+        raise SystemExit(f"Video is {duration:.1f}s, max is {fmt['max_seconds']}s.")
+    n_frames = int(np.ceil(duration * fps))
+    (video_dir / "audio").mkdir(exist_ok=True)
+    write_wav(video_dir / "audio" / "voice.wav", np.zeros(int(duration * SR)))
+    # mond op de beat: lettergrepen op zestienden, af en toe een rust (klinkt als rappen op het nummer)
+    mouth = np.zeros(n_frames)
+    syl = []
+    k = 0.0
+    while k * beat / 4 < duration:
+        ts = k * beat / 4
+        if any(a <= ts < b for a, b in mouth_on) and rng.random() < (0.85 if int(k) % 16 < 13 else 0.2):
+            syl.append((ts, 0.55 + 0.45 * rng.random()))
+        k += 1
+    for ts, amp in syl:
+        for f in range(int(ts * fps), min(n_frames, int((ts + beat / 4) * fps) + 1)):
+            u = (f / fps - ts) / (beat / 4)
+            mouth[f] = max(mouth[f], amp * np.sin(np.pi * np.clip(u, 0, 1)))
+    events = [{"t": 0.0, "type": "impact"}]
+    for i, sc in enumerate(scenes):
+        if i > 0:
+            events.append({"t": sc["start"], "type": "whoosh"})
+        for f in sc.get("fx", []):
+            events.append({**f, "t": round(sc["start"] + f.get("beat", 0) * beat, 3)})
+        for w in sc["words"]:
+            events.append({"t": w["start"], "type": "pop"})
+    mutes = [(music_end, duration + 1)] + [(e["t"], duration + 1) for e in events if e.get("mute")]
+    for k2, w in enumerate([w for sc in scenes for w in sc["words"]]):
+        w["kwIndex"] = k2
+    tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
+          "renderer": "3d", "ending": None, "mode": "trend", "bpm": bpm,
+          "pack": channel["channel"].get("pack", "dorp"), "gag": None,
+          "cta": script.get("cta"), "cta_start": round(music_end + 0.3, 3),
+          "events": sorted(events, key=lambda e: e["t"]), "music_mutes": mutes, "fps": fps,
+          "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
+          "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
+          "style": channel["style"], "characters": channel["characters"]}
+    (video_dir / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
+    print(f"  trend: {bpm} bpm, duur {duration:.2f}s, {n_frames} frames, {len(scenes)} scènes")
+    return tl
+
+
 def make_events(scenes: list, duration: float):
     """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen."""
     ev, mutes = [{"t": 0.0, "type": "impact"}], []
@@ -187,6 +261,13 @@ def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     shutil.rmtree(post, ignore_errors=True)
     post.mkdir(parents=True)
     shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
+    if tl.get("mode") == "trend":
+        # zelfde video met alleen geluidseffecten (geen beat): hierop zet je in TikTok/Reels/Shorts het originele nummer
+        fx = video_dir / "audio" / "sfx.wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp4), "-i", str(fx), "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-af", "volume=0.5,aresample=48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k",
+                        "-movflags", "+faststart", "-t", str(tl["duration"]), str(post / f"{tl['video_id']}_sin_musica.mp4")],
+                       check=True)
     # Cover: schoon frame (zonder ondertitels) + grote titel. Standaard 1 s na de eerste transformatie, anders de hook.
     poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
     t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
@@ -234,7 +315,14 @@ def main():
     a = ap.parse_args()
     vd = Path(a.video_dir).resolve()
     todo = STEPS[STEPS.index(a.start):]
-    if "tts" in todo:
+    if json.loads((vd / "script.json").read_text()).get("mode") == "trend":   # geen stem: tijdlijn op de beat
+        todo = [x for x in todo if x not in ("tts", "whisper")]
+        if "timeline" in todo:
+            print("[4a] Tijdlijn (trend, op de beat)")
+            (vd / "audio").mkdir(exist_ok=True)
+            build_trend_timeline(vd)
+            todo = [x for x in todo if x != "timeline"]
+    if "tts" in todo:  # noqa
         print("[2] Stem (TTS)")
         tts.synthesize(vd, a.tts)
     if "whisper" in todo:
