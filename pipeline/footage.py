@@ -34,6 +34,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "footage_cache"
+IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp"}
+PROJECT_DIR: Path | None = None  # gezet door build_base: bron "project:<pad>" is relatief aan de projectmap
 UA = "ShortsStudio/1.0 (documentary shorts pipeline; python-urllib)"
 W, H, FPS = 1080, 1920, 30
 
@@ -111,7 +113,7 @@ def _pexels_headers() -> dict:
     return {"Authorization": key} if key else {}  # zonder env: netwerksecret van de omgeving (proxy)
 
 
-def _resolve(src: str) -> tuple[str, dict]:
+def _resolve(src: str, prefer: str = "orig") -> tuple[str, dict]:
     """-> (download-url, credits-metadata)"""
     kind, ident = src.split(":", 1)
     if kind == "nasa":
@@ -122,7 +124,7 @@ def _resolve(src: str) -> tuple[str, dict]:
         mp4 = {re.search(r"~(\w+)\.mp4$", f).group(1): f.replace("http://", "https://")
                for f in files if re.search(r"~\w+\.mp4$", f)}
         # Origineel als het niet absurd groot is (4K-bronnen = scherpste 9:16-uitsnede), anders 'large'.
-        url = mp4.get("orig")
+        url = mp4.get(prefer) or mp4.get("orig")
         if not url or _size(url) > 2_500_000_000:
             url = mp4.get("large") or mp4.get("medium") or next(iter(mp4.values()))
         return url, {"source": "NASA", "title": d["title"], "id": ident, "license": "Public domain (NASA)",
@@ -150,26 +152,40 @@ def local_path(src: str) -> Path:
     kind, ident = src.split(":", 1)
     if kind == "local":
         return (ROOT / "assets" / "footage" / ident).resolve()
+    if kind == "project":
+        if PROJECT_DIR is None:
+            raise ValueError("bron 'project:' kan alleen binnen een project gebruikt worden")
+        return (PROJECT_DIR / ident).resolve()
     safe = re.sub(r"[^\w.-]+", "_", ident)[:150]
     ext = Path(urllib.parse.urlparse(ident).path).suffix if kind == "commons" else ".mp4"
     return CACHE / kind / (safe if safe.endswith(ext) else safe + (ext or ".mp4"))
 
 
-def get(src: str) -> tuple[Path, dict]:
+def get(src: str, prefer: str = "orig") -> tuple[Path, dict]:
     """Download (één keer, daarna uit de cache) en geef pad + credits terug."""
     p = local_path(src)
     meta_p = p.with_suffix(".json")
-    if src.startswith("local:"):
-        return p, {"source": "Own footage", "title": p.name, "license": "own", "author": "", "url": ""}
+    if src.startswith(("local:", "project:")):
+        if not p.exists():
+            raise FileNotFoundError(f"Beeldbestand ontbreekt: {p} (bron {src})")
+        side = p.parent / (p.name + ".json")  # herkomst, geschreven door de import (bv. Viblo)
+        meta = json.loads(side.read_text()) if side.exists() else {
+            "source": "Own footage", "title": p.name, "license": "own", "author": "", "url": ""}
+        return p, {"id": src, **meta}
     if p.exists() and meta_p.exists():
         return p, json.loads(meta_p.read_text())
-    url, meta = _resolve(src)
+    url, meta = _resolve(src, prefer)
     _download(url, p, _pexels_headers() if src.startswith("pexels:") else None)
     meta_p.write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     return p, meta
 
 
 def probe(p: Path) -> dict:
+    if p.suffix.lower() in IMAGE_EXT:  # stilstaand beeld: 'oneindig' lang (camerabeweging maakt het levend)
+        out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                              "stream=width,height", "-of", "json", str(p)], capture_output=True, text=True, check=True).stdout
+        st = json.loads(out)["streams"][0]
+        return {"w": st["width"], "h": st["height"], "dur": 1e6, "image": True}
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                           "stream=width,height:format=duration", "-of", "json", str(p)],
                          capture_output=True, text=True, check=True).stdout
@@ -249,12 +265,18 @@ def render_shot(shot: dict, dur: float, dst: Path) -> dict:
           f"scale=w='{sw}':h='{sh}':eval=frame:flags=lanczos,"
           f"crop={W}:{H}:x='{xe}':y='(ih-{H})*{y}',setsar=1,{GRADE},format=yuv420p")
     dst.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{src_in:.3f}", "-t", f"{need + 0.2:.3f}", "-i", str(p),
+    if info.get("image"):
+        src_args = ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 0.2:.3f}", "-i", str(p)]
+        vf = vf.replace(f"setpts=(PTS-STARTPTS)/{speed},", "")
+        src_in = 0.0
+    else:
+        src_args = ["-ss", f"{src_in:.3f}", "-t", f"{need + 0.2:.3f}", "-i", str(p)]
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *src_args,
                     "-vf", vf, "-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "14",
                     "-r", str(FPS), str(dst)], check=True)
     # Origineel geluid (motoren, wind) als ambience; slow motion -> toonhoogte mee omlaag (klinkt zwaarder).
     wav = dst.with_suffix(".wav")
-    if shot.get("audio", True) and has_audio(p):
+    if shot.get("audio", True) and not info.get("image") and has_audio(p):
         af = f"asetrate=48000*{speed},aresample=48000," if speed != 1 else ""
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{src_in:.3f}", "-t", f"{need + 0.2:.3f}", "-i", str(p),
                         "-af", f"aformat=channel_layouts=mono,aresample=48000,{af}apad",
@@ -267,10 +289,14 @@ def render_shot(shot: dict, dur: float, dst: Path) -> dict:
 
 def build_base(video_dir: Path, tl: dict) -> tuple[Path, Path, list]:
     """Alle shots -> base.mp4 (beeld, exact de videoduur) + ambience.wav (origineel geluid) + credits."""
-    work = video_dir / "shots"
+    global PROJECT_DIR
     import shutil
+    PROJECT_DIR = video_dir.resolve()
+    # Projecten (BeyondTheWings Studio) houden tijdelijke bestanden in build/
+    build = video_dir / "build" if (video_dir / "project.json").exists() else video_dir
+    work = build / "shots"
     shutil.rmtree(work, ignore_errors=True)
-    parts, credits = [], []
+    parts, credits, windows = [], [], []
     scenes = tl["scenes"]
     for i, sc in enumerate(scenes):
         shots = sc.get("shots") or []
@@ -288,9 +314,14 @@ def build_base(video_dir: Path, tl: dict) -> tuple[Path, Path, list]:
             print(f"  shot {sc['id']}.{k}: {shot['src'].split(':', 1)[1][:48]} @ {shot.get('in', 0)}s, {dur:.2f}s")
             credits.append(render_shot(shot, dur, dst))
             parts.append(dst)
+            windows.append({"start": round(cuts[k], 3), "end": round(cuts[k + 1], 3), "src": shot["src"],
+                            "ai_generated": bool(shot.get("ai_generated"))})
+    # Shotvensters in de tijdlijn: de overlay zet "AI VISUALIZATION" over AI-shots.
+    tl["shots"] = windows
+    (video_dir / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
-    base = video_dir / "base.mp4"
+    base = build / "base.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", "-t", str(tl["duration"]), str(base)], check=True)
     alst = work / "alist.txt"
@@ -316,6 +347,8 @@ def credits_text(credits: list) -> str:
             lines.append(f"- {c['title']} (NASA, public domain)")
         elif c["source"] == "Own footage":
             continue
+        elif c.get("ai_generated"):
+            lines.append(f"- {c['title']}: AI-generated visualization ({c['source']}), not real footage")
         else:
             lines.append(f"- {c['title']} by {c['author']} ({c['source']}, {c['license']}) {c['url']}")
     return "\n".join(lines) if len(lines) > 1 else ""

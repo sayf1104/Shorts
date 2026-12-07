@@ -1,0 +1,37 @@
+2026-12-07T17:09:24 project aangemaakt: Why NASA's X-59 has no front window [how_it_works]
+2026-12-07T17:11:59 [research] done 8 beweringen met bronnen
+2026-12-07T17:11:59 [script] failed 106 gesproken woorden; moet tussen 85 en 105 liggen.
+2026-12-07T17:12:09 [research] done 8 beweringen met bronnen
+2026-12-07T17:12:09 [script] done 101 woorden
+2026-12-07T17:12:15 === productie gestart ===
+2026-12-07T17:12:15 [voice] pending 
+2026-12-07T17:12:15 [visuals] pending 
+2026-12-07T17:12:15 [edit] pending 
+2026-12-07T17:12:15 [qc] pending 
+2026-12-07T17:12:15 [metadata] pending 
+2026-12-07T17:12:15 [research] done 8 beweringen met bronnen
+2026-12-07T17:12:15 [script] done 101 woorden
+2026-12-07T17:12:15 [voice] running 
+2026-12-07T17:13:18 [voice] done 8 scènes ingesproken met am_michael
+2026-12-07T17:13:18 [visuals] running 
+2026-12-07T17:13:18 [visuals] done alle shots hebben beeld
+2026-12-07T17:13:18 [edit] running 
+2026-12-07T17:18:15 [edit] done v1: 35.1s
+2026-12-07T17:18:15 [metadata] running 
+2026-12-07T17:18:15 [metadata] done This NASA jet has no front window ✈️ #shorts
+2026-12-07T17:18:15 [qc] running 
+2026-12-07T17:18:22 [qc] done goedgekeurd (0 waarschuwing(en))
+2026-12-07T17:18:22 === klaar: /home/user/Shorts/output/ready-to-upload/BTW-0001-why-nasa-s-x-59-has-no-front-window_v1 ===
+2026-12-07T17:20:42 === productie gestart ===
+2026-12-07T17:20:42 [voice] pending 
+2026-12-07T17:20:42 [visuals] pending 
+2026-12-07T17:20:42 [edit] pending 
+2026-12-07T17:20:42 [qc] pending 
+2026-12-07T17:20:42 [metadata] pending 
+2026-12-07T17:20:42 [research] done 8 beweringen met bronnen
+2026-12-07T17:20:42 [script] done 101 woorden
+2026-12-07T17:20:42 [voice] running 
+2026-12-07T17:21:50 [voice] done 8 scènes ingesproken met am_michael
+2026-12-07T17:21:50 [visuals] running 
+2026-12-07T17:21:50 [visuals] done alle shots hebben beeld
+2026-12-07T17:21:50 [edit] running 

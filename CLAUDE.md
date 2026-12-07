@@ -7,9 +7,13 @@ Overleg met de gebruiker gaat in het Nederlands; de video's zelf zijn Engels.
 | Kanaal | Map | Stijl | Geheugen |
 |---|---|---|---|
 | **Dorpsdrama** (Village Feud) | `channels/dorpsdrama/` | 2D-cartoon / 3D-toylook, vaste personages Henk en Truus | `channels/dorpsdrama/CLAUDE.md` |
-| **Beyond the Wings** | `channels/beyondthewings/` | faceless luchtvaartdocumentaire, echte footage | `channels/beyondthewings/CLAUDE.md` |
+| **BeyondTheWings** | `channels/beyondthewings/` | faceless luchtvaartdocumentaire, echte footage, studio met dashboard | `channels/beyondthewings/CLAUDE.md` |
 
 Weet je niet voor welk kanaal een onderwerp is? Vraag het.
+
+**BeyondTheWings werkt met de studio** (`studio/`, Python): projectmappen `channels/beyondthewings/projects/BTW-NNNN-*`,
+research met bronnen, QC, en goedgekeurde video's in `output/ready-to-upload/`. Start met **`/make-short`**
+(`.claude/skills/make-short/SKILL.md`) of het dashboard (`python -m studio dashboard`). Tests: `python -m pytest -q tests`.
 
 ## Structuur
 ```
@@ -40,7 +44,7 @@ python make_video.py <videomap> --tts auto|edge|piper|kokoro
 | 5 | ffmpeg | mix (muziek + ambience ducken onder de stem), -14 LUFS / -1 dBTP, H.264 High + AAC 192k |
 | 6 | `stills()` + `make_post()` | 3 stills, cover, captions als losse bestanden (+ `credits.txt` bij footage) |
 
-Gedeelde regels: 1080x1920, 30 fps, max 45 s, J-cut 0,07 s, 0,10 s tussen scènes, `*keyword*` in het script,
+Gedeelde regels: 1080x1920, 30 fps, max 45 s (BeyondTheWings: 35–50 s), J-cut 0,07 s, 0,10 s tussen scènes, `*keyword*` in het script,
 `"twist": true` op de laatste scène. Werkafspraak: script → render → **3 stills laten zien en om feedback vragen
 vóór je iets aanpast** → feedback over stijl vastleggen in de CLAUDE.md van het kanaal.
 

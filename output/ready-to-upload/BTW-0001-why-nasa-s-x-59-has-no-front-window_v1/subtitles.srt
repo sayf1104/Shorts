@@ -1,0 +1,75 @@
+1
+00:00:00,080 --> 00:00:02,390
+This NASA jet has no front window.
+
+2
+00:00:02,580 --> 00:00:03,771
+Not even a small one.
+
+3
+00:00:03,791 --> 00:00:05,341
+Its nose is so long,
+
+4
+00:00:05,471 --> 00:00:07,321
+it completely blocks the view ahead.
+
+5
+00:00:07,384 --> 00:00:08,694
+That nose is the point.
+
+6
+00:00:08,964 --> 00:00:10,344
+It splits shock waves,
+
+7
+00:00:10,364 --> 00:00:12,184
+so the ground hears a soft thump,
+
+8
+00:00:12,204 --> 00:00:12,934
+not a boom.
+
+9
+00:00:12,971 --> 00:00:14,131
+So how does the pilot see?
+
+10
+00:00:14,151 --> 00:00:15,301
+With a camera.
+
+11
+00:00:15,352 --> 00:00:17,312
+A 4K camera on the nose feeds
+
+12
+00:00:17,332 --> 00:00:18,622
+a cockpit screen,
+
+13
+00:00:18,812 --> 00:00:20,254
+with flight data on top.
+
+14
+00:00:20,274 --> 00:00:21,794
+A test pilot said the view is
+
+15
+00:00:21,814 --> 00:00:23,824
+almost as good as his own eyes.
+
+16
+00:00:23,875 --> 00:00:27,425
+The X-59 first flew in October 2025.
+
+17
+00:00:27,816 --> 00:00:29,056
+Next time you look out a plane
+
+18
+00:00:29,076 --> 00:00:29,636
+window,
+
+19
+00:00:29,656 --> 00:00:32,576
+remember: some pilots fly by screen.

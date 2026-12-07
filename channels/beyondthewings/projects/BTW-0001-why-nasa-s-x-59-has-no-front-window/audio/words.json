@@ -1,0 +1,547 @@
+{
+  "1": {
+    "heard": "This NASA jet has no front window, not even a small one.",
+    "words": [
+      {
+        "word": "This",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "NASA",
+        "start": 0.12,
+        "end": 0.52
+      },
+      {
+        "word": "jet",
+        "start": 0.52,
+        "end": 0.88
+      },
+      {
+        "word": "has",
+        "start": 0.88,
+        "end": 1.14
+      },
+      {
+        "word": "no",
+        "start": 1.14,
+        "end": 1.38
+      },
+      {
+        "word": "front",
+        "start": 1.38,
+        "end": 1.64
+      },
+      {
+        "word": "window.",
+        "start": 1.64,
+        "end": 2.06
+      },
+      {
+        "word": "Not",
+        "start": 2.5,
+        "end": 2.7
+      },
+      {
+        "word": "even",
+        "start": 2.7,
+        "end": 2.88
+      },
+      {
+        "word": "a",
+        "start": 2.88,
+        "end": 3.02
+      },
+      {
+        "word": "*small*",
+        "start": 3.02,
+        "end": 3.34
+      },
+      {
+        "word": "one.",
+        "start": 3.34,
+        "end": 3.58
+      }
+    ]
+  },
+  "2": {
+    "heard": "Its nose is so long, it completely blocks the view ahead.",
+    "words": [
+      {
+        "word": "Its",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "nose",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "is",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "word": "so",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "word": "long,",
+        "start": 0.88,
+        "end": 1.3
+      },
+      {
+        "word": "it",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "word": "completely",
+        "start": 1.8,
+        "end": 2.18
+      },
+      {
+        "word": "blocks",
+        "start": 2.18,
+        "end": 2.66
+      },
+      {
+        "word": "the",
+        "start": 2.66,
+        "end": 2.92
+      },
+      {
+        "word": "view",
+        "start": 2.92,
+        "end": 3.1
+      },
+      {
+        "word": "ahead.",
+        "start": 3.1,
+        "end": 3.28
+      }
+    ]
+  },
+  "3": {
+    "heard": "That nose is the point. It splits shock waves, so the ground hears a soft thump, not a boom.",
+    "words": [
+      {
+        "word": "That",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "nose",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "word": "is",
+        "start": 0.42,
+        "end": 0.62
+      },
+      {
+        "word": "the",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "word": "point.",
+        "start": 0.76,
+        "end": 1.06
+      },
+      {
+        "word": "It",
+        "start": 1.58,
+        "end": 1.72
+      },
+      {
+        "word": "splits",
+        "start": 1.72,
+        "end": 1.94
+      },
+      {
+        "word": "shock",
+        "start": 1.94,
+        "end": 2.32
+      },
+      {
+        "word": "waves,",
+        "start": 2.32,
+        "end": 2.86
+      },
+      {
+        "word": "so",
+        "start": 2.98,
+        "end": 3.2
+      },
+      {
+        "word": "the",
+        "start": 3.2,
+        "end": 3.32
+      },
+      {
+        "word": "ground",
+        "start": 3.32,
+        "end": 3.58
+      },
+      {
+        "word": "hears",
+        "start": 3.58,
+        "end": 3.8
+      },
+      {
+        "word": "a",
+        "start": 3.8,
+        "end": 3.98
+      },
+      {
+        "word": "soft",
+        "start": 3.98,
+        "end": 4.26
+      },
+      {
+        "word": "*thump*,",
+        "start": 4.26,
+        "end": 4.72
+      },
+      {
+        "word": "not",
+        "start": 4.82,
+        "end": 4.94
+      },
+      {
+        "word": "a",
+        "start": 4.94,
+        "end": 5.08
+      },
+      {
+        "word": "boom.",
+        "start": 5.08,
+        "end": 5.3
+      }
+    ]
+  },
+  "4": {
+    "heard": "So how does the pilot see with a camera?",
+    "words": [
+      {
+        "word": "So",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "how",
+        "start": 0.12,
+        "end": 0.26
+      },
+      {
+        "word": "does",
+        "start": 0.26,
+        "end": 0.42
+      },
+      {
+        "word": "the",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "word": "pilot",
+        "start": 0.54,
+        "end": 0.8
+      },
+      {
+        "word": "see?",
+        "start": 0.8,
+        "end": 1.18
+      },
+      {
+        "word": "With",
+        "start": 1.18,
+        "end": 1.66
+      },
+      {
+        "word": "a",
+        "start": 1.66,
+        "end": 1.78
+      },
+      {
+        "word": "*camera*.",
+        "start": 1.78,
+        "end": 2.08
+      }
+    ]
+  },
+  "5": {
+    "heard": "A 4K camera on the nose feeds a cockpit screen, with flight data on top.",
+    "words": [
+      {
+        "word": "A",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "4K",
+        "start": 0.12,
+        "end": 0.6
+      },
+      {
+        "word": "camera",
+        "start": 0.6,
+        "end": 1.06
+      },
+      {
+        "word": "on",
+        "start": 1.06,
+        "end": 1.24
+      },
+      {
+        "word": "the",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "word": "nose",
+        "start": 1.36,
+        "end": 1.7
+      },
+      {
+        "word": "feeds",
+        "start": 1.7,
+        "end": 1.98
+      },
+      {
+        "word": "a",
+        "start": 1.98,
+        "end": 2.16
+      },
+      {
+        "word": "cockpit",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "word": "screen,",
+        "start": 2.48,
+        "end": 3.02
+      },
+      {
+        "word": "with",
+        "start": 3.46,
+        "end": 3.6
+      },
+      {
+        "word": "flight",
+        "start": 3.6,
+        "end": 3.88
+      },
+      {
+        "word": "data",
+        "start": 3.88,
+        "end": 4.28
+      },
+      {
+        "word": "on",
+        "start": 4.28,
+        "end": 4.52
+      },
+      {
+        "word": "top.",
+        "start": 4.52,
+        "end": 4.76
+      }
+    ]
+  },
+  "6": {
+    "heard": "A test pilot said the view is almost as good as his own eyes.",
+    "words": [
+      {
+        "word": "A",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "test",
+        "start": 0.12,
+        "end": 0.26
+      },
+      {
+        "word": "pilot",
+        "start": 0.26,
+        "end": 0.66
+      },
+      {
+        "word": "said",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "word": "the",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "word": "view",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "word": "is",
+        "start": 1.36,
+        "end": 1.54
+      },
+      {
+        "word": "almost",
+        "start": 1.54,
+        "end": 1.9
+      },
+      {
+        "word": "as",
+        "start": 1.9,
+        "end": 2.16
+      },
+      {
+        "word": "good",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "word": "as",
+        "start": 2.4,
+        "end": 2.6
+      },
+      {
+        "word": "his",
+        "start": 2.6,
+        "end": 2.76
+      },
+      {
+        "word": "own",
+        "start": 2.76,
+        "end": 2.94
+      },
+      {
+        "word": "*eyes*.",
+        "start": 2.94,
+        "end": 3.3
+      }
+    ]
+  },
+  "7": {
+    "heard": "the X -59 first flew in October 2025.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "X-59",
+        "start": 0.12,
+        "end": 0.74
+      },
+      {
+        "word": "first",
+        "start": 0.74,
+        "end": 1.24
+      },
+      {
+        "word": "flew",
+        "start": 1.24,
+        "end": 1.62
+      },
+      {
+        "word": "in",
+        "start": 1.62,
+        "end": 2.08
+      },
+      {
+        "word": "October",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "word": "2025.",
+        "start": 2.4,
+        "end": 3.3
+      }
+    ]
+  },
+  "8": {
+    "heard": "Next time you look out a plane window, remember, some pilots fly by screen.",
+    "words": [
+      {
+        "word": "Next",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "time",
+        "start": 0.14,
+        "end": 0.46
+      },
+      {
+        "word": "you",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "word": "look",
+        "start": 0.62,
+        "end": 0.76
+      },
+      {
+        "word": "out",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "word": "a",
+        "start": 0.94,
+        "end": 1.06
+      },
+      {
+        "word": "plane",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "word": "window,",
+        "start": 1.26,
+        "end": 1.7
+      },
+      {
+        "word": "remember:",
+        "start": 1.84,
+        "end": 2.1
+      },
+      {
+        "word": "some",
+        "start": 2.68,
+        "end": 2.94
+      },
+      {
+        "word": "pilots",
+        "start": 2.94,
+        "end": 3.38
+      },
+      {
+        "word": "fly",
+        "start": 3.38,
+        "end": 3.76
+      },
+      {
+        "word": "by",
+        "start": 3.76,
+        "end": 4.04
+      },
+      {
+        "word": "*screen*.",
+        "start": 4.04,
+        "end": 4.36
+      }
+    ]
+  }
+}

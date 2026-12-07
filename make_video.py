@@ -48,7 +48,8 @@ def build_timeline(video_dir: Path) -> dict:
     fmt = channel["channel"]["format"]
     fps = fmt["fps"]
 
-    tail = script.get("tail", TAIL)  # bv. langer bij een eindgag (vork)
+    end_card = channel.get("style", {}).get("end_card", {}).get("seconds", 0)
+    tail = script.get("tail", end_card + 0.6 if end_card else TAIL)  # uitloop: eindgag / eindkaart
     parts, scenes, t = [np.zeros(int(LEAD_IN * SR))], [], LEAD_IN
     for i, sc in enumerate(script["scenes"]):
         a = read_wav(video_dir / "audio" / f"scene_{sc['id']:02d}.wav")
@@ -69,6 +70,8 @@ def build_timeline(video_dir: Path) -> dict:
     duration = len(voice) / SR
     if duration > fmt["max_seconds"]:
         raise SystemExit(f"Video is {duration:.1f}s, max is {fmt['max_seconds']}s. Kort het script in.")
+    if duration < fmt.get("min_seconds", 0):
+        raise SystemExit(f"Video is {duration:.1f}s, minimum is {fmt['min_seconds']}s. Maak het script iets langer.")
     write_wav(video_dir / "audio" / "voice.wav", voice)
 
     # Mond-envelop per frame (RMS), genormaliseerd en licht gladgestreken.
@@ -85,6 +88,7 @@ def build_timeline(video_dir: Path) -> dict:
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
           "renderer": renderer, "ending": script.get("ending"), "channel_name": channel["channel"]["name"],
+          "tagline": channel["channel"].get("tagline", ""),
           "fonts": ["900 100px Montserrat", "100px 'Bebas Neue'"] if renderer == "documentary" else None,
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
@@ -185,20 +189,29 @@ def render(video_dir: Path, workers: int) -> Path:
     return out
 
 
-def render_documentary(video_dir: Path, tl: dict, workers: int) -> Path:
-    """Echte footage (base.mp4) + transparante overlay (ondertitels/titel/labels) + mix met footage-geluid."""
+def work_dir(video_dir: Path) -> Path:
+    """Tijdelijke bestanden: build/ in studio-projecten, anders de videomap zelf."""
+    d = video_dir / "build" if (video_dir / "project.json").exists() else video_dir
+    d.mkdir(exist_ok=True)
+    return d
+
+
+def render_documentary(video_dir: Path, tl: dict, workers: int, out: Path | None = None) -> Path:
+    """Echte footage (base.mp4) + transparante overlay (ondertitels/titel/labels) + mix met footage-geluid.
+    out: doelbestand (studio-projecten); zonder out -> output/<kanaal>/<id>.mp4 + stills + post-map."""
     vid = tl["video_id"]
     print("  footage monteren (9:16, grade, push-ins)")
     base, amb, credits = footage.build_base(video_dir, tl)
-    frames = video_dir / "overlay"
+    frames = work_dir(video_dir) / "overlay"
     shutil.rmtree(frames, ignore_errors=True)
     frames.mkdir()
     subprocess.run(["node", str(ROOT / "renderer" / "render.js"), str(video_dir / "timeline.json"), str(frames),
                     str(workers)], check=True)
     mix = mix_audio(video_dir, tl, ambience=amb)
     ln = loudnorm_filter(mix)
+    studio = out is not None
     out_dir = chan.output_dir(video_dir)
-    out = out_dir / f"{vid}.mp4"
+    out = out or out_dir / f"{vid}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-i", str(base),
                     "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.png"), "-i", str(mix),
                     "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]",
@@ -208,10 +221,29 @@ def render_documentary(video_dir: Path, tl: dict, workers: int) -> Path:
                     "-profile:v", "high",
                     "-r", str(tl["fps"]), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-t", str(tl["duration"]), str(out)], check=True)
-    stills(tl, out, out_dir / f"{vid}_stills")
     shutil.rmtree(frames, ignore_errors=True)
+    if studio:
+        return out
+    stills(tl, out, out_dir / f"{vid}_stills")
     make_post(video_dir, tl, out)
     return out
+
+
+def make_cover(video_dir: Path, tl: dict, dst: Path) -> Path:
+    """Cover/thumbnail: schoon frame (zonder ondertitels) + grote titel in kanaalstijl."""
+    script = json.loads((video_dir / "script.json").read_text())
+    poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
+    t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
+    bg = ""
+    if tl["renderer"] == "documentary":  # schoon footage-frame (zonder overlay) als achtergrond
+        bgp = work_dir(video_dir) / "cover_bg.png"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t_cover:.3f}", "-i", str(work_dir(video_dir) / "base.mp4"),
+                        "-frames:v", "1", str(bgp)], check=True)
+        bg = "/" + str(bgp.relative_to(ROOT))
+    subprocess.run(["node", str(ROOT / "renderer" / "cover.js"), str(video_dir / "timeline.json"), str(dst),
+                    str(int(t_cover * tl["fps"])), script.get("cover_text", tl.get("headline", tl["title"])),
+                    script.get("series", ""), bg], check=True)
+    return dst
 
 
 def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
@@ -221,18 +253,7 @@ def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     shutil.rmtree(post, ignore_errors=True)
     post.mkdir(parents=True)
     shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
-    # Cover: schoon frame (zonder ondertitels) + grote titel. Standaard 1 s na de eerste transformatie, anders de hook.
-    poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
-    t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
-    bg = ""
-    if tl["renderer"] == "documentary":  # schoon footage-frame (zonder overlay) als achtergrond
-        bgp = video_dir / "cover_bg.png"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t_cover:.3f}", "-i", str(video_dir / "base.mp4"),
-                        "-frames:v", "1", str(bgp)], check=True)
-        bg = "/" + str(bgp.relative_to(ROOT))
-    subprocess.run(["node", str(ROOT / "renderer" / "cover.js"), str(video_dir / "timeline.json"), str(post / "cover.png"),
-                    str(int(t_cover * tl["fps"])), script.get("cover_text", tl.get("headline", tl["title"])),
-                    script.get("series", ""), bg], check=True)
+    make_cover(video_dir, tl, post / "cover.png")
     cj = video_dir / "credits.json"
     if cj.exists():
         (post / "credits.txt").write_text(footage.credits_text(json.loads(cj.read_text())) + "\n")

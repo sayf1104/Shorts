@@ -4,3 +4,7 @@ faster-whisper>=1.1
 numpy
 kokoro-onnx>=0.4
 soundfile
+# studio (dashboard, .env, tests)
+flask>=3.0
+python-dotenv>=1.0
+pytest>=8

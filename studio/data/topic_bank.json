@@ -1,0 +1,25 @@
+{
+  "_note": "Onderwerp-IDEEËN, geen feiten. Elk idee moet eerst onderzocht worden (>=2 betrouwbare bronnen) voordat het een script wordt. 'nasa_query' = zoekterm voor gratis NASA-beeld; leeg = waarschijnlijk stockbeeld of gelabelde AI-visualisatie nodig.",
+  "topics": [
+    {"category": "mysteries", "topic": "Flight 19: five Navy bombers that vanished in 1945", "angle": "What is known vs. what became legend", "nasa_query": ""},
+    {"category": "mysteries", "topic": "The Bermuda Triangle: what the accident data actually shows", "angle": "Myth vs. statistics", "nasa_query": ""},
+    {"category": "mysteries", "topic": "St. Elmo's fire: the glowing light pilots see on windshields", "angle": "Spooky-looking but explained", "nasa_query": "St. Elmo's fire"},
+    {"category": "mysteries", "topic": "The D.B. Cooper hijacking (1971), still unsolved", "angle": "Confirmed facts vs. theories", "nasa_query": ""},
+    {"category": "mysteries", "topic": "Sonic booms: why some towns heard thunder from a clear sky", "angle": "Mystery noise explained", "nasa_query": "sonic boom"},
+    {"category": "how_it_works", "topic": "Why NASA's X-59 has no front window", "angle": "The pilot sees forward through a camera system", "nasa_query": "X-59"},
+    {"category": "how_it_works", "topic": "How airliners survive lightning strikes", "angle": "Every airliner is designed for it", "nasa_query": "lightning aircraft"},
+    {"category": "how_it_works", "topic": "Why airplane windows are rounded", "angle": "Lessons from the de Havilland Comet", "nasa_query": ""},
+    {"category": "how_it_works", "topic": "What a flight recorder ('black box') actually records", "angle": "It is not black and there are two of them", "nasa_query": ""},
+    {"category": "how_it_works", "topic": "Why contrails form behind jets", "angle": "Engine exhaust, ice and humidity", "nasa_query": "contrail"},
+    {"category": "relatable", "topic": "Why cabin lights are dimmed for takeoff and landing", "angle": "Your eyes adjust in case of an evacuation", "nasa_query": ""},
+    {"category": "relatable", "topic": "Why your ears pop on a plane", "angle": "Cabin pressure and the Eustachian tube", "nasa_query": ""},
+    {"category": "relatable", "topic": "Why window shades must be open for takeoff and landing", "angle": "Crew and passengers need to see outside", "nasa_query": ""},
+    {"category": "relatable", "topic": "Why airplane food tastes bland", "angle": "Dry, low-pressure cabin air dulls taste", "nasa_query": ""},
+    {"category": "relatable", "topic": "Why pilots often eat different meals", "angle": "Reducing the risk that both crew get food poisoning", "nasa_query": ""},
+    {"category": "facts", "topic": "The Space Shuttle flew piggyback on a Boeing 747", "angle": "NASA's Shuttle Carrier Aircraft", "nasa_query": "shuttle carrier aircraft"},
+    {"category": "facts", "topic": "The X-15 rocket plane still holds the speed record for a crewed winged aircraft", "angle": "Mach 6.7 in 1967", "nasa_query": "X-15"},
+    {"category": "facts", "topic": "NASA crashed a Boeing 720 on purpose in 1984", "angle": "The Controlled Impact Demonstration", "nasa_query": ""},
+    {"category": "facts", "topic": "Why airliners sometimes dump fuel before landing", "angle": "Maximum landing weight", "nasa_query": ""},
+    {"category": "facts", "topic": "NASA's DC-8 flying laboratory", "angle": "An old airliner turned into a science lab", "nasa_query": "DC-8"}
+  ]
+}

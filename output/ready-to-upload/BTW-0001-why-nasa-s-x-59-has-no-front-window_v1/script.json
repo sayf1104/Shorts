@@ -1,0 +1,240 @@
+{
+  "video_id": "BTW-0001",
+  "title": "This NASA Jet Has No Front Window",
+  "headline": "This jet has no front window",
+  "topic": "Why NASA's X-59 has no front window",
+  "category": "how_it_works",
+  "music": {
+    "mood": "cinematic"
+  },
+  "series": "How it works",
+  "cover_text": "This jet has no front window",
+  "cover_time": 1.6,
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "narrator",
+      "text": "This NASA jet has no front window. Not even a *small* one.",
+      "claims": [
+        "C1"
+      ],
+      "visual": "Close air-to-air shot of the X-59 cockpit, then the whole jet",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 161,
+          "x": 0.42,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 128,
+          "x": 0.5,
+          "move": "pan_r",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "narrator",
+      "text": "Its nose is so long, it completely blocks the view ahead.",
+      "claims": [
+        "C3"
+      ],
+      "visual": "Pan along the needle nose",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 170,
+          "x": 0.35,
+          "move": "pan_l"
+        },
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 240,
+          "x": 0.45,
+          "move": "push"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "narrator",
+      "text": "That nose is the point. It splits shock waves, so the ground hears a soft *thump*, not a boom.",
+      "claims": [
+        "C4"
+      ],
+      "label": "Quiet supersonic",
+      "visual": "Chase planes and contrails at altitude",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 352,
+          "x": 0.55,
+          "move": "push",
+          "speed": 0.85
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 412,
+          "x": 0.6,
+          "move": "push",
+          "speed": 0.85
+        },
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 392,
+          "x": 0.5,
+          "move": "push"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "narrator",
+      "text": "So how does the pilot see? With a *camera*.",
+      "claims": [
+        "C2"
+      ],
+      "visual": "Close-up of the top of the nose",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 165,
+          "x": 0.4,
+          "move": "push",
+          "zoom": 1.15
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 134,
+          "x": 0.5,
+          "move": "push"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "narrator",
+      "text": "A 4K camera on the nose feeds a cockpit screen, with flight data on top.",
+      "claims": [
+        "C2",
+        "C5"
+      ],
+      "label": "eXternal Vision System",
+      "visual": "The XVS cockpit view with flight-data symbols",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 106,
+          "x": 0.5,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 200,
+          "x": 0.5,
+          "move": "push"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "narrator",
+      "text": "A test pilot said the view is almost as good as his own *eyes*.",
+      "claims": [
+        "C6"
+      ],
+      "visual": "More XVS view over the desert",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 112,
+          "x": 0.5,
+          "move": "pull"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 230,
+          "x": 0.5,
+          "move": "push"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "narrator",
+      "text": "The X-59 first flew in October 2025.",
+      "claims": [
+        "C7"
+      ],
+      "label": "First flight · Oct 28, 2025",
+      "visual": "First-flight takeoff",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 88,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "narrator",
+      "twist": true,
+      "text": "Next time you look out a plane window, remember: some pilots fly by *screen*.",
+      "claims": [
+        "C2"
+      ],
+      "visual": "Landing with the jet's shadow on the lakebed, then wide air-to-air",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 378,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.8
+        },
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 186,
+          "x": 0.45,
+          "move": "pull",
+          "speed": 0.85
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "titles": [
+      "This NASA jet has no front window ✈️",
+      "How do you fly a jet with no front window?"
+    ],
+    "description": "NASA's X-59 has no forward-facing window. Its extremely long nose is shaped to turn the sonic boom into a soft thump, but it also blocks the view ahead. So the pilot looks forward through the eXternal Vision System: a 4K camera on the nose and a screen in the cockpit, with flight data on top.\n\nWould you trust a screen instead of a window? 👇",
+    "hashtags": [
+      "#aviation",
+      "#nasa",
+      "#x59",
+      "#avgeek",
+      "#pilot"
+    ],
+    "keywords": [
+      "x-59",
+      "nasa x-59",
+      "quesst",
+      "external vision system",
+      "no front window",
+      "supersonic",
+      "sonic boom",
+      "test pilot",
+      "nasa aircraft",
+      "how planes work"
+    ],
+    "pinned_comment": "Would you trust a screen instead of a window? 👀 Tell us below ✈️"
+  },
+  "voice": "am_michael",
+  "voice_speed": 1.06
+}

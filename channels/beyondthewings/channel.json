@@ -1,20 +1,22 @@
 {
   "channel": {
-    "name": "Beyond the Wings",
+    "name": "BeyondTheWings",
     "handle": "@beyondthewings",
     "language": "en",
-    "genre": "aviation documentary shorts: aircraft, engineering, pilots, records, history",
+    "genre": "aviation education: mysteries, how it works, relatable moments, unknown facts",
     "format": {
       "width": 1080,
       "height": 1920,
       "fps": 30,
-      "max_seconds": 45
-    }
+      "max_seconds": 50,
+      "min_seconds": 35
+    },
+    "tagline": "There's more to aviation than meets the eye."
   },
   "renderer": "documentary",
   "tts_engine": "kokoro",
   "style": {
-    "description": "Faceless cinematic aviation documentary. Real footage only (NASA public domain first), cut to 9:16 with slow push-ins, teal/orange grade, vignette, fine grain. No cartoons, no toy 3D, no fixed characters.",
+    "description": "Faceless cinematic aviation documentary in navy / white / subtle red. Real footage first (NASA public domain); AI visuals only when labelled 'AI VISUALIZATION'. Slow push-ins, cool navy grade, vignette, fine grain.",
     "grade": "contrast 1.10, saturation 1.08, cool shadows / warm highlights, vignette, grain",
     "subtitles": {
       "font": "Montserrat",
@@ -24,11 +26,14 @@
       "max_width": 820,
       "y": 1290,
       "color": "#FFFFFF",
-      "active_color": "#FFD27A",
-      "upcoming_color": "rgba(255,255,255,0.72)",
-      "stroke": "#000000",
-      "stroke_width": 12,
-      "keyword_bg": "#FFB21A"
+      "active_color": "#FFFFFF",
+      "upcoming_color": "rgba(255,255,255,0.62)",
+      "stroke": "#0B1A33",
+      "stroke_width": 13,
+      "keyword_bg": "#D7263D",
+      "keyword_color": "#FFFFFF",
+      "twist_bg": "#FFFFFF",
+      "twist_color": "#D7263D"
     },
     "headline": {
       "font": "Bebas Neue",
@@ -46,6 +51,15 @@
       "top": 200,
       "bottom_from": 1500,
       "right_from_x": 940
+    },
+    "brand": {
+      "navy": "#0B1A33",
+      "navy_light": "#1C2E52",
+      "white": "#FFFFFF",
+      "red": "#D7263D"
+    },
+    "end_card": {
+      "seconds": 2.2
     }
   },
   "characters": {

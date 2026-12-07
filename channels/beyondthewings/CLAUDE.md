@@ -1,76 +1,93 @@
-# Kanaal Beyond the Wings (@beyondthewings)
+# Kanaal BeyondTheWings (@beyondthewings)
 
 Geheugen van dit kanaal (studio-brede afspraken: `/CLAUDE.md`). Lees het vóór elke video en houd het bij
-als de gebruiker iets aan stijl of werkwijze verandert. Bron van waarheid: `channels/beyondthewings/channel.json`.
+als de gebruiker iets aan stijl of werkwijze verandert. Bron van waarheid: `channels/beyondthewings/channel.json`
+en `studio/config.py` (merk, categorieën, productieregels).
+
+**Werkwijze: `/make-short`** (`.claude/skills/make-short/SKILL.md`) of het dashboard (`python -m studio dashboard`).
+De gebruiker is beginner: jij doet het technische werk en rapporteert in het Nederlands.
 
 ## Kanaal
-- **Onderwerp:** luchtvaart: vliegtuigen, techniek, piloten, records, geschiedenis, testvluchten.
-- **Taal:** Engels (US). Scripts, ondertitels, labels en captions in het Engels.
-- **Vorm:** faceless documentaire. Een verteller, echte beelden, dynamische ondertitels.
+- **Merk:** BeyondTheWings. Tagline: *"There's more to aviation than meets the eye."*
+- **Taal:** Engels (US). Scripts, ondertitels, labels, titels en beschrijvingen in het Engels.
+- **Vorm:** faceless documentaire, één verteller, echte beelden, dynamische ondertitels, sterke hook, geen intro.
   **Geen** cartoonpersonages, **geen** speelgoed-/klei-3D, **geen** vaste personages.
-- **Formaat:** 1080x1920, 30 fps, max 45 s (richtlijn 30–40 s), H.264 + AAC, -14 LUFS.
+- **Categorieën:** `mysteries` (raadsels en ongewone gebeurtenissen), `how_it_works` (hoe vliegtuigen en systemen
+  werken), `relatable` (herkenbare momenten van passagiers, piloten, cabinepersoneel), `facts` (onbekende feiten).
+- **Formaat:** 1080x1920, 30 fps, **35–50 s**, **85–105 woorden**, H.264 High + AAC 192k, -14 LUFS.
+
+## Studio (`studio/`)
+```
+python -m studio dashboard | new | list | discover | check | produce | viblo | import | status | voices
+channels/beyondthewings/projects/BTW-NNNN-<slug>/   project.json, research/, script.json, audio/, visuals/, export/vN/
+output/ready-to-upload/BTW-NNNN-<slug>_vN/            alleen goedgekeurde versies: mp4, cover, srt, metadata, qc-rapport
+```
+- Elke productie wordt een nieuwe versie `export/vN`. Een afgemaakte versie wordt nooit overschreven.
+- QC (`studio/qc.py`) keurt af bij: verkeerd formaat, afmeting, fps of codec; een duur buiten 35–50 s; beschadigde
+  frames; geluid buiten -14 ± 1,5 LUFS; Whisper die iets anders hoort dan het script (< 80%); ondertitels die niet
+  synchroon lopen; ontbrekend beeld, cover, srt of metadata; bron- of scriptfouten; AI-beeld zonder melding.
+  Bij afkeuring gaat er niets naar ready-to-upload.
+- Oudere video `videos/bw_01` (33,6 s) is van vóór de studio en de 35 s-regel.
+
+## Research (regels, afgedwongen door `studio/research.py`)
+- `research/sources.json`: bronnen (url, titel, uitgever, publicatiedatum, datum van raadplegen) en beweringen
+  met een status: confirmed, theory, disputed of unverified.
+- Een belangrijke, bevestigde bewering heeft minstens 2 betrouwbare bronnen van **verschillende organisaties**.
+  Wikipedia, Reddit en YouTube tellen niet als bron.
+- Nooit feiten verzinnen. Bronnen die elkaar tegenspreken: `disputed`, en het getal weglaten.
+  Voorbeeld: de neuslengte van de X-59 is volgens de ene bron 38 ft en volgens NASA ~30 ft vóór de cockpit.
+  bw_01 noemde nog "thirty-eight feet"; BTW-0001 laat het getal weg.
+- In de cloud werkt WebFetch vaak niet. Gebruik dan WebSearch met `allowed_domains` en noteer dat bij `"method"`.
 
 ## Beeld
-- **Alleen echte footage**, via `pipeline/footage.py`. Voorkeur: NASA (publiek domein, vaak 4K B-roll:
-  lucht-tot-luchtopnames, cockpit/HUD, motoren, landingen). Daarna Wikimedia Commons (licentie checken, credits
-  verplicht), Pexels (sleutel nodig), of eigen beeld in `assets/footage/` (`local:<bestand>`).
+- **Echte footage eerst**, via `pipeline/footage.py`: NASA (publiek domein, vaak 4K B-roll), dan Wikimedia
+  Commons (licentie per bestand, credits automatisch), dan Pexels (gratis sleutel nodig), of eigen beeld (`local:`).
 - Nooit beelden die iets anders tonen dan de tekst beweert (geen ander vliegtuigtype als "het" vliegtuig).
   Algemene sfeerbeelden (lucht, condensstrepen, landingsbaan) mogen.
-- Montage (automatisch per shot): 9:16-uitsnede, langzame push-in/pull-out of pan langs de romp,
-  documentaire-grade (meer contrast, koele schaduwen, warme lichten), vignet, fijne korrel, harde cuts.
-  Shots van ~1,3–2,8 s, 2–3 per scène, cuts op woordgrenzen. Slow motion (`speed` 0.8–0.85) voor majestueuze shots.
-- Origineel geluid van de footage (motoren, wind) loopt mee als ambience (`ambience_volume` 0.30, duikt onder de stem).
-- Wat niet kan: zelf realistische 3D-animaties of cockpits genereren. Als een onderwerp geen passende echte beelden
-  heeft, meld dat en stel een ander onderwerp of eigen beeld voor in plaats van iets te verzinnen.
+- **AI-beeld (Viblo, handmatig)** alleen voor wat niet te filmen is. Viblo heeft geen API en wordt niet gescraped.
+  Werkwijze: `"provider": "viblo"` met een prompt → `python -m studio viblo` → de gebruiker volgt
+  `visuals/viblo/PROMPTS.md` → bestanden in `visuals/inbox/` → `python -m studio import`.
+  AI-shots krijgen in beeld het label "AI VISUALIZATION" en in de beschrijving een melding.
+- NASA-footage is mager voor `relatable` (cabine, passagiers): daarvoor zijn Pexels, Commons of AI-beeld nodig.
+- Montage (automatisch per shot): 9:16-uitsnede, langzame push-in, pull-out of pan, documentaire-grade, vignet,
+  fijne korrel, harde cuts. Shots van ~1,3–2,8 s, 2–3 per scène, cuts op woordgrenzen. `speed` 0.8–0.85 voor
+  majestueuze shots.
+- Shots kiezen:
+  ```bash
+  python -m pipeline.footage search "X-59" --source nasa -n 20
+  python -m pipeline.footage get "nasa:<id>"
+  python -m pipeline.footage sheet "nasa:<id>" --every 8 --count 60   # contactsheet met tijdcodes
+  ```
+  NASA-B-roll begint vaak met een tekstkaart (eerste ~20 s) en eindigt met een logo: niet gebruiken.
+  Controleer na de render een raster van de eindvideo (elke ~1,2 s een frame).
+  Pas op met HUD- of tekstbeelden achter de kopregel bovenin.
 
-## Shots kiezen (werkwijze)
-```bash
-python -m pipeline.footage search "X-59" --source nasa -n 20        # kandidaten
-python -m pipeline.footage get "nasa:<id>"                          # download (cache: footage_cache/)
-python -m pipeline.footage sheet "nasa:<id>" --every 8 --count 60   # contactsheet met tijdcodes + 9:16-hulplijnen
-```
-Bekijk de contactsheet, kies `in` (seconde) en `x` (horizontale positie van de uitsnede). NASA-B-roll begint vaak
-met een tekstkaart (eerste ~20 s) en eindigt met een logo: niet gebruiken. Controleer na de render een raster
-van de eindvideo (elke 1,2 s een frame) op zwakke shots, tekstkaarten en cuts midden in een shot.
-
-## Stijl (niet per video veranderen)
-- **Ondertitels:** woordgroepjes van max 3 woorden, Montserrat Black, wit met zwarte rand, actief woord licht amber
-  `#FFD27A`, nog niet uitgesproken woorden 72% wit. `*keyword*` = zwarte tekst in amber kader `#FFB21A`
-  (laatste keyword van de twist-scène: rood `#FF4A3D`) + diepe "hit". y=1290, max 820 px breed (tekst wordt gemeten).
-- **Kopregel:** `"headline"`, Bebas Neue, wit + tweede regel amber, met kanaalnaam erboven, y=250, de hele video.
-- **Datalabels:** `"label"` per scène (bv. `"Mach 1.1 · 43,400 ft"`), Bebas Neue in donker kader met amber streep, y≈1030.
-- **Voortgangslijn:** dunne amber lijn bovenaan. Lichte witte flits + whoosh bij scènewissel.
-- **Twist:** muziek valt 1 s vóór het laatste keyword weg, riser + sting, kort donker → flits.
-- **Muziek:** zelf gegenereerd, mood `cinematic` (D-mineur, drone + ostinato + lage trommels), volume 0.16.
-- **Stem:** Kokoro `am_michael`, speed 1.06 (natuurlijke Amerikaanse documentaireverteller). Eén engine voor het hele
-  kanaal: altijd Kokoro (werkt lokaal én in de cloud). Alternatieven als de gebruiker een andere stem wil:
-  `am_onyx` (dieper), `am_fenrir`, `bm_george` (Brits).
+## Stijl (merk: donker navy, wit, subtiel rood)
+- Kleuren: navy `#0B1A33`, navy-licht `#1C2E52`, wit, rood `#D7263D`.
+- **Ondertitels:** max 3 woorden per groep, Montserrat Black, wit met navy rand. Het gesproken woord krijgt een rode
+  onderstreping; nog niet uitgesproken woorden zijn 62% wit.
+  `*keyword*` wordt witte tekst in een rood kader, met een "hit". Het keyword van de twist wordt rood in een wit kader.
+- **Kopregel:** `"headline"` (max ~30 tekens), Bebas Neue, wit, met kanaalnaam en een rood streepje, de hele video.
+- **Datalabels:** `"label"` per scène, in een navy kader met rode streep, y≈1030.
+- **Voortgangslijn:** rood. Eindkaart van 2,2 s: navy, BEYONDTHEWINGS, rode lijn, tagline.
+- **Cover:** navy verloop, witte titel (Bebas), rode balk, serielabel, tagline.
+- **Muziek:** zelf gegenereerd, mood `cinematic`, volume 0.16. De ambience van de footage duikt onder de stem.
+- **Stem (Kokoro, gratis, lokaal), per categorie** (`studio/data/voices.json`): mysteries → `am_fenrir`,
+  how_it_works → `am_michael`, relatable → `af_heart`, facts → `af_bella`. Extra: `am_puck`, `bm_george` (Brits).
+  Een andere stem kies je in het dashboard of met `--voice`.
 - **Uitspraak:** `pronunciation` in channel.json (X-59 → "X fifty-nine", Mach → "mock"). Nieuwe term? Test met Kokoro + Whisper.
 
 ## Scriptregels
-- Hook in de eerste 2 s: een verrassend feit of verbod/record/gevaar. Eerste shot = het spectaculairste beeld.
-- Korte zinnen (max ~10 woorden), 6–8 scènes, ~2,6 woorden/s (35 s ≈ 90 woorden).
-- **Feiten kloppen altijd.** Gebruik de beschrijving bij de NASA-footage en betrouwbare bronnen; geen verzonnen
-  getallen. Twijfel = weglaten of voorzichtiger formuleren. Eindig met een vraag die nieuwsgierig maakt (geen clickbait).
-- `videos/bw_NN/script.json`:
-  ```json
-  {"video_id":"bw_02","title":"...","headline":"...","topic":"...","series":"Episode 2",
-   "cover_text":"(standaard de headline)","cover_time":9.0,"music":{"mood":"cinematic"},
-   "scenes":[{"id":1,"speaker":"narrator","text":"... *keyword* ...","label":"(optioneel)",
-              "shots":[{"src":"nasa:<id>","in":12.4,"x":0.5,"move":"push|pull|pan_l|pan_r|still","speed":0.85}]},
-             {"id":8,"speaker":"narrator","twist":true,"text":"...","shots":[...]}]}
-  ```
-
-## Captions
-- `videos/bw_NN/captions.md`, zelfde codeblokvolgorde als Dorpsdrama (YouTube-titel, YouTube-beschrijving, Reels,
-  TikTok, vast te pinnen reactie). Engels. Opbouw: hook → 1–2 zinnen context met feiten → vraag aan de kijker →
-  "Follow for more stories from beyond the wings."
-- **Footage-credits in de YouTube-beschrijving en Reels** (NASA: "Footage: NASA (public domain)"; Commons/Pexels:
-  titel, maker, licentie, link uit `post/<id>/credits.txt`).
-- Hashtags: YouTube 3–5, Reels 6–10, TikTok 4–5. Vast: #aviation #avgeek, plus per onderwerp (#nasa #x59 ...).
-- Reeks: `"series": "Episode N"` (cover-label).
+- Hook in de eerste zin: een verrassend feit, een vraag, of iets wat verboden of gevaarlijk is.
+  Eerste shot = het spectaculairste beeld.
+- Korte zinnen (≤ 12 woorden), 6–8 scènes, eenvoudige woorden. Elk feit verwijst naar een claim.
+- Eindig met `"twist": true`: een inzicht of vraag die nieuwsgierig maakt, geen clickbait.
+- Titels, beschrijving, hashtags (3–5, vast #aviation #avgeek), zoekwoorden en vast te pinnen reactie in
+  `"metadata"`. De studio voegt bronnen, footage-credits en de AI-melding automatisch toe.
+- Duur dicht bij 35 s? Iets meer woorden (~95+). BTW-0001 (101 woorden) werd 35,1 s.
 
 ## Video's
 | id | titel | duur | footage |
 |---|---|---|---|
-| bw_01 | The Jet Built to Kill the Sonic Boom (X-59) | 33,6 s | NASA X-59 B-roll (eerste vlucht, vluchten 7-9, eerste supersonische vlucht) |
+| bw_01 | The Jet Built to Kill the Sonic Boom (X-59) | 33,6 s | NASA X-59 B-roll (vóór de studio) |
+| BTW-0001 | This NASA Jet Has No Front Window | 35,1 s | NASA X-59 B-roll (eerste vlucht, vluchten 7-9 en 17, XVS) |

@@ -9,3 +9,12 @@ channels/*/videos/*/audio/*.mp3
 __pycache__/
 node_modules/
 channels/*/videos/*/cover_bg.png
+.env
+output/rejected/
+channels/*/projects/*/build/
+channels/*/projects/*/audio/*.wav
+channels/*/projects/*/audio/*.mp3
+channels/*/projects/*/visuals/inbox/
+channels/*/projects/*/export/*/qc_frames/
+.pytest_cache/
+channels/*/projects/*/export/

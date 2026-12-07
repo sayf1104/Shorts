@@ -95,10 +95,15 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
         used = None
         if engine == "kokoro":
             tmp = audio_dir / f"scene_{sc['id']:02d}.kokoro.wav"
-            _kokoro(spoken, voice["kokoro"], tmp)
+            kcfg = dict(voice["kokoro"])
+            if script.get("voice"):  # stem per video (BeyondTheWings Studio kiest per categorie)
+                kcfg["voice"] = script["voice"]
+                kcfg["speed"] = script.get("voice_speed", kcfg.get("speed", 1.0))
+                kcfg["lang"] = "en-gb" if script["voice"].startswith("b") else "en-us"
+            _kokoro(spoken, kcfg, tmp)
             to_wav48(tmp, out)
             tmp.unlink(missing_ok=True)
-            used = "kokoro:" + voice["kokoro"]["voice"]
+            used = "kokoro:" + kcfg["voice"]
             edge_ok = False
         if edge_ok:
             tmp = audio_dir / f"scene_{sc['id']:02d}.edge.mp3"

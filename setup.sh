@@ -43,4 +43,5 @@ if [ "${1:-}" = "--whisper-npm-mirror" ] && [ ! -f models/faster-whisper-small/m
 else
   echo "== Whisper: faster-whisper downloadt 'small' automatisch bij de eerste run (of gebruik --whisper-npm-mirror)"
 fi
-echo "Klaar. Test: python make_video.py channels/beyondthewings/videos/bw_01"
+echo "Klaar. Start het dashboard met ./start_dashboard.sh  (of: python3 -m studio dashboard)"
+echo "Test alles: python3 -m pytest -q tests"

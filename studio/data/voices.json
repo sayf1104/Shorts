@@ -1,0 +1,12 @@
+{
+  "_note": "Kokoro-stemmen (gratis, lokaal, Apache-2.0). 'default_for' = categorieën waarvoor deze stem automatisch gekozen wordt. Pas gerust aan: dit is de enige plek.",
+  "engine": "kokoro",
+  "voices": {
+    "am_michael": {"label": "Michael: calm US documentary narrator (male)", "accent": "US", "speed": 1.06, "style": ["documentary", "explainer"], "default_for": ["how_it_works"]},
+    "am_fenrir":  {"label": "Fenrir: deeper, tense storyteller (male)", "accent": "US", "speed": 1.02, "style": ["mystery", "suspense"], "default_for": ["mysteries"]},
+    "af_heart":   {"label": "Heart: warm, friendly narrator (female)", "accent": "US", "speed": 1.05, "style": ["relatable", "friendly"], "default_for": ["relatable"]},
+    "af_bella":   {"label": "Bella: bright, energetic narrator (female)", "accent": "US", "speed": 1.05, "style": ["facts", "upbeat"], "default_for": ["facts"]},
+    "am_puck":    {"label": "Puck: lively, younger narrator (male)", "accent": "US", "speed": 1.04, "style": ["facts", "upbeat"], "default_for": []},
+    "bm_george":  {"label": "George: British documentary narrator (male)", "accent": "UK", "speed": 1.03, "style": ["documentary", "history"], "default_for": []}
+  }
+}

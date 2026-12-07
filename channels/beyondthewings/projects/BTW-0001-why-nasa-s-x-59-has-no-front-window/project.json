@@ -1,0 +1,56 @@
+{
+  "id": "BTW-0001",
+  "folder": "BTW-0001-why-nasa-s-x-59-has-no-front-window",
+  "title": "Why NASA's X-59 has no front window",
+  "topic": "Why NASA's X-59 has no front window",
+  "category": "how_it_works",
+  "voice": "am_michael",
+  "created": "2026-12-07T17:09:24",
+  "steps": {
+    "research": {
+      "state": "done",
+      "message": "8 beweringen met bronnen",
+      "at": "2026-12-07T17:20:42"
+    },
+    "script": {
+      "state": "done",
+      "message": "101 woorden",
+      "at": "2026-12-07T17:20:42"
+    },
+    "voice": {
+      "state": "done",
+      "message": "8 scènes ingesproken met am_michael",
+      "at": "2026-12-07T17:21:50"
+    },
+    "visuals": {
+      "state": "done",
+      "message": "alle shots hebben beeld",
+      "at": "2026-12-07T17:21:50"
+    },
+    "edit": {
+      "state": "running",
+      "message": "",
+      "at": "2026-12-07T17:21:50"
+    },
+    "qc": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:20:42"
+    },
+    "metadata": {
+      "state": "pending",
+      "message": "",
+      "at": "2026-12-07T17:20:42"
+    }
+  },
+  "versions": [
+    {
+      "version": "v1",
+      "created": "2026-12-07T17:18:22",
+      "qc_passed": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "ready": "output/ready-to-upload/BTW-0001-why-nasa-s-x-59-has-no-front-window_v1"
+}
