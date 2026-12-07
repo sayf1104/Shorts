@@ -1,0 +1,95 @@
+1
+00:00:00,080 --> 00:00:01,310
+In 1984,
+
+2
+00:00:01,420 --> 00:00:03,020
+NASA crashed a passenger jet.
+
+3
+00:00:03,040 --> 00:00:04,230
+On purpose.
+
+4
+00:00:04,381 --> 00:00:05,571
+Nobody was on board.
+
+5
+00:00:05,861 --> 00:00:07,391
+A pilot flew it from the ground.
+
+6
+00:00:07,459 --> 00:00:08,819
+The seats were filled with crash test
+
+7
+00:00:08,839 --> 00:00:09,449
+dummies.
+
+8
+00:00:09,469 --> 00:00:10,989
+The real test was hidden in the
+
+9
+00:00:11,009 --> 00:00:11,539
+fuel.
+
+10
+00:00:11,849 --> 00:00:13,409
+A new additive was meant to stop
+
+11
+00:00:13,429 --> 00:00:14,779
+fire after a crash.
+
+12
+00:00:14,849 --> 00:00:16,579
+But the jet came down off target.
+
+13
+00:00:16,889 --> 00:00:18,889
+Steel blades on the ground ripped into
+
+14
+00:00:18,909 --> 00:00:19,579
+its wings.
+
+15
+00:00:19,689 --> 00:00:20,779
+The fuel lit up anyway.
+
+16
+00:00:21,109 --> 00:00:22,296
+A giant fireball.
+
+17
+00:00:22,316 --> 00:00:23,366
+The additive failed.
+
+18
+00:00:23,716 --> 00:00:25,456
+The FAA dropped its plans for the
+
+19
+00:00:25,476 --> 00:00:25,926
+fuel.
+
+20
+00:00:25,946 --> 00:00:27,646
+But sensors on the seats and dummies
+
+21
+00:00:27,666 --> 00:00:29,616
+recorded valuable crash data.
+
+22
+00:00:29,866 --> 00:00:30,476
+So,
+
+23
+00:00:30,566 --> 00:00:31,486
+did the test fail,
+
+24
+00:00:31,506 --> 00:00:32,706
+or succeed?

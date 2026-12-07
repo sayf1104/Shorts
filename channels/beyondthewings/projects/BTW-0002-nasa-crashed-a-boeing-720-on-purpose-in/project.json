@@ -10,39 +10,47 @@
     "research": {
       "state": "done",
       "message": "11 beweringen met bronnen",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "script": {
       "state": "done",
       "message": "100 woorden",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "voice": {
       "state": "running",
       "message": "",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "visuals": {
       "state": "pending",
       "message": "",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "edit": {
       "state": "pending",
       "message": "",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "qc": {
       "state": "pending",
       "message": "",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     },
     "metadata": {
       "state": "pending",
       "message": "",
-      "at": "2026-12-07T17:30:43"
+      "at": "2026-12-07T17:39:41"
     }
   },
-  "versions": [],
-  "ready": null
+  "versions": [
+    {
+      "version": "v1",
+      "created": "2026-12-07T17:38:59",
+      "qc_passed": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "ready": "output/ready-to-upload/BTW-0002-nasa-crashed-a-boeing-720-on-purpose-in_v1"
 }

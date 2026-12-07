@@ -7,7 +7,7 @@
 | # | Tekst (verteller) | Beeld | Bronnen |
 |---|---|---|---|
 | 1 | In 1984, NASA crashed a passenger jet. On *purpose*. | Real NASA photo: the Boeing 720 engulfed in a fireball on the lakebed | C1 (confirmed) |
-| 2 | Nobody was on board. A pilot flew it from the *ground*. | The 720 low over the lakebed, then the pilot at the ground cockpit | C2 (confirmed) |
+| 2 | Nobody was on board. A pilot flew it from the *ground*. | The 720 touching down on the lakebed, then the pilot at the ground cockpit | C2 (confirmed) |
 | 3 | The seats were filled with crash test *dummies*. | Instrumented crash-test dummies belted into the cabin seats | C3 (confirmed) |
 | 4 | The real test was hidden in the fuel. A new *additive* was meant to stop fire after a crash. | The jet over the impact site with the steel wing cutters | C4 (confirmed) |
 | 5 | But the jet came down off *target*. Steel blades on the ground ripped into its wings. | The 720 skidding on the lakebed toward the wing cutters | C5 (confirmed), C6 (confirmed) |

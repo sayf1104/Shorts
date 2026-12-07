@@ -1,0 +1,542 @@
+{
+  "1": {
+    "heard": "In 1984, NASA crashed a passenger jet on purpose.",
+    "words": [
+      {
+        "word": "In",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "1984,",
+        "start": 0.12,
+        "end": 0.98
+      },
+      {
+        "word": "NASA",
+        "start": 1.34,
+        "end": 1.6
+      },
+      {
+        "word": "crashed",
+        "start": 1.6,
+        "end": 2.02
+      },
+      {
+        "word": "a",
+        "start": 2.02,
+        "end": 2.14
+      },
+      {
+        "word": "passenger",
+        "start": 2.14,
+        "end": 2.52
+      },
+      {
+        "word": "jet.",
+        "start": 2.52,
+        "end": 2.96
+      },
+      {
+        "word": "On",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "word": "*purpose*.",
+        "start": 3.6,
+        "end": 3.9
+      }
+    ]
+  },
+  "2": {
+    "heard": "Nobody was on board. A pilot flew it from the ground.",
+    "words": [
+      {
+        "word": "Nobody",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "was",
+        "start": 0.26,
+        "end": 0.52
+      },
+      {
+        "word": "on",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "word": "board.",
+        "start": 0.66,
+        "end": 0.94
+      },
+      {
+        "word": "A",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "word": "pilot",
+        "start": 1.6,
+        "end": 1.88
+      },
+      {
+        "word": "flew",
+        "start": 1.88,
+        "end": 2.16
+      },
+      {
+        "word": "it",
+        "start": 2.16,
+        "end": 2.28
+      },
+      {
+        "word": "from",
+        "start": 2.28,
+        "end": 2.42
+      },
+      {
+        "word": "the",
+        "start": 2.42,
+        "end": 2.54
+      },
+      {
+        "word": "*ground*.",
+        "start": 2.54,
+        "end": 2.76
+      }
+    ]
+  },
+  "3": {
+    "heard": "The seats were filled with crash test dummies.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "seats",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "were",
+        "start": 0.24,
+        "end": 0.36
+      },
+      {
+        "word": "filled",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "word": "with",
+        "start": 0.54,
+        "end": 0.74
+      },
+      {
+        "word": "crash",
+        "start": 0.74,
+        "end": 1.04
+      },
+      {
+        "word": "test",
+        "start": 1.04,
+        "end": 1.38
+      },
+      {
+        "word": "*dummies*.",
+        "start": 1.38,
+        "end": 1.8
+      }
+    ]
+  },
+  "4": {
+    "heard": "The real test was hidden in the fuel. A new additive was meant to stop fire after a crash.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "real",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "word": "test",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "word": "was",
+        "start": 0.68,
+        "end": 0.94
+      },
+      {
+        "word": "hidden",
+        "start": 0.94,
+        "end": 1.22
+      },
+      {
+        "word": "in",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "word": "the",
+        "start": 1.42,
+        "end": 1.54
+      },
+      {
+        "word": "fuel.",
+        "start": 1.54,
+        "end": 1.82
+      },
+      {
+        "word": "A",
+        "start": 2.38,
+        "end": 2.52
+      },
+      {
+        "word": "new",
+        "start": 2.52,
+        "end": 2.66
+      },
+      {
+        "word": "*additive*",
+        "start": 2.66,
+        "end": 3.04
+      },
+      {
+        "word": "was",
+        "start": 3.04,
+        "end": 3.34
+      },
+      {
+        "word": "meant",
+        "start": 3.34,
+        "end": 3.52
+      },
+      {
+        "word": "to",
+        "start": 3.52,
+        "end": 3.66
+      },
+      {
+        "word": "stop",
+        "start": 3.66,
+        "end": 3.96
+      },
+      {
+        "word": "fire",
+        "start": 3.96,
+        "end": 4.36
+      },
+      {
+        "word": "after",
+        "start": 4.36,
+        "end": 4.7
+      },
+      {
+        "word": "a",
+        "start": 4.7,
+        "end": 4.82
+      },
+      {
+        "word": "crash.",
+        "start": 4.82,
+        "end": 5.06
+      }
+    ]
+  },
+  "5": {
+    "heard": "but the jet came down off target. Steel blades on the ground ripped into its wings.",
+    "words": [
+      {
+        "word": "But",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "the",
+        "start": 0.11,
+        "end": 0.23
+      },
+      {
+        "word": "jet",
+        "start": 0.23,
+        "end": 0.38
+      },
+      {
+        "word": "came",
+        "start": 0.38,
+        "end": 0.64
+      },
+      {
+        "word": "down",
+        "start": 0.64,
+        "end": 0.86
+      },
+      {
+        "word": "off",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "word": "*target*.",
+        "start": 1.08,
+        "end": 1.48
+      },
+      {
+        "word": "Steel",
+        "start": 2.04,
+        "end": 2.36
+      },
+      {
+        "word": "blades",
+        "start": 2.36,
+        "end": 2.82
+      },
+      {
+        "word": "on",
+        "start": 2.82,
+        "end": 3.04
+      },
+      {
+        "word": "the",
+        "start": 3.04,
+        "end": 3.16
+      },
+      {
+        "word": "ground",
+        "start": 3.16,
+        "end": 3.46
+      },
+      {
+        "word": "ripped",
+        "start": 3.46,
+        "end": 3.78
+      },
+      {
+        "word": "into",
+        "start": 3.78,
+        "end": 4.06
+      },
+      {
+        "word": "its",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "word": "wings.",
+        "start": 4.24,
+        "end": 4.48
+      }
+    ]
+  },
+  "6": {
+    "heard": "The fuel lit up anyway, a giant fireball.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "fuel",
+        "start": 0.12,
+        "end": 0.28
+      },
+      {
+        "word": "lit",
+        "start": 0.28,
+        "end": 0.52
+      },
+      {
+        "word": "up",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "word": "anyway.",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "word": "A",
+        "start": 1.42,
+        "end": 1.54
+      },
+      {
+        "word": "giant",
+        "start": 1.54,
+        "end": 1.84
+      },
+      {
+        "word": "*fireball*.",
+        "start": 1.84,
+        "end": 2.42
+      }
+    ]
+  },
+  "7": {
+    "heard": "The additive failed. The FAA dropped its plans for the fuel.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "additive",
+        "start": 0.12,
+        "end": 0.36
+      },
+      {
+        "word": "failed.",
+        "start": 0.36,
+        "end": 0.8
+      },
+      {
+        "word": "The",
+        "start": 1.4,
+        "end": 1.52
+      },
+      {
+        "word": "FAA",
+        "start": 1.52,
+        "end": 1.86
+      },
+      {
+        "word": "dropped",
+        "start": 1.86,
+        "end": 2.26
+      },
+      {
+        "word": "its",
+        "start": 2.26,
+        "end": 2.46
+      },
+      {
+        "word": "plans",
+        "start": 2.46,
+        "end": 2.8
+      },
+      {
+        "word": "for",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "word": "the",
+        "start": 3.04,
+        "end": 3.16
+      },
+      {
+        "word": "fuel.",
+        "start": 3.16,
+        "end": 3.38
+      }
+    ]
+  },
+  "8": {
+    "heard": "But sensors on the seats and dummies recorded valuable crash data. So, did the test fail or succeed?",
+    "words": [
+      {
+        "word": "But",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "sensors",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "on",
+        "start": 0.4,
+        "end": 0.74
+      },
+      {
+        "word": "the",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "word": "seats",
+        "start": 0.86,
+        "end": 1.14
+      },
+      {
+        "word": "and",
+        "start": 1.14,
+        "end": 1.38
+      },
+      {
+        "word": "dummies",
+        "start": 1.38,
+        "end": 1.72
+      },
+      {
+        "word": "recorded",
+        "start": 1.72,
+        "end": 2.12
+      },
+      {
+        "word": "valuable",
+        "start": 2.12,
+        "end": 2.64
+      },
+      {
+        "word": "crash",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "word": "data.",
+        "start": 3.04,
+        "end": 3.42
+      },
+      {
+        "word": "So,",
+        "start": 3.92,
+        "end": 4.28
+      },
+      {
+        "word": "did",
+        "start": 4.62,
+        "end": 4.76
+      },
+      {
+        "word": "the",
+        "start": 4.76,
+        "end": 4.88
+      },
+      {
+        "word": "test",
+        "start": 4.88,
+        "end": 5.14
+      },
+      {
+        "word": "fail,",
+        "start": 5.14,
+        "end": 5.56
+      },
+      {
+        "word": "or",
+        "start": 5.56,
+        "end": 6.06
+      },
+      {
+        "word": "*succeed*?",
+        "start": 6.06,
+        "end": 6.36
+      }
+    ]
+  }
+}

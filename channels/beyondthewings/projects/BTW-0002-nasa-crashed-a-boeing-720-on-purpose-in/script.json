@@ -69,13 +69,13 @@
         "C2"
       ],
       "label": "REMOTELY PILOTED",
-      "visual": "The 720 low over the lakebed, then the pilot at the ground cockpit",
+      "visual": "The 720 touching down on the lakebed, then the pilot at the ground cockpit",
       "shots": [
         {
-          "src": "nasa-image:EC84-31672A",
+          "src": "nasa-image:EC84-31803",
           "in": 0,
-          "x": 0.34,
-          "move": "pan_r"
+          "x": 0.62,
+          "move": "push"
         },
         {
           "src": "nasa-image:EC83-28021",
@@ -148,16 +148,18 @@
       "visual": "The 720 skidding on the lakebed toward the wing cutters",
       "shots": [
         {
-          "src": "nasa-image:EC84-31803",
+          "src": "nasa-image:EC84-31805",
           "in": 0,
-          "x": 0.6,
+          "x": 0.42,
           "move": "pan_r"
         },
         {
           "src": "nasa-image:EC84-31805",
           "in": 0,
-          "x": 0.5,
-          "move": "push"
+          "x": 0.38,
+          "move": "push",
+          "zoom": 1.35,
+          "y": 0.55
         }
       ],
       "speaker": "narrator"
@@ -222,9 +224,8 @@
         {
           "src": "nasa-image:EC84-28307",
           "in": 0,
-          "x": 0.5,
-          "move": "push",
-          "zoom": 1.3
+          "x": 0.85,
+          "move": "push"
         },
         {
           "src": "nasa-image:EC84-31809",
