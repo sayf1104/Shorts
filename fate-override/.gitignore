@@ -10,3 +10,4 @@ episodes/*/assets/sound-effects/sfx.wav
 output/*.mp4
 output/*.wav
 __pycache__/
+ffmpeg2pass*
