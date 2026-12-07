@@ -3,7 +3,8 @@
 
   LONGFORM : graphics frames + full mix          (H.264 High, yuv420p, BT.709 SDR, 30 fps, AAC 48 kHz, faststart)
   CLEAN    : textless frames + full mix          (for re-edits / localisation)
-Usage: python scripts/encode.py episode-001
+Usage: python scripts/encode.py episode-001 [longform|clean]
+VBV-capped at 24 Mbps (High@4.1 compliant, keeps grain from ballooning the file).
 """
 import json, subprocess, sys
 from pathlib import Path
@@ -21,7 +22,7 @@ def encode(frames_dir, audio, out, fps, nframes):
            "-framerate", str(fps), "-i", str(frames_dir / "f_%05d.jpg"), "-i", str(audio),
            "-map", "0:v", "-map", "1:a",
            "-vf", "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p",
-           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "slow", "-crf", "17",
+           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "slow", "-crf", "17", "-maxrate", "24M", "-bufsize", "48M",
            "-g", str(fps * 2), "-bf", "2", "-pix_fmt", "yuv420p", *BT709,
            "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2",
            "-shortest", "-movflags", "+faststart", str(out)]
@@ -35,8 +36,11 @@ def main():
     fr = d / "renders" / "frames"
     mix = d / "renders" / "mix.wav"
     out = d / "renders"
-    print("  LONGFORM…"); encode(fr / "full", mix, out / "longform.mp4", tl["fps"], tl["frames"])
-    print("  CLEAN…"); encode(fr / "clean", mix, out / "clean.mp4", tl["fps"], tl["frames"])
+    which = sys.argv[2:] or ["longform", "clean"]   # optional: encode only one master
+    if "longform" in which:
+        print("  LONGFORM…"); encode(fr / "full", mix, out / "longform.mp4", tl["fps"], tl["frames"])
+    if "clean" in which:
+        print("  CLEAN…"); encode(fr / "clean", mix, out / "clean.mp4", tl["fps"], tl["frames"])
 
 
 if __name__ == "__main__":
