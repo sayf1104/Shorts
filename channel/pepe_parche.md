@@ -44,3 +44,26 @@ Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- 
 - `"fx": [{"type": "crash|whirr|cam", "kw": 0, "dt": 1.4, "shot": "wide", "lead": 0.05, "hold": 2}]` in een scène:
   geluid op keyword + dt; `shot`/`hold` houdt de camera even in totaal zodat de gag goed te zien is.
 - Geen vallende blaadjes binnen (`style.ambient: "none"`). Kopregel geel kader.
+
+## Kanaalbeschrijvingen (Spaans)
+YouTube:
+```
+¿Un problema? Pepe tiene la solución. La peor. 🔧
+
+Pepe Parche no lee instrucciones, no llama a nadie y nunca se levanta del sofá. Cada problema de todos los días (el control remoto, la ropa, la cocina, el wifi…) lo arregla a su manera: con cinta, con ingenio y con un desastre garantizado. Lola, su esposa, ya no puede más.
+
+🎬 Nuevos Shorts animados en 3D cada semana.
+💬 ¿Genio o desastre? Tú decides en los comentarios.
+
+Lo arreglo yo.
+```
+TikTok-bio (max 80):
+```
+Lo arreglo yo 🔧 Soluciones geniales. Bueno… casi. 🤦
+```
+Instagram-bio (max 150):
+```
+🔧 Lo arreglo yo.
+Problemas de todos los días, soluciones absurdas.
+Animación 3D · ¿Genio o desastre? 👇
+```
