@@ -1,0 +1,482 @@
+{
+  "1": {
+    "heard": "In 1973, America banned supersonic flights over land.",
+    "words": [
+      {
+        "word": "In",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "1973,",
+        "start": 0.12,
+        "end": 1.22
+      },
+      {
+        "word": "America",
+        "start": 1.68,
+        "end": 2.2
+      },
+      {
+        "word": "*banned*",
+        "start": 2.2,
+        "end": 2.64
+      },
+      {
+        "word": "supersonic",
+        "start": 2.64,
+        "end": 3.38
+      },
+      {
+        "word": "flights",
+        "start": 3.38,
+        "end": 3.82
+      },
+      {
+        "word": "over",
+        "start": 3.82,
+        "end": 4.04
+      },
+      {
+        "word": "land.",
+        "start": 4.04,
+        "end": 4.3
+      }
+    ]
+  },
+  "2": {
+    "heard": "the reason, the sonic boom, a thunderclap that rattles windows for miles.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "reason?",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "word": "The",
+        "start": 0.88,
+        "end": 1.0
+      },
+      {
+        "word": "*sonic",
+        "start": 1.0,
+        "end": 1.26
+      },
+      {
+        "word": "boom*.",
+        "start": 1.26,
+        "end": 1.62
+      },
+      {
+        "word": "A",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "word": "thunderclap",
+        "start": 2.24,
+        "end": 2.96
+      },
+      {
+        "word": "that",
+        "start": 2.96,
+        "end": 3.1
+      },
+      {
+        "word": "rattles",
+        "start": 3.1,
+        "end": 3.58
+      },
+      {
+        "word": "windows",
+        "start": 3.58,
+        "end": 3.94
+      },
+      {
+        "word": "for",
+        "start": 3.94,
+        "end": 4.24
+      },
+      {
+        "word": "miles.",
+        "start": 4.24,
+        "end": 4.62
+      }
+    ]
+  },
+  "3": {
+    "heard": "So NASA built a jet to silence it, the X -59.",
+    "words": [
+      {
+        "word": "So",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "NASA",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "word": "built",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "word": "a",
+        "start": 0.68,
+        "end": 0.82
+      },
+      {
+        "word": "jet",
+        "start": 0.82,
+        "end": 1.08
+      },
+      {
+        "word": "to",
+        "start": 1.08,
+        "end": 1.24
+      },
+      {
+        "word": "*silence*",
+        "start": 1.24,
+        "end": 1.64
+      },
+      {
+        "word": "it.",
+        "start": 1.64,
+        "end": 1.9
+      },
+      {
+        "word": "The",
+        "start": 2.28,
+        "end": 2.4
+      },
+      {
+        "word": "X-59.",
+        "start": 2.4,
+        "end": 3.0
+      }
+    ]
+  },
+  "4": {
+    "heard": "Its needle nose alone is 38 feet long.",
+    "words": [
+      {
+        "word": "Its",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "needle",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "nose",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "word": "alone",
+        "start": 0.68,
+        "end": 1.12
+      },
+      {
+        "word": "is",
+        "start": 1.12,
+        "end": 1.54
+      },
+      {
+        "word": "*thirty-eight*",
+        "start": 1.54,
+        "end": 2.06
+      },
+      {
+        "word": "feet",
+        "start": 2.06,
+        "end": 2.42
+      },
+      {
+        "word": "long.",
+        "start": 2.42,
+        "end": 2.72
+      }
+    ]
+  },
+  "5": {
+    "heard": "It spreads the shock waves out, so they never merge into one boom.",
+    "words": [
+      {
+        "word": "It",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "spreads",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "the",
+        "start": 0.38,
+        "end": 0.62
+      },
+      {
+        "word": "shock",
+        "start": 0.62,
+        "end": 0.92
+      },
+      {
+        "word": "waves",
+        "start": 0.92,
+        "end": 1.24
+      },
+      {
+        "word": "out,",
+        "start": 1.24,
+        "end": 1.58
+      },
+      {
+        "word": "so",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "word": "they",
+        "start": 2.08,
+        "end": 2.22
+      },
+      {
+        "word": "never",
+        "start": 2.22,
+        "end": 2.42
+      },
+      {
+        "word": "merge",
+        "start": 2.42,
+        "end": 2.88
+      },
+      {
+        "word": "into",
+        "start": 2.88,
+        "end": 3.06
+      },
+      {
+        "word": "one",
+        "start": 3.06,
+        "end": 3.36
+      },
+      {
+        "word": "*boom*.",
+        "start": 3.36,
+        "end": 3.56
+      }
+    ]
+  },
+  "6": {
+    "heard": "The pilot has no front window. He flies by camera.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "pilot",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "word": "has",
+        "start": 0.42,
+        "end": 0.7
+      },
+      {
+        "word": "no",
+        "start": 0.7,
+        "end": 0.9
+      },
+      {
+        "word": "front",
+        "start": 0.9,
+        "end": 1.18
+      },
+      {
+        "word": "window.",
+        "start": 1.18,
+        "end": 1.56
+      },
+      {
+        "word": "He",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "word": "flies",
+        "start": 2.16,
+        "end": 2.44
+      },
+      {
+        "word": "by",
+        "start": 2.44,
+        "end": 2.78
+      },
+      {
+        "word": "*camera*.",
+        "start": 2.78,
+        "end": 3.14
+      }
+    ]
+  },
+  "7": {
+    "heard": "In June, it broke the sound barrier for the first time.",
+    "words": [
+      {
+        "word": "In",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "June,",
+        "start": 0.12,
+        "end": 0.46
+      },
+      {
+        "word": "it",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "word": "broke",
+        "start": 0.92,
+        "end": 1.08
+      },
+      {
+        "word": "the",
+        "start": 1.08,
+        "end": 1.28
+      },
+      {
+        "word": "sound",
+        "start": 1.28,
+        "end": 1.58
+      },
+      {
+        "word": "barrier",
+        "start": 1.58,
+        "end": 1.94
+      },
+      {
+        "word": "for",
+        "start": 1.94,
+        "end": 2.14
+      },
+      {
+        "word": "the",
+        "start": 2.14,
+        "end": 2.26
+      },
+      {
+        "word": "*first",
+        "start": 2.26,
+        "end": 2.5
+      },
+      {
+        "word": "time*.",
+        "start": 2.5,
+        "end": 2.8
+      }
+    ]
+  },
+  "8": {
+    "heard": "On the ground, people hear only a soft thump. Could supersonic flights over land become normal?",
+    "words": [
+      {
+        "word": "On",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "the",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "ground,",
+        "start": 0.24,
+        "end": 0.58
+      },
+      {
+        "word": "people",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "word": "hear",
+        "start": 1.08,
+        "end": 1.36
+      },
+      {
+        "word": "only",
+        "start": 1.36,
+        "end": 1.72
+      },
+      {
+        "word": "a",
+        "start": 1.72,
+        "end": 1.9
+      },
+      {
+        "word": "soft",
+        "start": 1.9,
+        "end": 2.2
+      },
+      {
+        "word": "*thump*.",
+        "start": 2.2,
+        "end": 2.66
+      },
+      {
+        "word": "Could",
+        "start": 3.02,
+        "end": 3.3
+      },
+      {
+        "word": "supersonic",
+        "start": 3.3,
+        "end": 3.98
+      },
+      {
+        "word": "flights",
+        "start": 3.98,
+        "end": 4.38
+      },
+      {
+        "word": "over",
+        "start": 4.38,
+        "end": 4.64
+      },
+      {
+        "word": "land",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "word": "become",
+        "start": 5.04,
+        "end": 5.42
+      },
+      {
+        "word": "*normal*?",
+        "start": 5.42,
+        "end": 5.78
+      }
+    ]
+  }
+}

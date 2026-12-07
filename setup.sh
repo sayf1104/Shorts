@@ -24,6 +24,12 @@ for v in en_US-ryan-high en_GB-northern_english_male-medium en_GB-jenny_dioco-me
   fi
 done
 
+echo "== Kokoro-stem (Beyondthewings-verteller, Apache-2.0, lokaal)"
+mkdir -p models/kokoro
+for f in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
+  [ -f "models/kokoro/$f" ] || curl -fsSL -o "models/kokoro/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+done
+
 if [ "${1:-}" = "--whisper-npm-mirror" ] && [ ! -f models/faster-whisper-small/model.bin ]; then
   echo "== Whisper small (CTranslate2) via npm-mirror (voor omgevingen zonder Hugging Face)"
   tmp=$(mktemp -d); W=models/faster-whisper-small; mkdir -p "$W"
@@ -37,4 +43,4 @@ if [ "${1:-}" = "--whisper-npm-mirror" ] && [ ! -f models/faster-whisper-small/m
 else
   echo "== Whisper: faster-whisper downloadt 'small' automatisch bij de eerste run (of gebruik --whisper-npm-mirror)"
 fi
-echo "Klaar. Test: python make_video.py videos/video_01"
+echo "Klaar. Test: python make_video.py channels/beyondthewings/videos/bw_01"

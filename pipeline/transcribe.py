@@ -83,7 +83,8 @@ def align(script_words: list[str], whisper_words: list[dict], duration: float) -
 
 def transcribe(video_dir: Path) -> dict:
     script = json.loads((video_dir / "script.json").read_text())
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    from pipeline import channel as chan
+    channel = chan.load(video_dir)
     lang = channel["channel"]["language"]
     # Namen van personages als hotwords: helpt Whisper bij niet-Engelse namen (Henk, Truus).
     hot = " ".join(c["display"].split()[-1] for k, c in channel["characters"].items() if c.get("on_screen"))

@@ -1,0 +1,87 @@
+{
+  "channel": {
+    "name": "Beyond the Wings",
+    "handle": "@beyondthewings",
+    "language": "en",
+    "genre": "aviation documentary shorts: aircraft, engineering, pilots, records, history",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "max_seconds": 45
+    }
+  },
+  "renderer": "documentary",
+  "tts_engine": "kokoro",
+  "style": {
+    "description": "Faceless cinematic aviation documentary. Real footage only (NASA public domain first), cut to 9:16 with slow push-ins, teal/orange grade, vignette, fine grain. No cartoons, no toy 3D, no fixed characters.",
+    "grade": "contrast 1.10, saturation 1.08, cool shadows / warm highlights, vignette, grain",
+    "subtitles": {
+      "font": "Montserrat",
+      "weight": 900,
+      "mode": "phrase-highlight",
+      "size": 104,
+      "max_width": 820,
+      "y": 1290,
+      "color": "#FFFFFF",
+      "active_color": "#FFD27A",
+      "upcoming_color": "rgba(255,255,255,0.72)",
+      "stroke": "#000000",
+      "stroke_width": 12,
+      "keyword_bg": "#FFB21A"
+    },
+    "headline": {
+      "font": "Bebas Neue",
+      "size": 104,
+      "y": 250
+    },
+    "music": {
+      "volume": 0.16,
+      "duck_under_voice": true
+    },
+    "ambience_volume": 0.3,
+    "speech_tempo": 1.0,
+    "safe_zones": {
+      "_note": "TikTok/Shorts/Reels UI: niets belangrijks hier",
+      "top": 200,
+      "bottom_from": 1500,
+      "right_from_x": 940
+    }
+  },
+  "characters": {
+    "narrator": {
+      "display": "Narrator",
+      "on_screen": false,
+      "look": "Faceless. Calm, confident American documentary narrator.",
+      "voice": {
+        "kokoro": {
+          "voice": "am_michael",
+          "speed": 1.06,
+          "lang": "en-us"
+        },
+        "edge": {
+          "voice": "en-US-AndrewNeural",
+          "rate": "+4%",
+          "pitch": "-2Hz"
+        },
+        "piper": {
+          "model": "en_US-ryan-high",
+          "length_scale": 0.92
+        }
+      }
+    }
+  },
+  "footage_sources": [
+    "nasa",
+    "commons",
+    "pexels",
+    "local"
+  ],
+  "pronunciation": {
+    "_note": "Alleen voor de TTS-stem; ondertitels gebruiken de scripttekst.",
+    "X-59": "X fifty-nine",
+    "QueSST": "quest",
+    "Quesst": "quest",
+    "Mach": "mock"
+  }
+}

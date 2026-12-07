@@ -2,6 +2,8 @@
 
 Primair: edge-tts (gratis Microsoft Neural-stemmen, vereist internet naar speech.platform.bing.com).
 Fallback: Piper (gratis, volledig lokaal, modellen in models/).
+Kokoro (Apache-2.0, lokaal, zeer natuurlijk): kanalen met "tts_engine": "kokoro" in channel.json.
+Werkt overal hetzelfde (ook in de cloud), dus één stem voor het hele kanaal.
 """
 import asyncio
 import json
@@ -36,6 +38,23 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
     subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
 
 
+_kokoro_model = None
+
+
+def _kokoro(text: str, cfg: dict, out_wav: Path) -> None:
+    global _kokoro_model
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    if _kokoro_model is None:
+        d = MODELS / "kokoro"
+        if not (d / "kokoro-v1.0.int8.onnx").exists():
+            raise FileNotFoundError("Kokoro-model ontbreekt in models/kokoro (draai ./setup.sh)")
+        _kokoro_model = Kokoro(str(d / "kokoro-v1.0.int8.onnx"), str(d / "voices-v1.0.bin"))
+    samples, sr = _kokoro_model.create(text, voice=cfg["voice"], speed=cfg.get("speed", 1.0),
+                                       lang=cfg.get("lang", "en-us"))
+    sf.write(str(out_wav), samples, sr)
+
+
 TEMPO = 1.0  # wordt gezet uit channel.json -> style.speech_tempo
 
 
@@ -58,19 +77,29 @@ def apply_pronunciation(text: str, lexicon: dict) -> str:
 
 
 def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    from pipeline import channel as chan
+    channel = chan.load(video_dir)
     script = json.loads((video_dir / "script.json").read_text())
     global TEMPO
     TEMPO = channel["style"].get("speech_tempo", 1.0)
     audio_dir = video_dir / "audio"
     audio_dir.mkdir(exist_ok=True)
     results = []
+    if engine == "auto":
+        engine = channel.get("tts_engine", "auto")
     edge_ok = engine in ("auto", "edge")
     for sc in script["scenes"]:
         voice = channel["characters"][sc["speaker"]]["voice"]
         spoken = apply_pronunciation(sc["text"].replace("*", ""), channel.get("pronunciation", {}))
         out = audio_dir / f"scene_{sc['id']:02d}.wav"
         used = None
+        if engine == "kokoro":
+            tmp = audio_dir / f"scene_{sc['id']:02d}.kokoro.wav"
+            _kokoro(spoken, voice["kokoro"], tmp)
+            to_wav48(tmp, out)
+            tmp.unlink(missing_ok=True)
+            used = "kokoro:" + voice["kokoro"]["voice"]
+            edge_ok = False
         if edge_ok:
             tmp = audio_dir / f"scene_{sc['id']:02d}.edge.mp3"
             try:

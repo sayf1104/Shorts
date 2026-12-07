@@ -96,6 +96,17 @@ MAKERS = {"poof": poof, "whoosh": whoosh, "pop": pop, "impact": impact, "riser":
 GAIN = {"poof": 0.75, "whoosh": 0.55, "pop": 0.45, "impact": 0.8, "riser": 0.5, "sting": 0.85}
 
 
+def hit(dur=0.8):
+    """Documentaire-accent: zachte, diepe sub-dreun (geen cartoon-pop)."""
+    t = _t(dur)
+    f = 70 * np.exp(-t * 5) + 34
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return 0.9 * np.sin(ph) * np.exp(-t * 5.5) * np.minimum(1, t / 0.004)
+
+
+MAKERS["hit"], GAIN["hit"] = hit, 0.6
+
+
 def build_track(events: list[dict], duration: float) -> np.ndarray:
     track = np.zeros(int((duration + 3) * SR))
     cache = {}

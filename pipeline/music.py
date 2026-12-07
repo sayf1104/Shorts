@@ -1,6 +1,7 @@
 """Achtergrondmuziek: zelf gegenereerd (numpy-synth), dus 100% gratis en rechtenvrij.
 
-Moods: 'mysterious' (A-mineur, sluipende pizzicato), 'playful' (C-majeur, huppelend).
+Moods: 'mysterious' (A-mineur, sluipende pizzicato), 'playful' (C-majeur, huppelend),
+'cinematic' (D-mineur, documentaire: drone, pulserende ostinato, lage trommels; Beyondthewings).
 """
 import sys
 import wave
@@ -63,8 +64,62 @@ def snare(dur=0.2, rng=None):
     return 0.7 * x + 0.5 * np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30)
 
 
+def saw(freq, dur, bright=0.5):
+    """Bandbegrensde zaagtand (paar harmonischen), zacht afgekapt: strijkers/synth-ostinato."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    x = sum(((-1) ** (k + 1)) / k * np.sin(2 * np.pi * freq * k * t) * bright ** (k - 1) for k in range(1, 7))
+    return x * env(n, 0.006, dur * 0.55)
+
+
+def taiko(dur=1.2):
+    t = np.arange(int(dur * SR)) / SR
+    f = 75 * np.exp(-t * 6) + 38
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3.2)
+    skin = np.random.default_rng(5).standard_normal(len(t)) * np.exp(-t * 40) * 0.25
+    return body + skin
+
+
+def cinematic(seconds: float, rng) -> np.ndarray:
+    """Documentaire-score: D-mineur, 100 bpm. Lage drone + trage pad, 1/16-ostinato dat opbouwt,
+    trommelslag op tel 1 (en 3 na de eerste maten), geen melodie die met de stem botst."""
+    bpm, beat = 100, 0.6
+    bar = beat * 4
+    total = int((seconds + 1) * SR)
+    mix = np.zeros(total + SR * 3)
+
+    def add(sig, at):
+        i = int(at * SR)
+        j = min(len(mix), i + len(sig))
+        if j > i:
+            mix[i:j] += sig[: j - i]
+
+    chords = [(50, "m"), (46, "M"), (53, "M"), (48, "M")]  # Dm - Bb - F - C
+    t, ci = 0.0, 0
+    while t < seconds + 1:
+        root, kind = chords[ci % 4]
+        third = 3 if kind == "m" else 4
+        build = min(1.0, t / max(1.0, seconds * 0.7))  # spanning bouwt op richting het eind
+        add(0.16 * pad([mtof(38), mtof(45)], bar + 0.4), t)                       # drone D/A
+        add(0.10 * pad([mtof(root), mtof(root + third), mtof(root + 7), mtof(root + 12)], bar + 0.4), t)
+        for s in range(16):                                                       # ostinato
+            note = [root + 12, root + 19, root + 12 + third, root + 19][s % 4]
+            acc = 1.0 if s % 4 == 0 else 0.6
+            add((0.05 + 0.05 * build) * acc * saw(mtof(note), beat / 4 * 0.9, 0.35 + 0.25 * build), t + s * beat / 4)
+        add(0.55 * taiko(), t)
+        if ci >= 2:
+            add(0.35 * taiko(), t + 2 * beat)
+            for s in range(8):
+                add((0.025 + 0.03 * build) * hat(rng=rng), t + s * beat / 2 + beat / 4)
+        t += bar
+        ci += 1
+    return mix[:total]
+
+
 def generate(seconds: float, mood: str, out: Path, energy: bool = True, mutes=()) -> Path:
     """energy: drums erbij (tempo/drive voor retentie). mutes: [(t0, t1)] stiltes, bv. de 'drop' vóór de twist."""
+    if mood == "cinematic":
+        return _finish(cinematic(seconds, np.random.default_rng(11)), out, mutes, delay=0.3)
     cfg = MOODS.get(mood, MOODS["mysterious"])
     rng = np.random.default_rng(cfg["seed"])
     beat = 60 / cfg["bpm"]
@@ -96,9 +151,12 @@ def generate(seconds: float, mood: str, out: Path, energy: bool = True, mutes=()
         t += bar
         ci += 1
 
-    mix = mix[:total]
+    return _finish(mix[:total], out, mutes, delay=0.21)
+
+
+def _finish(mix: np.ndarray, out: Path, mutes, delay: float) -> Path:
     # zachte galm (simpele feedback-delay)
-    d = int(0.21 * SR)
+    d = int(delay * SR)
     for _ in range(3):
         mix[d:] += 0.28 * mix[:-d]
     mix /= max(1e-6, np.abs(mix).max()) / 0.8

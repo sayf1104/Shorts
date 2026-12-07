@@ -1,6 +1,11 @@
 models/
-videos/*/frames/
-videos/*/audio/*.wav
-videos/*/audio/*.mp3
+footage_cache/
+channels/*/videos/*/frames/
+channels/*/videos/*/overlay/
+channels/*/videos/*/shots/
+channels/*/videos/*/base.mp4
+channels/*/videos/*/audio/*.wav
+channels/*/videos/*/audio/*.mp3
 __pycache__/
 node_modules/
+channels/*/videos/*/cover_bg.png

@@ -14,14 +14,15 @@ function serve() {
   });
 }
 // Pagina voor deze timeline: 2D (renderer/) of 3D (renderer3d/)
-const pageFor = (tl) => (tl.renderer === "3d" ? "/renderer3d/index.html" : "/renderer/index.html");
+const pageFor = (tl) => (tl.renderer === "3d" ? "/renderer3d/index.html"
+  : tl.renderer === "documentary" ? "/renderer/documentary.html" : "/renderer/index.html");
 async function openPage(browser, base, tl) {
   const page = await browser.newPage({ viewport: { width: tl.width || 1080, height: tl.height || 1920 }, deviceScaleFactor: 1 });
   page.on("pageerror", (e) => { console.error("Paginafout:", e.message); process.exit(1); });
   page.on("console", (m) => { if (m.type() === "error") console.error("Console:", m.text()); });
   await page.goto(base + pageFor(tl));
   await page.waitForFunction(() => typeof window.setup === "function" && typeof window.renderFrame === "function");
-  await page.evaluate(async (data) => { setup(data); await document.fonts.load("100px 'Luckiest Guy'"); await document.fonts.ready; }, tl);
+  await page.evaluate(async (data) => { setup(data); await Promise.all((data.fonts || ["100px 'Luckiest Guy'"]).map((f) => document.fonts.load(f))); await document.fonts.ready; }, tl);
   return page;
 }
 module.exports = { serve, openPage };

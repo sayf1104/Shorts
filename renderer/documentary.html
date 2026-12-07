@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Montserrat"; font-weight: 900; src: url("fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Montserrat"; font-weight: 700; src: url("fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Bebas Neue"; src: url("fonts/bebas-neue-latin-400-normal.woff2") format("woff2"); }
+  html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #stage, #stage svg { display: block; width: 1080px; height: 1920px; }
+  .preload { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+  <div id="stage"></div>
+  <span class="preload" style="font-family:'Montserrat';font-weight:900">ABC</span>
+  <span class="preload" style="font-family:'Bebas Neue'">ABC</span>
+  <script src="overlay.js"></script>
+  <script src="documentary.js"></script>
+</body>
+</html>

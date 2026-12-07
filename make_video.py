@@ -18,7 +18,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from pipeline import music, sfx, transcribe, tts  # noqa: E402
+from pipeline import channel as chan, footage, music, sfx, transcribe, tts  # noqa: E402
 
 LEAD_IN = 0.08   # seconden stilte vóór de eerste zin (hook direct)
 GAP = 0.10       # pauze tussen scènes: strak, geen dode lucht
@@ -42,7 +42,7 @@ def write_wav(p: Path, x: np.ndarray) -> None:
 
 
 def build_timeline(video_dir: Path) -> dict:
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    channel = chan.load(video_dir)
     script = json.loads((video_dir / "script.json").read_text())
     words = json.loads((video_dir / "audio" / "words.json").read_text())
     fmt = channel["channel"]["format"]
@@ -80,10 +80,12 @@ def build_timeline(video_dir: Path) -> dict:
     mouth[mouth < 0.12] = 0
     mouth = np.convolve(mouth, [0.25, 0.5, 0.25], mode="same")
 
-    events, mutes = make_events(scenes, duration)
+    renderer = script.get("renderer", channel.get("renderer", "2d"))
+    events, mutes = make_events(scenes, duration, documentary=renderer == "documentary")
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
-          "renderer": script.get("renderer", "2d"), "ending": script.get("ending"),
+          "renderer": renderer, "ending": script.get("ending"), "channel_name": channel["channel"]["name"],
+          "fonts": ["900 100px Montserrat", "100px 'Bebas Neue'"] if renderer == "documentary" else None,
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
           "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
@@ -93,13 +95,14 @@ def build_timeline(video_dir: Path) -> dict:
     return tl
 
 
-def make_events(scenes: list, duration: float):
-    """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen."""
+def make_events(scenes: list, duration: float, documentary: bool = False):
+    """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen.
+    Documentaire: keywords krijgen een diepe 'hit' in plaats van een cartoon-'pop'."""
     ev, mutes = [{"t": 0.0, "type": "impact"}], []
     for i, sc in enumerate(scenes):
         if i > 0:
             ev.append({"t": sc["start"], "type": "whoosh"})
-        shocked = sc["emotion"] == "geschokt" and sc["speaker"] != "verteller"
+        shocked = sc.get("emotion") == "geschokt" and sc["speaker"] != "verteller"
         if i > 0 and shocked:
             ev.append({"t": sc["start"] + 0.02, "type": "impact"})
         kws = [w for w in sc["words"] if w["kw"]]
@@ -114,45 +117,62 @@ def make_events(scenes: list, duration: float):
                 ev.append({"t": w["start"], "type": "sting"})
                 mutes.append((max(0, w["start"] - 1.0), duration + 1))  # muziek valt weg: spanning
             elif not (i == 0 and w["start"] < 0.3):
-                ev.append({"t": w["start"], "type": "pop"})
+                ev.append({"t": w["start"], "type": "hit" if documentary else "pop"})
     return sorted(ev, key=lambda e: e["t"]), mutes
 
 
-def render(video_dir: Path, workers: int) -> Path:
-    tl = json.loads((video_dir / "timeline.json").read_text())
-    vid = tl["video_id"]
-    frames = video_dir / "frames"
-    shutil.rmtree(frames, ignore_errors=True)
-    frames.mkdir()
-    subprocess.run(["node", str(ROOT / "renderer" / "render.js"), str(video_dir / "timeline.json"), str(frames),
-                    str(workers)], check=True)
-
+def mix_audio(video_dir: Path, tl: dict, ambience: Path | None = None) -> Path:
+    """Stem + muziek (duikt weg onder de stem) + SFX (+ origineel footage-geluid, ook geduckt) -> mix.wav."""
     mus = video_dir / "audio" / "music.wav"
     mood = json.loads((video_dir / "script.json").read_text()).get("music", {}).get("mood", "mysterious")
     music.generate(tl["duration"], mood, mus, energy=True, mutes=tl.get("music_mutes", []))
     fx = video_dir / "audio" / "sfx.wav"
     write_wav(fx, sfx.build_track(tl.get("events", []), tl["duration"]))
     vol = tl["style"]["music"]["volume"]
-    out_dir = ROOT / "output"
-    out_dir.mkdir(exist_ok=True)
-    out = out_dir / f"{vid}.mp4"
-    # Muziek laag + automatisch 'ducken' onder de stem (sidechain), daarna licht limiter.
-    fc = (f"[0:a]aformat=channel_layouts=mono,asplit[v][sc];"
+    ins = ["-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus), "-i", str(fx)]
+    fc = (f"[0:a]aformat=channel_layouts=mono,asplit=3[v][sc][sc2];"
           f"[1:a]volume={vol},aformat=channel_layouts=mono[m];"
           f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[md];"
-          f"[2:a]volume=0.55,aformat=channel_layouts=mono[fx];"
-          f"[v][md][fx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95,"
-          f"aformat=channel_layouts=stereo[a]")
+          f"[2:a]volume=0.55,aformat=channel_layouts=mono[fx];")
+    if ambience:
+        ins += ["-i", str(ambience)]
+        av = tl["style"].get("ambience_volume", 0.3)
+        fc += (f"[3:a]volume={av},aformat=channel_layouts=mono[am];"
+               f"[am][sc2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=500[amd];"
+               f"[v][md][fx][amd]amix=inputs=4:duration=first:normalize=0,")
+    else:
+        fc += "[sc2]anullsink;[v][md][fx]amix=inputs=3:duration=first:normalize=0,"
+    fc += "alimiter=limit=0.95,aformat=channel_layouts=stereo[a]"
     mix = video_dir / "audio" / "mix.wav"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus),
-                    "-i", str(fx), "-filter_complex", fc, "-map", "[a]", "-ar", "48000", str(mix)], check=True)
-    # Loudness voor social: -14 LUFS, true peak -1 dBTP (twee passes: meten, dan lineair corrigeren).
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-ar", "48000",
+                    str(mix)], check=True)
+    return mix
+
+
+def loudnorm_filter(mix: Path) -> str:
+    """Loudness voor social: -14 LUFS, true peak -1 dBTP (twee passes: meten, dan lineair corrigeren)."""
     meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mix), "-af",
                            "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
                           capture_output=True, text=True).stderr
     m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
-    ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
-          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    return (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+            f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+
+
+def render(video_dir: Path, workers: int) -> Path:
+    tl = json.loads((video_dir / "timeline.json").read_text())
+    if tl["renderer"] == "documentary":
+        return render_documentary(video_dir, tl, workers)
+    vid = tl["video_id"]
+    frames = video_dir / "frames"
+    shutil.rmtree(frames, ignore_errors=True)
+    frames.mkdir()
+    subprocess.run(["node", str(ROOT / "renderer" / "render.js"), str(video_dir / "timeline.json"), str(frames),
+                    str(workers)], check=True)
+    mix = mix_audio(video_dir, tl)
+    ln = loudnorm_filter(mix)
+    out_dir = chan.output_dir(video_dir)
+    out = out_dir / f"{vid}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats",
                     "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.jpg"), "-i", str(mix),
                     "-map", "0:v", "-map", "1:a", "-af", ln + ",aresample=48000",
@@ -165,19 +185,57 @@ def render(video_dir: Path, workers: int) -> Path:
     return out
 
 
+def render_documentary(video_dir: Path, tl: dict, workers: int) -> Path:
+    """Echte footage (base.mp4) + transparante overlay (ondertitels/titel/labels) + mix met footage-geluid."""
+    vid = tl["video_id"]
+    print("  footage monteren (9:16, grade, push-ins)")
+    base, amb, credits = footage.build_base(video_dir, tl)
+    frames = video_dir / "overlay"
+    shutil.rmtree(frames, ignore_errors=True)
+    frames.mkdir()
+    subprocess.run(["node", str(ROOT / "renderer" / "render.js"), str(video_dir / "timeline.json"), str(frames),
+                    str(workers)], check=True)
+    mix = mix_audio(video_dir, tl, ambience=amb)
+    ln = loudnorm_filter(mix)
+    out_dir = chan.output_dir(video_dir)
+    out = out_dir / f"{vid}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-i", str(base),
+                    "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.png"), "-i", str(mix),
+                    "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]",
+                    "-map", "[v]", "-map", "2:a", "-af", ln + ",aresample=48000",
+                    # Korrel kost veel bits: CRF 19 met plafond 14 Mbit/s (platforms hercomprimeren toch).
+                    "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-maxrate", "14M", "-bufsize", "28M",
+                    "-profile:v", "high",
+                    "-r", str(tl["fps"]), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-movflags", "+faststart", "-t", str(tl["duration"]), str(out)], check=True)
+    stills(tl, out, out_dir / f"{vid}_stills")
+    shutil.rmtree(frames, ignore_errors=True)
+    make_post(video_dir, tl, out)
+    return out
+
+
 def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     """Upload-klare map: video, cover (thumbnail) en captions per platform als losse tekstbestanden."""
     script = json.loads((video_dir / "script.json").read_text())
-    post = ROOT / "output" / "post" / tl["video_id"]
+    post = chan.output_dir(video_dir) / "post" / tl["video_id"]
     shutil.rmtree(post, ignore_errors=True)
     post.mkdir(parents=True)
     shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
     # Cover: schoon frame (zonder ondertitels) + grote titel. Standaard 1 s na de eerste transformatie, anders de hook.
     poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
     t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
+    bg = ""
+    if tl["renderer"] == "documentary":  # schoon footage-frame (zonder overlay) als achtergrond
+        bgp = video_dir / "cover_bg.png"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t_cover:.3f}", "-i", str(video_dir / "base.mp4"),
+                        "-frames:v", "1", str(bgp)], check=True)
+        bg = "/" + str(bgp.relative_to(ROOT))
     subprocess.run(["node", str(ROOT / "renderer" / "cover.js"), str(video_dir / "timeline.json"), str(post / "cover.png"),
                     str(int(t_cover * tl["fps"])), script.get("cover_text", tl.get("headline", tl["title"])),
-                    script.get("series", "")], check=True)
+                    script.get("series", ""), bg], check=True)
+    cj = video_dir / "credits.json"
+    if cj.exists():
+        (post / "credits.txt").write_text(footage.credits_text(json.loads(cj.read_text())) + "\n")
     cap = video_dir / "captions.md"
     if cap.exists():
         import re
@@ -213,7 +271,7 @@ def stills(tl: dict, mp4: Path, dst: Path) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video_dir")
-    ap.add_argument("--tts", default="auto", choices=["auto", "edge", "piper"])
+    ap.add_argument("--tts", default="auto", choices=["auto", "edge", "piper", "kokoro"])
     ap.add_argument("--from", dest="start", default="tts", choices=STEPS)
     ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
@@ -230,7 +288,7 @@ def main():
         build_timeline(vd)
     if a.start == "post":  # alleen de post-map opnieuw (cover/captions), video blijft
         tl = json.loads((vd / "timeline.json").read_text())
-        make_post(vd, tl, ROOT / "output" / f"{tl['video_id']}.mp4")
+        make_post(vd, tl, chan.output_dir(vd) / f"{tl['video_id']}.mp4")
         return
     print("[4b+5] Render + ffmpeg")
     out = render(vd, a.workers)

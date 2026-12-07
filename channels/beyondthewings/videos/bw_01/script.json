@@ -1,0 +1,185 @@
+{
+  "video_id": "bw_01",
+  "title": "The Jet Built to Kill the Sonic Boom",
+  "headline": "The jet built to kill the sonic boom",
+  "topic": "NASA X-59 Quesst: quiet supersonic flight",
+  "series": "Episode 1",
+  "cover_text": "The jet built to kill the sonic boom",
+  "cover_time": 9.0,
+  "music": {
+    "mood": "cinematic"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "narrator",
+      "text": "In 1973, America *banned* supersonic flights over land.",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 392,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.8
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 352,
+          "x": 0.55,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "narrator",
+      "text": "The reason? The *sonic boom*. A thunderclap that rattles windows for miles.",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 81,
+          "x": 0.55,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 134,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "narrator",
+      "text": "So NASA built a jet to *silence* it. The X-59.",
+      "label": "NASA X-59 QueSST",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 150,
+          "x": 0.45,
+          "move": "pan_r"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 90,
+          "x": 0.45,
+          "move": "pull"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "narrator",
+      "text": "Its needle nose alone is *thirty-eight* feet long.",
+      "label": "Total length: 99.7 ft",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 161,
+          "x": 0.4,
+          "move": "pan_l"
+        },
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 170,
+          "x": 0.35,
+          "move": "pan_l"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "narrator",
+      "text": "It spreads the shock waves out, so they never merge into one *boom*.",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 242,
+          "x": 0.45,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 412,
+          "x": 0.6,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "narrator",
+      "text": "The pilot has no front window. He flies by *camera*.",
+      "label": "No forward window",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 106,
+          "x": 0.5,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2026-14591-X-59 Flights 7-9 BRoll Selects V3_4-27-26",
+          "in": 353,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "narrator",
+      "text": "In June, it broke the sound barrier for the *first time*.",
+      "label": "Mach 1.1 · 43,400 ft",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 283,
+          "x": 0.5,
+          "move": "pan_r"
+        },
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 438,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.85
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "narrator",
+      "twist": true,
+      "text": "On the ground, people hear only a soft *thump*. Could supersonic flights over land become *normal*?",
+      "shots": [
+        {
+          "src": "nasa:AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+          "in": 496,
+          "x": 0.5,
+          "move": "push"
+        },
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 378,
+          "x": 0.5,
+          "move": "push",
+          "speed": 0.8
+        },
+        {
+          "src": "nasa:AFRC-2025-14544-X-59_First_Flight_4K_MEDIA_BROLL_v4_10-28-25YT",
+          "in": 186,
+          "x": 0.45,
+          "move": "pull",
+          "speed": 0.85
+        }
+      ]
+    }
+  ]
+}
