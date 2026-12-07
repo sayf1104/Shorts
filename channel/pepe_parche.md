@@ -96,3 +96,8 @@ Animación 3D · ¿Genio o desastre? 👇
   pluk wegvliegen; pleister zichtbaar zodra ≤ 2 plukken over. fx `wig` = Lola's pruik vliegt eraf (blijft weg).
 - `"flashback": true` = sepia-filter; `"sticker": "Hace 20 años"` = papieren briefje linksboven.
 - `"pause": s` = extra stilte na een zin (komische timing). Tempo nu `speech_tempo` 1.0 (video 1–2: 1.08).
+- **Cold open (standaard vanaf video 3):** het eerste frame toont al het absurde moment, nooit een rustig shot.
+  Video 3: Pepe met één lange haar (`"hair": "one"`, model.lone) roept "¡Yo nunca miento!" en de haar vliegt eraf
+  na 1,2 s, dwarrelt daarna als een veertje omlaag. Pas dán legt de verteller de regel uit.
+- Cover: `"cover_text"` met twee zinnen ("¡Cada mentira! ¡Un pelo!") = twee regels groot (geel/rood), leesbaarder dan de headline.
+- Analytics video 1 (28 dgn): 38% bleef kijken (hook = zwakke punt), maar gem. 16 van 21 s gekeken (verhaal werkt).

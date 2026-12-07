@@ -2,7 +2,7 @@
   {
     "id": 1,
     "file": "audio/scene_01.wav",
-    "engine": "piper:es_MX-claude-high"
+    "engine": "piper:es_ES-sharvard-medium"
   },
   {
     "id": 2,
@@ -37,7 +37,7 @@
   {
     "id": 8,
     "file": "audio/scene_08.wav",
-    "engine": "piper:es_MX-claude-high"
+    "engine": "piper:es_ES-sharvard-medium"
   },
   {
     "id": 9,
@@ -47,11 +47,21 @@
   {
     "id": 10,
     "file": "audio/scene_10.wav",
-    "engine": "piper:es_ES-sharvard-medium"
+    "engine": "piper:es_MX-claude-high"
   },
   {
     "id": 11,
     "file": "audio/scene_11.wav",
+    "engine": "piper:es_ES-sharvard-medium"
+  },
+  {
+    "id": 12,
+    "file": "audio/scene_12.wav",
+    "engine": "piper:es_ES-sharvard-medium"
+  },
+  {
+    "id": 13,
+    "file": "audio/scene_13.wav",
     "engine": "piper:es_MX-claude-high"
   }
 ]

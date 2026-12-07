@@ -112,6 +112,11 @@ export function buildPepe() {
     tf.userData.base = tf.position.clone(); tf.visible = false;
     head.add(tf); tufts.push(tf);
   });
+  // het allerlaatste haar: één lange, krullende haar recht omhoog (cold open van "cada mentira, un pelo")
+  const lone = new THREE.Group(); lone.position.set(0.02, 0.385, 0.02); lone.visible = false; lone.scale.setScalar(1.35); head.add(lone);
+  const curve = new THREE.CatmullRomCurve3([[0, 0, 0], [0.02, 0.12, 0], [-0.05, 0.24, 0.02], [0.03, 0.33, 0.03], [0.1, 0.36, 0.02], [0.12, 0.3, 0.01]]
+    .map((v) => new THREE.Vector3(...v)));
+  lone.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 48, 0.022, 10), mat(0x24160d, { roughness: 0.7 })));
   const face = buildFace({ eyeR: 0.07, eyeGap: 0.135, eyeY: 0.07, eyeZ: 0.31, skin: c.skin, browColor: c.hair, browLen: 0.19,
                            browY: 0.2, mouthY: -0.24, mouthZ: 0.32, mouthW: 0.17 });
   head.add(face);
@@ -126,7 +131,7 @@ export function buildPepe() {
   // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
   const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
   const model = {
-    group, slot, tufts, band, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
+    group, slot, tufts, lone, band, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
