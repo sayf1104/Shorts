@@ -58,7 +58,7 @@ def check(path, tl):
         "aac_48k_stereo": a["codec_name"] == "aac" and int(a["sample_rate"]) == 48000 and a["channels"] == 2,
         "duration_matches_timeline": abs(float(j["format"]["duration"]) - tl["duration"]) < 0.2,
         "loudness_-14_lufs_pm1": res["loudness"]["integrated_lufs"] is not None and abs(res["loudness"]["integrated_lufs"] + 14) <= 1.0,
-        "true_peak_le_-1": res["loudness"]["true_peak_dbtp"] is not None and res["loudness"]["true_peak_dbtp"] <= -0.9,
+        "true_peak_le_-1": res["loudness"]["true_peak_dbtp"] is not None and res["loudness"]["true_peak_dbtp"] <= -1.0,
         "faststart": res["faststart"],
         "no_black_gaps": not res["black_segments"],
     }

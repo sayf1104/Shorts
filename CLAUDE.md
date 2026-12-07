@@ -148,3 +148,10 @@ node renderer/preview.js videos/video_01/timeline.json /tmp/prev 30 200   # loss
   Whisper small op npm, sha256 gecontroleerd). Op een normale verbinding downloadt faster-whisper zelf het officiële model.
 - `models/` staat niet in git (te groot); `./setup.sh` haalt alles opnieuw op.
 - PyAV-versieconflict: faster-whisper krijgt audio als numpy-array (via ffmpeg), niet als bestandspad.
+
+## Apart project: `fate-override/` (long-form YouTube, 16:9)
+- Separate pipeline for the FATE OVERRIDE documentary channel (episode 001: "5 Robbers Who Practically Arrested Themselves").
+  It has its own renderer, characters and audio; it does **not** use Henk/Truus or the Shorts rules above.
+- One command: `python3 fate-override/scripts/produce.py episode-001` (see `fate-override/README.md`).
+  Full render ≈ 3 h on 4 CPUs; masters (mp4/wav) are not in git.
+- Audio mastering: loudnorm -14 LUFS + true-peak limiter at -3 dBTP (AAC adds ~1.5 dB overshoot).

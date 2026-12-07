@@ -4,7 +4,7 @@
 Inputs : episodes/<ep>/audio-cues.json (music cues + sfx from the real narration timing),
          assets/voiceover/voiceover.wav
 Outputs: assets/music/score.wav, assets/sound-effects/sfx.wav (+ one wav per effect type),
-         renders/mix_raw.wav, renders/mix.wav (two-pass loudnorm: -14 LUFS integrated, -1 dBTP)
+         renders/mix_raw.wav, renders/mix.wav (two-pass loudnorm to -14 LUFS + lookahead true-peak limiter at -3.0 dBTP, so the AAC master stays under -1 dBTP)
 Usage  : python scripts/generate-audio.py episode-001
 """
 import json, re, subprocess, sys, wave
@@ -443,6 +443,18 @@ def read_wav(p):
         return a.reshape(-1, w.getnchannels()).mean(1)
 
 
+def read_wav_st(p):
+    """24/16-bit PCM wav -> float (n, 2)"""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).reshape(-1, 2).copy()
+
+
+def measure(p):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(p), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    s = r[r.rindex("Summary:"):]
+    return {"I": float(re.search(r"I:\s+(-?[\d.]+)", s).group(1)), "TP": float(re.search(r"Peak:\s+(-?[\d.]+)", s).group(1))}
+
+
 def envelope(x, att=0.01, rel=0.25, hop=480):
     """voice envelope for ducking (block RMS, attack/release smoothing)"""
     nb = len(x) // hop
@@ -453,6 +465,47 @@ def envelope(x, att=0.01, rel=0.25, hop=480):
         out[i] = v
     e = np.repeat(out, hop)[:len(x)] if len(out) else np.zeros(len(x))
     return np.pad(e, (0, len(x) - len(e)), mode="edge")
+
+
+def _true_peak(x, os_=4, taps=16):
+    """per-sample true-peak estimate of a mono signal: max |x| over os_ windowed-sinc interpolated phases (ITU-R BS.1770 style)"""
+    tp = np.abs(x).astype(np.float32)
+    k = np.arange(-taps, taps)
+    for ph in range(1, os_):
+        f = np.sinc(k + 1 - ph / os_) * np.hanning(2 * taps + 2)[1:-1]
+        f /= f.sum()
+        y = np.convolve(x, f[::-1], mode="same").astype(np.float32)
+        tp = np.maximum(tp, np.abs(y))
+    return tp
+
+
+def _run_min(g, w):
+    """min over [i, i+w) (w a power of two) by doubling"""
+    m = g.copy(); k = 1
+    while k < w:
+        m[:-k] = np.minimum(m[:-k], m[k:]); k *= 2
+    return m
+
+
+def true_peak_limit(st, ceil_db=-2.5, look_ms=1.5, rel_ms=80):
+    """lookahead true-peak limiter: gain never exceeds what keeps the oversampled peak under ceil_db"""
+    ceil = 10 ** (ceil_db / 20)
+    tp = np.maximum(_true_peak(st[:, 0]), _true_peak(st[:, 1]))
+    req = np.minimum(1.0, ceil / np.maximum(tp, 1e-9)).astype(np.float32)
+    L = 1 << int(np.ceil(np.log2(look_ms * SR / 1000)))           # lookahead (samples, power of two)
+    m = _run_min(np.pad(req, (L, L), constant_values=1.0), 2 * L)[:len(req)]   # min over [i-L, i+L)
+    c = np.concatenate([[0.0], np.cumsum(m, dtype=np.float64)])
+    h = L // 2                                                    # moving average over L: smooth attack, still <= req
+    idx = np.arange(len(m)); lo = np.clip(idx - h, 0, len(m)); hi = np.clip(idx + h, 0, len(m))
+    sm = ((c[hi] - c[lo]) / np.maximum(hi - lo, 1)).astype(np.float32)
+    blk = 48; nb = len(sm) // blk + 1                             # release, 1 ms blocks
+    bm = np.pad(sm, (0, nb * blk - len(sm)), constant_values=1.0).reshape(nb, blk).min(1)
+    a = np.exp(-blk / (rel_ms * SR / 1000)); v = 1.0; rel = np.empty(nb, np.float32)
+    for i, b in enumerate(bm):
+        v = b if b < v else a * v + (1 - a) * b
+        rel[i] = v
+    g = np.minimum(sm, np.repeat(rel, blk)[:len(sm)])
+    return st * g[:, None], float(20 * np.log10(g.min()))
 
 
 def loudnorm(src, dst, I=-14, TP=-1, LRA=11):
@@ -510,6 +563,17 @@ def main():
     write_wav(renders / "music_bus.wav", to_stereo(music_bus))
     m1, m2 = loudnorm(renders / "mix_raw.wav", renders / "mix.wav", TP=-1.5)   # 0.5 dB headroom for AAC overshoot
     print(f"  loudnorm: in {m1['input_i']} LUFS / {m1['input_tp']} dBTP  ->  out {m2['output_i']} LUFS / {m2['output_tp']} dBTP")
+    # loudnorm's dynamic mode overshoots its TP target and AAC adds ~1.4 dB more: hard true-peak ceiling at -3.0 dBTP
+    ln = read_wav_st(renders / "mix.wav"); gain_db = 0.0
+    for _ in range(3):                                            # make up the loudness the limiter removes
+        lim, gr = true_peak_limit(ln * 10 ** (gain_db / 20), -3.0)
+        write_wav(renders / "mix.wav", lim)
+        tp_after = measure(renders / "mix.wav")
+        if abs(tp_after["I"] + 14) < 0.05:
+            break
+        gain_db += -14 - tp_after["I"]
+    print(f"  true-peak limiter: max GR {gr:.1f} dB  ->  {tp_after['I']} LUFS / {tp_after['TP']} dBTP")
+    m2["limiter"] = {"ceiling_dbtp": -3.0, "max_gain_reduction_db": round(gr, 2), "final": tp_after}
     # clean deliverable voiceover: speech only, normalised for editing (-16 LUFS is the usual VO-stem target)
     loudnorm(d / "assets" / "voiceover" / "voiceover.wav", renders / "voiceover_master.wav", I=-16, TP=-1.5)
     (renders / "loudness.json").write_text(json.dumps({"pass1": m1, "pass2": m2}, indent=1))

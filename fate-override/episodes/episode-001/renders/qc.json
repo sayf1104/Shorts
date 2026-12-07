@@ -1,0 +1,96 @@
+{
+ "longform.mp4": {
+  "file": "longform.mp4",
+  "size_mb": 1676.1,
+  "duration": 562.5,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "frames": 16875,
+   "color_space": "bt709",
+   "color_primaries": "bt709",
+   "color_transfer": "bt709",
+   "color_range": "tv",
+   "bitrate_kbps": 23573
+  },
+  "audio": {
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 562.496
+  },
+  "faststart": true,
+  "loudness": {
+   "integrated_lufs": -14.0,
+   "true_peak_dbtp": -2.1,
+   "lra": 1.7
+  },
+  "black_segments": [],
+  "frozen_segments": [],
+  "checks": {
+   "h264_high": true,
+   "yuv420p": true,
+   "1920x1080": true,
+   "30fps": true,
+   "bt709_tags": true,
+   "aac_48k_stereo": true,
+   "duration_matches_timeline": true,
+   "loudness_-14_lufs_pm1": true,
+   "true_peak_le_-1": true,
+   "faststart": true,
+   "no_black_gaps": true
+  },
+  "pass": true
+ },
+ "clean.mp4": {
+  "file": "clean.mp4",
+  "size_mb": 1684.9,
+  "duration": 562.5,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "frames": 16875,
+   "color_space": "bt709",
+   "color_primaries": "bt709",
+   "color_transfer": "bt709",
+   "color_range": "tv",
+   "bitrate_kbps": 23699
+  },
+  "audio": {
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 562.496
+  },
+  "faststart": true,
+  "loudness": {
+   "integrated_lufs": -14.0,
+   "true_peak_dbtp": -2.1,
+   "lra": 1.7
+  },
+  "black_segments": [],
+  "frozen_segments": [],
+  "checks": {
+   "h264_high": true,
+   "yuv420p": true,
+   "1920x1080": true,
+   "30fps": true,
+   "bt709_tags": true,
+   "aac_48k_stereo": true,
+   "duration_matches_timeline": true,
+   "loudness_-14_lufs_pm1": true,
+   "true_peak_le_-1": true,
+   "faststart": true,
+   "no_black_gaps": true
+  },
+  "pass": true
+ }
+}

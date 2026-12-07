@@ -21,6 +21,14 @@
   "output_lra": "1.80",
   "output_thresh": "-24.23",
   "normalization_type": "dynamic",
-  "target_offset": "0.01"
+  "target_offset": "0.01",
+  "limiter": {
+   "ceiling_dbtp": -3.0,
+   "max_gain_reduction_db": -2.2,
+   "final": {
+    "I": -14.0,
+    "TP": -3.0
+   }
+  }
  }
 }

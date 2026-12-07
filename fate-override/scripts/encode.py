@@ -3,7 +3,7 @@
 
   LONGFORM : graphics frames + full mix          (H.264 High, yuv420p, BT.709 SDR, 30 fps, AAC 48 kHz, faststart)
   CLEAN    : textless frames + full mix          (for re-edits / localisation)
-Usage: python scripts/encode.py episode-001 [longform|clean]
+Usage: python scripts/encode.py episode-001 [longform|clean|audio]
 VBV-capped at 24 Mbps (High@4.1 compliant, keeps grain from ballooning the file).
 """
 import json, subprocess, sys
@@ -29,6 +29,14 @@ def encode(frames_dir, audio, out, fps, nframes):
     subprocess.run(cmd, check=True)
 
 
+def remux_audio(mp4, audio):
+    """replace only the audio of an existing master (video stream copied bit-exact)"""
+    tmp = mp4.with_suffix(".tmp.mp4")
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(mp4), "-i", str(audio), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(mp4)
+
+
 def main():
     ep = sys.argv[1] if len(sys.argv) > 1 else "episode-001"
     e = E.load(ep); d = Path(e["_dir"])
@@ -37,6 +45,10 @@ def main():
     mix = d / "renders" / "mix.wav"
     out = d / "renders"
     which = sys.argv[2:] or ["longform", "clean"]   # optional: encode only one master
+    if "audio" in which:                              # new mix only: keep the encoded video
+        for m in ("longform", "clean"):
+            print(f"  remux audio → {m}.mp4"); remux_audio(out / f"{m}.mp4", mix)
+        return
     if "longform" in which:
         print("  LONGFORM…"); encode(fr / "full", mix, out / "longform.mp4", tl["fps"], tl["frames"])
     if "clean" in which:
