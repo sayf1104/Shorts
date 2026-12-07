@@ -31,3 +31,13 @@
 2026-12-07T17:39:41 [research] done 11 beweringen met bronnen
 2026-12-07T17:39:41 [script] done 100 woorden
 2026-12-07T17:39:41 [voice] running 
+2026-12-07T17:40:51 [voice] done 8 scènes ingesproken met af_bella
+2026-12-07T17:40:51 [visuals] running 
+2026-12-07T17:40:51 [visuals] done alle shots hebben beeld
+2026-12-07T17:40:51 [edit] running 
+2026-12-07T17:47:12 [edit] done v2: 35.4s
+2026-12-07T17:47:12 [metadata] running 
+2026-12-07T17:47:12 [metadata] done NASA crashed a passenger jet on purpose 🔥 #shorts
+2026-12-07T17:47:12 [qc] running 
+2026-12-07T17:47:19 [qc] done goedgekeurd (0 waarschuwing(en))
+2026-12-07T17:47:19 === klaar: /home/user/Shorts/output/ready-to-upload/BTW-0002-nasa-crashed-a-boeing-720-on-purpose-in_v2 ===

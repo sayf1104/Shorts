@@ -91,3 +91,7 @@ output/ready-to-upload/BTW-NNNN-<slug>_vN/            alleen goedgekeurde versie
 |---|---|---|---|
 | bw_01 | The Jet Built to Kill the Sonic Boom (X-59) | 33,6 s | NASA X-59 B-roll (vóór de studio) |
 | BTW-0001 | This NASA Jet Has No Front Window | 35,1 s | NASA X-59 B-roll (eerste vlucht, vluchten 7-9 en 17, XVS) |
+| BTW-0002 | NASA Crashed a Passenger Jet on Purpose | 35,4 s | NASA-foto's van de Controlled Impact Demonstration (1984), `nasa-image:` |
+
+- Echte NASA-foto's werken goed (`nasa-image:<id>`, push-in/pan). Kies de x-positie per foto zó dat het onderwerp in
+  het midden van de 9:16-uitsnede valt en niet achter de kopregel bovenin.

@@ -18,29 +18,29 @@
       "at": "2026-12-07T17:39:41"
     },
     "voice": {
-      "state": "running",
-      "message": "",
-      "at": "2026-12-07T17:39:41"
+      "state": "done",
+      "message": "8 scènes ingesproken met af_bella",
+      "at": "2026-12-07T17:40:51"
     },
     "visuals": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:39:41"
+      "state": "done",
+      "message": "alle shots hebben beeld",
+      "at": "2026-12-07T17:40:51"
     },
     "edit": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:39:41"
+      "state": "done",
+      "message": "v2: 35.4s",
+      "at": "2026-12-07T17:47:12"
     },
     "qc": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:39:41"
+      "state": "done",
+      "message": "goedgekeurd (0 waarschuwing(en))",
+      "at": "2026-12-07T17:47:19"
     },
     "metadata": {
-      "state": "pending",
-      "message": "",
-      "at": "2026-12-07T17:39:41"
+      "state": "done",
+      "message": "NASA crashed a passenger jet on purpose 🔥 #shorts",
+      "at": "2026-12-07T17:47:12"
     }
   },
   "versions": [
@@ -50,7 +50,14 @@
       "qc_passed": true,
       "errors": 0,
       "warnings": 0
+    },
+    {
+      "version": "v2",
+      "created": "2026-12-07T17:47:19",
+      "qc_passed": true,
+      "errors": 0,
+      "warnings": 0
     }
   ],
-  "ready": "output/ready-to-upload/BTW-0002-nasa-crashed-a-boeing-720-on-purpose-in_v1"
+  "ready": "output/ready-to-upload/BTW-0002-nasa-crashed-a-boeing-720-on-purpose-in_v2"
 }

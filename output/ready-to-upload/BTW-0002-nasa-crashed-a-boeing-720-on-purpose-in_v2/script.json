@@ -1,0 +1,242 @@
+{
+  "video_id": "BTW-0002",
+  "title": "NASA Crashed a Passenger Jet on Purpose",
+  "headline": "NASA crashed it on purpose",
+  "topic": "NASA crashed a Boeing 720 on purpose in 1984",
+  "category": "facts",
+  "series": "Aviation facts",
+  "cover_time": 1.0,
+  "music": {
+    "mood": "cinematic"
+  },
+  "metadata": {
+    "titles": [
+      "NASA crashed a passenger jet on purpose 🔥",
+      "Why NASA crashed a Boeing 720 in 1984"
+    ],
+    "description": "On December 1, 1984, NASA and the FAA crashed a Boeing 720 into the California desert on purpose. Nobody was on board: a pilot flew it remotely from the ground, and the seats were filled with crash-test dummies. The goal was to test a fuel additive meant to stop post-crash fires. It didn't work: the jet erupted in a fireball. But the sensors on board still delivered valuable crash-safety data.\n\nDid the test fail, or succeed? 👇",
+    "hashtags": [
+      "#aviation",
+      "#nasa",
+      "#avgeek",
+      "#aviationhistory",
+      "#boeing"
+    ],
+    "keywords": [
+      "nasa crash test",
+      "controlled impact demonstration",
+      "boeing 720",
+      "nasa plane crash",
+      "1984 crash test",
+      "anti-misting kerosene",
+      "faa",
+      "crash test dummies",
+      "aviation history",
+      "edwards air force base"
+    ],
+    "pinned_comment": "Did the test fail, or succeed? Tell us what you think 👇✈️"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "text": "In 1984, NASA crashed a passenger jet. On *purpose*.",
+      "claims": [
+        "C1"
+      ],
+      "label": "DEC 1, 1984 · EDWARDS AFB",
+      "visual": "Real NASA photo: the Boeing 720 engulfed in a fireball on the lakebed",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31809",
+          "in": 0,
+          "x": 0.66,
+          "move": "push",
+          "zoom": 1.15
+        },
+        {
+          "src": "nasa-image:EC84-31808",
+          "in": 0,
+          "x": 0.6,
+          "move": "pan_r"
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 2,
+      "text": "Nobody was on board. A pilot flew it from the *ground*.",
+      "claims": [
+        "C2"
+      ],
+      "label": "REMOTELY PILOTED",
+      "visual": "The 720 touching down on the lakebed, then the pilot at the ground cockpit",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31803",
+          "in": 0,
+          "x": 0.62,
+          "move": "push"
+        },
+        {
+          "src": "nasa-image:EC83-28021",
+          "in": 0,
+          "x": 0.6,
+          "move": "push"
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 3,
+      "text": "The seats were filled with crash test *dummies*.",
+      "claims": [
+        "C3"
+      ],
+      "visual": "Instrumented crash-test dummies belted into the cabin seats",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-28307",
+          "in": 0,
+          "x": 0.32,
+          "move": "push"
+        },
+        {
+          "src": "nasa-image:EC84-28307",
+          "in": 0,
+          "x": 0.72,
+          "move": "pan_l",
+          "zoom": 1.2
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 4,
+      "text": "The real test was hidden in the fuel. A new *additive* was meant to stop fire after a crash.",
+      "claims": [
+        "C4"
+      ],
+      "label": "ANTI-MISTING FUEL",
+      "visual": "The jet over the impact site with the steel wing cutters",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31672A",
+          "in": 0,
+          "x": 0.4,
+          "move": "pull",
+          "zoom": 1.3,
+          "y": 0.55
+        },
+        {
+          "src": "nasa-image:EC84-31672A",
+          "in": 0,
+          "x": 0.45,
+          "move": "push",
+          "zoom": 1.7,
+          "y": 0.62
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 5,
+      "text": "But the jet came down off *target*. Steel blades on the ground ripped into its wings.",
+      "claims": [
+        "C5",
+        "C6"
+      ],
+      "visual": "The 720 skidding on the lakebed toward the wing cutters",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31805",
+          "in": 0,
+          "x": 0.42,
+          "move": "pan_r"
+        },
+        {
+          "src": "nasa-image:EC84-31805",
+          "in": 0,
+          "x": 0.38,
+          "move": "push",
+          "zoom": 1.35,
+          "y": 0.55
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 6,
+      "text": "The fuel lit up anyway. A giant *fireball*.",
+      "claims": [
+        "C7"
+      ],
+      "visual": "Fire starts at the wing, then the full fireball",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31806",
+          "in": 0,
+          "x": 0.42,
+          "move": "push",
+          "zoom": 1.2
+        },
+        {
+          "src": "nasa-image:EC84-31808",
+          "in": 0,
+          "x": 0.58,
+          "move": "push"
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 7,
+      "text": "The additive failed. The FAA dropped its plans for the fuel.",
+      "claims": [
+        "C7",
+        "C8"
+      ],
+      "visual": "Wide view of the burning wreck",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-31809",
+          "in": 0,
+          "x": 0.55,
+          "move": "pan_l"
+        },
+        {
+          "src": "nasa-image:EC84-31808",
+          "in": 0,
+          "x": 0.75,
+          "move": "pull"
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "id": 8,
+      "twist": true,
+      "text": "But sensors on the seats and dummies recorded valuable crash data. So, did the test fail, or *succeed*?",
+      "claims": [
+        "C9"
+      ],
+      "visual": "Dummies in their seats, then the fireball pulling out",
+      "shots": [
+        {
+          "src": "nasa-image:EC84-28307",
+          "in": 0,
+          "x": 0.85,
+          "move": "push"
+        },
+        {
+          "src": "nasa-image:EC84-31809",
+          "in": 0,
+          "x": 0.62,
+          "move": "pull"
+        }
+      ],
+      "speaker": "narrator"
+    }
+  ],
+  "voice": "af_bella",
+  "voice_speed": 1.05
+}
