@@ -147,3 +147,13 @@ Animación 3D · ¿Genio o desastre? 👇
 - **Vanaf 9 december: 2 video's per dag.** Ingepland voor Mexico-Stad (UTC−6, geen zomertijd):
   12:30 CDMX (lunchpauze; 19:30 NL in de winter) en 19:30 CDMX (avond; 02:30 NL, dus inplannen in YouTube Studio / TikTok Studio).
   Vanaf eind maart (zomertijd NL) wordt het 20:30 en 03:30 NL.
+
+## Retentie-regels (vanaf video 6, verplicht bij elk script)
+1. **Frame 1 = het spannendste moment** (cold open met de climax of een schreeuw), nooit een intro. Daarna "X tiempo antes".
+2. **Open lus binnen 2 s**: een vraag die pas op het eind beantwoord wordt (kopregel = die vraag).
+3. **Elke 3–5 s een nieuwe kleine lus** (nieuwe verdachte, nieuw plan, nieuw probleem) zodat er altijd iets onbeantwoord is.
+4. **15–25 s.** Elke zin max ~8 woorden, geen opvulling. Schrappen tot het pijn doet.
+5. **Laatste zin loopt naadloos over in de eerste** (Shorts telt herhalingen): eind van #8 "estaba buenísimo" → begin "¡¿Quién se comió el último tamal?!".
+6. **Inzet die iedereen kent**: geld, eten, liefde, schoonmoeder, december. Herkenning > absurditeit.
+7. **Callbacks naar eerdere video's** (de naailatrommel, de afstandsbediening): vaste kijkers voelen zich slim, nieuwe kijkers gaan terugkijken.
+8. **Eindig met iets waar mensen over gaan ruziën** in de reacties (wie was het, team Pepe of Lola).
