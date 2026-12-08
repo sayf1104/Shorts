@@ -9,6 +9,7 @@ import { mat, mesh } from "../../characters3d.js";
 import { buildPueblo, updatePueblo, setPuebloDusk } from "./pueblo.js";
 import { buildCampo, updateCampo } from "./campo.js";
 import { buildStory, updateStory, storyCamera, storyOverlay } from "./story.js";
+import { buildProps, updateProps, focusProp } from "./props.js";
 import { buildClub, updateClub, clubCamera, clubLights } from "./club.js";
 import { updateHair } from "./hair.js";
 
@@ -253,6 +254,7 @@ export function buildWorld(scene) {
   SETS.club = buildClub(); scene.add(SETS.club);
   SETS.campo = buildCampo(); scene.add(SETS.campo);
   buildStory(scene);
+  buildProps(scene);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -279,6 +281,7 @@ export function updateWorld({ t, sc, tl, models }) {
     updateCampo(t, sc);
   }
   updateStory(t, sc, tl, models);
+  updateProps(t, sc, tl, models);
   updateHair(t, sc, tl, models);
   updateTin(t, sc, models);
   updatePlastic(t, sc, tl, models);
@@ -461,6 +464,17 @@ function buildTin(scene) {
   };
   [[-0.1, -0.06, 0], [0.0, -0.11, 1], [0.1, -0.06, 0], [-0.1, 0.06, 1], [0.0, 0.0, 0], [0.1, 0.06, 1], [0.0, 0.12, 0]].forEach(([x, z, k]) => cookie(x, z, k));
 
+  // inhoud 3: het aguinaldo (stapeltjes groene biljetten, losse briefjes en muntjes; generiek, geen echt geld)
+  const billetes = new THREE.Group(); billetes.position.y = 0.02; tin.add(billetes);
+  const bill = mat(0x6dbb63, { roughness: 0.7 }), band = mat(0xf2e6c9, { roughness: 0.7 });
+  [[-0.07, -0.06, 0.3, 4], [0.06, -0.07, -0.4, 5], [0.0, 0.05, 0.1, 6], [-0.1, 0.07, -0.9, 3], [0.11, 0.06, 0.8, 4]].forEach(([x, z, ry, n]) => {
+    const st = new THREE.Group(); st.position.set(x, 0.005, z); st.rotation.y = ry; billetes.add(st);
+    for (let k = 0; k < n; k++) st.add(mesh(new THREE.BoxGeometry(0.13, 0.009, 0.065), bill, [Math.sin(k * 2.1) * 0.004, k * 0.01, Math.cos(k * 1.3) * 0.003]));
+    st.add(mesh(new THREE.BoxGeometry(0.025, n * 0.01 + 0.004, 0.068), band, [0, n * 0.005, 0]));
+  });
+  for (let k = 0; k < 3; k++) billetes.add(mesh(new THREE.BoxGeometry(0.13, 0.004, 0.065), bill, [-0.03 + k * 0.04, 0.08 + k * 0.012, 0.0], [1, 1, 1], [0.5 - k * 0.4, k, 0.3]));
+  for (let k = 0; k < 6; k++) billetes.add(mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.005, 18), mat(0xe0b44c, { metalness: 0.85, roughness: 0.25 }), [Math.cos(k * 1.1) * 0.12, 0.03 + (k % 3) * 0.006, Math.sin(k * 1.1) * 0.12], [1, 1, 1], [0.2 * k, 0, 0.1]));
+
   // etiket van ducttape aan de voorkant (tekst wordt pas getekend als het lettertype geladen is)
   const label = mesh(new THREE.PlaneGeometry(0.27, 0.085), mat(0xc9ced4, { roughness: 0.5, metalness: 0.3 }), [0, 0.07, R + 0.004], [1, 1, 1], [0, 0, -0.04]);
   label.castShadow = false; tin.add(label);
@@ -468,7 +482,7 @@ function buildTin(scene) {
   const glow = new THREE.PointLight(0xffc24a, 0, 1.6, 1.5); glow.position.set(0, 0.2, 0.05); tin.add(glow);
   const glowDisc = mesh(new THREE.CircleGeometry(R * 0.95, 48), new THREE.MeshBasicMaterial({ color: 0xffd36b, transparent: true, opacity: 0 }), [0, Ht - 0.004, 0], [1, 1, 1], [-Math.PI / 2, 0, 0]);
   glowDisc.castShadow = false; tin.add(glowDisc);
-  Object.assign(TIN, { tin, hinge, hilos, galletas, label, glow, glowDisc });
+  Object.assign(TIN, { tin, hinge, hilos, galletas, billetes, label, glow, glowDisc });
 
   // koekje met een hap eruit, voor Lola
   const c = new THREE.Group();
@@ -481,7 +495,7 @@ function buildTin(scene) {
 function sceneKw0(sc) { const w = sc.words.find((x) => x.kw); return w ? w.start : sc.speech_start; }
 
 function updateTin(t, sc, models) {
-  const { tin, hinge, hilos, galletas, label, glow, glowDisc, cookie } = TIN;
+  const { tin, hinge, hilos, galletas, billetes, label, glow, glowDisc, cookie } = TIN;
   if (label && !label.userData.done && document.fonts && document.fonts.check("40px 'Luckiest Guy'")) {
     label.material = new THREE.MeshStandardMaterial({ map: labelTexture(), roughness: 0.55, metalness: 0.25 });
     label.userData.done = true;
@@ -492,6 +506,7 @@ function updateTin(t, sc, models) {
   const st = sc.tin || {};
   hilos.visible = (st.contents || "hilos") === "hilos";
   galletas.visible = st.contents === "galletas";
+  billetes.visible = st.contents === "billetes";
   label.visible = !!st.label;
   let open = 0, gl = 0;
   const t0 = (st.open === "start" ? sc.start + 0.05 : sceneKw0(sc)) + (st.dt || 0);
@@ -511,6 +526,7 @@ function updateTin(t, sc, models) {
 
 export function focus(name, models) {
   const v = new THREE.Vector3();
+  const pf = focusProp(name); if (pf) return pf;
   if (name === "label") return TIN.label.getWorldPosition(v);
   TIN.tin.getWorldPosition(v);
   return v.add(new THREE.Vector3(0, 0.08, 0));

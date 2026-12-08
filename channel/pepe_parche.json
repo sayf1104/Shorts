@@ -61,7 +61,8 @@
         },
         "piper": {
           "model": "es_MX-claude-high",
-          "length_scale": 0.97
+          "length_scale": 0.97,
+          "takes": 4
         }
       }
     },
@@ -76,10 +77,13 @@
           "pitch": "+6Hz"
         },
         "piper": {
-          "model": "es_ES-sharvard-medium",
-          "speaker": 0,
-          "length_scale": 0.95,
-          "pitch": 1.05
+          "model": "es_MX-ald-medium",
+          "length_scale": 0.97,
+          "noise_scale": 0.9,
+          "noise_w": 1.1,
+          "pitch": 1.03,
+          "sentence_silence": 0.12,
+          "warm": true
         }
       }
     },
@@ -96,7 +100,65 @@
         "piper": {
           "model": "es_ES-sharvard-medium",
           "speaker": 1,
+          "length_scale": 0.95,
+          "takes": 3
+        }
+      }
+    },
+    "ia": {
+      "display": "IA",
+      "on_screen": false,
+      "look": "Smart speaker on the coffee table, glowing blue ring when it talks.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-DaliaNeural",
+          "rate": "+0%",
+          "pitch": "+20Hz"
+        },
+        "piper": {
+          "model": "es_MX-claude-high",
+          "length_scale": 1.02,
+          "pitch": 1.18,
+          "robot": true,
+          "takes": 3
+        }
+      }
+    },
+    "rosa": {
+      "display": "Rosa",
+      "on_screen": true,
+      "look": "Slim, long black hair with a pink flower, yellow sundress.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-DaliaNeural",
+          "rate": "+8%",
+          "pitch": "+0Hz"
+        },
+        "piper": {
+          "model": "es_ES-sharvard-medium",
+          "speaker": 1,
           "length_scale": 0.95
+        }
+      }
+    },
+    "rafa": {
+      "display": "Rafa",
+      "on_screen": true,
+      "look": "Tall handsome rival, glossy quiff, open white shirt.",
+      "voice": {
+        "edge": {
+          "voice": "es-MX-JorgeNeural",
+          "rate": "+12%",
+          "pitch": "+6Hz"
+        },
+        "piper": {
+          "model": "es_MX-ald-medium",
+          "length_scale": 0.97,
+          "noise_scale": 0.9,
+          "noise_w": 1.1,
+          "pitch": 1.03,
+          "sentence_silence": 0.12,
+          "warm": true
         }
       }
     }

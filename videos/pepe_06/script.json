@@ -57,13 +57,20 @@
     "contents": "billetes",
     "open": true,
     "glow": true
-   }
+   },
+   "fx": [
+    {
+     "type": "cash",
+     "at": "start",
+     "dt": 0.15
+    }
+   ]
   },
   {
    "id": 3,
    "speaker": "pepe",
    "emotion": "sluw",
-   "text": "Lola se lo gasta todo en *regalos*. Hoy no.",
+   "text": "Lola se lo gasta todo en *regalos*. ¡Este año no!",
    "background": "sala",
    "cast": [
     "pepe"
@@ -189,7 +196,15 @@
    },
    "cast_emotion": {
     "pepe": "geschokt"
-   }
+   },
+   "fx": [
+    {
+     "type": "scratch",
+     "at": "end",
+     "dt": 0.05,
+     "mute": true
+    }
+   ]
   },
   {
    "id": 9,

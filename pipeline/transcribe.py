@@ -96,8 +96,9 @@ def transcribe(video_dir: Path) -> dict:
         audio = load_audio16k(wav)
         # Geen initial_prompt: die laat Whisper soms korte woorden ('Ik?') overslaan.
         # De spelling komt toch uit het script via align().
+        kws = " ".join(w.strip("*¡!¿?.,") for w in sc["text"].split() if w.startswith("*") or "*" in w)
         segs, _ = m.transcribe(audio, language=lang, word_timestamps=True, beam_size=5,
-                               hotwords=hot)
+                               hotwords=(hot + " " + kws).strip())   # namen + keywords van de scène: betere timing
         ww = [{"word": w.word.strip(), "start": w.start, "end": w.end} for s in segs for w in s.words]
         heard = " ".join(w["word"] for w in ww)
         words = align(sc["text"].split(), ww, len(audio) / 16000)

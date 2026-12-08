@@ -50,6 +50,13 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
                         f"asetrate={sr * f:.0f},aresample={sr},atempo={1 / f:.4f}", str(out_wav)], check=True)
         raw.unlink()
+    if cfg.get("robot"):  # slimme speaker: telefoon-band, kleine metalen echo
+        raw = out_wav.with_suffix(".raw.wav")
+        out_wav.rename(raw)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
+                        "highpass=f=350,lowpass=f=5200,aecho=0.8:0.6:9:0.35,acompressor=threshold=0.1:ratio=4",
+                        str(out_wav)], check=True)
+        raw.unlink()
     if cfg.get("warm"):  # minder 'robot': wat lage warmte, scherpe 4-8 kHz zachter, heel kleine kamer-echo
         raw = out_wav.with_suffix(".raw.wav")
         out_wav.rename(raw)
@@ -78,6 +85,19 @@ def apply_pronunciation(text: str, lexicon: dict) -> str:
         if not word.startswith("_"):
             text = re.sub(rf"\b{re.escape(word)}\b", say, text)
     return text
+
+
+def _clarity(wav: Path, text: str, lang: str) -> float:
+    """Hoeveel van de scriptwoorden Whisper verstaat (0..1), zonder hulp: zo hoort een kijker het ook."""
+    import difflib
+    import numpy as np
+    from pipeline import transcribe
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    segs, _ = transcribe.model().transcribe(np.frombuffer(pcm, np.float32), language=lang, beam_size=5)
+    heard = [transcribe.norm(w) for s in segs for w in s.text.split()]
+    want = [transcribe.norm(w) for w in text.split()]
+    return difflib.SequenceMatcher(a=want, b=heard, autojunk=False).ratio()
 
 
 def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
@@ -109,10 +129,21 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
                 tmp.unlink(missing_ok=True)
         if used is None:
             tmp = audio_dir / f"scene_{sc['id']:02d}.piper.wav"
-            _piper(spoken, voice["piper"], tmp)
+            cfg = voice["piper"]
+            # Expressieve stemmen (noise) klinken elke keer anders: maak een paar takes en kies de verstaanbaarste.
+            takes = cfg.get("takes", 4 if "noise_scale" in cfg else 1)
+            best, best_score = None, -1.0
+            for k in range(takes):
+                _piper(spoken, cfg, tmp)
+                score = _clarity(tmp, sc["text"].replace("*", ""), channel["channel"]["language"]) if takes > 1 else 1.0
+                if score > best_score:
+                    best, best_score = tmp.read_bytes(), score
+                if score >= 0.999:
+                    break
+            tmp.write_bytes(best)
             to_wav48(tmp, out)
             tmp.unlink(missing_ok=True)
-            used = "piper:" + voice["piper"]["model"]
+            used = "piper:" + cfg["model"] + (f" (beste van {k + 1}, {best_score:.0%})" if takes > 1 else "")
         print(f"  scène {sc['id']}: {used}")
         results.append({"id": sc["id"], "file": str(out.relative_to(video_dir)), "engine": used})
     (audio_dir / "tts.json").write_text(json.dumps(results, indent=2))
