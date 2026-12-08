@@ -35,6 +35,9 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
         raise FileNotFoundError(f"Piper-model ontbreekt: {model} (draai ./setup.sh)")
     cmd = [sys.executable, "-m", "piper", "-m", str(model), "-f", str(out_wav),
            "--length-scale", str(cfg.get("length_scale", 1.0))]
+    for k, flag in (("noise_scale", "--noise-scale"), ("noise_w", "--noise-w"), ("sentence_silence", "--sentence-silence")):
+        if k in cfg:  # expressie: meer variatie in toon (noise_scale) en ritme (noise_w), pauze tussen zinnen
+            cmd += [flag, str(cfg[k])]
     if "speaker" in cfg:  # modellen met meerdere sprekers (bv. es_ES-sharvard: 0=M, 1=F)
         cmd += ["--speaker", str(cfg["speaker"])]
     subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
@@ -46,6 +49,13 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
                                 capture_output=True, text=True, check=True).stdout.strip())
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
                         f"asetrate={sr * f:.0f},aresample={sr},atempo={1 / f:.4f}", str(out_wav)], check=True)
+        raw.unlink()
+    if cfg.get("warm"):  # minder 'robot': wat lage warmte, scherpe 4-8 kHz zachter, heel kleine kamer-echo
+        raw = out_wav.with_suffix(".raw.wav")
+        out_wav.rename(raw)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
+                        "equalizer=f=180:t=q:w=1:g=2.5,equalizer=f=5500:t=q:w=1.2:g=-3,aecho=0.85:0.5:28|46:0.10|0.06",
+                        str(out_wav)], check=True)
         raw.unlink()
 
 
