@@ -15,9 +15,12 @@
   "cover_text": "¡Le puse su canción!",
   "scenes": [
     {
+      "background": "club",
+      "outfit": {
+        "pepe": "star"
+      },
       "id": 1,
       "bars": 2,
-      "background": "club",
       "stage": "push",
       "cast": [
         "pepe",
@@ -30,19 +33,14 @@
         ]
       ],
       "dance": {
-        "lola": "push",
+        "lola": "fan_push",
         "pepe": "cool"
       },
-      "outfit": {
-        "pepe": "star"
-      },
       "hold": {
-        "lola": "speaker"
+        "lola": "fan"
       },
-      "cast_emotion": {
-        "pepe": "neutraal",
-        "lola": "blij"
-      },
+      "speaker": "lola",
+      "emotion": "blij",
       "rap": [
         0,
         8
@@ -50,14 +48,18 @@
       "rap_who": [
         "lola"
       ],
-      "speaker": "lola",
-      "emotion": "blij"
+      "cast_emotion": {
+        "pepe": "neutraal"
+      }
     },
     {
+      "background": "club",
+      "outfit": {
+        "pepe": "star"
+      },
       "id": 2,
-      "bars": 1,
-      "background": "club",
-      "stage": "meet",
+      "bars": 8,
+      "stage": "main",
       "cast": [
         "pepe",
         "lola"
@@ -65,194 +67,69 @@
       "cams": [
         [
           0,
-          "lola_face"
-        ],
-        [
-          2,
-          "pepe"
+          "fan_ots"
         ]
       ],
       "dance": {
-        "lola": "hype",
-        "pepe": "cool"
+        "lola": "fan",
+        "pepe": "bulin"
       },
+      "hold": {
+        "lola": "fan"
+      },
+      "filmer": [
+        19.5,
+        24.5
+      ],
+      "speaker": "pepe",
+      "emotion": "blij",
+      "rap": [
+        0,
+        32
+      ],
+      "rap_who": [
+        "pepe",
+        "lola"
+      ],
+      "cast_emotion": {
+        "lola": "blij"
+      }
+    },
+    {
+      "background": "club",
       "outfit": {
         "pepe": "star"
       },
-      "hold": {
-        "lola": "speaker"
-      },
-      "cast_emotion": {
-        "pepe": "sluw",
-        "lola": "blij"
-      },
-      "pops": [
-        [
-          0,
-          "¡PEPE!"
-        ]
-      ],
-      "fx": [
-        {
-          "type": "sparkle",
-          "beat": 2
-        }
-      ],
-      "rap": [
-        0,
-        4
-      ],
-      "rap_who": [
-        "lola"
-      ],
-      "speaker": "lola",
-      "emotion": "blij"
-    },
-    {
       "id": 3,
-      "bars": 4,
-      "background": "club",
-      "stage": "meet",
+      "bars": 1.5,
+      "stage": "exit",
       "cast": [
         "pepe",
         "lola"
       ],
-      "rap": [
-        0,
-        16
-      ],
-      "emotion": "blij",
       "cams": [
         [
           0,
-          "pepe"
-        ],
-        [
-          4,
-          "lola_face"
-        ],
-        [
-          6,
-          "pepe_close"
-        ],
-        [
-          8,
-          "low"
-        ],
-        [
-          10,
-          "two"
-        ],
-        [
-          12,
-          "pepe_close"
-        ],
-        [
-          14,
-          "lola_face"
-        ]
-      ],
-      "dance": {
-        "lola": "hype",
-        "pepe": "rap"
-      },
-      "outfit": {
-        "pepe": "star"
-      },
-      "hold": {
-        "lola": "speaker"
-      },
-      "cast_emotion": {
-        "lola": "blij"
-      },
-      "rap_who": [
-        "pepe",
-        "lola"
-      ]
-    },
-    {
-      "id": 4,
-      "bars": 2,
-      "background": "club",
-      "stage": "party",
-      "cast": [
-        "pepe",
-        "lola"
-      ],
-      "rap": [
-        0,
-        8
-      ],
-      "emotion": "blij",
-      "cams": [
-        [
-          0,
-          "wide"
+          "fan_ots"
         ],
         [
           2,
-          "guard"
-        ],
-        [
-          4,
-          "two"
-        ],
-        [
-          6,
-          "low"
+          "end_lola"
         ]
       ],
       "dance": {
-        "lola": "dance",
-        "pepe": "dance"
-      },
-      "outfit": {
-        "pepe": "star"
+        "lola": "fan"
       },
       "hold": {
-        "lola": "speaker"
+        "lola": "fan"
       },
-      "cast_emotion": {
-        "lola": "blij"
-      },
-      "rap_who": [
-        "pepe",
-        "lola"
-      ]
-    },
-    {
-      "id": 5,
-      "bars": 1.5,
-      "background": "club",
-      "stage": "end",
-      "cast": [
-        "pepe"
-      ],
-      "emotion": "sluw",
       "speaker": "none",
-      "cams": [
-        [
-          0,
-          "final"
-        ]
-      ],
-      "dance": {
-        "pepe": "shades"
-      },
-      "outfit": {
-        "pepe": "star"
-      },
+      "emotion": "blij",
       "cast_emotion": {
-        "pepe": "sluw"
-      },
-      "fx": [
-        {
-          "type": "scratch",
-          "beat": 0,
-          "mute": true
-        }
-      ]
+        "lola": "sluw",
+        "pepe": "blij"
+      }
     }
   ],
-  "cover_time": 12.7
+  "cover_time": 6.5
 }

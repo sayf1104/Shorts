@@ -137,6 +137,41 @@ function starOutfit() {   // zonnebril + gouden ketting voor Pepe (hoofd- en lij
   return { glasses, shine, chain };
 }
 
+function pinkShirt() {   // open roze overhemd van mesh, korte mouwen (de 'artiesten'-look)
+  const tex = canvasTex(128, 128, (x, w, h) => {
+    x.fillStyle = "#f6c9c4"; x.fillRect(0, 0, w, h);
+    x.fillStyle = "#e8aea8";
+    for (let i = 0; i < w; i += 8) for (let j = 0; j < h; j += 8) x.fillRect(i + ((j / 8) % 2) * 4, j, 3, 3);   // mesh-gaatjes
+  });
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(6, 4);
+  const m = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85, side: THREE.DoubleSide });
+  const body = new THREE.Group();
+  const gap = 0.46;
+  body.add(mesh(new THREE.SphereGeometry(0.455, 48, 28, Math.PI / 2 + gap, Math.PI * 2 - 2 * gap, 0.28, 1.62), m, [0, 0.86, 0], [1, 1, 0.9]));
+  for (const sgn of [-1, 1]) {   // revers / kraag langs de open voorkant
+    body.add(mesh(rb(0.06, 0.34, 0.03, 0.012), m, [sgn * 0.19, 1.08, 0.3], [1, 1, 1], [-0.5, sgn * 0.35, sgn * 0.12]));
+  }
+  const sleeves = [0, 1].map(() => mesh(new THREE.CylinderGeometry(0.115, 0.135, 0.2, 24, 1, true), m, [0, -0.07, 0]));
+  return { body, sleeves };
+}
+
+function filmerArm() {   // iemand uit het publiek die zijn telefoon omhoog houdt om te filmen (zoals in het origineel)
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.CapsuleGeometry(0.07, 0.5, 6, 14), mat(0x2a2d38, { roughness: 0.8 }), [0, -0.35, 0]));
+  g.add(mesh(sph(0.075), mat(0xc98c66), [0, 0.0, 0]));
+  const scr = canvasTex(90, 180, (x, w, h) => {
+    const grd = x.createLinearGradient(0, 0, 0, h); grd.addColorStop(0, "#ff4040"); grd.addColorStop(1, "#5a0010");
+    x.fillStyle = grd; x.fillRect(0, 0, w, h);
+    x.fillStyle = "#f6c9c4"; x.beginPath(); x.ellipse(45, 95, 18, 30, 0, 0, Math.PI * 2); x.fill();   // Pepe klein op het scherm
+    x.fillStyle = "#e9b48c"; x.beginPath(); x.arc(45, 60, 13, 0, Math.PI * 2); x.fill();
+    x.fillStyle = "#111"; x.fillRect(36, 57, 18, 5);
+    x.fillStyle = "#fff"; x.beginPath(); x.arc(45, 165, 8, 0, Math.PI * 2); x.fill();
+  });
+  g.add(mesh(rb(0.1, 0.2, 0.015, 0.012), mat(0x111111), [0, 0.1, 0]));
+  g.add(mesh(new THREE.PlaneGeometry(0.09, 0.185), new THREE.MeshBasicMaterial({ map: scr }), [0, 0.1, 0.009]));
+  return g;
+}
+
 // ---------------------------------------------------------------------
 export function buildClub() {
   const g = new THREE.Group(); g.visible = false;
@@ -219,6 +254,9 @@ export function buildClub() {
     .forEach(([x, z, p, col], k) => { const f = fan(col, x, z, p, k); C.fans.push(f); g.add(f); });
   // props voor Lola en Pepe (worden aan de modellen gehangen bij het eerste frame)
   C.speaker = speakerModel(); C.phone = phoneModel(); C.star = starOutfit();
+  C.shirt = pinkShirt(); C.phoneR = phoneModel(); C.speakerL = speakerModel();
+  C.filmer = filmerArm(); C.filmer.visible = false; g.add(C.filmer);
+  C.step = mesh(rb(2.4, 0.45, 1.1, 0.03), mat(0x9e0f1c, { roughness: 0.85 }), [0, 0.225, -0.6]); g.add(C.step);   // trede voor de deur
   return g;
 }
 
@@ -228,9 +266,11 @@ export function buildClub() {
 const GUARD_POS = {
   push: [[-1.45, -0.4, 0.25], [1.5, -0.5, -0.25], [-0.75, 2.25, 0.5], [0.85, 2.6, -0.5]],
   meet: [[-1.45, -0.4, 0.25], [1.5, -0.5, -0.25], [-2.5, -0.15, 0.5], [2.55, -0.05, -0.5]],
+  // zoals in het origineel: bodyguards vlak achter de ster en op de trap erachter
+  main: [[-1.0, -0.85, 0.2, 0.45], [1.05, -0.95, -0.2, 0.45], [-0.45, -2.75, 0.1, 0.5], [0.55, -3.15, -0.1, 0.7]],
 };
 
-function place(model, x, z, ry) { model.group.position.set(x, 0, z); model.group.rotation.y = ry; }
+function place(model, x, z, ry, y = 0) { model.group.position.set(x, y, z); model.group.rotation.y = ry; }
 
 export function updateClub(t, sc, tl, models) {
   const pepe = models.pepe, lola = models.lola;
@@ -249,9 +289,26 @@ export function updateClub(t, sc, tl, models) {
     C.phone.rotation.set(-1.3, 0, 0);
     pepe.parts.head.add(C.star.glasses); C.star.glasses.position.set(0, 0.075, 0.37);
     pepe.parts.root.add(C.star.chain); C.star.chain.position.set(0, 1.08, 0.1);
+    pepe.parts.root.add(C.shirt.body);
+    pepe.parts.armL.add(C.shirt.sleeves[0]); pepe.parts.armR.add(C.shirt.sleeves[1]);
+    // telefoon in de hand aan de camerakant (goed zichtbaar), speaker laag in de andere hand
+    lola.slot.add(C.phoneR); C.phoneR.position.set(0, -0.03, 0.05);
+    C.phoneR.rotation.set(1.1, 0, -0.3); C.phoneR.scale.setScalar(1.35);
+    const sl = new THREE.Group(); sl.position.set(0, -0.6, 0.03); lola.parts.armL.add(sl); sl.add(C.speakerL.g);
+    C.speakerL.g.rotation.set(0, Math.PI / 2, 0); C.speakerL.g.scale.setScalar(0.95);
   }
   const star = !!(sc.outfit && sc.outfit.pepe === "star");
   C.star.glasses.visible = star; C.star.chain.visible = star;
+  C.shirt.body.visible = star; C.shirt.sleeves.forEach((m) => (m.visible = star));
+  const fanHold = !!(sc.hold && sc.hold.lola === "fan");   // zoals de fan: telefoon rechts, speaker links laag
+  C.phoneR.visible = fanHold; C.speakerL.g.visible = fanHold;
+  C.speakerL.cones.forEach((c) => c.scale.setScalar(1 + 0.14 * kick));
+  C.speakerL.glow.material.color.setHSL(((beat * 0.25) % 1), 0.9, 0.55);
+  // basis terugzetten (dansen draait/verschuift onderdelen)
+  for (const m of [pepe, lola]) if (m) { m.parts.root.rotation.x = 0; m.parts.root.rotation.y = 0; m.parts.head.rotation.x = 0; }
+  if (pepe) { pepe.parts.armL.position.set(-0.4, 1.06, 0); pepe.parts.armR.position.set(0.4, 1.06, 0); }
+  C.step.visible = stage === "main" || stage === "exit";
+  C.filmer.visible = false;
   const hasSpk = !!(sc.hold && sc.hold.lola === "speaker");
   C.speaker.g.visible = hasSpk; C.phone.visible = hasSpk;
   C.speaker.cones.forEach((c) => c.scale.setScalar(1 + 0.12 * kick));
@@ -263,18 +320,26 @@ export function updateClub(t, sc, tl, models) {
   C.red2.intensity = 1.6 + (party ? 2.5 : 0.6) * kick;
 
   // ---------- posities ----------
-  if (pepe) place(pepe, 0, -0.35, 0.12);
+  if (pepe) {
+    if (stage === "main") place(pepe, 0, -0.45, 0.05, 0.45);
+    else if (stage === "exit") {   // de ster loopt weg, de trap op
+      const u = ease(clamp((local - 1) / 4, 0, 1));
+      place(pepe, 0.1 * u, -0.45 - 1.4 * u, 0.05 + Math.PI * ease(clamp((local - 0.5) / 1, 0, 1)), 0.45 + 0.15 * u);
+    } else place(pepe, 0, -0.35, 0.12);
+  }
   if (lola) {
     if (stage === "push") {
       const u = ease(clamp(local / 7, 0, 1));
       const z = 3.9 - 2.65 * u, x = 0.15 + Math.sin(local * Math.PI) * 0.12;   // zigzag tussen de bodyguards door
       place(lola, x, z, Math.PI + Math.sin(local * Math.PI) * 0.25);
-    } else place(lola, 0.8, 1.15, Math.atan2(-0.8, -1.5));
+    } else if (stage === "main") place(lola, 0.9, 0.5, Math.PI - 0.4);
+    else if (stage === "exit") place(lola, 0.9, 0.5, Math.PI - 0.4 + (Math.PI + 0.4) * ease(clamp((local - 1.5) / 1.2, 0, 1)));   // draait zich om naar de camera
+    else place(lola, 0.8, 1.15, Math.atan2(-0.8, -1.5));
   }
-  const gp = GUARD_POS[stage === "push" ? "push" : "meet"];
+  const gp = GUARD_POS[stage === "push" ? "push" : stage === "main" || stage === "exit" ? "main" : "meet"];
   C.guards.forEach((gd, k) => {
-    const [x, z, ry] = gp[k];
-    gd.group.position.set(x, 0, z); gd.group.rotation.y = ry;
+    const [x, z, ry, y = 0] = gp[k];
+    gd.group.position.set(x, y, z); gd.group.rotation.y = ry;
     let shove = 0;
     if (stage === "push" && k >= 2 && lola) {   // Lola duwt zich erlangs: de bodyguard wordt opzij gedrukt
       const dz = lola.group.position.z - z;
@@ -302,6 +367,15 @@ export function updateClub(t, sc, tl, models) {
   // ---------- dansen / rappen ----------
   if (pepe && dance.pepe) applyPepe(pepe, dance.pepe, t, beat, kick, local);
   if (lola && dance.lola) applyLola(lola, dance.lola, t, beat, kick, local);
+  if (lola && C.phoneR.visible) {   // scherm altijd naar de camera (zoals in het origineel: je ziet de speler)
+    lola.group.updateMatrixWorld(true);
+    C.phoneR.lookAt(sc.cams && sc.cams.some((c) => c[1] === "end_lola") && local >= 2 ? new THREE.Vector3(0.95, 1.9, 2.5) : new THREE.Vector3(0.8, 2.45, 3.5));
+  }
+  // iemand uit het publiek houdt even zijn telefoon omhoog om te filmen (tel 20-24 van het hoofdshot)
+  if (sc.filmer) {
+    const [b0, b1] = sc.filmer, u = clamp((local - b0) / 0.8, 0, 1) * clamp((b1 - local) / 0.8, 0, 1);
+    if (u > 0) { C.filmer.visible = true; C.filmer.position.set(0.86, 1.45 + 0.6 * ease(u), 2.35); C.filmer.rotation.set(0.15, -0.25, -0.2 + Math.sin(t * 3) * 0.05); C.filmer.scale.setScalar(0.85); }
+  }
 }
 
 function applyPepe(m, mode, t, beat, kick, local) {
@@ -326,6 +400,37 @@ function applyPepe(m, mode, t, beat, kick, local) {
     head.rotation.x = 0.18 * kick;
     const up = Math.floor(beat) % 2 === 0;
     armL.rotation.set(-0.3, 0, up ? -2.6 : -1.4); armR.rotation.set(-0.3, 0, up ? 1.4 : 2.6);
+  } else if (mode === "bulin") {   // de bewegingen uit het origineel, op volgorde (tellen in de scène)
+    const b = local, s = Math.sin(beat * Math.PI);
+    head.rotation.x = 0.12 * kick; armL.rotation.set(-0.55, 0, -0.35); armR.rotation.set(-0.55, 0, 0.35);
+    if (b < 8) {                 // 1. rapt mee: open hand zwaait heen en weer voor de borst
+      armR.rotation.set(-1.25, 0, 0.45 + 0.55 * Math.sin(beat * Math.PI));
+      root.rotation.y = 0.12 * s; root.position.y = bounce * 0.025;
+    } else if (b < 12) {         // 2. buigt naar de telefoon van de fan
+      const u = ease(clamp((b - 8) / 0.6, 0, 1));
+      root.rotation.x = 0.22 * u; head.rotation.x = 0.3 * u + 0.08 * kick;
+      armR.rotation.set(-0.9, 0, 0.5 + 0.3 * s); armL.rotation.set(-0.8, 0, -0.2);
+    } else if (b < 16) {         // 3. hand naar zijn hoofd (wrijft over zijn kale kop)
+      armR.rotation.set(-0.45, 0, 2.75 + Math.sin(t * 14) * 0.08);
+      head.rotation.x = 0.18; head.rotation.z = -0.12;
+      armL.rotation.set(-0.7, 0, -0.3);
+    } else if (b < 20) {         // 4. lacht omlaag en wijst naar de fan
+      root.rotation.x = 0.12; head.rotation.x = 0.32 + Math.sin(t * 22) * 0.04;
+      armR.rotation.set(-1.35, 0, 0.12 + 0.1 * kick); armL.rotation.set(-0.5, 0, 0.75);
+    } else if (b < 24) {         // 5. "dame hombro": schouders om en om omhoog op de tel
+      const sh = Math.sign(s) * Math.min(1, Math.abs(s) * 2.5);
+      armL.position.y = 1.06 + 0.07 * sh; armR.position.y = 1.06 - 0.07 * sh;
+      root.rotation.z = 0.1 * sh; root.position.y = bounce * 0.04;
+      armL.rotation.set(-0.7, 0, -0.55 - 0.15 * sh); armR.rotation.set(-0.7, 0, 0.55 - 0.15 * sh);
+    } else if (b < 28) {         // 6. draait opzij en buigt naar het oor van de fan
+      const u = ease(clamp((b - 24) / 0.8, 0, 1));
+      root.rotation.y = 0.75 * u; root.rotation.x = 0.16 * u; head.rotation.x = 0.1;
+      armR.rotation.set(-0.9, 0, 0.3); armL.rotation.set(-0.6, 0, -0.3);
+    } else {                     // 7. lacht breed, knikt, hand op de schouder van de fan
+      head.rotation.x = -0.18 + 0.14 * kick;
+      armR.rotation.set(-1.45, 0, -0.15); armL.rotation.set(-0.5, 0, 0.7);
+      root.position.y = Math.abs(Math.sin(t * 16)) * 0.02;
+    }
   } else if (mode === "shades") {  // slotshot: bril langzaam omlaag over de neus, sluwe blik in de camera
     const u = ease(clamp((local - 0.5) / 1.6, 0, 1));
     armR.rotation.set(-1.7 * u - 0.3 * (1 - u), 0, 0.5 + 1.0 * u);
@@ -348,6 +453,15 @@ function applyLola(m, mode, t, beat, kick, local) {
     armR.rotation.set(-1.25 - 0.25 * kick, 0, -0.25);      // speaker vooruit naar Pepe, pompt op de tel
     armL.rotation.set(-0.4, 0, -2.5 - 0.15 * kick);       // telefoon hoog in de lucht
     head.rotation.x = 0.12 * kick;
+  } else if (mode === "fan") {     // zoals de fan: telefoon voor zich (scherm zichtbaar), speaker laag, knikt mee
+    root.position.y = bounce * 0.025;
+    armR.rotation.set(-0.55, 0, 1.05);                  // telefoon opzij omhoog, scherm naar de camera
+    armL.rotation.set(-0.42 - 0.06 * kick, 0, -0.15);   // speaker laag
+    head.rotation.x = 0.1 * kick + 0.05;
+  } else if (mode === "fan_push") { // dringt door het publiek, telefoon en speaker voor zich uit
+    root.position.y = Math.abs(Math.sin(t * 9)) * 0.05;
+    root.rotation.z = Math.sin(t * 4.5) * 0.08;
+    armR.rotation.set(-1.0, 0, 0.2); armL.rotation.set(-0.55, 0, -0.15);
   } else if (mode === "dance") {
     root.position.y = bounce * 0.08;
     root.rotation.z = -Math.sin(beat * Math.PI) * 0.1;
@@ -380,6 +494,10 @@ export function clubCamera(sc, t, tl, models) {
       pos = new THREE.Vector3(-0.35, 1.55, 3.3 - 0.06 * sec).add(hh(0.012)); look = new THREE.Vector3(0, 1.3, -0.35); break;
     case "low":      // laag en schuin omhoog: Pepe als superster met de rode deur erachter
       pos = new THREE.Vector3(-1.3, 0.45, 3.8).add(hh(0.015)); look = new THREE.Vector3(0, 1.4, -0.35); break;
+    case "fan_ots":    // HET shot uit het origineel: vlak achter de rechterschouder van de fan, schokkerig
+      pos = new THREE.Vector3(0.8, 2.45, 3.5).add(hh(0.035)).add(new THREE.Vector3(0, 0, -0.03 * sec)); look = new THREE.Vector3(0.28, 1.72, -0.45); fov = 44; break;
+    case "end_lola":   // de fan draait zich om naar de camera met een enorme grijns
+      pos = new THREE.Vector3(0.95, 1.9, 2.5).add(hh(0.03)); look = new THREE.Vector3(0.85, 1.65, 0.2); fov = 44; break;
     case "lola_face":   // over Pepe's kale hoofd heen, recht op Lola die meerapt
       pos = new THREE.Vector3(-0.35, 2.75, -1.4).add(hh(0.015)); look = new THREE.Vector3(0.8, 1.6, 1.15); fov = 38; break;
     case "two":      // zijkant: beiden in beeld

@@ -113,3 +113,10 @@ Animación 3D · ¿Genio o desastre? 👇
   `"stage": push|meet|party|end`, `"cams": [[tel, "pov|ots|pepe|pepe_close|low|two|wide|guard|final"]]`,
   `"dance": {"pepe": "cool|rap|dance|shades", "lola": "push|hype|dance"}`, `"outfit": {"pepe": "star"}` (zonnebril + ketting),
   `"hold": {"lola": "speaker"}` (speaker + telefoon). Personages zelf ongewijzigd (alleen `parts` blootgesteld voor dansen).
+- **Herkenbaarheid van een trend** (video 4): kopieer de *compositie* en de *bewegingsvolgorde* van het origineel, niet alleen de sfeer.
+  Origineel = één doorlopend handheld-shot achter de schouder van de fan (`"cams": [[0, "fan_ots"]]`), artiest op een trede
+  (stage `main`), bodyguards erachter op de trap. Pepe-modus `"bulin"` doet de 7 bewegingen op volgorde per 4 tellen:
+  rappen met open hand → naar de telefoon buigen → hand op het hoofd → lachend wijzen → schouders ("dame hombro") →
+  opzij naar het oor → lachen met hand op de schouder. Lola-modi `fan_push` / `fan` (`"hold": {"lola": "fan"}`: telefoon met
+  scherm naar de camera, speaker laag). Eind: stage `exit` = ster loopt weg, fan draait zich om naar de camera (`end_lola`).
+  `"filmer": [van, tot]` = iemand uit het publiek houdt een telefoon omhoog. `"outfit": {"pepe": "star"}` = zonnebril, ketting, roze mesh-overhemd.
