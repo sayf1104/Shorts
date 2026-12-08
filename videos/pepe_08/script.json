@@ -22,13 +22,24 @@
     "lola"
    ],
    "set_prop": "tamal_plate",
-   "camera": "punch"
+   "camera": "punch",
+   "fx": [
+    {
+     "type": "cam",
+     "kw": 0,
+     "dt": -0.1,
+     "shot": "insert",
+     "angle": "high",
+     "focus": "plate",
+     "hold": 1.0
+    }
+   ]
   },
   {
    "id": 2,
    "speaker": "verteller",
    "emotion": "mysterieus",
-   "text": "Había *cuatro* sospechosos.",
+   "text": "Hay *cuatro* sospechosos.",
    "background": "sala",
    "cast": [
     "pepe",
@@ -81,7 +92,7 @@
   {
    "speaker": "pepe",
    "emotion": "geschokt",
-   "text": "¡Es de *ayer*! ¡Lo juro!",
+   "text": "¡Eso es de *ayer*!",
    "background": "sala",
    "cast": [
     "pepe"

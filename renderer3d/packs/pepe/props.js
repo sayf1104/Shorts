@@ -71,6 +71,7 @@ function buildSpeaker() {
   const ringMat = new THREE.MeshStandardMaterial({ color: 0x2a6cff, emissive: 0x2a8cff, emissiveIntensity: 0.2, roughness: 0.3 });
   g.add(mesh(new THREE.TorusGeometry(0.066, 0.009, 10, 48), ringMat, [0, 0.21, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
   const light = new THREE.PointLight(0x4a9cff, 0, 1.2, 1.5); light.position.set(0, 0.3, 0.05); g.add(light);
+  g.scale.setScalar(1.6);
   g.visible = false; Object.assign(PR, { speaker: g, ringMat, speakerLight: light }); return g;
 }
 
@@ -114,6 +115,6 @@ export function focusProp(name) {
   const v = new THREE.Vector3();
   if (name === "gift") return PR.gift.getWorldPosition(v).add(new THREE.Vector3(0, 0.2, 0));
   if (name === "plate") return PR.plate.getWorldPosition(v).add(new THREE.Vector3(0, 0.04, 0));
-  if (name === "speaker") return PR.speaker.getWorldPosition(v).add(new THREE.Vector3(0, 0.12, 0));
+  if (name === "speaker") return PR.speaker.getWorldPosition(v).add(new THREE.Vector3(0, 0.2, 0));
   return null;
 }

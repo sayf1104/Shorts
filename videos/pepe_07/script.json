@@ -145,7 +145,7 @@
    "id": 7,
    "speaker": "verteller",
    "emotion": "mysterieus",
-   "text": "Esta vez, Pepe la *abrió*.",
+   "text": "Este año, Pepe por fin lo *abre*.",
    "background": "pueblo",
    "cast": [
     "pepe",
@@ -167,13 +167,29 @@
    },
    "gift": {
     "open": "kw0"
-   }
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "kw": 0,
+     "dt": 0.0
+    },
+    {
+     "type": "cam",
+     "kw": 0,
+     "dt": -0.15,
+     "shot": "insert",
+     "angle": "high",
+     "focus": "gift",
+     "hold": 1.4
+    }
+   ]
   },
   {
    "id": 8,
    "speaker": "pepe",
    "emotion": "geschokt",
-   "text": "¡Mi control *remoto*!",
+   "text": "¡Es mi *control remoto*!",
    "background": "pueblo",
    "cast": [
     "pepe",
@@ -194,7 +210,17 @@
    },
    "gift": {
     "open": true
-   }
+   },
+   "fx": [
+    {
+     "type": "cam",
+     "at": "start",
+     "shot": "insert",
+     "angle": "front",
+     "focus": "gift",
+     "hold": 0.9
+    }
+   ]
   },
   {
    "id": 9,
