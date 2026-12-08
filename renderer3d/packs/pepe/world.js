@@ -6,7 +6,9 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "../../vendor/addons/RoundedBoxGeometry.js";
 import { mat, mesh } from "../../characters3d.js";
-import { buildPueblo, updatePueblo } from "./pueblo.js";
+import { buildPueblo, updatePueblo, setPuebloDusk } from "./pueblo.js";
+import { buildCampo, updateCampo } from "./campo.js";
+import { buildStory, updateStory, storyCamera, storyOverlay } from "./story.js";
 import { buildClub, updateClub, clubCamera, clubLights } from "./club.js";
 import { updateHair } from "./hair.js";
 
@@ -249,6 +251,8 @@ export function buildWorld(scene) {
   buildPlastic(room);
   SETS.pueblo = buildPueblo(); scene.add(SETS.pueblo);
   SETS.club = buildClub(); scene.add(SETS.club);
+  SETS.campo = buildCampo(); scene.add(SETS.campo);
+  buildStory(scene);
 }
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -256,15 +260,25 @@ const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Ma
 
 export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
-  const outdoor = sc.background === "pueblo", club = sc.background === "club";
-  SETS.room.visible = !outdoor && !club; SETS.pueblo.visible = outdoor; SETS.club.visible = club;
+  const dusk = sc.background === "pueblo_tarde", outdoor = sc.background === "pueblo" || dusk;
+  const club = sc.background === "club", campo = sc.background === "campo";
+  SETS.room.visible = !outdoor && !club && !campo; SETS.pueblo.visible = outdoor; SETS.club.visible = club; SETS.campo.visible = campo;
   applyNight(sc);
-  if (outdoor) {   // zonnig dorpsplein
+  if (outdoor) {   // zonnig dorpsplein (of in de schemering: warm laag licht, paarse lucht)
     const L = LIGHT;
-    L.hemi.intensity = 1.35; L.hemi.color.set(0xdff1ff); L.key.intensity = 2.8; L.key.color.set(0xfff1dc);
-    L.fill.intensity = 0.5; L.lamp.intensity = 0; L.scene.background.set(0x8fd3f4);
+    L.hemi.intensity = dusk ? 0.9 : 1.35; L.hemi.color.set(dusk ? 0xc9a0d8 : 0xdff1ff);
+    L.key.intensity = dusk ? 2.0 : 2.8; L.key.color.set(dusk ? 0xffa060 : 0xfff1dc);
+    L.fill.intensity = dusk ? 0.35 : 0.5; L.lamp.intensity = 0; L.scene.background.set(dusk ? 0x8a5a8a : 0x8fd3f4);
+    setPuebloDusk(dusk);
     updatePueblo(t);
   }
+  if (campo) {   // bloemenveld: helder zonlicht
+    const L = LIGHT;
+    L.hemi.intensity = 1.3; L.hemi.color.set(0xe8f6ff); L.key.intensity = 2.6; L.key.color.set(0xfff1dc);
+    L.fill.intensity = 0.5; L.lamp.intensity = 0; L.scene.background.set(0x9fd8f5);
+    updateCampo(t, sc);
+  }
+  updateStory(t, sc, tl, models);
   updateHair(t, sc, tl, models);
   updateTin(t, sc, models);
   updatePlastic(t, sc, tl, models);
@@ -318,7 +332,9 @@ export function updateWorld({ t, sc, tl, models }) {
 export const SET_PROPS = {};
 
 // camera van het pack (trend-scènes met "cams"), anders null = automatische shots
-export function cameraFor(sc, t, tl, models) { return sc.background === "club" ? clubCamera(sc, t, tl, models) : null; }
+export function cameraFor(sc, t, tl, models) { return sc.background === "club" ? clubCamera(sc, t, tl, models) : storyCamera(sc, t, tl, models); }
+// schermeffecten van het verhaal (denkwolkje, regenwolkje, wind, stofwolk)
+export function overlayFx(o) { return storyOverlay(o); }
 
 // =====================================================================
 //  NACHT ("background": "sala_noche"): donker, blauw maanlicht, alleen de staande lamp aan

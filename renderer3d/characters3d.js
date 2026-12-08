@@ -38,6 +38,7 @@ const EMO = {
   sluw:       { brow: 0.2,   browY: 0,      eye: 1.0,  pupil: 1.0,  corner: 0.8,  open: 0,    lid: 0.45, oneBrow: true },
   bang:       { brow: -0.4,  browY: 0.03,   eye: 1.2,  pupil: 0.55, corner: -0.5, open: 0.3,  lid: 0 },
   verdrietig: { brow: -0.35, browY: 0.01,   eye: 0.95, pupil: 1.0,  corner: -1,   open: 0,    lid: 0.25 },
+  verliefd:   { brow: -0.12, browY: 0.04,   eye: 1.1,  pupil: 1.35, corner: 1,    open: 0.2,  lid: 0.08 },
   mysterieus: { brow: 0.15,  browY: 0,      eye: 1.0,  pupil: 1.0,  corner: 0.5,  open: 0,    lid: 0.35 },
 };
 export const emo = (e) => EMO[e] || EMO.neutraal;

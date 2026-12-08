@@ -31,6 +31,8 @@ Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- 
 | `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
 | `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_ES-sharvard-medium (speaker 0 = M), 0.9, pitch 1.05 (sinds video 2: duidelijker dan es_MX-ald) | es-MX-JorgeNeural +6Hz |
 | `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_ES-sharvard-medium (speaker 1 = F), 0.92 (sinds video 3; es_AR-daniela was onverstaanbaar bij 'llegó', 'helado') | es-MX-DaliaNeural |
+| `rosa` | Rosa | slank, lang zwart haar met een roze bloem, geel zomerjurkje met witte ceintuur, rode schoentjes, wimpers, rode lippen. Pepe's grote liefde (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
+| `rafa` | Rafa | lang, brede schouders (V-vorm), glanzende zwarte kuif, sterke kaak, wit open overhemd met gouden kettinkje, donkerblauwe broek, stralende witte glimlach. De knappe rivaal (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
 - Eén TTS-engine per kanaal: in de cloud is dat Piper (edge-tts geblokkeerd). Blijf bij Piper, tenzij de gebruiker
   besluit alles opnieuw met edge-tts te doen.
 - Pepe zit meestal op de bank: `"cast_pose": {"pepe": "sit"}`, `"cast_x": {"pepe": 0, "lola": 1.6}`.
@@ -120,3 +122,20 @@ Animación 3D · ¿Genio o desastre? 👇
   opzij naar het oor → lachen met hand op de schouder. Lola-modi `fan_push` / `fan` (`"hold": {"lola": "fan"}`: telefoon met
   scherm naar de camera, speaker laag). Eind: stage `exit` = ster loopt weg, fan draait zich om naar de camera (`end_lola`).
   `"filmer": [van, tot]` = iemand uit het publiek houdt een telefoon omhoog. `"outfit": {"pepe": "star"}` = zonnebril, ketting, roze mesh-overhemd.
+
+## Sinds video 5: stil verhaal ("Todo por ella", sound "Golden Brown" in de app)
+- `"mode": "trend"` + `"silent": true` + `"bpm": 60` (dan is 1 tel = 1 seconde) en per scène `"secs"` i.p.v. `"bars"`.
+  Geen beat, geen SFX: `output/post/<id>/<id>.mp4` heeft een stil audiospoor, de gebruiker zet de sound er in de app onder.
+- Nieuwe personages Rosa en Rafa (zie tabel). Emotie `verliefd` (grote pupillen, zachte glimlach, zwevende hartjes) voor iedereen.
+- Decor `campo` (`campo.js`): bloemenveld met honderden bloemen, heuvels, boom, hek, een steen (x 1,2) en modderplas (x 1,9);
+  het pad (z −0,45…1,0) is vrij om over te lopen. `"background": "pueblo_tarde"` = dorpsplein in de schemering (paarse lucht).
+- Verhaalacties in `story.js` (scènevelden, tijden in s vanaf het begin van de scène):
+  `"pos": {"pepe": [x, z, rotY]}`, `"walk": {"pepe": {"from", "to", "t": [a, b], "tired", "face"}}`,
+  `"acts": [{"who", "do": "pick|show|fall|wind|freeze|slump", "t": [a, b], "tired", "drop"}]`,
+  `"bouquet": {"pepe": {"n": [van, tot], "per": 3, "state": "scatter|wind|wilt", "at": t}, "rafa": {"big": true}}`,
+  `"dirty": true` (modder), `"thought": true` (denkwolkje met Rosa), `"raincloud": true`, `"wind": t`, `"dust": t`,
+  `"emo_at": {"pepe": [[t, "geschokt"]]}` (emotie wisselt binnen de scène), `"sticker": "Intento 1"`.
+- Camera's: `"cams": [[t, "close|med|wide|low|pull|track|side|high|ots|two", {"ang": -0.5, "at": "rosa", "a": .., "b": ..}]]`.
+  close/med/wide/low/pull staan vóór het personage; `ang` draait de camera om hem heen (nodig als hij van de camera
+  wegkijkt: anders zie je zijn achterhoofd, of staat de camera in een boom). `two` kiest zelf een afstand waarop beide passen.
+- Les: in 9:16 is profiel = "achterkant" (Pepe's zijhaar en achterhoofd domineren). Reactieshots altijd ≤ 30° van voren.

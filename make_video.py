@@ -115,7 +115,7 @@ def build_trend_timeline(video_dir: Path) -> dict:
     n_total = None
     mouth_on = []
     for i, sc in enumerate(script["scenes"]):
-        dur = sc["bars"] * 4 * beat
+        dur = sc["secs"] if "secs" in sc else sc["bars"] * 4 * beat   # "secs": vrije duur (stille video, nummer in de app)
         start, end = t, t + dur
         last = i == len(script["scenes"]) - 1
         words = [{"word": w, "kw": True, "start": round(start + b * beat, 3), "end": round(start + b * beat + 0.45, 3)}
@@ -160,7 +160,7 @@ def build_trend_timeline(video_dir: Path) -> dict:
     for k2, w in enumerate([w for sc in scenes for w in sc["words"]]):
         w["kwIndex"] = k2
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
-          "renderer": "3d", "ending": None, "mode": "trend", "bpm": bpm,
+          "renderer": "3d", "ending": None, "mode": "trend", "bpm": bpm, "silent": bool(script.get("silent")),
           "pack": channel["channel"].get("pack", "dorp"), "gag": None,
           "cta": script.get("cta"), "cta_start": round(music_end + 0.3, 3),
           "events": sorted(events, key=lambda e: e["t"]), "music_mutes": mutes, "fps": fps,
@@ -221,6 +221,9 @@ def render(video_dir: Path, workers: int) -> Path:
     music.generate(tl["duration"], mood, mus, energy=True, mutes=tl.get("music_mutes", []))
     fx = video_dir / "audio" / "sfx.wav"
     write_wav(fx, sfx.build_track(tl.get("events", []), tl["duration"]))
+    if tl.get("silent"):   # "silent": true = helemaal stil (geen beat, geen effecten); het nummer komt er in de app onder
+        write_wav(mus, np.zeros(int(tl["duration"] * SR)))
+        write_wav(fx, np.zeros(int(tl["duration"] * SR)))
     vol = tl["style"]["music"]["volume"]
     out_dir = ROOT / "output"
     out_dir.mkdir(exist_ok=True)
@@ -236,12 +239,15 @@ def render(video_dir: Path, workers: int) -> Path:
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video_dir / "audio" / "voice.wav"), "-i", str(mus),
                     "-i", str(fx), "-filter_complex", fc, "-map", "[a]", "-ar", "48000", str(mix)], check=True)
     # Loudness voor social: -14 LUFS, true peak -1 dBTP (twee passes: meten, dan lineair corrigeren).
-    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mix), "-af",
-                           "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
-                          capture_output=True, text=True).stderr
-    m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
-    ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
-          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    if tl.get("silent"):
+        ln = "anull"   # stilte kun je niet normaliseren
+    else:
+        meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mix), "-af",
+                               "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
+                              capture_output=True, text=True).stderr
+        m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+        ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+              f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats",
                     "-framerate", str(tl["fps"]), "-i", str(frames / "f_%05d.jpg"), "-i", str(mix),
                     "-map", "0:v", "-map", "1:a", "-af", ln + ",aresample=48000",
@@ -261,7 +267,7 @@ def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     shutil.rmtree(post, ignore_errors=True)
     post.mkdir(parents=True)
     shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
-    if tl.get("mode") == "trend":
+    if tl.get("mode") == "trend" and not tl.get("silent"):
         # zelfde video met alleen geluidseffecten (geen beat): hierop zet je in TikTok/Reels/Shorts het originele nummer
         fx = video_dir / "audio" / "sfx.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp4), "-i", str(fx), "-map", "0:v", "-map", "1:a",

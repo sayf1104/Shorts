@@ -6,6 +6,7 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "../../vendor/addons/RoundedBoxGeometry.js";
 import { mat, mesh, buildFace, bodyMotion, arm } from "../../characters3d.js";
+import { buildRosa, buildRafa } from "./extras.js";
 
 export const COLORS = {
   pepe: { skin: 0xe9b48c, nose: 0xe0937a, cheek: 0xf08a7a, hair: 0x3a2618, shirt: 0xf5b700, shirtDark: 0xd99a00,
@@ -131,7 +132,7 @@ export function buildPepe() {
   // vasthouden: voorwerp (bv. het blik) voor de buik, beide handen eromheen. Het pack hangt het object aan 'slot'.
   const slot = new THREE.Group(); slot.position.set(0, 0.9, 0.52); root.add(slot);
   const model = {
-    group, slot, tufts, lone, band, parts: { root, head, armL, armR, face }, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
+    group, slot, tufts, lone, band, parts: { root, head, armL, armR, face, legs }, headY: 1.52, height: 2.1, camScale: 1.3, lookLift: 0.32,
     update(st) {
       sitLegs(legs, st);
       bodyMotion(root, st);
@@ -231,6 +232,6 @@ export function buildLola() {
   return model;
 }
 
-export const BUILDERS = { pepe: buildPepe, lola: buildLola };
+export const BUILDERS = { pepe: buildPepe, lola: buildLola, rosa: buildRosa, rafa: buildRafa };
 export const FOODS = {};
 export const PROP_BUILDERS = {};

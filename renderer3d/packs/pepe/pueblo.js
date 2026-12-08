@@ -14,10 +14,11 @@ const flags = [];
 
 function rng(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
 
-function skyTex() {
+let skyMesh = null, skyDay = null, skyDusk = null;
+function skyTex(stops = [[0, "#4fb3ee"], [1, "#cdeeff"]]) {
   const c = document.createElement("canvas"); c.width = 4; c.height = 256;
   const g = c.getContext("2d"), grd = g.createLinearGradient(0, 0, 0, 256);
-  grd.addColorStop(0, "#4fb3ee"); grd.addColorStop(1, "#cdeeff");
+  for (const [o, col] of stops) grd.addColorStop(o, col);
   g.fillStyle = grd; g.fillRect(0, 0, 4, 256);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
@@ -117,7 +118,9 @@ function bench() {
 export function buildPueblo() {
   const P = new THREE.Group(); P.visible = false;
   const r = rng(23);
-  const sky = mesh(new THREE.SphereGeometry(60, 32, 16), new THREE.MeshBasicMaterial({ map: skyTex(), side: THREE.BackSide, fog: false }), [0, 0, 0]);
+  skyDay = skyTex(); skyDusk = skyTex([[0, "#3b3a78"], [0.45, "#b05a8a"], [0.75, "#ff8a5c"], [1, "#ffc98a"]]);   // schemering ("pueblo_tarde")
+  const sky = mesh(new THREE.SphereGeometry(60, 32, 16), new THREE.MeshBasicMaterial({ map: skyDay, side: THREE.BackSide, fog: false }), [0, 0, 0]);
+  skyMesh = sky;
   sky.castShadow = sky.receiveShadow = false; P.add(sky);
   // plein: warme tegels/keien
   P.add(mesh(new THREE.CircleGeometry(40, 64), mat(0xe8cfa6, { roughness: 0.95 }), [0, -0.01, 0], [1, 1, 1], [-Math.PI / 2, 0, 0]));
@@ -160,6 +163,8 @@ export function buildPueblo() {
   });
   return P;
 }
+
+export function setPuebloDusk(on) { if (skyMesh) skyMesh.material.map = on ? skyDusk : skyDay; }
 
 export function updatePueblo(t) {
   for (const f of flags) f.rotation.x = Math.sin(t * 2.2 + f.userData.ph) * 0.25;   // wapperen in de wind

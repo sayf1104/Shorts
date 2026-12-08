@@ -141,7 +141,7 @@ function placeCamera(sc, t) {
     let shake = 0;
     for (const e of TLd.events) if (e.type === "impact" || e.type === "crash") shake += 0.05 * decay(t - e.t, 0.35);
     const bar = (t * (TLd.bpm || 118)) / 60 / 4;
-    const fov = cc.fov * (1 - 0.05 * decay((bar - Math.floor(bar)) * 4 * 60 / (TLd.bpm || 118), 0.15));
+    const fov = cc.calm ? cc.fov : cc.fov * (1 - 0.05 * decay((bar - Math.floor(bar)) * 4 * 60 / (TLd.bpm || 118), 0.15));   // calm: geen punch (rustig verhaal)
     camera.position.copy(cc.pos).add(new THREE.Vector3(Math.sin(t * 71) * shake, Math.cos(t * 63) * shake, 0));
     camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(cc.look);
     return { type: cc.name };
@@ -204,13 +204,16 @@ function renderFrame(n) {
   if (sc.set_prop && MODELS[sc.set_prop]) { const sp = MODELS[sc.set_prop]; sp.group.visible = true; sp.group.position.set(0, 0, -1.4); }
 
   let fx = "";
+  const fxList = [];
   for (const it of sc.items) {
     const model = modelFor(it, t);
     model.group.visible = true;
     model.group.position.set(it.x, 0, 0);
-    model.group.rotation.y = it.rotY;
+    model.group.rotation.set(0, it.rotY, 0);
+    model.group.userData.noFx = false;
     const talking = (sc.speaker === it.id || (sc.rap_who || []).includes(it.id)) && t >= sc.speech_start && t <= sc.speech_end + 0.05;   // trend: meerdere playbackers
-    const emotion = sc.speaker === it.id ? sc.emotion : (sc.cast_emotion && sc.cast_emotion[it.id]) || "neutraal";
+    let emotion = sc.speaker === it.id ? sc.emotion : (sc.cast_emotion && sc.cast_emotion[it.id]) || "neutraal";
+    for (const [te, e] of (sc.emo_at && sc.emo_at[it.id]) || []) if (t - sc.start >= te) emotion = e;   // emotie wisselt binnen de scène
     const other = sc.items.find((o) => o !== it);
     const look = other ? Math.sign(other.x - it.x) * (sc.speaker !== it.id && sc.speaker !== "verteller" ? 0.8 : 0.5) : 0;
     const seed = { henk: 3, truus: 11, pepe: 7, lola: 13 }[it.id] || 5;
@@ -237,14 +240,7 @@ function renderFrame(n) {
         });
       }
     } else model.group.scale.set(1, 1, 1);
-    // emotie-FX boven het hoofd, geprojecteerd naar het scherm
-    const hw = headWorld(it, t);
-    const [hx, hy, hz] = project(hw);
-    const [, ty] = project(hw.clone().add(new THREE.Vector3(0, 0.4, 0)));
-    if (hz < 1 && isFinite(hx) && isFinite(hy) && isFinite(ty) && it.kind === "char") {
-      fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
-      if (sc.hot) fx += sweatFx(hx, hy, t, clamp((hy - ty) / 150, 0.3, 2.5), seed);   // hitte: zweetdruppels
-    }
+    if (it.kind === "char") fxList.push({ model, emotion, seed });
   }
   if (!TLd.events.some((e) => e.type === "poof" && t - e.t >= 0 && t - e.t < 0.7)) puffs.forEach((pf) => (pf.visible = false));
 
@@ -262,6 +258,20 @@ function renderFrame(n) {
   // decor-gags van het pack (bv. ventilator met afstandsbediening)
   if (WORLD.updateWorld) WORLD.updateWorld({ t, sc, tl: TLd, items: sc.items, models: MODELS });
   const shot = placeCamera(sc, t);
+  // schermeffecten van het pack (denkwolkje, regenwolkje, wind...), met de camera van dit frame
+  camera.updateMatrixWorld();
+  // emotie-FX boven het hoofd, geprojecteerd met de camera van dít frame en de echte plek van het model (het pack kan het verplaatsen)
+  for (const { model, emotion, seed } of fxList) {
+    if (model.group.userData.noFx) continue;
+    const gp = model.group.position, hw = new THREE.Vector3(gp.x, gp.y + model.headY, gp.z);
+    const [hx, hy, hz] = project(hw);
+    const [, ty] = project(hw.clone().add(new THREE.Vector3(0, 0.4, 0)));
+    if (hz < 1 && isFinite(hx) && isFinite(hy) && isFinite(ty)) {
+      fx += emotionFx(emotion, hx, hy, t, t - sc.start, clamp((hy - ty) / 150, 0.3, 2.5));
+      if (sc.hot) fx += sweatFx(hx, hy, t, clamp((hy - ty) / 150, 0.3, 2.5), seed);   // hitte/uitputting: zweetdruppels
+    }
+  }
+  if (WORLD.overlayFx) fx += WORLD.overlayFx({ t, sc, tl: TLd, models: MODELS, project: (v) => project(v) });
   // flashback ("flashback": true): warme sepia-look, zachtere kleuren
   canvas.style.filter = sc.flashback ? "sepia(0.55) saturate(1.15) contrast(1.05)" : "";
   renderer.render(scene, camera);

@@ -149,6 +149,15 @@ function emotionFx(emotion, x, y, t, since, scale) {
       });
       return g(s);
     }
+    case "verliefd": { // zwevende rode hartjes
+      let s = "";
+      for (let k = 0; k < 4; k++) {
+        const ph = ((t * 0.55 + k / 4) % 1), sx = (k - 1.5) * 85 + Math.sin(ph * 6 + k) * 22;
+        s += `<path transform="translate(${ov1(sx)} ${ov1(-170 - ph * 200)}) scale(${((0.7 + 0.5 * Math.sin(ph * Math.PI)) * popIn).toFixed(3)})"
+          d="${HEART}" fill="#FF3B6B" stroke="${OV}" stroke-width="6" opacity="${(1 - ph * ph).toFixed(2)}"/>`;
+      }
+      return g(s);
+    }
     case "bang":
     case "mysterieus": { // zwevende vraagtekens
       let s = "";
@@ -160,6 +169,67 @@ function emotionFx(emotion, x, y, t, since, scale) {
     }
   }
   return "";
+}
+
+const HEART = "M0 18 C-30 -4 -34 -26 -18 -34 C-8 -39 -2 -32 0 -26 C2 -32 8 -39 18 -34 C34 -26 30 -4 0 18Z";
+
+// denkwolkje boven het hoofd met daarin het gezicht van wie je aan denkt (meisje met lang zwart haar en een bloem)
+function thoughtBubble(x, y, since, scale) {
+  const p = easeOutBack(clamp(since / 0.4, 0, 1)), bob = Math.sin(since * 2.4) * 8;
+  return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})"><g transform="translate(0 ${ov1(bob)}) scale(${p.toFixed(3)})">
+    <circle cx="70" cy="-150" r="16" fill="#fff" stroke="${OV}" stroke-width="6"/>
+    <circle cx="115" cy="-215" r="26" fill="#fff" stroke="${OV}" stroke-width="7"/>
+    <g transform="translate(150 -400)">
+      <path d="M-170 0 C-190 -80 -110 -140 -40 -120 C-10 -190 120 -190 140 -110 C220 -110 230 0 170 30 C200 110 90 150 30 110 C-20 160 -150 130 -140 60 C-210 50 -210 10 -170 0Z" fill="#fff" stroke="${OV}" stroke-width="9"/>
+      <path d="M-62 -40 C-80 -120 70 -130 62 -40 L70 60 C40 80 -40 80 -70 60Z" fill="#1E1A22"/>
+      <ellipse cx="0" cy="-10" rx="48" ry="56" fill="#E8B48E" stroke="${OV}" stroke-width="5"/>
+      <path d="M-50 -30 C-40 -80 40 -80 50 -30 C30 -55 -30 -55 -50 -30Z" fill="#1E1A22"/>
+      <circle cx="-18" cy="-8" r="7" fill="${OV}"/><circle cx="18" cy="-8" r="7" fill="${OV}"/>
+      <path d="M-14 22 Q0 34 14 22" stroke="#C0392B" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle cx="-30" cy="12" r="9" fill="#F49A9A" opacity="0.7"/><circle cx="30" cy="12" r="9" fill="#F49A9A" opacity="0.7"/>
+      <g transform="translate(42 -52)">${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="0" cy="-12" rx="9" ry="14" fill="#FF6FA5" transform="rotate(${a})"/>`).join("")}<circle r="8" fill="#FFD60A"/></g>
+      <path transform="translate(-105 -75) scale(0.8)" d="${HEART}" fill="#FF3B6B" stroke="${OV}" stroke-width="6"/>
+      <path transform="translate(108 40) scale(0.6)" d="${HEART}" fill="#FF3B6B" stroke="${OV}" stroke-width="6"/>
+    </g></g></g>`;
+}
+
+// eigen regenwolkje boven iemands hoofd (komisch-zielig)
+function rainCloud(x, y, t, since, scale) {
+  const p = easeOutBack(clamp(since / 0.5, 0, 1));
+  let drops = "";
+  for (let k = 0; k < 9; k++) {
+    const ph = ((t * 1.6 + k * 0.37) % 1), dx = -110 + k * 27;
+    drops += `<path d="M${dx} ${ov1(-170 + ph * 230)} l-6 26" stroke="#7FB8FF" stroke-width="7" stroke-linecap="round" opacity="${(1 - ph).toFixed(2)}"/>`;
+  }
+  return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})"><g transform="translate(0 ${ov1(Math.sin(t * 1.5) * 6)}) scale(${p.toFixed(3)})">
+    ${drops}
+    <path transform="translate(0 -250)" d="M-150 40 C-190 30 -190 -30 -140 -40 C-140 -100 -60 -110 -30 -70 C0 -120 90 -110 100 -50 C160 -60 180 20 140 40Z" fill="#8C93A3" stroke="${OV}" stroke-width="8"/>
+  </g></g>`;
+}
+
+// windvlaag: witte strepen en wegwaaiende blaadjes over het hele beeld
+function windFx(amount, t) {
+  if (amount <= 0.01) return "";
+  let s = `<g opacity="${amount.toFixed(2)}">`;
+  for (let k = 0; k < 14; k++) {
+    const r = (n) => Math.abs((Math.sin(k * 91.7 + n * 47.3) * 43758.5453) % 1);
+    const ph = ((t * (1.6 + r(1)) + r(2)) % 1), y = 300 + r(3) * 1300 + Math.sin(t * 3 + k) * 30;
+    const x = -300 + ph * (OW + 600), len = 180 + r(4) * 220;
+    s += `<path d="M${ov1(x)} ${ov1(y)} q${ov1(len / 2)} ${ov1(-20 - r(5) * 30)} ${ov1(len)} 0" stroke="#fff" stroke-width="${ov1(5 + r(6) * 5)}" fill="none" stroke-linecap="round" opacity="0.7"/>`;
+    if (k % 2) s += `<ellipse cx="${ov1(x + len)}" cy="${ov1(y + Math.sin(t * 9 + k) * 25)}" rx="16" ry="9" fill="${["#7DB04B", "#FF6FA5", "#FFD60A"][k % 3]}" stroke="${OV}" stroke-width="4" transform="rotate(${ov1(t * 400 + k * 40)} ${ov1(x + len)} ${ov1(y)})"/>`;
+  }
+  return s + "</g>";
+}
+
+// stofwolk bij een val
+function dustPuff(x, y, u, scale) {
+  if (u < 0 || u > 1) return "";
+  let s = "";
+  for (let k = 0; k < 7; k++) {
+    const a = Math.PI + (k / 6) * Math.PI, r = 40 + 180 * ease(u);
+    s += `<circle cx="${ov1(Math.cos(a) * r * 1.3)}" cy="${ov1(Math.sin(a) * r * 0.45)}" r="${ov1(30 + 30 * (1 - u))}" fill="#D9C2A0" stroke="${OV}" stroke-width="5" opacity="${(1 - u).toFixed(2)}"/>`;
+  }
+  return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})">${s}</g>`;
 }
 
 // hitte: zweetdruppels die van het hoofd vliegen en vallen
