@@ -139,3 +139,11 @@ Animación 3D · ¿Genio o desastre? 👇
   close/med/wide/low/pull staan vóór het personage; `ang` draait de camera om hem heen (nodig als hij van de camera
   wegkijkt: anders zie je zijn achterhoofd, of staat de camera in een boom). `two` kiest zelf een afstand waarop beide passen.
 - Les: in 9:16 is profiel = "achterkant" (Pepe's zijhaar en achterhoofd domineren). Reactieshots altijd ≤ 30° van voren.
+
+## Publiek en postschema (YouTube-analytics, december 2026)
+- Landen: Mexico 40%, Argentinië 14%, Peru 10%. Leeftijd: 25–34 = 42%, 35–44 = 30%, 18–24 = 17%. Man/vrouw 49/50.
+  Schrijf dus voor volwassenen in Latijns-Amerika (Mexicaans Spaans; relatie-/huishoudhumor werkt), niet voor kinderen.
+- Best bekeken tot nu toe: het koekjesblik met naaigerei (2,0K) en de afstandsbediening (1,9K): herkenbare situatie uit het huishouden + nieuwsgierige vraag in de kopregel.
+- **Vanaf 9 december: 2 video's per dag.** Ingepland voor Mexico-Stad (UTC−6, geen zomertijd):
+  12:30 CDMX (lunchpauze; 19:30 NL in de winter) en 19:30 CDMX (avond; 02:30 NL, dus inplannen in YouTube Studio / TikTok Studio).
+  Vanaf eind maart (zomertijd NL) wordt het 20:30 en 03:30 NL.
