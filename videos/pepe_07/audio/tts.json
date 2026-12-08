@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "piper:es_MX-claude-high (beste van 1, 100%)"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "piper:es_MX-claude-high (beste van 1, 100%)"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "piper:es_MX-ald-medium (beste van 1, 100%)"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "piper:es_MX-claude-high (beste van 3, 100%)"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
+    "engine": "piper:es_ES-sharvard-medium (beste van 1, 100%)"
+  },
+  {
+    "id": 6,
+    "file": "audio/scene_06.wav",
+    "engine": "piper:es_MX-ald-medium (beste van 2, 100%)"
+  },
+  {
+    "id": 7,
+    "file": "audio/scene_07.wav",
+    "engine": "piper:es_MX-claude-high (beste van 4, 60%)"
+  },
+  {
+    "id": 8,
+    "file": "audio/scene_08.wav",
+    "engine": "piper:es_MX-ald-medium (beste van 4, 57%)"
+  },
+  {
+    "id": 9,
+    "file": "audio/scene_09.wav",
+    "engine": "piper:es_MX-claude-high (beste van 1, 100%)"
+  }
+]

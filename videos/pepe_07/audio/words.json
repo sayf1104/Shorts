@@ -1,0 +1,322 @@
+{
+  "1": {
+    "heard": "este regalo lleva cinco años sin abrirse.",
+    "words": [
+      {
+        "word": "Este",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "regalo",
+        "start": 0.2,
+        "end": 0.66
+      },
+      {
+        "word": "lleva",
+        "start": 0.66,
+        "end": 0.96
+      },
+      {
+        "word": "*cinco*",
+        "start": 0.96,
+        "end": 1.58
+      },
+      {
+        "word": "años",
+        "start": 1.58,
+        "end": 2.1
+      },
+      {
+        "word": "sin",
+        "start": 2.1,
+        "end": 2.34
+      },
+      {
+        "word": "abrirse.",
+        "start": 2.34,
+        "end": 2.86
+      }
+    ]
+  },
+  "2": {
+    "heard": "En cada intercambio, alguien lo vuelve a regalar.",
+    "words": [
+      {
+        "word": "En",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "cada",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "intercambio,",
+        "start": 0.38,
+        "end": 1.18
+      },
+      {
+        "word": "alguien",
+        "start": 1.4,
+        "end": 1.74
+      },
+      {
+        "word": "lo",
+        "start": 1.74,
+        "end": 1.96
+      },
+      {
+        "word": "vuelve",
+        "start": 1.96,
+        "end": 2.36
+      },
+      {
+        "word": "a",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "word": "*regalar*.",
+        "start": 2.48,
+        "end": 2.84
+      }
+    ]
+  },
+  "3": {
+    "heard": "Feliz Navidad Rafa, lo escogí con amor",
+    "words": [
+      {
+        "word": "Feliz",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "word": "Navidad,",
+        "start": 0.52,
+        "end": 1.18
+      },
+      {
+        "word": "Rafa.",
+        "start": 1.18,
+        "end": 2.1
+      },
+      {
+        "word": "Lo",
+        "start": 2.4,
+        "end": 2.54
+      },
+      {
+        "word": "escogí",
+        "start": 2.54,
+        "end": 3.22
+      },
+      {
+        "word": "con",
+        "start": 3.22,
+        "end": 3.44
+      },
+      {
+        "word": "*amor*.",
+        "start": 3.44,
+        "end": 3.74
+      }
+    ]
+  },
+  "4": {
+    "heard": "Rafa se lo dio a Rosa y Rosa Lola.",
+    "words": [
+      {
+        "word": "Rafa",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "se",
+        "start": 0.28,
+        "end": 0.46
+      },
+      {
+        "word": "lo",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "word": "dio",
+        "start": 0.58,
+        "end": 0.72
+      },
+      {
+        "word": "a",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "word": "Rosa.",
+        "start": 0.86,
+        "end": 1.14
+      },
+      {
+        "word": "Y",
+        "start": 1.14,
+        "end": 1.6
+      },
+      {
+        "word": "Rosa...",
+        "start": 1.6,
+        "end": 1.88
+      },
+      {
+        "word": "a",
+        "start": 1.88,
+        "end": 2.0
+      },
+      {
+        "word": "*Lola*.",
+        "start": 2.0,
+        "end": 2.22
+      }
+    ]
+  },
+  "5": {
+    "heard": "Feliz Navidad mi amor. Ábrelo ya.",
+    "words": [
+      {
+        "word": "Feliz",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "word": "Navidad,",
+        "start": 0.34,
+        "end": 0.78
+      },
+      {
+        "word": "mi",
+        "start": 0.78,
+        "end": 1.14
+      },
+      {
+        "word": "amor.",
+        "start": 1.14,
+        "end": 1.44
+      },
+      {
+        "word": "¡Ábrelo",
+        "start": 1.58,
+        "end": 1.9
+      },
+      {
+        "word": "*ya*!",
+        "start": 1.9,
+        "end": 2.12
+      }
+    ]
+  },
+  "6": {
+    "heard": "Otra vez esta caja",
+    "words": [
+      {
+        "word": "¿Otra",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "vez",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "word": "esta",
+        "start": 0.5,
+        "end": 0.76
+      },
+      {
+        "word": "*caja*?",
+        "start": 0.76,
+        "end": 1.1
+      }
+    ]
+  },
+  "7": {
+    "heard": "esta vez, Pepe Labrido",
+    "words": [
+      {
+        "word": "Esta",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "vez,",
+        "start": 0.22,
+        "end": 0.48
+      },
+      {
+        "word": "Pepe",
+        "start": 0.74,
+        "end": 0.96
+      },
+      {
+        "word": "la",
+        "start": 0.96,
+        "end": 1.08
+      },
+      {
+        "word": "*abrió*.",
+        "start": 1.08,
+        "end": 1.34
+      }
+    ]
+  },
+  "8": {
+    "heard": "¡Ni controla el remoto!",
+    "words": [
+      {
+        "word": "¡Mi",
+        "start": 0.0,
+        "end": 0.196
+      },
+      {
+        "word": "control",
+        "start": 0.196,
+        "end": 0.88
+      },
+      {
+        "word": "*remoto*!",
+        "start": 0.88,
+        "end": 1.28
+      }
+    ]
+  },
+  "9": {
+    "heard": "lo estuvo buscando cinco años.",
+    "words": [
+      {
+        "word": "Lo",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "estuvo",
+        "start": 0.12,
+        "end": 0.46
+      },
+      {
+        "word": "buscando",
+        "start": 0.46,
+        "end": 0.92
+      },
+      {
+        "word": "*cinco*",
+        "start": 0.92,
+        "end": 1.32
+      },
+      {
+        "word": "años.",
+        "start": 1.32,
+        "end": 1.82
+      }
+    ]
+  }
+}
