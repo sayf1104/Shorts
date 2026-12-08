@@ -29,7 +29,7 @@ Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- 
 | id | Naam | Uiterlijk | Stem Piper | Stem edge-tts |
 |---|---|---|---|---|
 | `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
-| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | es_ES-sharvard-medium (speaker 0 = M), 0.9, pitch 1.05 (sinds video 2: duidelijker dan es_MX-ald) | es-MX-JorgeNeural +6Hz |
+| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | **sinds video 6: es_MX-ald-medium** (Mexicaans, gekozen door de gebruiker als 'B2'): length 0.97, noise 0.9, noise_w 1.1, pitch 1.03, warm. Daarvoor es_ES-sharvard (Spanje) | es-MX-JorgeNeural +6Hz |
 | `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_ES-sharvard-medium (speaker 1 = F), 0.92 (sinds video 3; es_AR-daniela was onverstaanbaar bij 'llegó', 'helado') | es-MX-DaliaNeural |
 | `rosa` | Rosa | slank, lang zwart haar met een roze bloem, geel zomerjurkje met witte ceintuur, rode schoentjes, wimpers, rode lippen. Pepe's grote liefde (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
 | `rafa` | Rafa | lang, brede schouders (V-vorm), glanzende zwarte kuif, sterke kaak, wit open overhemd met gouden kettinkje, donkerblauwe broek, stralende witte glimlach. De knappe rivaal (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
@@ -157,3 +157,12 @@ Animación 3D · ¿Genio o desastre? 👇
 6. **Inzet die iedereen kent**: geld, eten, liefde, schoonmoeder, december. Herkenning > absurditeit.
 7. **Callbacks naar eerdere video's** (de naailatrommel, de afstandsbediening): vaste kijkers voelen zich slim, nieuwe kijkers gaan terugkijken.
 8. **Eindig met iets waar mensen over gaan ruziën** in de reacties (wie was het, team Pepe of Lola).
+
+## Sinds video 6: stem en props
+- Pepe praat Mexicaans (es_MX-ald, zie tabel). Lola blijft es_ES-sharvard (geen gratis Mexicaanse vrouwenstem in Piper).
+  Nieuwe stem `ia` (slimme speaker): es_MX-claude, pitch 1.18, `robot` (telefoonband + metalen echo).
+- TTS maakt per zin meerdere takes (`"takes"`, standaard 4 bij expressieve stemmen) en kiest de take die Whisper het best verstaat.
+  Opties per stem: `noise_scale`, `noise_w`, `sentence_silence`, `warm`, `robot`.
+- Props (`props.js`): `"hold": {"pepe": "gift"}` + `"gift": {"open": "kw0"}` (cadeau met de verloren afstandsbediening),
+  `"set_prop": "tamal_plate"`, `"set_prop": "ia_speaker"` (ring licht op als `ia` praat). Blik: `"tin": {"contents": "billetes"}`.
+- SFX: `burp`, `cash`.
