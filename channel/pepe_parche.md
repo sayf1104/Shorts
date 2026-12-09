@@ -168,6 +168,7 @@ Animación 3D · ¿Genio o desastre? 👇
 - SFX: `burp`, `cash`.
 
 ## Sinds video 10: brainrot-lijn (doelgroep 12–17)
+- **Lengte Pepe Parche:** max 60 s (`max_seconds` in `channel/pepe_parche.json`; Dorpsdrama blijft 45 s).
 - **Doelgroep:** 12–17 (Roblox-generatie), níet jonger dan 13: dan moet YouTube "Gemaakt voor kinderen" aan en gaan reacties/meldingen uit.
   Eén van de twee dagelijkse video's wordt een brainrot/gamevideo, de andere blijft het gewone formaat (testen via de statistieken).
 - **Regels:** eigen figuurtjes en eigen spelparodieën; geen namen, logo's of geluiden van bestaande spellen of bestaande brainrot-figuren.
