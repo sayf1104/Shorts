@@ -4,3 +4,4 @@ videos/*/audio/*.wav
 videos/*/audio/*.mp3
 __pycache__/
 node_modules/
+output/les_wijkdebatten/
