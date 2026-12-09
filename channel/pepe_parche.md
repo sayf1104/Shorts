@@ -181,3 +181,8 @@ Animación 3D · ¿Genio o desastre? 👇
 - `walk` met `"run": true` = rennen (sneller, voorover). Nieuwe geluiden: `alarm`, `wahwah`.
 - **Uitspraak:** `brainrot` → "breinrot" (`pronunciation`). Een keyword met leestekens: zet de sterretjes eromheen (`*¡ahora!*`).
 - **Posttijd brainrot:** na school, 16:00–18:00 CDMX (= 23:00–01:00 NL in de winter).
+
+## What-If Story Engine (`/nieuwe-short`)
+- Werkwijze voor nieuwe video's: lengte/doelgroep → 5 "¿Y si…?"-ideeën → plan + akkoord → script + render → uploadpakket. Eén vraag per stap.
+- Formaat "¿Y si…?": één magische regel draagt de hele video (bewezen met video 3 "Cada mentira, un pelo"). Hook, escalatie, twist.
+- Blijft altijd: onze 3D-Pepe, Spaanse stem, eigen render (geen externe AI-videotools, geen ander Pepe-uiterlijk).
