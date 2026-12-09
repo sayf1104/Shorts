@@ -184,6 +184,7 @@
     "static"
   ],
   "pronunciation": {
-    "_note": "Alleen voor de TTS-stem; ondertitels gebruiken de scripttekst."
+    "_note": "Alleen voor de TTS-stem; ondertitels gebruiken de scripttekst.",
+    "brainrot": "breinrot"
   }
 }

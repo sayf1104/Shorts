@@ -12,6 +12,7 @@
 import * as THREE from "three";
 import { mat, mesh } from "../../characters3d.js";
 import { flowerMesh, FLOWER_COLORS } from "./campo.js";
+import { focusProp } from "./props.js";
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const ease = (u) => u * u * (3 - 2 * u);
@@ -70,16 +71,16 @@ export function buildStory(scene) {
 function placeOf(sc, id, tr) {
   const p = sc.pos && sc.pos[id], w = sc.walk && sc.walk[id];
   if (!p && !w) return null;
-  let x = p ? p[0] : 0, z = p ? p[1] : 0, rotY = p && p.length > 2 ? p[2] : 0, moving = false, tired = false, u = 0;
+  let x = p ? p[0] : 0, z = p ? p[1] : 0, rotY = p && p.length > 2 ? p[2] : 0, moving = false, tired = false, run = false, u = 0;
   if (w) {
     const from = w.from || [x, z], to = w.to, [a, b] = w.t || [0, sc.end - sc.start];
     u = clamp((tr - a) / (b - a), 0, 1);
     x = from[0] + (to[0] - from[0]) * u; z = from[1] + (to[1] - from[1]) * u;
     const dir = Math.atan2(to[0] - from[0], to[1] - from[1]);
-    moving = tr > a && tr < b; tired = !!w.tired;
+    moving = tr > a && tr < b; tired = !!w.tired; run = !!w.run;
     rotY = u >= 1 && w.face !== undefined ? w.face : dir;
   }
-  return { x, z, rotY, moving, tired };
+  return { x, z, rotY, moving, tired, run };
 }
 
 function actOf(sc, id, tr) {
@@ -111,7 +112,7 @@ export function updateStory(t, sc, tl, models) {
     const pl = placeOf(sc, id, tr);
     m.group.rotation.order = "YXZ";
     if (pl) { m.group.position.set(pl.x, 0, pl.z); m.group.rotation.set(0, pl.rotY, 0); }
-    if (pl && pl.moving) walkCycle(m, tr, pl.tired, sc.hold && sc.hold[id]);
+    if (pl && pl.moving) walkCycle(m, tr, pl.tired, sc.hold && sc.hold[id], pl.run);
     if (pl && pl.tired) { m.group.rotation.x = 0.18; m.parts.head.rotation.x = 0.25; }
     const act = actOf(sc, id, tr);
     if (act) doAct(m, act, sc, tr);
@@ -120,15 +121,16 @@ export function updateStory(t, sc, tl, models) {
   }
 }
 
-function walkCycle(m, tr, tired, holding) {
-  const ph = tr * Math.PI * 2 * (tired ? 1.0 : 1.7), amp = tired ? 0.35 : 0.6;
+function walkCycle(m, tr, tired, holding, run) {
+  const ph = tr * Math.PI * 2 * (tired ? 1.0 : run ? 2.8 : 1.7), amp = tired ? 0.35 : run ? 0.95 : 0.6;
+  if (run) m.group.rotation.x = 0.16;   // rennen: voorover leunen
   const legs = m.parts.legs;
   if (legs) legs.forEach(({ hip, knee }, k) => {
     const s = Math.sin(ph + (k ? Math.PI : 0));
     hip.rotation.x = -s * amp;
     knee.rotation.x = 0.1 + 0.55 * Math.max(0, Math.cos(ph + (k ? Math.PI : 0)));
   });
-  m.parts.root.position.y += Math.abs(Math.sin(ph)) * (tired ? 0.02 : 0.05);
+  m.parts.root.position.y += Math.abs(Math.sin(ph)) * (tired ? 0.02 : run ? 0.1 : 0.05);
   if (!holding) { m.parts.armL.rotation.x = Math.sin(ph) * 0.6; m.parts.armR.rotation.x = -Math.sin(ph) * 0.6; }
 }
 
@@ -283,6 +285,12 @@ export function storyCamera(sc, t, tl, models) {
       const A = models[o.a].group.position, B = models[o.b].group.position;
       const mid = A.clone().add(B).multiplyScalar(0.5), d = Math.max(o.d ?? 5.6, Math.abs(A.x - B.x) / 0.3 + 2);   // 9:16 is smal: ver genoeg voor allebei
       pos = mid.clone().add(V(o.dx ?? -0.4, 1.8, d * push)); look = mid.clone().add(V(0, 1.45, 0)); break;
+    }
+    case "prop": {   // op een voorwerp uit props.js (bv. Tamalini met zijn kaartje erboven)
+      const f = focusProp(o.focus || "tamalini");
+      if (!f) return null;
+      const d = (o.d ?? 2.4) * push;
+      pos = f.clone().add(V(o.dx ?? 0, o.y ?? 0.15, d)); look = f.clone().add(V(0, o.ly ?? 0.25, 0)); break;
     }
     case "pull": {   // langzaam wegzoomen: eenzaam in een groot leeg plein
       const e = ease(u);

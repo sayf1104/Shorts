@@ -166,3 +166,18 @@ Animación 3D · ¿Genio o desastre? 👇
 - Props (`props.js`): `"hold": {"pepe": "gift"}` + `"gift": {"open": "kw0"}` (cadeau met de verloren afstandsbediening),
   `"set_prop": "tamal_plate"`, `"set_prop": "ia_speaker"` (ring licht op als `ia` praat). Blik: `"tin": {"contents": "billetes"}`.
 - SFX: `burp`, `cash`.
+
+## Sinds video 10: brainrot-lijn (doelgroep 12–17)
+- **Doelgroep:** 12–17 (Roblox-generatie), níet jonger dan 13: dan moet YouTube "Gemaakt voor kinderen" aan en gaan reacties/meldingen uit.
+  Eén van de twee dagelijkse video's wordt een brainrot/gamevideo, de andere blijft het gewone formaat (testen via de statistieken).
+- **Regels:** eigen figuurtjes en eigen spelparodieën; geen namen, logo's of geluiden van bestaande spellen of bestaande brainrot-figuren.
+  Kort (±15 s), snel tempo, absurde naam als hook, eindigen met een vraag ("¿Cuál es tu brainrot favorito?").
+- **Tamalini Tamalón** (`props.js`): tamal met sneakers, gouden ketting, grijns. Vast figuurtje van het kanaal, niet per video aanpassen.
+  `"tamalini": {"at": "table"}` | `{"hold": "pepe", "grab": t}` | `{"pos": [x,z,rotY], "y": 0.08, "walk": {...}}` (rent met trappelende beentjes).
+- **Spelkaartje** boven Tamalini: `"card": {"name", "rarity", "cash", "t", "swap": {"kw": 0, "rarity": "COMÚN", "cash": "$1/s"}}`
+  (regenboog bij SECRETO, grijs na de wissel, "+$" die opstijgen). Alleen zichtbaar als Tamalini goed in beeld is.
+- **Basis-gags:** `"lasers": true` (rode lasers om de salontafel), `"alarm": t` (rood knipperen + `fx` `alarm`),
+  `"base": {"pos": [x,z]}` (plateau "BASE DE PEPE" op het plein). Camera `"prop"` in `cams` = op Tamalini (`d`, `y`, `dx`).
+- `walk` met `"run": true` = rennen (sneller, voorover). Nieuwe geluiden: `alarm`, `wahwah`.
+- **Uitspraak:** `brainrot` → "breinrot" (`pronunciation`). Een keyword met leestekens: zet de sterretjes eromheen (`*¡ahora!*`).
+- **Posttijd brainrot:** na school, 16:00–18:00 CDMX (= 23:00–01:00 NL in de winter).

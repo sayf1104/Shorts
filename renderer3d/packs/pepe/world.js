@@ -9,7 +9,7 @@ import { mat, mesh } from "../../characters3d.js";
 import { buildPueblo, updatePueblo, setPuebloDusk } from "./pueblo.js";
 import { buildCampo, updateCampo } from "./campo.js";
 import { buildStory, updateStory, storyCamera, storyOverlay } from "./story.js";
-import { buildProps, updateProps, focusProp } from "./props.js";
+import { buildProps, updateProps, focusProp, propsOverlay } from "./props.js";
 import { buildClub, updateClub, clubCamera, clubLights } from "./club.js";
 import { updateHair } from "./hair.js";
 
@@ -337,7 +337,7 @@ export const SET_PROPS = {};
 // camera van het pack (trend-scènes met "cams"), anders null = automatische shots
 export function cameraFor(sc, t, tl, models) { return sc.background === "club" ? clubCamera(sc, t, tl, models) : storyCamera(sc, t, tl, models); }
 // schermeffecten van het verhaal (denkwolkje, regenwolkje, wind, stofwolk)
-export function overlayFx(o) { return storyOverlay(o); }
+export function overlayFx(o) { return storyOverlay(o) + propsOverlay(o); }
 
 // =====================================================================
 //  NACHT ("background": "sala_noche"): donker, blauw maanlicht, alleen de staande lamp aan
