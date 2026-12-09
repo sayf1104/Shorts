@@ -174,8 +174,19 @@ function emotionFx(emotion, x, y, t, since, scale) {
 const HEART = "M0 18 C-30 -4 -34 -26 -18 -34 C-8 -39 -2 -32 0 -26 C2 -32 8 -39 18 -34 C34 -26 30 -4 0 18Z";
 
 // denkwolkje boven het hoofd met daarin het gezicht van wie je aan denkt (meisje met lang zwart haar en een bloem)
-function thoughtBubble(x, y, since, scale) {
+function thoughtBubble(x, y, since, scale, text) {
   const p = easeOutBack(clamp(since / 0.4, 0, 1)), bob = Math.sin(since * 2.4) * 8;
+  if (text) {   // gedachte als tekst in de wolk (regels met "|")
+    const lines = String(text).toUpperCase().split("|"), fs = lines.length > 2 ? 46 : 56;
+    const body = lines.map((l, k) => `<text x="0" y="${(k - (lines.length - 1) / 2) * fs * 1.05 + fs * 0.35}" text-anchor="middle" font-family="Luckiest Guy" font-size="${fs}" fill="#2B1D14">${l.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</text>`).join("");
+    return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})"><g transform="translate(0 ${ov1(bob)}) scale(${p.toFixed(3)})">
+    <circle cx="40" cy="-235" r="13" fill="#fff" stroke="${OV}" stroke-width="6"/>
+    <circle cx="80" cy="-280" r="21" fill="#fff" stroke="${OV}" stroke-width="7"/>
+    <g transform="translate(150 -440)">
+      <path d="M-170 0 C-190 -80 -110 -140 -40 -120 C-10 -190 120 -190 140 -110 C220 -110 230 0 170 30 C200 110 90 150 30 110 C-20 160 -150 130 -140 60 C-210 50 -210 10 -170 0Z" fill="#fff" stroke="${OV}" stroke-width="9"/>
+      <g transform="translate(0 -10)">${body}</g>
+    </g></g></g>`;
+  }
   return `<g transform="translate(${ov1(x)} ${ov1(y)}) scale(${scale})"><g transform="translate(0 ${ov1(bob)}) scale(${p.toFixed(3)})">
     <circle cx="70" cy="-150" r="16" fill="#fff" stroke="${OV}" stroke-width="6"/>
     <circle cx="115" cy="-215" r="26" fill="#fff" stroke="${OV}" stroke-width="7"/>

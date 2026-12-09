@@ -1,0 +1,337 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "title": "¿Y si fueras invisible?",
+ "headline": "¿Y SI FUERAS INVISIBLE?",
+ "topic": "What-if: Pepe despierta invisible. Primero es genial, luego nadie lo extraña... casi.",
+ "series": "¿Y si...? #2",
+ "cta": "¿Qué harías|si fueras invisible?|¡Comenta!",
+ "cover_text": "¡Invisible!",
+ "cover_time": 9.0,
+ "video_id": "pepe_12",
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Imagina que despiertas… y nadie te puede *ver*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "camera": "punch",
+   "ghost": {
+    "pepe": [
+     1.2,
+     99
+    ]
+   },
+   "id": 1
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Pepe se mira las manos. *Nada*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wave",
+     "t": [
+      0.3,
+      9
+     ],
+     "slow": true
+    }
+   ],
+   "id": 2
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "El primer día, ¡es *genial*! Se come los tamales de Lola… y nadie lo *nota*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 3
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Hasta que Lola ve un tamal… *flotando*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "geschokt"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 4
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Lola corre por toda la casa gritando: “¡Un *fantasma*!”",
+   "background": "sala",
+   "cast": [
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "bang"
+   },
+   "sticker": "Día 1",
+   "acts": [
+    {
+     "who": "lola",
+     "do": "wave",
+     "t": [
+      0.2,
+      9
+     ]
+    }
+   ],
+   "id": 5
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Al segundo día, Lola cena *sola*. Y nadie pregunta por *Pepe*.",
+   "background": "sala_noche",
+   "cast": [
+    "lola",
+    "pepe"
+   ],
+   "cast_x": {
+    "lola": 0,
+    "pepe": 1.6
+   },
+   "cast_pose": {
+    "lola": "sit"
+   },
+   "cast_emotion": {
+    "lola": "verdrietig",
+    "pepe": "verdrietig"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 2",
+   "set_prop": "tamal_plate",
+   "id": 6
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Al tercer día, en el pueblo dicen que Pepe se *fue*. Y Rafa se sienta en *su* banca.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": 0,
+    "pepe": 1.7
+   },
+   "cast_pose": {
+    "rafa": "sit"
+   },
+   "cast_emotion": {
+    "rafa": "blij",
+    "pepe": "boos"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 3",
+   "id": 7
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Pepe le sopla en la oreja… y Rafa sale *corriendo*.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": 0,
+    "pepe": 0.9
+   },
+   "cast_emotion": {
+    "rafa": "geschokt",
+    "pepe": "sluw"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 3",
+   "id": 8
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Al cuarto día, nadie lo ve. Nadie lo escucha. Ser invisible ya no es *divertido*. Pepe está *solo*.",
+   "background": "sala_noche",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 4",
+   "id": 9
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Entonces Lola dice bajito: “Extraño a *Pepe*.”",
+   "background": "sala_noche",
+   "cast": [
+    "lola",
+    "pepe"
+   ],
+   "cast_x": {
+    "lola": 0,
+    "pepe": 1.6
+   },
+   "cast_emotion": {
+    "lola": "verdrietig",
+    "pepe": "verliefd"
+   },
+   "ghost": {
+    "pepe": true
+   },
+   "sticker": "Día 4",
+   "id": 10
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Y Pepe vuelve a ser *visible*… justo con la mano en el *último* tamal.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "boos"
+   },
+   "ghost": {
+    "pepe": [
+     0,
+     "kw0"
+    ]
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "twist": true,
+   "set_prop": "tamal_plate",
+   "id": 11
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "¿Y tú? ¿Qué harías si fueras *invisible*?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "boos"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 12
+  }
+ ]
+}

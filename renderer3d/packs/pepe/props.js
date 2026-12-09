@@ -6,6 +6,12 @@
 //  Sinds video 10 (brainrot): eigen figuurtje "Tamalini Tamalón" (tamal met sneakers en gouden ketting)
 //    "tamalini": {"at": "table"} | {"hold": "pepe", "grab": t} | {"pos": [x,z,rotY], "walk": {"from","to","t"}}
 //    "card": {"name": "...", "rarity": "SECRETO", "cash": "$1M/s", "t": 0, "swap": {"kw": 0, "rarity": "COMÚN", "cash": "$1/s"}}
+//  Sinds de What-If-reeks:
+//    "held": {"pepe": [[0, "remote"], [2.1, "tamal"]]}  voorwerp in de handen, wisselt op tijd t met een poef-wolkje
+//            (remote | phone | tamal | bills | leaves); zet ook "hold": {"pepe": "x"} voor de armen
+//    "ghost": {"pepe": true | [t0, t1]}  onzichtbaar: alleen een vage doorzichtige Pepe
+//    "labels": [{"text": "$1,000,000", "pos": [x,y,z] | "on": "pepe", "dy": 0.5, "t": [a,b], "color": "#3BFF6F", "size": 80}]
+//    "money_trees": true  biljetten aan de jacaranda's op het plein, "money_rain": t  biljetten dwarrelen vanaf t
 //    "lasers": true (rode lasers om de salontafel), "alarm": t (rood knipperen), "base": {"text": "BASE DE PEPE", "pos": [x,z]}
 // =====================================================================
 import * as THREE from "three";
@@ -169,9 +175,150 @@ function buildBase() {
   g.visible = false; PR.base = g; return g;
 }
 
+// ---------------------------------------------------------------------
+//  losse handvoorwerpen
+function plainTamal() {
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.CapsuleGeometry(0.075, 0.14, 8, 16), mat(0xe8cf86, { roughness: 0.75 }), [0, 0, 0], [1, 1, 0.8], [0, 0, Math.PI / 2]));
+  g.add(mesh(new THREE.SphereGeometry(0.06, 14, 10), mat(0xf6d55c, { roughness: 0.6 }), [0, 0.02, 0.035], [1.6, 0.8, 0.6]));
+  for (const s of [-1, 1]) g.add(mesh(new THREE.ConeGeometry(0.045, 0.09, 10), mat(0xc9a95c, { roughness: 0.8 }), [s * 0.17, 0, 0], [1, 1, 0.6], [0, 0, s * -Math.PI / 2]));
+  return g;
+}
+function phone() {
+  const g = new THREE.Group();
+  g.add(mesh(rb(0.09, 0.17, 0.012, 0.012), mat(0x1d1f24, { roughness: 0.3 })));
+  g.add(mesh(new THREE.PlaneGeometry(0.078, 0.15), new THREE.MeshStandardMaterial({ color: 0x4cc9f0, emissive: 0x2a8cff, emissiveIntensity: 0.9 }), [0, 0, 0.007]));
+  return g;
+}
+function bills() {
+  const g = new THREE.Group(), green = mat(0x6dbb63, { roughness: 0.7 }), band = mat(0xf2e8c9);
+  for (let k = 0; k < 3; k++) {
+    g.add(mesh(rb(0.24, 0.05, 0.11, 0.008), green, [(k - 1) * 0.03, k * 0.05, (k % 2) * 0.02], [1, 1, 1], [0, (k - 1) * 0.2, 0]));
+    g.add(mesh(new THREE.BoxGeometry(0.035, 0.054, 0.114), band, [(k - 1) * 0.03, k * 0.05, (k % 2) * 0.02], [1, 1, 1], [0, (k - 1) * 0.2, 0]));
+  }
+  return g;
+}
+function leaves() {   // mand vol bladeren (Lola's spaarpot)
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.CylinderGeometry(0.16, 0.12, 0.16, 18, 1, true), mat(0xb5833f, { roughness: 0.9, side: THREE.DoubleSide }), [0, 0, 0]));
+  g.add(mesh(new THREE.TorusGeometry(0.16, 0.015, 8, 24), mat(0x8a5a2b), [0, 0.08, 0], [1, 1, 1], [Math.PI / 2, 0, 0]));
+  const cols = [0x4caf50, 0x6cc04a, 0x3d8b40, 0x9ccc65];
+  for (let k = 0; k < 14; k++) {
+    const a = k * 2.4, r = (k % 3) * 0.05;
+    g.add(mesh(new THREE.SphereGeometry(0.05, 8, 6), mat(cols[k % 4], { roughness: 0.8 }), [Math.cos(a) * r, 0.08 + (k % 4) * 0.02, Math.sin(a) * r], [1.3, 0.35, 0.8], [0.3 * k, k, 0]));
+  }
+  return g;
+}
+function buildHeld() {
+  const items = { remote: remote(), phone: phone(), tamal: plainTamal(), bills: bills(), leaves: leaves() };
+  items.remote.scale.setScalar(1.8); items.tamal.scale.setScalar(1.6); items.phone.scale.setScalar(1.6); items.bills.scale.setScalar(1.3); items.leaves.scale.setScalar(1.5);
+  PR.held = {};
+  for (const who of ["pepe", "lola", "rosa", "rafa"]) {
+    const g = new THREE.Group();
+    const set = {};
+    for (const [k, f] of Object.entries(items)) { const c = f.clone(); c.visible = false; g.add(c); set[k] = c; }
+    g.visible = false; PR.held[who] = { g, set };
+  }
+}
+
+// biljetten aan de bomen (plein) + dwarrelende biljetten
+const TREES = [[-2.6, -3.6, 0.95], [2.8, -3.4, 1.0], [-6.5, -1.5, 1.1], [6.6, -1.2, 1.05]];
+function billMesh() {
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.PlaneGeometry(0.26, 0.12), new THREE.MeshStandardMaterial({ color: 0x7cc56f, roughness: 0.7, side: THREE.DoubleSide })));
+  g.add(mesh(new THREE.CircleGeometry(0.035, 14), new THREE.MeshStandardMaterial({ color: 0xe8f5d0, side: THREE.DoubleSide }), [0, 0, 0.002]));
+  return g;
+}
+function buildMoney() {
+  const g = new THREE.Group(), rain = [];
+  let seed = 7; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (const [x, z, s] of TREES) for (let k = 0; k < 22; k++) {
+    const b = billMesh(); const a = r() * Math.PI * 2, rr = 0.4 + r() * 0.5;
+    b.position.set(x + Math.cos(a) * rr * s, (1.6 + r() * 1.1) * s, z + Math.sin(a) * rr * 0.8 * s + 0.35);
+    b.rotation.set(r() - 0.5, r() * 3, r() - 0.5); b.userData.ph = r() * 6; g.add(b);
+  }
+  for (let k = 0; k < 40; k++) { const b = billMesh(); b.userData.r = [r(), r(), r(), r()]; b.visible = false; rain.push(b); }
+  const rg = new THREE.Group(); rain.forEach((b) => rg.add(b));
+  g.visible = false; rg.visible = false;
+  Object.assign(PR, { money: g, rain, rainGroup: rg });
+  return [g, rg];
+}
+
 export function buildProps(scene) {
   scene.add(buildGift(), buildPlate(), buildSpeaker(), buildTamalini(), buildLasers(), buildBase());
+  buildHeld();
+  for (const h of Object.values(PR.held)) scene.add(h.g);
+  scene.add(...buildMoney());
   PR.scene = scene;
+}
+
+// tijd in de scène: getal, of "kw1" = begin van keyword 1 (+ optioneel "kw1+0.2")
+function kwTime(sc, v) {
+  if (typeof v === "number") return v;
+  const m = /^kw(\d+)([+-][\d.]+)?$/.exec(v);
+  if (!m) return 0;
+  const w = sc.words.filter((x) => x.kw)[+m[1]];
+  return (w ? w.start : sc.speech_start) - sc.start + (m[2] ? parseFloat(m[2]) : 0);
+}
+
+function heldAt(sc, who, tr) {
+  const list = sc.held && sc.held[who];
+  if (!list) return null;
+  let cur = null, since = 0;
+  for (const [t0r, name] of list) { const t0 = kwTime(sc, t0r); if (tr >= t0) { cur = name; since = tr - t0; } }
+  return cur ? { name: cur, since } : null;
+}
+
+function updateHeld(t, sc, models) {
+  const tr = t - sc.start;
+  for (const [who, h] of Object.entries(PR.held)) {
+    const m = models[who], cur = m && m.group.visible ? heldAt(sc, who, tr) : null;
+    h.g.visible = !!cur;
+    if (!cur) continue;
+    if (h.g.parent !== m.slot) m.slot.add(h.g);
+    const pop = cur.since < 0.35 && sc.held[who].length > 1 ? easeOutBack(clamp(cur.since / 0.3, 0, 1)) : 1;
+    h.g.position.set(0, -0.02, 0.06); h.g.scale.setScalar(Math.max(0.01, pop));
+    h.g.rotation.set(0.2, 0, 0);
+    for (const [k, c] of Object.entries(h.set)) c.visible = k === cur.name;
+    if (cur.name === "remote") h.set.remote.rotation.set(-0.9, 0.3, 0);
+    if (cur.name === "phone") h.set.phone.rotation.set(-0.5, 0, 0);
+  }
+}
+
+function updateGhost(t, sc, models) {
+  const tr = t - sc.start;
+  for (const [id, m] of Object.entries(models)) {
+    if (!m.group) continue;
+    const gs = sc.ghost && sc.ghost[id];
+    const on = gs === true || (Array.isArray(gs) && tr >= gs[0] && tr <= gs[1]);
+    if (!on && !m.group.userData.ghosted) continue;
+    m.group.traverse((o) => {
+      if (!o.isMesh) return;
+      if (!o.userData.orig) { o.userData.orig = o.material; o.userData.ghostMat = o.material.clone(); Object.assign(o.userData.ghostMat, { transparent: true, opacity: 0.3, depthWrite: false }); }
+      o.material = on ? o.userData.ghostMat : o.userData.orig;
+      o.castShadow = !on;
+    });
+    m.group.userData.ghosted = on;
+    if (on) m.group.userData.noFx = true;
+  }
+}
+
+function updateMoney(t, sc) {
+  const out = sc.background === "pueblo" || sc.background === "pueblo_tarde";
+  PR.money.visible = out && !!sc.money_trees;
+  if (PR.money.visible) PR.money.children.forEach((b) => (b.rotation.z = Math.sin(t * 2 + b.userData.ph) * 0.3));
+  const tr = t - sc.start, on = sc.money_rain !== undefined && tr >= sc.money_rain;
+  PR.rainGroup.visible = on;
+  if (on) {
+    const d = tr - sc.money_rain;
+    PR.rain.forEach((b, k) => {
+      const [r1, r2, r3, r4] = b.userData.r;
+      const tt = (d * (0.35 + r1 * 0.2) + r2) % 1;
+      b.visible = true;
+      b.position.set(-3 + r3 * 6 + Math.sin(d * 2 + k) * 0.3, 4.2 - tt * 4.4, -1.5 + r4 * 3.2);
+      b.rotation.set(d * (2 + r1 * 3), d * (1 + r2 * 2), Math.sin(d * 3 + k) * 0.8);
+    });
+  }
 }
 
 function walkPos(T, tr) {
@@ -250,6 +397,9 @@ export function updateProps(t, sc, tl, models) {
     PR.giftGlow.intensity = open * (2 + 0.5 * Math.sin(t * 9));
   }
   updateTamalini(t, sc, models);
+  updateHeld(t, sc, models);
+  updateGhost(t, sc, models);
+  updateMoney(t, sc);
   PR.lasers.visible = room && !!sc.lasers;
   if (PR.lasers.visible) {
     const al = sc.alarm !== undefined && t - sc.start >= sc.alarm;
@@ -281,8 +431,38 @@ export function focusProp(name) {
 // ---------------------------------------------------------------------
 //  schermlaag: spelkaartje boven Tamalini (naam, zeldzaamheid, geld per seconde), "+$" die opstijgt, alarm
 const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;");
-export function propsOverlay({ t, sc, project }) {
+function labelsOverlay(t, sc, project) {
   let s = "";
+  const tr = t - sc.start;
+  for (const L of sc.labels || []) {
+    const [a, b] = (L.t || [0, 999]).map((v) => kwTime(sc, v));
+    if (tr < a || tr > b) continue;
+    let w;
+    if (L.on) { const m = PR.models && PR.models[L.on]; if (!m || !m.group.visible) continue; w = m.group.position.clone().add(V3(0, (m.headY || 1.5) + (L.dy ?? 0.55), 0)); }
+    else w = V3(...L.pos);
+    let [x, y, z] = project(w);
+    if (z >= 1 || !isFinite(x)) continue;
+    x = clamp(x, 220, 860); y = clamp(y, 480, 1250);
+    const p = easeOutBack(clamp((tr - a) / 0.3, 0, 1)), size = L.size || 80;
+    const wob = Math.sin(t * 6) * 2;
+    s += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(L.rot ?? -4) + wob}) scale(${p.toFixed(3)})">
+      <text text-anchor="middle" font-family="Luckiest Guy" font-size="${size}" fill="${L.color || "#fff"}" stroke="#000" stroke-width="${size * 0.18}" paint-order="stroke">${esc(L.text)}</text></g>`;
+  }
+  // poef-wolkje als een handvoorwerp verandert
+  for (const [who, list] of Object.entries(sc.held || {})) {
+    for (const [t0r] of list.slice(1)) {
+      const d = tr - kwTime(sc, t0r);
+      if (d < 0 || d > 0.8 || !PR.held[who].g.visible) continue;
+      const [hx, hy, hz] = project(PR.held[who].g.getWorldPosition(new THREE.Vector3()));
+      if (hz < 1) s += dustPuff(hx, hy, d / 0.8, 1.6);
+    }
+  }
+  return s;
+}
+
+export function propsOverlay({ t, sc, project, models }) {
+  PR.models = models;
+  let s = labelsOverlay(t, sc, project);
   const tr = t - sc.start;
   if (sc.alarm !== undefined && tr >= sc.alarm) {
     const a = 0.16 + 0.16 * Math.abs(Math.sin((tr - sc.alarm) * 9));

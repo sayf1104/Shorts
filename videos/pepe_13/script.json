@@ -1,0 +1,278 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "title": "¿Y si oyeran tus pensamientos?",
+ "headline": "¿Y SI OYERAN TU MENTE?",
+ "topic": "What-if: todos oyen los pensamientos de Pepe. Problemas con Lola, Rafa y Rosa; el último pensamiento lo salva.",
+ "series": "¿Y si...? #3",
+ "cta": "¿Qué pensamiento|te daría más vergüenza?|¡Comenta!",
+ "cover_text": "¡Te oigo!",
+ "cover_time": 6.0,
+ "video_id": "pepe_13",
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Imagina que todos pueden oír lo que *piensas*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "camera": "punch",
+   "thought_text": "¿¡QUÉ!?",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 1
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Todo. Hasta lo *peor*. Y Pepe piensa… *mucho*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "thought_text": "NO PIENSES|NO PIENSES",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 2
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "El primer día, Lola le cocina a Pepe. Él sonríe… pero piensa: “¿Otra vez *sopa*?”",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "blij"
+   },
+   "sticker": "Día 1",
+   "thought_text": "¿OTRA VEZ|SOPA?",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 3
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Lola lo *escuchó*. Y le quitó el *plato*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "boos"
+   },
+   "sticker": "Día 1",
+   "id": 4
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Al segundo día, Rafa estrena *peinado*. Pepe dice: “Te ves guapo.” Pero piensa: “Parece un *trapeador*.”",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": -0.8,
+    "pepe": 0.9
+   },
+   "cast_emotion": {
+    "rafa": "blij",
+    "pepe": "sluw"
+   },
+   "sticker": "Día 2",
+   "thought_text": "UN|TRAPEADOR",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 5
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Rafa se va *llorando*.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": -0.8,
+    "pepe": 0.9
+   },
+   "cast_emotion": {
+    "rafa": "verdrietig",
+    "pepe": "bang"
+   },
+   "sticker": "Día 2",
+   "id": 6
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Al tercer día, pasa Rosa. Y Pepe piensa: “Qué *bonita*.”",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "rosa"
+   ],
+   "cast_x": {
+    "pepe": -0.8,
+    "rosa": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "verliefd",
+    "rosa": "blij"
+   },
+   "sticker": "Día 3",
+   "thought_text": "QUÉ|BONITA",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 7
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Pero Lola estaba *justo* detrás. Pepe corre. Lola corre más *rápido*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": -0.8,
+    "lola": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "boos"
+   },
+   "sticker": "Día 3",
+   "id": 8
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Al cuarto día, Lola ya no le habla. Pepe la mira… y no puede *evitarlo*.",
+   "background": "sala_noche",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig",
+    "lola": "boos"
+   },
+   "sticker": "Día 4",
+   "id": 9
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Piensa: “Lola es lo *mejor* que me ha pasado.”",
+   "background": "sala_noche",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verliefd",
+    "lola": "geschokt"
+   },
+   "sticker": "Día 4",
+   "twist": true,
+   "thought_text": "LOLA ES|LO MEJOR",
+   "thought": true,
+   "thought_t": 0.2,
+   "id": 10
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Lola lo escuchó. Y esta vez… le hizo *tamales*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "verliefd"
+   },
+   "hold": {
+    "lola": "x"
+   },
+   "held": {
+    "lola": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 11
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "¿Y tú? ¿Qué pensamiento te daría más *vergüenza*?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "verliefd",
+    "lola": "blij"
+   },
+   "id": 12
+  }
+ ]
+}

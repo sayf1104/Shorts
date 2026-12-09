@@ -154,6 +154,25 @@ function doAct(m, a, sc, tr) {
       m.parts.root.position.y += Math.abs(Math.sin(a.d * 7)) * 0.04;
       break;
     }
+    case "wave": {   // wild gebaren (uitbeelden, iets duidelijk willen maken zonder te praten)
+      const f = a.slow ? 6 : 10;
+      armL.rotation.set(-1.4 + Math.sin(a.d * f) * 1.1, 0, 0.5 + Math.sin(a.d * f * 0.7) * 0.4);
+      armR.rotation.set(-1.4 + Math.sin(a.d * f + 2) * 1.1, 0, -0.5 - Math.sin(a.d * f * 0.8 + 1) * 0.4);
+      m.parts.root.position.y += Math.max(0, Math.sin(a.d * f * 0.5)) * 0.08;
+      head.rotation.z = Math.sin(a.d * f * 0.5) * 0.12;
+      break;
+    }
+    case "shrug": {   // schouders ophalen
+      const u = ease(clamp(a.d / 0.25, 0, 1));
+      armL.rotation.set(-0.3 * u, 0, 0.9 * u); armR.rotation.set(-0.3 * u, 0, -0.9 * u);
+      m.parts.root.position.y += 0.04 * u; head.rotation.z = 0.15 * u;
+      break;
+    }
+    case "hug": {   // armen wijd, klaar om te knuffelen
+      const u = ease(clamp(a.d / 0.3, 0, 1));
+      armL.rotation.set(-1.4 * u, 0, 0.3 + 0.6 * u); armR.rotation.set(-1.4 * u, 0, -0.3 - 0.6 * u);
+      break;
+    }
     case "fall": {   // struikelen en plat op de buik in de modder
       const u = clamp(a.d / 0.45, 0, 1), th = 1.48 * u * u;
       const bounce = a.d > 0.45 ? Math.sin(Math.min(1, (a.d - 0.45) / 0.25) * Math.PI) * 0.06 : 0;
@@ -310,7 +329,7 @@ export function storyOverlay({ t, sc, models, project }) {
     const [hx, hy, hz] = project(hw), [, ty] = project(hw.clone().add(V(0, 0.4, 0)));
     const sc2 = clamp((hy - ty) / 150, 0.3, 1.25);
     if (hz < 1) {
-      if (sc.thought && tr >= (sc.thought_t || 0)) s += thoughtBubble(Math.min(hx + 30, 640), Math.max(hy - 120 * sc2, 470 + 520 * sc2), tr - (sc.thought_t || 0), sc2);
+      if (sc.thought && tr >= (sc.thought_t || 0)) s += thoughtBubble(Math.min(hx + 30, 640), Math.max(hy - 120 * sc2, 470 + 520 * sc2), tr - (sc.thought_t || 0), sc2, sc.thought_text);
       if (sc.raincloud && tr >= (sc.raincloud_t || 0)) { const rs = Math.max(0.6, sc2); s += rainCloud(hx, hy - 40 * rs, t, tr - (sc.raincloud_t || 0), rs); }
     }
     if (sc.dust !== undefined) {

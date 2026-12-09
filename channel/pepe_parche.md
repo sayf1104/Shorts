@@ -187,3 +187,12 @@ Animación 3D · ¿Genio o desastre? 👇
 - Werkwijze voor nieuwe video's: lengte/doelgroep → 5 "¿Y si…?"-ideeën → plan + akkoord → script + render → uploadpakket. Eén vraag per stap.
 - Formaat "¿Y si…?": één magische regel draagt de hele video (bewezen met video 3 "Cada mentira, un pelo"). Hook, escalatie, twist.
 - Blijft altijd: onze 3D-Pepe, Spaanse stem, eigen render (geen externe AI-videotools, geen ander Pepe-uiterlijk).
+
+## Sinds video 11: "¿Y si…?"-reeks (verteller vertelt, Pepe zwijgt)
+- Opbouw: "Imagina que…" (hook) → El primer día / Al segundo día / Al tercer día… (elke dag een nieuw probleem, nieuwe personages) → twist → vraag aan de kijker. ±45–55 s.
+- **Uitspraak:** "Día uno." aan het begin van een zin wordt slecht uitgesproken; gebruik "El primer día, …" / "Al tercer día, …".
+  Vermijd ook "¿Dejarías…?" en "un día invisible" (onduidelijk); test twijfelzinnen met Piper + `_clarity`.
+- Nieuwe scènevelden (`props.js`): `held` (voorwerp in de hand dat op tijd/keyword wisselt met een poef: remote, phone, tamal, bills, leaves;
+  tijden mogen `"kw1"` zijn), `ghost` (half doorzichtige Pepe), `labels` (tekst in beeld boven iemand of op een plek),
+  `money_trees` / `money_rain` (plein). `thought_text` = tekst in het gedachtewolkje (regels met `|`). Acts: `wave`, `shrug`, `hug`.
+- Stickers "Día N" linksboven; niet in een scène met het kaartje van Tamalini (overlapt).

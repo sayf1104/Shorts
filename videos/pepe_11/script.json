@@ -1,0 +1,356 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "mysterious"
+ },
+ "title": "¿Y si no pudieras hablar?",
+ "headline": "¿Y SI NO PUDIERAS HABLAR?",
+ "topic": "What-if: Pepe despierta sin voz. Día a día nuevos problemas; al final sabe todos los secretos.",
+ "series": "¿Y si...? #1",
+ "cta": "¿Podrías vivir|sin hablar?|¡Comenta!",
+ "cover_text": "Sin voz",
+ "cover_time": 2.0,
+ "video_id": "pepe_11",
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Imagina que mañana despiertas… y no puedes *hablar*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "camera": "punch",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wave",
+     "t": [
+      1.0,
+      4
+     ]
+    }
+   ],
+   "id": 1
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Ni una palabra. Ni un *sonido*. Nada.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "id": 2
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "El primer día, Pepe quiere pedir unos *tamales*. Pero solo puede hacer *señas*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "rosa"
+   ],
+   "cast_x": {
+    "pepe": -0.8,
+    "rosa": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "rosa": "neutraal"
+   },
+   "sticker": "Día 1",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wave",
+     "t": [
+      2.0,
+      9
+     ]
+    }
+   ],
+   "id": 3
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Y le dan… una *ensalada*.",
+   "pause": 0.2,
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "rosa"
+   ],
+   "cast_x": {
+    "pepe": -0.8,
+    "rosa": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "rosa": "blij"
+   },
+   "sticker": "Día 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "leaves"
+     ]
+    ]
+   },
+   "id": 4
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Y Rafa, que solo come ensalada… se lleva sus *tamales*.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": 0.9,
+    "pepe": -0.8
+   },
+   "cast_emotion": {
+    "rafa": "sluw",
+    "pepe": "boos"
+   },
+   "sticker": "Día 1",
+   "hold": {
+    "rafa": "x"
+   },
+   "held": {
+    "rafa": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 5
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Al segundo día, Lola le cuenta todo su día. Y Pepe no *contesta*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "blij"
+   },
+   "sticker": "Día 2",
+   "id": 6
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Pepe intenta explicarle con *mímica*… pero Lola entiende que quiere *bailar*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "geschokt"
+   },
+   "sticker": "Día 2",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wave",
+     "t": [
+      0.3,
+      9
+     ]
+    }
+   ],
+   "id": 7
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Lola cree que la está *ignorando*. Ahora ella tampoco le *habla*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "boos"
+   },
+   "sticker": "Día 2",
+   "id": 8
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Al tercer día, Rafa le habla a Rosa… de *Pepe*. Pepe no se puede *defender*. Y Rafa gana.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "rosa",
+    "pepe"
+   ],
+   "cast_x": {
+    "rafa": -1.0,
+    "rosa": 0.4,
+    "pepe": 2.0
+   },
+   "cast_emotion": {
+    "rafa": "sluw",
+    "rosa": "geschokt",
+    "pepe": "boos"
+   },
+   "sticker": "Día 3",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wave",
+     "t": [
+      3.0,
+      9
+     ]
+    }
+   ],
+   "id": 9
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Al cuarto día, pasa algo *raro*. Todos le cuentan sus *secretos*.",
+   "background": "pueblo_tarde",
+   "cast": [
+    "pepe",
+    "rosa"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "rosa": 1.5
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "rosa": "sluw"
+   },
+   "sticker": "Día 4",
+   "labels": [
+    {
+     "text": "¡SHHH!",
+     "on": "rosa",
+     "t": [
+      0.5,
+      9
+     ],
+     "color": "#FFD60A"
+    }
+   ],
+   "id": 10
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Rosa extraña su *bigote*. Rafa odia la ensalada. Y Lola lo quiere *más*… cuando está callado.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "verliefd"
+   },
+   "sticker": "Día 4",
+   "id": 11
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Al quinto día, la voz de Pepe por fin *regresa*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "sticker": "Día 5",
+   "id": 12
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Ahora… lo sé *todo*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "sticker": "Día 5",
+   "twist": true,
+   "pause": 0.3,
+   "id": 13
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "¿Y tú? ¿Podrías vivir sin *hablar*?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "sluw",
+    "lola": "geschokt"
+   },
+   "id": 14
+  }
+ ]
+}
