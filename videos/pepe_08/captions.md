@@ -3,10 +3,11 @@
 ## YouTube Shorts
 Titel:
 ```
-¿Quién se comió el último tamal? 🫔🕵️ Lo Arreglo Yo #8 #shorts
+¿Quién se comió el último tamal? 🫔🕵️ #shorts #tamales
 ```
 Beschrijving:
 ```
+Lo Arreglo Yo #8 🔧
 Alguien se comió el último tamal. Cuatro sospechosos. Solo uno miente… 🫔🕵️
 
 ¿Quién crees que fue? Comenta antes del final 👇

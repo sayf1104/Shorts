@@ -3,10 +3,11 @@
 ## YouTube Shorts
 Titel:
 ```
-Pepe le pidió ayuda a la IA… ERROR 🤖💔 Lo Arreglo Yo #9 #shorts
+Le pidió ayuda a la IA… ERROR 🤖💔 #shorts #ia
 ```
 Beschrijving:
 ```
+Lo Arreglo Yo #9 🔧
 Pepe olvidó su aniversario y le pidió ayuda a la inteligencia artificial. 🤖
 La IA hizo exactamente lo que no debía. 💔
 

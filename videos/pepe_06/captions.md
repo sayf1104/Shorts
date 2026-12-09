@@ -3,10 +3,11 @@
 ## YouTube Shorts
 Titel:
 ```
-¿Y mi aguinaldo? 😭💸 Lo Arreglo Yo #6 #shorts
+¿Y mi aguinaldo? 😭💸 #shorts #aguinaldo
 ```
 Beschrijving:
 ```
+Lo Arreglo Yo #6 🔧
 Pepe escondió su aguinaldo donde NADIE iba a buscar… 😏💸
 La lata de costura. ¿Qué podía salir mal?
 

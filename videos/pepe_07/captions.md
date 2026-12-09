@@ -3,10 +3,11 @@
 ## YouTube Shorts
 Titel:
 ```
-Este regalo lleva 5 AÑOS sin abrirse 🎁😳 Lo Arreglo Yo #7 #shorts
+Este regalo lleva 5 AÑOS sin abrirse 🎁😳 #shorts #intercambio
 ```
 Beschrijving:
 ```
+Lo Arreglo Yo #7 🔧
 Este regalo lleva 5 años pasando de mano en mano en cada intercambio… 🎁
 Hasta que Pepe por fin lo abrió. 😳
 
