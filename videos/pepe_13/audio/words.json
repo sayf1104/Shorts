@@ -1,0 +1,667 @@
+{
+  "1": {
+    "heard": "Imagina que todos pueden oír lo que piensas.",
+    "words": [
+      {
+        "word": "Imagina",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "que",
+        "start": 0.48,
+        "end": 0.62
+      },
+      {
+        "word": "todos",
+        "start": 0.62,
+        "end": 0.92
+      },
+      {
+        "word": "pueden",
+        "start": 0.92,
+        "end": 1.36
+      },
+      {
+        "word": "oír",
+        "start": 1.36,
+        "end": 1.7
+      },
+      {
+        "word": "lo",
+        "start": 1.7,
+        "end": 1.84
+      },
+      {
+        "word": "que",
+        "start": 1.84,
+        "end": 1.96
+      },
+      {
+        "word": "*piensas*.",
+        "start": 1.96,
+        "end": 2.42
+      }
+    ]
+  },
+  "2": {
+    "heard": "Todo, hasta lo peor, y Pepe piensa mucho.",
+    "words": [
+      {
+        "word": "Todo.",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "Hasta",
+        "start": 0.54,
+        "end": 0.76
+      },
+      {
+        "word": "lo",
+        "start": 0.76,
+        "end": 0.94
+      },
+      {
+        "word": "*peor*.",
+        "start": 0.94,
+        "end": 1.36
+      },
+      {
+        "word": "Y",
+        "start": 1.54,
+        "end": 1.66
+      },
+      {
+        "word": "Pepe",
+        "start": 1.66,
+        "end": 1.92
+      },
+      {
+        "word": "piensa…",
+        "start": 1.92,
+        "end": 2.28
+      },
+      {
+        "word": "*mucho*.",
+        "start": 2.28,
+        "end": 2.56
+      }
+    ]
+  },
+  "3": {
+    "heard": "El primer dida, Lola le cocina a Pepe, el sonríle pero piensa, otra vez sopa.",
+    "words": [
+      {
+        "word": "El",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "primer",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "día,",
+        "start": 0.38,
+        "end": 0.86
+      },
+      {
+        "word": "Lola",
+        "start": 1.08,
+        "end": 1.38
+      },
+      {
+        "word": "le",
+        "start": 1.38,
+        "end": 1.56
+      },
+      {
+        "word": "cocina",
+        "start": 1.56,
+        "end": 2.02
+      },
+      {
+        "word": "a",
+        "start": 2.02,
+        "end": 2.18
+      },
+      {
+        "word": "Pepe.",
+        "start": 2.18,
+        "end": 2.48
+      },
+      {
+        "word": "Él",
+        "start": 2.74,
+        "end": 2.895
+      },
+      {
+        "word": "sonríe…",
+        "start": 2.895,
+        "end": 3.36
+      },
+      {
+        "word": "pero",
+        "start": 3.36,
+        "end": 3.54
+      },
+      {
+        "word": "piensa:",
+        "start": 3.54,
+        "end": 4.04
+      },
+      {
+        "word": "“¿Otra",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "word": "vez",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "word": "*sopa*?”",
+        "start": 4.8,
+        "end": 5.18
+      }
+    ]
+  },
+  "4": {
+    "heard": "Lola lo escuchó y le quitó el plato.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "lo",
+        "start": 0.18,
+        "end": 0.34
+      },
+      {
+        "word": "*escuchó*.",
+        "start": 0.34,
+        "end": 0.86
+      },
+      {
+        "word": "Y",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "word": "le",
+        "start": 1.12,
+        "end": 1.24
+      },
+      {
+        "word": "quitó",
+        "start": 1.24,
+        "end": 1.6
+      },
+      {
+        "word": "el",
+        "start": 1.6,
+        "end": 1.72
+      },
+      {
+        "word": "*plato*.",
+        "start": 1.72,
+        "end": 2.12
+      }
+    ]
+  },
+  "5": {
+    "heard": "Al segundo día, Rafa estrena peinado, Pepe dice, te ves guapo, pero piensa, parece un trapeador.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "segundo",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "día,",
+        "start": 0.4,
+        "end": 0.76
+      },
+      {
+        "word": "Rafa",
+        "start": 1.04,
+        "end": 1.42
+      },
+      {
+        "word": "estrena",
+        "start": 1.42,
+        "end": 1.88
+      },
+      {
+        "word": "*peinado*.",
+        "start": 1.88,
+        "end": 2.36
+      },
+      {
+        "word": "Pepe",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "word": "dice:",
+        "start": 2.88,
+        "end": 3.18
+      },
+      {
+        "word": "“Te",
+        "start": 3.6,
+        "end": 3.72
+      },
+      {
+        "word": "ves",
+        "start": 3.72,
+        "end": 3.92
+      },
+      {
+        "word": "guapo.”",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "word": "Pero",
+        "start": 4.62,
+        "end": 4.8
+      },
+      {
+        "word": "piensa:",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "word": "“Parece",
+        "start": 5.7,
+        "end": 6.02
+      },
+      {
+        "word": "un",
+        "start": 6.02,
+        "end": 6.28
+      },
+      {
+        "word": "*trapeador*.”",
+        "start": 6.28,
+        "end": 6.74
+      }
+    ]
+  },
+  "6": {
+    "heard": "Rosa Rafa se va llorando.",
+    "words": [
+      {
+        "word": "Rafa",
+        "start": 0.1,
+        "end": 0.34
+      },
+      {
+        "word": "se",
+        "start": 0.34,
+        "end": 0.52
+      },
+      {
+        "word": "va",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "word": "*llorando*.",
+        "start": 0.66,
+        "end": 1.1
+      }
+    ]
+  },
+  "7": {
+    "heard": "Al tercer Dina, Pasa Rosa y Pepe Piensa, que bonita.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tercer",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "word": "día,",
+        "start": 0.3,
+        "end": 0.8
+      },
+      {
+        "word": "pasa",
+        "start": 1.14,
+        "end": 1.36
+      },
+      {
+        "word": "Rosa.",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "word": "Y",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "word": "Pepe",
+        "start": 2.16,
+        "end": 2.46
+      },
+      {
+        "word": "piensa:",
+        "start": 2.46,
+        "end": 2.88
+      },
+      {
+        "word": "“Qué",
+        "start": 3.3,
+        "end": 3.42
+      },
+      {
+        "word": "*bonita*.”",
+        "start": 3.42,
+        "end": 3.82
+      }
+    ]
+  },
+  "8": {
+    "heard": "Pero Lola estaba justo detrás, Pepe corre, Lola corre más rápido.",
+    "words": [
+      {
+        "word": "Pero",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Lola",
+        "start": 0.12,
+        "end": 0.36
+      },
+      {
+        "word": "estaba",
+        "start": 0.36,
+        "end": 0.68
+      },
+      {
+        "word": "*justo*",
+        "start": 0.68,
+        "end": 1.02
+      },
+      {
+        "word": "detrás.",
+        "start": 1.02,
+        "end": 1.6
+      },
+      {
+        "word": "Pepe",
+        "start": 1.8,
+        "end": 2.1
+      },
+      {
+        "word": "corre.",
+        "start": 2.1,
+        "end": 2.4
+      },
+      {
+        "word": "Lola",
+        "start": 2.68,
+        "end": 2.98
+      },
+      {
+        "word": "corre",
+        "start": 2.98,
+        "end": 3.26
+      },
+      {
+        "word": "más",
+        "start": 3.26,
+        "end": 3.52
+      },
+      {
+        "word": "*rápido*.",
+        "start": 3.52,
+        "end": 3.9
+      }
+    ]
+  },
+  "9": {
+    "heard": "Al cuarto día, Lola ya no le habla, Pepe la mire y no puede evitarlo.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "cuarto",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "día,",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "word": "Lola",
+        "start": 1.06,
+        "end": 1.38
+      },
+      {
+        "word": "ya",
+        "start": 1.38,
+        "end": 1.6
+      },
+      {
+        "word": "no",
+        "start": 1.6,
+        "end": 1.82
+      },
+      {
+        "word": "le",
+        "start": 1.82,
+        "end": 1.96
+      },
+      {
+        "word": "habla.",
+        "start": 1.96,
+        "end": 2.3
+      },
+      {
+        "word": "Pepe",
+        "start": 2.56,
+        "end": 2.84
+      },
+      {
+        "word": "la",
+        "start": 2.84,
+        "end": 2.96
+      },
+      {
+        "word": "mira…",
+        "start": 2.96,
+        "end": 3.22
+      },
+      {
+        "word": "y",
+        "start": 3.22,
+        "end": 3.34
+      },
+      {
+        "word": "no",
+        "start": 3.34,
+        "end": 3.46
+      },
+      {
+        "word": "puede",
+        "start": 3.46,
+        "end": 3.8
+      },
+      {
+        "word": "*evitarlo*.",
+        "start": 3.8,
+        "end": 4.42
+      }
+    ]
+  },
+  "10": {
+    "heard": "Piensa, Lola, es lo mejor que me ha pasado.",
+    "words": [
+      {
+        "word": "Piensa:",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "word": "“Lola",
+        "start": 0.74,
+        "end": 1.1
+      },
+      {
+        "word": "es",
+        "start": 1.38,
+        "end": 1.54
+      },
+      {
+        "word": "lo",
+        "start": 1.54,
+        "end": 1.74
+      },
+      {
+        "word": "*mejor*",
+        "start": 1.74,
+        "end": 2.02
+      },
+      {
+        "word": "que",
+        "start": 2.02,
+        "end": 2.24
+      },
+      {
+        "word": "me",
+        "start": 2.24,
+        "end": 2.36
+      },
+      {
+        "word": "ha",
+        "start": 2.36,
+        "end": 2.48
+      },
+      {
+        "word": "pasado.”",
+        "start": 2.48,
+        "end": 2.78
+      }
+    ]
+  },
+  "11": {
+    "heard": "Lola lo escuchó, y de esta vez le hizo tamales.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "lo",
+        "start": 0.2,
+        "end": 0.34
+      },
+      {
+        "word": "escuchó.",
+        "start": 0.34,
+        "end": 0.88
+      },
+      {
+        "word": "Y",
+        "start": 1.02,
+        "end": 1.18
+      },
+      {
+        "word": "esta",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "word": "vez…",
+        "start": 1.44,
+        "end": 1.72
+      },
+      {
+        "word": "le",
+        "start": 1.72,
+        "end": 1.9
+      },
+      {
+        "word": "hizo",
+        "start": 1.9,
+        "end": 2.24
+      },
+      {
+        "word": "*tamales*.",
+        "start": 2.24,
+        "end": 2.72
+      }
+    ]
+  },
+  "12": {
+    "heard": "¿Y tú qué pensamiento te daría más vergüenza?",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tú?",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "¿Qué",
+        "start": 0.24,
+        "end": 0.6
+      },
+      {
+        "word": "pensamiento",
+        "start": 0.6,
+        "end": 1.26
+      },
+      {
+        "word": "te",
+        "start": 1.26,
+        "end": 1.48
+      },
+      {
+        "word": "daría",
+        "start": 1.48,
+        "end": 1.8
+      },
+      {
+        "word": "más",
+        "start": 1.8,
+        "end": 2.08
+      },
+      {
+        "word": "*vergüenza*?",
+        "start": 2.08,
+        "end": 2.68
+      }
+    ]
+  }
+}

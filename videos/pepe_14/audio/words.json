@@ -1,0 +1,647 @@
+{
+  "1": {
+    "heard": "Imagina que todo lo que toca se vuelve tamal.",
+    "words": [
+      {
+        "word": "Imagina",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "word": "que",
+        "start": 0.52,
+        "end": 0.84
+      },
+      {
+        "word": "todo",
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "word": "lo",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "word": "que",
+        "start": 1.36,
+        "end": 1.5
+      },
+      {
+        "word": "*tocas*…",
+        "start": 1.5,
+        "end": 1.78
+      },
+      {
+        "word": "se",
+        "start": 1.78,
+        "end": 2.0
+      },
+      {
+        "word": "vuelve",
+        "start": 2.0,
+        "end": 2.4
+      },
+      {
+        "word": "*tamal*.",
+        "start": 2.4,
+        "end": 2.8
+      }
+    ]
+  },
+  "2": {
+    "heard": "El primer día, comida gratis, la taza, el plato, la almohada todo tan mal, Pepe come tan mal es todo del día.",
+    "words": [
+      {
+        "word": "El",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "primer",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "día,",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "word": "¡comida",
+        "start": 1.2,
+        "end": 1.48
+      },
+      {
+        "word": "*gratis*!",
+        "start": 1.48,
+        "end": 2.18
+      },
+      {
+        "word": "La",
+        "start": 2.34,
+        "end": 2.48
+      },
+      {
+        "word": "taza,",
+        "start": 2.48,
+        "end": 2.82
+      },
+      {
+        "word": "el",
+        "start": 3.22,
+        "end": 3.34
+      },
+      {
+        "word": "plato,",
+        "start": 3.34,
+        "end": 3.78
+      },
+      {
+        "word": "la",
+        "start": 4.16,
+        "end": 4.28
+      },
+      {
+        "word": "almohada…",
+        "start": 4.28,
+        "end": 4.74
+      },
+      {
+        "word": "todo",
+        "start": 4.74,
+        "end": 4.98
+      },
+      {
+        "word": "tamal.",
+        "start": 4.98,
+        "end": 5.56
+      },
+      {
+        "word": "Pepe",
+        "start": 5.8,
+        "end": 6.06
+      },
+      {
+        "word": "come",
+        "start": 6.06,
+        "end": 6.32
+      },
+      {
+        "word": "tamales",
+        "start": 6.32,
+        "end": 7.02
+      },
+      {
+        "word": "todo",
+        "start": 7.02,
+        "end": 7.22
+      },
+      {
+        "word": "el",
+        "start": 7.22,
+        "end": 7.48
+      },
+      {
+        "word": "*día*.",
+        "start": 7.48,
+        "end": 7.72
+      }
+    ]
+  },
+  "3": {
+    "heard": "Al segundo Dibla, Pepe agarra su celular Tamal.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "segundo",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "word": "día,",
+        "start": 0.44,
+        "end": 0.94
+      },
+      {
+        "word": "Pepe",
+        "start": 1.22,
+        "end": 1.56
+      },
+      {
+        "word": "agarra",
+        "start": 1.56,
+        "end": 1.92
+      },
+      {
+        "word": "su",
+        "start": 1.92,
+        "end": 2.06
+      },
+      {
+        "word": "*celular*…",
+        "start": 2.06,
+        "end": 2.42
+      },
+      {
+        "word": "*¡Tamal!*",
+        "start": 2.42,
+        "end": 2.92
+      }
+    ]
+  },
+  "4": {
+    "heard": "su control remoto tamal",
+    "words": [
+      {
+        "word": "Su",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "control",
+        "start": 0.12,
+        "end": 0.46
+      },
+      {
+        "word": "*remoto*…",
+        "start": 0.46,
+        "end": 0.92
+      },
+      {
+        "word": "*¡Tamal!*",
+        "start": 0.92,
+        "end": 1.38
+      }
+    ]
+  },
+  "5": {
+    "heard": "Las llaves está mal, ya no puede ver la tele, ni salir de casa, ni llamar a nadie.",
+    "words": [
+      {
+        "word": "Las",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "llaves…",
+        "start": 0.18,
+        "end": 0.5
+      },
+      {
+        "word": "tamal.",
+        "start": 0.5,
+        "end": 1.0
+      },
+      {
+        "word": "Ya",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "word": "no",
+        "start": 1.44,
+        "end": 1.64
+      },
+      {
+        "word": "puede",
+        "start": 1.64,
+        "end": 1.9
+      },
+      {
+        "word": "ver",
+        "start": 1.9,
+        "end": 2.22
+      },
+      {
+        "word": "la",
+        "start": 2.22,
+        "end": 2.38
+      },
+      {
+        "word": "tele.",
+        "start": 2.38,
+        "end": 2.66
+      },
+      {
+        "word": "Ni",
+        "start": 3.04,
+        "end": 3.16
+      },
+      {
+        "word": "salir",
+        "start": 3.16,
+        "end": 3.42
+      },
+      {
+        "word": "de",
+        "start": 3.42,
+        "end": 3.68
+      },
+      {
+        "word": "casa.",
+        "start": 3.68,
+        "end": 3.96
+      },
+      {
+        "word": "Ni",
+        "start": 4.32,
+        "end": 4.5
+      },
+      {
+        "word": "llamar",
+        "start": 4.5,
+        "end": 4.96
+      },
+      {
+        "word": "a",
+        "start": 4.96,
+        "end": 5.18
+      },
+      {
+        "word": "*nadie*.",
+        "start": 5.18,
+        "end": 5.48
+      }
+    ]
+  },
+  "6": {
+    "heard": "al tercer día. Lola le pide un abrazo.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tercer",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.72
+      },
+      {
+        "word": "Lola",
+        "start": 1.08,
+        "end": 1.46
+      },
+      {
+        "word": "le",
+        "start": 1.46,
+        "end": 1.62
+      },
+      {
+        "word": "pide",
+        "start": 1.62,
+        "end": 1.9
+      },
+      {
+        "word": "un",
+        "start": 1.9,
+        "end": 2.1
+      },
+      {
+        "word": "*abrazo*.",
+        "start": 2.1,
+        "end": 2.62
+      }
+    ]
+  },
+  "7": {
+    "heard": "Pero Pepe tiene miedo y si Lola se vuelve tamal.",
+    "words": [
+      {
+        "word": "Pero",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "Pepe",
+        "start": 0.16,
+        "end": 0.42
+      },
+      {
+        "word": "tiene",
+        "start": 0.42,
+        "end": 0.74
+      },
+      {
+        "word": "*miedo*.",
+        "start": 0.74,
+        "end": 1.22
+      },
+      {
+        "word": "¿Y",
+        "start": 1.22,
+        "end": 1.6
+      },
+      {
+        "word": "si",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "word": "Lola",
+        "start": 1.76,
+        "end": 1.96
+      },
+      {
+        "word": "se",
+        "start": 1.96,
+        "end": 2.16
+      },
+      {
+        "word": "vuelve…",
+        "start": 2.16,
+        "end": 2.5
+      },
+      {
+        "word": "*tamal*?",
+        "start": 2.5,
+        "end": 2.9
+      }
+    ]
+  },
+  "8": {
+    "heard": "Lola se va triste, Pepe llora y se queda solo con mil tamales calientitos.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "se",
+        "start": 0.24,
+        "end": 0.46
+      },
+      {
+        "word": "va",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "word": "triste.",
+        "start": 0.62,
+        "end": 1.0
+      },
+      {
+        "word": "Pepe",
+        "start": 1.3,
+        "end": 1.56
+      },
+      {
+        "word": "llora.",
+        "start": 1.56,
+        "end": 1.94
+      },
+      {
+        "word": "Y",
+        "start": 1.94,
+        "end": 2.26
+      },
+      {
+        "word": "se",
+        "start": 2.26,
+        "end": 2.4
+      },
+      {
+        "word": "queda",
+        "start": 2.4,
+        "end": 2.68
+      },
+      {
+        "word": "solo…",
+        "start": 2.68,
+        "end": 3.0
+      },
+      {
+        "word": "con",
+        "start": 3.0,
+        "end": 3.24
+      },
+      {
+        "word": "mil",
+        "start": 3.24,
+        "end": 3.44
+      },
+      {
+        "word": "tamales",
+        "start": 3.44,
+        "end": 3.98
+      },
+      {
+        "word": "*calientitos*.",
+        "start": 3.98,
+        "end": 4.72
+      }
+    ]
+  },
+  "9": {
+    "heard": "Al cuarto día, alguien toca la puerta, Pepe abre con el codo para no tocar nada.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "cuarto",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.74
+      },
+      {
+        "word": "alguien",
+        "start": 1.08,
+        "end": 1.4
+      },
+      {
+        "word": "toca",
+        "start": 1.4,
+        "end": 1.72
+      },
+      {
+        "word": "la",
+        "start": 1.72,
+        "end": 1.9
+      },
+      {
+        "word": "*puerta*.",
+        "start": 1.9,
+        "end": 2.24
+      },
+      {
+        "word": "Pepe",
+        "start": 2.66,
+        "end": 3.02
+      },
+      {
+        "word": "abre",
+        "start": 3.02,
+        "end": 3.36
+      },
+      {
+        "word": "con",
+        "start": 3.36,
+        "end": 3.62
+      },
+      {
+        "word": "el",
+        "start": 3.62,
+        "end": 3.76
+      },
+      {
+        "word": "codo…",
+        "start": 3.76,
+        "end": 4.06
+      },
+      {
+        "word": "para",
+        "start": 4.06,
+        "end": 4.24
+      },
+      {
+        "word": "no",
+        "start": 4.24,
+        "end": 4.46
+      },
+      {
+        "word": "tocar",
+        "start": 4.46,
+        "end": 4.68
+      },
+      {
+        "word": "*nada*.",
+        "start": 4.68,
+        "end": 5.06
+      }
+    ]
+  },
+  "10": {
+    "heard": "es Tamalini Tamalón y viene por su poder.",
+    "words": [
+      {
+        "word": "Es",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "*Tamalini",
+        "start": 0.2,
+        "end": 0.66
+      },
+      {
+        "word": "Tamalón*.",
+        "start": 0.66,
+        "end": 1.26
+      },
+      {
+        "word": "Y",
+        "start": 1.26,
+        "end": 1.56
+      },
+      {
+        "word": "viene",
+        "start": 1.56,
+        "end": 1.78
+      },
+      {
+        "word": "por",
+        "start": 1.78,
+        "end": 1.96
+      },
+      {
+        "word": "su",
+        "start": 1.96,
+        "end": 2.14
+      },
+      {
+        "word": "*poder*.",
+        "start": 2.14,
+        "end": 2.34
+      }
+    ]
+  },
+  "11": {
+    "heard": "y tú aceptarías este poder.",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tú?",
+        "start": 0.12,
+        "end": 0.26
+      },
+      {
+        "word": "¿Aceptarías",
+        "start": 0.26,
+        "end": 1.22
+      },
+      {
+        "word": "este",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "word": "*poder*?",
+        "start": 1.5,
+        "end": 1.76
+      }
+    ]
+  }
+}

@@ -1,0 +1,732 @@
+{
+  "1": {
+    "heard": "Imagina que el dinero crece en los árboles.",
+    "words": [
+      {
+        "word": "Imagina",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "que",
+        "start": 0.56,
+        "end": 0.86
+      },
+      {
+        "word": "el",
+        "start": 0.86,
+        "end": 0.98
+      },
+      {
+        "word": "dinero",
+        "start": 0.98,
+        "end": 1.28
+      },
+      {
+        "word": "crece",
+        "start": 1.28,
+        "end": 1.8
+      },
+      {
+        "word": "en",
+        "start": 1.8,
+        "end": 2.04
+      },
+      {
+        "word": "los",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "word": "*árboles*.",
+        "start": 2.16,
+        "end": 2.66
+      }
+    ]
+  },
+  "2": {
+    "heard": "billetes, por todos lados.",
+    "words": [
+      {
+        "word": "Billetes.",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "Por",
+        "start": 0.72,
+        "end": 0.86
+      },
+      {
+        "word": "todos",
+        "start": 0.86,
+        "end": 1.1
+      },
+      {
+        "word": "*lados*.",
+        "start": 1.1,
+        "end": 1.46
+      }
+    ]
+  },
+  "3": {
+    "heard": "El primer día, Pepe junta un millón, es el hombre más rico del pueblo, se compra un sombrero, un coche y mil tamales.",
+    "words": [
+      {
+        "word": "El",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "primer",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.68
+      },
+      {
+        "word": "Pepe",
+        "start": 1.08,
+        "end": 1.44
+      },
+      {
+        "word": "junta",
+        "start": 1.44,
+        "end": 1.88
+      },
+      {
+        "word": "un",
+        "start": 1.88,
+        "end": 2.16
+      },
+      {
+        "word": "*millón*.",
+        "start": 2.16,
+        "end": 2.7
+      },
+      {
+        "word": "Es",
+        "start": 2.94,
+        "end": 3.1
+      },
+      {
+        "word": "el",
+        "start": 3.1,
+        "end": 3.22
+      },
+      {
+        "word": "hombre",
+        "start": 3.22,
+        "end": 3.42
+      },
+      {
+        "word": "más",
+        "start": 3.42,
+        "end": 3.66
+      },
+      {
+        "word": "*rico*",
+        "start": 3.66,
+        "end": 4.0
+      },
+      {
+        "word": "del",
+        "start": 4.0,
+        "end": 4.2
+      },
+      {
+        "word": "pueblo.",
+        "start": 4.2,
+        "end": 4.62
+      },
+      {
+        "word": "Se",
+        "start": 4.96,
+        "end": 5.08
+      },
+      {
+        "word": "compra",
+        "start": 5.08,
+        "end": 5.42
+      },
+      {
+        "word": "un",
+        "start": 5.42,
+        "end": 5.82
+      },
+      {
+        "word": "sombrero,",
+        "start": 5.82,
+        "end": 6.44
+      },
+      {
+        "word": "un",
+        "start": 6.86,
+        "end": 6.98
+      },
+      {
+        "word": "coche…",
+        "start": 6.98,
+        "end": 7.32
+      },
+      {
+        "word": "y",
+        "start": 7.32,
+        "end": 7.44
+      },
+      {
+        "word": "mil",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "word": "tamales.",
+        "start": 7.6,
+        "end": 8.06
+      }
+    ]
+  },
+  "4": {
+    "heard": "al segundo día. Todos hacen lo mismo, Rosa se compra un castillo, Rafa se compra dos.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "segundo",
+        "start": 0.14,
+        "end": 0.4
+      },
+      {
+        "word": "día,",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "word": "todos",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "word": "hacen",
+        "start": 1.5,
+        "end": 1.94
+      },
+      {
+        "word": "lo",
+        "start": 1.94,
+        "end": 2.12
+      },
+      {
+        "word": "*mismo*.",
+        "start": 2.12,
+        "end": 2.42
+      },
+      {
+        "word": "Rosa",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "word": "se",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "word": "compra",
+        "start": 3.2,
+        "end": 3.5
+      },
+      {
+        "word": "un",
+        "start": 3.5,
+        "end": 3.68
+      },
+      {
+        "word": "castillo.",
+        "start": 3.68,
+        "end": 4.26
+      },
+      {
+        "word": "Rafa",
+        "start": 4.5,
+        "end": 4.8
+      },
+      {
+        "word": "se",
+        "start": 4.8,
+        "end": 5.02
+      },
+      {
+        "word": "compra",
+        "start": 5.02,
+        "end": 5.32
+      },
+      {
+        "word": "*dos*.",
+        "start": 5.32,
+        "end": 5.56
+      }
+    ]
+  },
+  "5": {
+    "heard": "y un tamal ahora cuesta un millón.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "un",
+        "start": 0.12,
+        "end": 0.26
+      },
+      {
+        "word": "tamal",
+        "start": 0.26,
+        "end": 0.7
+      },
+      {
+        "word": "ahora",
+        "start": 0.7,
+        "end": 0.92
+      },
+      {
+        "word": "cuesta…",
+        "start": 0.92,
+        "end": 1.44
+      },
+      {
+        "word": "un",
+        "start": 1.44,
+        "end": 1.58
+      },
+      {
+        "word": "*millón*.",
+        "start": 1.58,
+        "end": 2.02
+      }
+    ]
+  },
+  "6": {
+    "heard": "Al tercer dida, el dinero ya no vale nada, vuela por la calle como basura, lo gustan para envolver tamales.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tercer",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "word": "día,",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "word": "el",
+        "start": 1.26,
+        "end": 1.44
+      },
+      {
+        "word": "dinero",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "word": "ya",
+        "start": 1.76,
+        "end": 2.02
+      },
+      {
+        "word": "no",
+        "start": 2.02,
+        "end": 2.22
+      },
+      {
+        "word": "vale",
+        "start": 2.22,
+        "end": 2.46
+      },
+      {
+        "word": "*nada*.",
+        "start": 2.46,
+        "end": 2.84
+      },
+      {
+        "word": "Vuela",
+        "start": 3.18,
+        "end": 3.5
+      },
+      {
+        "word": "por",
+        "start": 3.5,
+        "end": 3.72
+      },
+      {
+        "word": "la",
+        "start": 3.72,
+        "end": 3.86
+      },
+      {
+        "word": "calle",
+        "start": 3.86,
+        "end": 4.16
+      },
+      {
+        "word": "como",
+        "start": 4.16,
+        "end": 4.44
+      },
+      {
+        "word": "*basura*.",
+        "start": 4.44,
+        "end": 4.98
+      },
+      {
+        "word": "Lo",
+        "start": 5.28,
+        "end": 5.4
+      },
+      {
+        "word": "usan",
+        "start": 5.4,
+        "end": 5.72
+      },
+      {
+        "word": "para",
+        "start": 5.72,
+        "end": 5.94
+      },
+      {
+        "word": "envolver",
+        "start": 5.94,
+        "end": 6.4
+      },
+      {
+        "word": "tamales.",
+        "start": 6.4,
+        "end": 6.86
+      }
+    ]
+  },
+  "7": {
+    "heard": "Pepe no puede comprar ni un chicle.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "no",
+        "start": 0.18,
+        "end": 0.34
+      },
+      {
+        "word": "puede",
+        "start": 0.34,
+        "end": 0.62
+      },
+      {
+        "word": "comprar",
+        "start": 0.62,
+        "end": 1.02
+      },
+      {
+        "word": "ni",
+        "start": 1.02,
+        "end": 1.34
+      },
+      {
+        "word": "un",
+        "start": 1.34,
+        "end": 1.7
+      },
+      {
+        "word": "*chicle*.",
+        "start": 1.7,
+        "end": 2.12
+      }
+    ]
+  },
+  "8": {
+    "heard": "pero al cuarto dida, Lola tiene una canasta llena de hojas, las guardó por años, todos se reíran de ella.",
+    "words": [
+      {
+        "word": "Pero",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "al",
+        "start": 0.14,
+        "end": 0.28
+      },
+      {
+        "word": "cuarto",
+        "start": 0.28,
+        "end": 0.54
+      },
+      {
+        "word": "día,",
+        "start": 0.54,
+        "end": 1.0
+      },
+      {
+        "word": "Lola",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "word": "tiene",
+        "start": 1.5,
+        "end": 1.82
+      },
+      {
+        "word": "una",
+        "start": 1.82,
+        "end": 2.08
+      },
+      {
+        "word": "*canasta*.",
+        "start": 2.08,
+        "end": 2.62
+      },
+      {
+        "word": "Llena",
+        "start": 2.62,
+        "end": 3.26
+      },
+      {
+        "word": "de",
+        "start": 3.26,
+        "end": 3.4
+      },
+      {
+        "word": "*hojas*.",
+        "start": 3.4,
+        "end": 3.76
+      },
+      {
+        "word": "Las",
+        "start": 3.98,
+        "end": 4.12
+      },
+      {
+        "word": "guardó",
+        "start": 4.12,
+        "end": 4.54
+      },
+      {
+        "word": "por",
+        "start": 4.54,
+        "end": 4.72
+      },
+      {
+        "word": "años.",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "word": "Todos",
+        "start": 5.36,
+        "end": 5.58
+      },
+      {
+        "word": "se",
+        "start": 5.58,
+        "end": 5.88
+      },
+      {
+        "word": "reían",
+        "start": 5.88,
+        "end": 6.24
+      },
+      {
+        "word": "de",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "word": "ella.",
+        "start": 6.4,
+        "end": 6.66
+      }
+    ]
+  },
+  "9": {
+    "heard": "Y ahora las hojas son lo más caro del mundo.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "ahora",
+        "start": 0.12,
+        "end": 0.28
+      },
+      {
+        "word": "las",
+        "start": 0.28,
+        "end": 0.56
+      },
+      {
+        "word": "hojas",
+        "start": 0.56,
+        "end": 0.98
+      },
+      {
+        "word": "son",
+        "start": 0.98,
+        "end": 1.24
+      },
+      {
+        "word": "lo",
+        "start": 1.24,
+        "end": 1.38
+      },
+      {
+        "word": "más",
+        "start": 1.38,
+        "end": 1.6
+      },
+      {
+        "word": "*caro*",
+        "start": 1.6,
+        "end": 2.02
+      },
+      {
+        "word": "del",
+        "start": 2.02,
+        "end": 2.14
+      },
+      {
+        "word": "mundo.",
+        "start": 2.14,
+        "end": 2.38
+      }
+    ]
+  },
+  "10": {
+    "heard": "Lola es millonaria y Pepe le debe un tamal.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "es",
+        "start": 0.28,
+        "end": 0.5
+      },
+      {
+        "word": "*millonaria*.",
+        "start": 0.5,
+        "end": 1.16
+      },
+      {
+        "word": "Y",
+        "start": 1.16,
+        "end": 1.52
+      },
+      {
+        "word": "Pepe…",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "word": "le",
+        "start": 1.76,
+        "end": 1.88
+      },
+      {
+        "word": "debe",
+        "start": 1.88,
+        "end": 2.14
+      },
+      {
+        "word": "un",
+        "start": 2.14,
+        "end": 2.72
+      },
+      {
+        "word": "*tamal*.",
+        "start": 2.72,
+        "end": 3.22
+      }
+    ]
+  },
+  "11": {
+    "heard": "¿Y tú, qué harías si el dinero creciera en los árboles?",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tú?",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "¿Qué",
+        "start": 0.5,
+        "end": 0.62
+      },
+      {
+        "word": "harías",
+        "start": 0.62,
+        "end": 1.04
+      },
+      {
+        "word": "si",
+        "start": 1.04,
+        "end": 1.22
+      },
+      {
+        "word": "el",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "word": "dinero",
+        "start": 1.34,
+        "end": 1.62
+      },
+      {
+        "word": "creciera",
+        "start": 1.62,
+        "end": 2.2
+      },
+      {
+        "word": "en",
+        "start": 2.2,
+        "end": 2.32
+      },
+      {
+        "word": "los",
+        "start": 2.32,
+        "end": 2.44
+      },
+      {
+        "word": "*árboles*?",
+        "start": 2.44,
+        "end": 2.86
+      }
+    ]
+  }
+}

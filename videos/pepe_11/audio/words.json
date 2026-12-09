@@ -1,0 +1,787 @@
+{
+  "1": {
+    "heard": "Imagina que mañana despierta si no puedes hablar.",
+    "words": [
+      {
+        "word": "Imagina",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "que",
+        "start": 0.5,
+        "end": 0.62
+      },
+      {
+        "word": "mañana",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "word": "despiertas…",
+        "start": 0.96,
+        "end": 1.705
+      },
+      {
+        "word": "y",
+        "start": 1.705,
+        "end": 1.825
+      },
+      {
+        "word": "no",
+        "start": 1.825,
+        "end": 1.945
+      },
+      {
+        "word": "puedes",
+        "start": 1.945,
+        "end": 2.2
+      },
+      {
+        "word": "*hablar*.",
+        "start": 2.2,
+        "end": 2.52
+      }
+    ]
+  },
+  "2": {
+    "heard": "Ni una palabra, ni un sonido, nada.",
+    "words": [
+      {
+        "word": "Ni",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "una",
+        "start": 0.22,
+        "end": 0.58
+      },
+      {
+        "word": "palabra.",
+        "start": 0.58,
+        "end": 1.1
+      },
+      {
+        "word": "Ni",
+        "start": 1.48,
+        "end": 1.64
+      },
+      {
+        "word": "un",
+        "start": 1.64,
+        "end": 1.8
+      },
+      {
+        "word": "*sonido*.",
+        "start": 1.8,
+        "end": 2.3
+      },
+      {
+        "word": "Nada.",
+        "start": 2.54,
+        "end": 2.78
+      }
+    ]
+  },
+  "3": {
+    "heard": "El primer día, Pepe quiere pedir unos tamales, pero solo puede hacer señas.",
+    "words": [
+      {
+        "word": "El",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "primer",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "día,",
+        "start": 0.38,
+        "end": 0.68
+      },
+      {
+        "word": "Pepe",
+        "start": 1.12,
+        "end": 1.46
+      },
+      {
+        "word": "quiere",
+        "start": 1.46,
+        "end": 1.72
+      },
+      {
+        "word": "pedir",
+        "start": 1.72,
+        "end": 2.08
+      },
+      {
+        "word": "unos",
+        "start": 2.08,
+        "end": 2.42
+      },
+      {
+        "word": "*tamales*.",
+        "start": 2.42,
+        "end": 3.02
+      },
+      {
+        "word": "Pero",
+        "start": 3.32,
+        "end": 3.44
+      },
+      {
+        "word": "solo",
+        "start": 3.44,
+        "end": 3.72
+      },
+      {
+        "word": "puede",
+        "start": 3.72,
+        "end": 4.08
+      },
+      {
+        "word": "hacer",
+        "start": 4.08,
+        "end": 4.34
+      },
+      {
+        "word": "*señas*.",
+        "start": 4.34,
+        "end": 4.94
+      }
+    ]
+  },
+  "4": {
+    "heard": "y le dan una ensalada.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "le",
+        "start": 0.11,
+        "end": 0.23
+      },
+      {
+        "word": "dan…",
+        "start": 0.23,
+        "end": 0.35
+      },
+      {
+        "word": "una",
+        "start": 0.35,
+        "end": 0.52
+      },
+      {
+        "word": "*ensalada*.",
+        "start": 0.52,
+        "end": 1.1
+      }
+    ]
+  },
+  "5": {
+    "heard": "y Rafa, que solo come ensalada, se lleva a sus tamales.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Rafa,",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "word": "que",
+        "start": 0.74,
+        "end": 0.9
+      },
+      {
+        "word": "solo",
+        "start": 0.9,
+        "end": 1.18
+      },
+      {
+        "word": "come",
+        "start": 1.18,
+        "end": 1.5
+      },
+      {
+        "word": "ensalada…",
+        "start": 1.5,
+        "end": 2.04
+      },
+      {
+        "word": "se",
+        "start": 2.1,
+        "end": 2.22
+      },
+      {
+        "word": "lleva",
+        "start": 2.22,
+        "end": 2.46
+      },
+      {
+        "word": "sus",
+        "start": 2.58,
+        "end": 2.7
+      },
+      {
+        "word": "*tamales*.",
+        "start": 2.7,
+        "end": 3.12
+      }
+    ]
+  },
+  "6": {
+    "heard": "Al segundo dira, Lola le cuenta todo su dira, y Pepe no contesta.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "segundo",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "día,",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "word": "Lola",
+        "start": 1.1,
+        "end": 1.4
+      },
+      {
+        "word": "le",
+        "start": 1.4,
+        "end": 1.58
+      },
+      {
+        "word": "cuenta",
+        "start": 1.58,
+        "end": 1.86
+      },
+      {
+        "word": "todo",
+        "start": 1.86,
+        "end": 2.16
+      },
+      {
+        "word": "su",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "word": "día.",
+        "start": 2.4,
+        "end": 2.78
+      },
+      {
+        "word": "Y",
+        "start": 3.04,
+        "end": 3.16
+      },
+      {
+        "word": "Pepe",
+        "start": 3.16,
+        "end": 3.38
+      },
+      {
+        "word": "no",
+        "start": 3.38,
+        "end": 3.56
+      },
+      {
+        "word": "*contesta*.",
+        "start": 3.56,
+        "end": 4.02
+      }
+    ]
+  },
+  "7": {
+    "heard": "Pepe intenta explicarle con mímica pero Lola entiende que quiere bailar.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "intenta",
+        "start": 0.24,
+        "end": 0.74
+      },
+      {
+        "word": "explicarle",
+        "start": 0.74,
+        "end": 1.4
+      },
+      {
+        "word": "con",
+        "start": 1.4,
+        "end": 1.58
+      },
+      {
+        "word": "*mímica*…",
+        "start": 1.58,
+        "end": 2.06
+      },
+      {
+        "word": "pero",
+        "start": 2.06,
+        "end": 2.28
+      },
+      {
+        "word": "Lola",
+        "start": 2.28,
+        "end": 2.58
+      },
+      {
+        "word": "entiende",
+        "start": 2.58,
+        "end": 3.04
+      },
+      {
+        "word": "que",
+        "start": 3.04,
+        "end": 3.22
+      },
+      {
+        "word": "quiere",
+        "start": 3.22,
+        "end": 3.48
+      },
+      {
+        "word": "*bailar*.",
+        "start": 3.48,
+        "end": 3.92
+      }
+    ]
+  },
+  "8": {
+    "heard": "Lola cree que la está ignorando, ahora ella tampoco le habla.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "cree",
+        "start": 0.22,
+        "end": 0.5
+      },
+      {
+        "word": "que",
+        "start": 0.5,
+        "end": 0.7
+      },
+      {
+        "word": "la",
+        "start": 0.7,
+        "end": 0.86
+      },
+      {
+        "word": "está",
+        "start": 0.86,
+        "end": 1.12
+      },
+      {
+        "word": "*ignorando*.",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "word": "Ahora",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "word": "ella",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "word": "tampoco",
+        "start": 2.8,
+        "end": 3.24
+      },
+      {
+        "word": "le",
+        "start": 3.24,
+        "end": 3.82
+      },
+      {
+        "word": "*habla*.",
+        "start": 3.82,
+        "end": 4.18
+      }
+    ]
+  },
+  "9": {
+    "heard": "Al tercer día, Rafa le habla a Rosa de Pepe, Pepe no se puede defender y Rafa gana.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "tercer",
+        "start": 0.14,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.7
+      },
+      {
+        "word": "Rafa",
+        "start": 1.16,
+        "end": 1.54
+      },
+      {
+        "word": "le",
+        "start": 1.54,
+        "end": 1.74
+      },
+      {
+        "word": "habla",
+        "start": 1.74,
+        "end": 2.14
+      },
+      {
+        "word": "a",
+        "start": 2.14,
+        "end": 2.34
+      },
+      {
+        "word": "Rosa…",
+        "start": 2.34,
+        "end": 2.58
+      },
+      {
+        "word": "de",
+        "start": 2.58,
+        "end": 2.78
+      },
+      {
+        "word": "*Pepe*.",
+        "start": 2.78,
+        "end": 3.14
+      },
+      {
+        "word": "Pepe",
+        "start": 3.32,
+        "end": 3.7
+      },
+      {
+        "word": "no",
+        "start": 3.7,
+        "end": 3.86
+      },
+      {
+        "word": "se",
+        "start": 3.86,
+        "end": 4.0
+      },
+      {
+        "word": "puede",
+        "start": 4.0,
+        "end": 4.28
+      },
+      {
+        "word": "*defender*.",
+        "start": 4.28,
+        "end": 4.74
+      },
+      {
+        "word": "Y",
+        "start": 4.74,
+        "end": 5.16
+      },
+      {
+        "word": "Rafa",
+        "start": 5.16,
+        "end": 5.48
+      },
+      {
+        "word": "gana.",
+        "start": 5.48,
+        "end": 5.82
+      }
+    ]
+  },
+  "10": {
+    "heard": "Al cuarto día pasa algo raro, todos le cuentan sus secretos.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "cuarto",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "word": "día,",
+        "start": 0.3,
+        "end": 0.68
+      },
+      {
+        "word": "pasa",
+        "start": 0.68,
+        "end": 1.2
+      },
+      {
+        "word": "algo",
+        "start": 1.2,
+        "end": 1.62
+      },
+      {
+        "word": "*raro*.",
+        "start": 1.62,
+        "end": 2.1
+      },
+      {
+        "word": "Todos",
+        "start": 2.34,
+        "end": 2.56
+      },
+      {
+        "word": "le",
+        "start": 2.56,
+        "end": 2.82
+      },
+      {
+        "word": "cuentan",
+        "start": 2.82,
+        "end": 3.2
+      },
+      {
+        "word": "sus",
+        "start": 3.2,
+        "end": 3.38
+      },
+      {
+        "word": "*secretos*.",
+        "start": 3.38,
+        "end": 3.96
+      }
+    ]
+  },
+  "11": {
+    "heard": "Rosa extrañir su bigote, Rafa odia, la ensalada, y Lola lo quiere más cuando está callado.",
+    "words": [
+      {
+        "word": "Rosa",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "extraña",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "word": "su",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "word": "*bigote*.",
+        "start": 1.02,
+        "end": 1.4
+      },
+      {
+        "word": "Rafa",
+        "start": 1.7,
+        "end": 2.08
+      },
+      {
+        "word": "odia",
+        "start": 2.08,
+        "end": 2.62
+      },
+      {
+        "word": "la",
+        "start": 2.88,
+        "end": 3.06
+      },
+      {
+        "word": "ensalada.",
+        "start": 3.06,
+        "end": 3.62
+      },
+      {
+        "word": "Y",
+        "start": 3.92,
+        "end": 4.04
+      },
+      {
+        "word": "Lola",
+        "start": 4.04,
+        "end": 4.2
+      },
+      {
+        "word": "lo",
+        "start": 4.2,
+        "end": 4.36
+      },
+      {
+        "word": "quiere",
+        "start": 4.36,
+        "end": 4.58
+      },
+      {
+        "word": "*más*…",
+        "start": 4.58,
+        "end": 4.84
+      },
+      {
+        "word": "cuando",
+        "start": 4.84,
+        "end": 5.1
+      },
+      {
+        "word": "está",
+        "start": 5.1,
+        "end": 5.4
+      },
+      {
+        "word": "callado.",
+        "start": 5.4,
+        "end": 5.9
+      }
+    ]
+  },
+  "12": {
+    "heard": "Al quinto día, la voz de Pepe por fin regresa.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "quinto",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "word": "día,",
+        "start": 0.42,
+        "end": 0.64
+      },
+      {
+        "word": "la",
+        "start": 1.08,
+        "end": 1.3
+      },
+      {
+        "word": "voz",
+        "start": 1.3,
+        "end": 1.54
+      },
+      {
+        "word": "de",
+        "start": 1.54,
+        "end": 1.68
+      },
+      {
+        "word": "Pepe",
+        "start": 1.68,
+        "end": 1.98
+      },
+      {
+        "word": "por",
+        "start": 1.98,
+        "end": 2.16
+      },
+      {
+        "word": "fin",
+        "start": 2.16,
+        "end": 2.38
+      },
+      {
+        "word": "*regresa*.",
+        "start": 2.38,
+        "end": 2.92
+      }
+    ]
+  },
+  "13": {
+    "heard": "Ahora lo sé todo",
+    "words": [
+      {
+        "word": "Ahora…",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "lo",
+        "start": 0.26,
+        "end": 0.46
+      },
+      {
+        "word": "sé",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "word": "*todo*.",
+        "start": 0.68,
+        "end": 0.92
+      }
+    ]
+  },
+  "14": {
+    "heard": "y tú podrías vivir sin hablar.",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tú?",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "¿Podrías",
+        "start": 0.24,
+        "end": 0.92
+      },
+      {
+        "word": "vivir",
+        "start": 0.92,
+        "end": 1.18
+      },
+      {
+        "word": "sin",
+        "start": 1.18,
+        "end": 1.48
+      },
+      {
+        "word": "*hablar*?",
+        "start": 1.48,
+        "end": 1.72
+      }
+    ]
+  }
+}
