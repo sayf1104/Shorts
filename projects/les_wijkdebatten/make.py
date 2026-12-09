@@ -6,7 +6,7 @@ Gebruik: python projects/les_wijkdebatten/make.py <fotomap> <uitvoermap>
 import subprocess, sys, wave
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -49,6 +49,13 @@ def font(path, size):
     return ImageFont.truetype(path, size)
 
 
+def fit(txt, size, maxw):
+    """Grootste lettergrootte <= size waarbij de regel binnen maxw past."""
+    while size > 60 and font(F_BLACK, size).getbbox(txt)[2] > maxw:
+        size -= 4
+    return font(F_BLACK, size)
+
+
 def grade(im):
     im = ImageEnhance.Contrast(im).enhance(1.08)
     im = ImageEnhance.Color(im).enhance(1.12)
@@ -84,7 +91,7 @@ def kenburns(src, a, b, t, punch):
 def text_layer(txt, style):
     """Geeft RGBA-afbeelding van één tekstregel."""
     if style == "big":
-        f = font(F_BLACK, 132)
+        f = fit(txt, 132, 900)
         bb = f.getbbox(txt)
         im = Image.new("RGBA", (bb[2] + 40, bb[3] + 40), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
@@ -94,7 +101,7 @@ def text_layer(txt, style):
         ImageDraw.Draw(im).text((20, 20), txt, font=f, fill="white")
         return im
     if style == "hl":
-        f = font(F_BLACK, 132)
+        f = fit(txt, 132, 860)
         bb = f.getbbox(txt)
         pw, ph = 34, 18
         im = Image.new("RGBA", (bb[2] + 2 * pw, bb[3] - bb[1] + 2 * ph + 12), (0, 0, 0, 0))
@@ -185,7 +192,7 @@ def end_card(bg, t):
 
 def render(photos: Path, out: Path):
     out.mkdir(parents=True, exist_ok=True)
-    srcs = {s["img"]: grade(Image.open(next(photos.glob(s["img"] + "*"))).convert("RGB")) for s in SCENES}
+    srcs = {s["img"]: grade(ImageOps.exif_transpose(Image.open(next(photos.glob(s["img"] + "*")))).convert("RGB")) for s in SCENES}
     grad, brand = gradient(), tag()
     starts, t = [], 0.0
     for s in SCENES:
