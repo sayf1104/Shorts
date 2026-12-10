@@ -12,6 +12,8 @@ import { buildStory, updateStory, storyCamera, storyOverlay } from "./story.js";
 import { buildProps, updateProps, focusProp, propsOverlay } from "./props.js";
 import { buildClub, updateClub, clubCamera, clubLights } from "./club.js";
 import { updateHair } from "./hair.js";
+import { buildUSA, updateUSA, USA_SETS } from "./usa.js";
+import { kwTime } from "./props.js";
 
 const P = {
   wall: 0xffd6b0, wallSide: 0xf5c49a, trim: 0xfff4e6, ceiling: 0xfff4e6, floor: [0xc98b55, 0xb97a46], rug: 0xe76f51, rug2: 0xf4a261,
@@ -253,6 +255,7 @@ export function buildWorld(scene) {
   SETS.pueblo = buildPueblo(); scene.add(SETS.pueblo);
   SETS.club = buildClub(); scene.add(SETS.club);
   SETS.campo = buildCampo(); scene.add(SETS.campo);
+  buildUSA(scene);   // escuela | aeropuerto | diner ("Pepe Learns English")
   buildStory(scene);
   buildProps(scene);
 }
@@ -264,8 +267,10 @@ export function updateWorld({ t, sc, tl, models }) {
   if (!plan) plan = makePlan(tl);
   const dusk = sc.background === "pueblo_tarde", outdoor = sc.background === "pueblo" || dusk;
   const club = sc.background === "club", campo = sc.background === "campo";
-  SETS.room.visible = !outdoor && !club && !campo; SETS.pueblo.visible = outdoor; SETS.club.visible = club; SETS.campo.visible = campo;
+  const usa = USA_SETS.includes(sc.background);
+  SETS.room.visible = !outdoor && !club && !campo && !usa; SETS.pueblo.visible = outdoor; SETS.club.visible = club; SETS.campo.visible = campo;
   applyNight(sc);
+  updateUSA(t, sc, LIGHT, kwTime);
   if (outdoor) {   // zonnig dorpsplein (of in de schemering: warm laag licht, paarse lucht)
     const L = LIGHT;
     L.hemi.intensity = dusk ? 0.9 : 1.35; L.hemi.color.set(dusk ? 0xc9a0d8 : 0xdff1ff);

@@ -1,0 +1,309 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_18",
+ "title": "Pepe Learns English: The Test",
+ "headline": "WILL PEPE PASS THE TEST?",
+ "topic": "Het Engelse examen. Constipated (constipado = verkouden), carpet (carpeta = map), exit (éxito = succes). Twist: de examinator is ook Mexicaans.",
+ "series": "Pepe Learns English #3",
+ "cta": "Would YOU|pass this test?|Comment!",
+ "cover_text": "THE ENGLISH TEST",
+ "cover_time": 1.0,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Today is Pepe's big English *test*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "id": 1,
+   "background": "escuela",
+   "camera": "punch"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "If he fails… *no* trip to America.",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "examiner": "neutraal"
+   },
+   "id": 2,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "neutraal",
+   "text": "Good morning. How are you *today*?",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "id": 3,
+   "background": "escuela"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Pepe has a cold. In Spanish: *constipado*.",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "sluw",
+    "examiner": "neutraal"
+   },
+   "labels": [
+    {
+     "text": "CONSTIPADO = A COLD",
+     "on": "pepe",
+     "t": [
+      0.6,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "id": 4,
+   "background": "escuela"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "I am very, very *constipated*!",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "examiner": "geschokt"
+   },
+   "say": "Ai am véri, véri cónstipeited!",
+   "id": 5,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "geschokt",
+   "text": "Oh. Okay. Too much *information*.",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 6,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "neutraal",
+   "text": "Next question. Where is your *passport*?",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "id": 7,
+   "background": "escuela"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "In my *carpet*!",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "examiner": "geschokt"
+   },
+   "labels": [
+    {
+     "text": "CARPETA = FOLDER",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "¡In mai cárpet!",
+   "id": 8,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "neutraal",
+   "text": "Last question. What is your *dream*?",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 9,
+   "background": "escuela"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "I want a big *exit* in America!",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "examiner": "neutraal"
+   },
+   "labels": [
+    {
+     "text": "ÉXITO = SUCCESS",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "Ai uant a big éxit in América!",
+   "id": 10,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "boos",
+   "text": "The exit… is right *there*.",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "id": 11,
+   "background": "escuela"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "verdrietig",
+   "text": "Pepe is sure he *failed*.",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig",
+    "examiner": "neutraal"
+   },
+   "id": 12,
+   "background": "escuela"
+  },
+  {
+   "speaker": "examiner",
+   "emotion": "blij",
+   "text": "*¡Órale,* paisano! You pass!",
+   "voice": "voz_mx",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "twist": true,
+   "say": "¡Órale, paisano! ¡Iu pas!",
+   "id": 13,
+   "background": "escuela"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Would *you* pass this test?",
+   "cast": [
+    "pepe",
+    "examiner"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "examiner": 0.95
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "examiner": "blij"
+   },
+   "id": 14,
+   "background": "escuela"
+  }
+ ]
+}

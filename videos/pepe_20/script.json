@@ -1,0 +1,269 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_20",
+ "title": "Pepe Learns English: Tamale?!",
+ "headline": "TAMAL OR TAMALE?",
+ "topic": "Eerste maaltijd in een Amerikaanse diner. Pepe bestelt een tamal, krijgt een 'tamale'. Hij legt uit: 1 tamal, 2 tamales. Twist: twee stuks, $24.",
+ "series": "Pepe Learns English #5",
+ "cta": "Tamal or|tamale?|Comment!",
+ "cover_text": "TAMAL OR TAMALE?",
+ "cover_time": 1.0,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "blij",
+   "text": "Pepe's first meal in *America*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 1,
+   "background": "diner",
+   "camera": "punch"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "blij",
+   "text": "Hi, hon! What can I *get* you?",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 2,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Hello! One *tamal*, please!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "neutraal"
+   },
+   "say": "¡Jelóu! Uan tamal, plis.",
+   "id": 3,
+   "background": "diner"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "blij",
+   "text": "One *tamale*, coming right up!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "id": 4,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "*Tamale?!*",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "neutraal"
+   },
+   "say": "¿¡Tamalé!?",
+   "id": 5,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Pepe has never heard this word in his *life*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "boos"
+   },
+   "id": 6,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "boos",
+   "text": "No, no! One *tamal*! Two *tamales*!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "geschokt"
+   },
+   "labels": [
+    {
+     "text": "1 TAMAL · 2 TAMALES",
+     "on": "pepe",
+     "t": [
+      0.3,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "¡Nou, nou! ¡Uan tamal! ¡Tu tamales!",
+   "id": 7,
+   "background": "diner"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "sluw",
+   "text": "Got it, hon. Two *tamales*.",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "id": 8,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Then the bill *arrives*.",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "peggy": "blij"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "labels": [
+    {
+     "text": "BILL: $24.00",
+     "on": "peggy",
+     "t": [
+      "kw0",
+      30
+     ],
+     "color": "#FF5A5A"
+    }
+   ],
+   "id": 9,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "Twenty-four dollars?! In Mexico, that's twenty-four *tamales*!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "sluw"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "twist": true,
+   "say": "¿¡Tuénti for dólars!? In Méxicou, dats tuénti for tamales!",
+   "id": 10,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Tamal or *tamale*? Comment!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "boos",
+    "peggy": "blij"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 11,
+   "background": "diner"
+  }
+ ]
+}

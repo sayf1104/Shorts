@@ -110,8 +110,9 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
     results = []
     edge_ok = engine in ("auto", "edge")
     for sc in script["scenes"]:
-        voice = channel["characters"][sc["speaker"]]["voice"]
-        spoken = apply_pronunciation(sc["text"].replace("*", ""), channel.get("pronunciation", {}))
+        # "voice": andere stem dan de spreker (bv. dezelfde man, nu in het Spaans); "say": tekst alleen voor de stem
+        voice = channel["characters"][sc.get("voice", sc["speaker"])]["voice"]
+        spoken = sc.get("say") or apply_pronunciation(sc["text"].replace("*", ""), channel.get("pronunciation", {}))
         out = audio_dir / f"scene_{sc['id']:02d}.wav"
         used = None
         if edge_ok:

@@ -1,0 +1,299 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_16",
+ "title": "Pepe Learns English: The Big Chance",
+ "headline": "WHY IS PEPE 'PREGNANT'?",
+ "topic": "Pepe wint een reis naar Amerika maar spreekt geen Engels. Leer-app. 'I am very embarrassed' = embarazada. Twist: het dorp brengt babycadeaus.",
+ "series": "Pepe Learns English #1",
+ "cta": "What word|confused YOU?|Comment!",
+ "cover_text": "PEPE LEARNS ENGLISH",
+ "cover_time": 1.2,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Pepe just *won* a trip to America!",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "labels": [
+    {
+     "text": "TRIP TO THE USA!",
+     "on": "pepe",
+     "t": [
+      0.4,
+      30
+     ],
+     "color": "#FFD60A"
+    }
+   ],
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 1,
+   "background": "sala",
+   "camera": "punch"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "verdrietig",
+   "text": "One problem: he speaks zero *English*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 2,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "So he downloads an *app*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 3,
+   "background": "sala"
+  },
+  {
+   "speaker": "app",
+   "emotion": "neutraal",
+   "text": "Lesson one. Repeat after me: *hello*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "sticker": "Lesson 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 4,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Hello! My name is *Pepe*!",
+   "cast": [
+    "pepe"
+   ],
+   "sticker": "Lesson 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "say": "Jelóu! Mai neim is Pepe!",
+   "id": 5,
+   "background": "sala"
+  },
+  {
+   "speaker": "app",
+   "emotion": "neutraal",
+   "text": "Lesson two: *feelings*. How do you feel?",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "sticker": "Lesson 2",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 6,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Lola! I am very *embarrassed*!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "neutraal"
+   },
+   "sticker": "Lesson 2",
+   "say": "Lola! Ai am véri embárrast!",
+   "id": 7,
+   "background": "sala"
+  },
+  {
+   "speaker": "lola",
+   "emotion": "geschokt",
+   "text": "*¡¿Embarazada?!*",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "say": "¿¡Embarazada!?",
+   "id": 8,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "In Spanish, *embarazada* means… *pregnant*.",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "geschokt"
+   },
+   "labels": [
+    {
+     "text": "EMBARAZADA = PREGNANT",
+     "on": "lola",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#FF5A5A"
+    }
+   ],
+   "id": 9,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Yes! Very, very *embarrassed*!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "geschokt"
+   },
+   "say": "Iés! Véri, véri embárrast!",
+   "id": 10,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "The next day, the whole town brings him baby *gifts*.",
+   "background": "pueblo",
+   "cast": [
+    "rosa",
+    "pepe",
+    "rafa"
+   ],
+   "cast_emotion": {
+    "rosa": "blij",
+    "pepe": "geschokt",
+    "rafa": "blij"
+   },
+   "twist": true,
+   "sticker": "Next day",
+   "labels": [
+    {
+     "text": "CONGRATS, PEPE!",
+     "on": "rosa",
+     "t": [
+      0.3,
+      30
+     ],
+     "color": "#FF8FB8"
+    },
+    {
+     "text": "IT'S A BOY?",
+     "on": "rafa",
+     "t": [
+      1.2,
+      30
+     ],
+     "color": "#4CC9F0"
+    }
+   ],
+   "id": 11
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "What English word *confused* you?",
+   "cast": [
+    "pepe"
+   ],
+   "background": "pueblo",
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "id": 12
+  }
+ ]
+}

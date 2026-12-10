@@ -1,0 +1,252 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_21",
+ "title": "Pepe Learns English: Ahorita",
+ "headline": "PEPE TEACHES SPANISH?!",
+ "topic": "Pepe geeft Peggy Spaanse les: ahorita = nu, of over vijf minuten, of morgen, of nooit. Officer Jones bestelt. Twist: twee uur later wacht hij nog.",
+ "series": "Pepe Learns English #6",
+ "cta": "Teach them|ONE word!|Comment!",
+ "cover_text": "PEPE TEACHES SPANISH",
+ "cover_time": 1.0,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "blij",
+   "text": "Now Pepe *teaches* Spanish to Americans.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "id": 1,
+   "background": "diner",
+   "camera": "punch"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Lesson one. Very easy: *ahorita*!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "neutraal"
+   },
+   "sticker": "Lesson 1",
+   "labels": [
+    {
+     "text": "AHORITA",
+     "on": "pepe",
+     "t": [
+      "kw0",
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "Lésson uan. Véri ísi: ¡ahorita!",
+   "id": 2,
+   "background": "diner"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "neutraal",
+   "text": "Ahorita means… right *now*?",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "sticker": "Lesson 1",
+   "id": 3,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Yes! Or in five minutes. Or tomorrow. Or *never*.",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "peggy": "geschokt"
+   },
+   "sticker": "Lesson 1",
+   "say": "¡Iés! Or in faiv mínits. Or tumórrou. Or néver.",
+   "id": 4,
+   "background": "diner"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "geschokt",
+   "text": "That's not a word. That's a *mystery*!",
+   "cast": [
+    "pepe",
+    "peggy"
+   ],
+   "cast_x": {
+    "pepe": -0.85,
+    "peggy": 0.9
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 5,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Then Officer Jones walks in. *Hungry*.",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "peggy": "neutraal",
+    "officer": "blij"
+   },
+   "id": 6,
+   "background": "diner"
+  },
+  {
+   "speaker": "officer",
+   "emotion": "blij",
+   "text": "Hi! When is my food *ready*?",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "pepe": "sluw",
+    "peggy": "sluw"
+   },
+   "id": 7,
+   "background": "diner"
+  },
+  {
+   "speaker": "peggy",
+   "emotion": "sluw",
+   "text": "*Ahorita!*",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "officer": "blij"
+   },
+   "id": 8,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "verdrietig",
+   "text": "Two hours later… he is still *waiting*.",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "peggy": "sluw",
+    "officer": "verdrietig"
+   },
+   "sticker": "2 hours later",
+   "id": 9,
+   "background": "diner"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Perfect! She speaks *Mexican* now!",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "peggy": "blij",
+    "officer": "boos"
+   },
+   "twist": true,
+   "say": "¡Pérfect! Shi spiks Méxican nau!",
+   "id": 10,
+   "background": "diner"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "What Spanish word should Americans *learn*?",
+   "cast": [
+    "pepe",
+    "peggy",
+    "officer"
+   ],
+   "cast_x": {
+    "pepe": -1.5,
+    "peggy": 0,
+    "officer": 1.5
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "peggy": "blij",
+    "officer": "verdrietig"
+   },
+   "id": 11,
+   "background": "diner"
+  }
+ ]
+}

@@ -253,7 +253,7 @@ export function buildProps(scene) {
 }
 
 // tijd in de scène: getal, of "kw1" = begin van keyword 1 (+ optioneel "kw1+0.2")
-function kwTime(sc, v) {
+export function kwTime(sc, v) {
   if (typeof v === "number") return v;
   const m = /^kw(\d+)([+-][\d.]+)?$/.exec(v);
   if (!m) return 0;
