@@ -91,7 +91,7 @@
      "color": "#3BFF7A"
     }
    ],
-   "say": "¡Uát fáder!",
+   "say": "¡Uát fáaader!",
    "id": 4,
    "background": "sala"
   },
@@ -198,7 +198,7 @@
   {
    "speaker": "lola",
    "emotion": "boos",
-   "text": "Pepe… this is *not* English.",
+   "text": "Pepe, this is *not* English.",
    "cast": [
     "pepe",
     "lola"
@@ -206,7 +206,7 @@
    "cast_emotion": {
     "pepe": "sluw"
    },
-   "say": "Pepe… dis is not ínglish.",
+   "say": "Pépe, dís is nat ínglich.",
    "id": 9,
    "background": "sala"
   },
@@ -232,7 +232,7 @@
      "color": "#3BFF7A"
     }
    ],
-   "say": "¡Rilax! It is íten bred!",
+   "say": "Rilax, it is íten bréd!",
    "id": 10,
    "background": "sala"
   },

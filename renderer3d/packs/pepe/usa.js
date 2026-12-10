@@ -86,10 +86,10 @@ function buildEscuela() {
       r.add(mesh(new THREE.BoxGeometry(0.59, 0.04, 0.59), mat(((x + z) * 10 | 0) % 2 ? 0xe9e2d0 : 0xd9d0bb, { roughness: 0.8 }), [x + 0.3, -0.02, z + 0.3]));
   });
   // whiteboard
-  g.add(mesh(rb(3.2, 1.5, 0.06, 0.03), mat(0x9aa3ad, { metalness: 0.4, roughness: 0.4 }), [0.4, 1.95, BACK + 0.04]));
-  g.add(sign(["ENGLISH TEST", "TODAY!"], 3.0, 1.3, { w: 1024, h: 444, bg: "#ffffff", fg: "#d62828", size: 150 }, [0.4, 1.95, BACK + 0.08]));
-  g.add(mesh(rb(3.0, 0.05, 0.12, 0.02), mat(0x9aa3ad), [0.4, 1.17, BACK + 0.1]));
-  [0xd62828, 0x1d4ed8, 0x15803d].forEach((col, k) => g.add(mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.14, 10), mat(col), [-0.2 + k * 0.2, 1.21, BACK + 0.12], [1, 1, 1], [0, 0, Math.PI / 2])));
+  g.add(mesh(rb(2.9, 1.0, 0.06, 0.03), mat(0x9aa3ad, { metalness: 0.4, roughness: 0.4 }), [0.4, 2.75, BACK + 0.04]));
+  g.add(sign(["ENGLISH TEST TODAY!"], 2.75, 0.85, { w: 1024, h: 316, bg: "#ffffff", fg: "#d62828", size: 96 }, [0.4, 2.75, BACK + 0.08]));
+  g.add(mesh(rb(2.8, 0.05, 0.12, 0.02), mat(0x9aa3ad), [0.4, 2.22, BACK + 0.1]));
+  [0xd62828, 0x1d4ed8, 0x15803d].forEach((col, k) => g.add(mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.14, 10), mat(col), [-0.2 + k * 0.2, 2.26, BACK + 0.12], [1, 1, 1], [0, 0, Math.PI / 2])));
   windowPane(g, -3.3, 1.85, 1.5, 1.3, sceneryTex("school"));
   // klok
   g.add(mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.06, 32), mat(0xffffff), [3.1, 2.6, BACK + 0.05], [1, 1, 1], [Math.PI / 2, 0, 0]));
@@ -125,7 +125,7 @@ function buildAeropuerto() {
   }, 0xffffff);
   // groot raam over de hele achterwand met vliegtuig
   windowPane(g, -1.2, 1.9, 5.2, 2.2, sceneryTex("airport"));
-  g.add(sign(["ARRIVALS"], 2.4, 0.6, { w: 1024, h: 256, bg: "#1d3557", fg: "#ffd60a", size: 150 }, [-1.2, 3.3, BACK + 0.1]));
+  g.add(sign(["ARRIVALS"], 1.6, 0.4, { w: 1024, h: 256, bg: "#1d3557", fg: "#ffd60a", size: 150 }, [-2.9, 2.75, BACK + 0.12]));
   // douanebalie rechts achter
   const desk = new THREE.Group(); desk.position.set(1.9, 0, -1.3); g.add(desk);
   desk.add(mesh(rb(2.0, 1.1, 0.7, 0.04), mat(0x3d5a80, { roughness: 0.5 }), [0, 0.55, 0]));
@@ -158,7 +158,7 @@ function buildDiner() {
   });
   // rood-witte wandstrook + neon
   g.add(mesh(new THREE.BoxGeometry(12, 0.25, 0.02), mat(0xd62828), [0, 1.1, BACK + 0.02]));
-  g.add(sign(["DINER"], 2.2, 0.7, { w: 1024, h: 320, bg: null, fg: "#ff4fa3", size: 230, glow: "#ff4fa3" }, [-1.6, 2.85, BACK + 0.06], true));
+  g.add(sign(["DINER"], 1.7, 0.55, { w: 1024, h: 320, bg: null, fg: "#ff4fa3", size: 230, glow: "#ff4fa3" }, [0, 2.75, BACK + 0.06], true));
   g.add(sign(["OPEN 24H"], 1.0, 0.3, { w: 1024, h: 300, bg: null, fg: "#4cc9f0", size: 200, glow: "#4cc9f0" }, [2.6, 2.95, BACK + 0.06], true));
   windowPane(g, 2.6, 1.95, 1.7, 1.1, sceneryTex("desert"));
   // menubord

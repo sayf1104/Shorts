@@ -202,3 +202,19 @@ Animación 3D · ¿Genio o desastre? 👇
 - Alleen de post-video (`output/post/<id>/<id>.mp4`) wordt versneld (beeld + stem/muziek via atempo, toonhoogte gelijk,
   opnieuw -14 LUFS). `output/<id>.mp4` blijft op normale snelheid. Na wijziging: `--from post` (geen nieuwe render).
 - max_seconds (60) geldt voor de ruwe tijdlijn, dus bij 1,25x is de eindvideo max 48 s.
+
+## Sinds video 16: "Pepe Learns English" (Engels, voor Engelstaligen + Latino's)
+- `"channel": "pepe_english"` → `channel/pepe_english.json`: zelfde pack/personages, maar taal `en` (Whisper),
+  verteller `en_US-ryan-high`. Nieuwe stemmen: `examiner` + `officer` (en_GB-northern, lagere pitch), `peggy` (en_US-kristin),
+  `app` (kristin + robot-filter, buiten beeld), `voz_mx` (alleen stem, es_MX-claude: iemand die ineens Mexicaans blijkt).
+- **Pepe en Lola spreken Engels met Mexicaans accent**: hun Spaanse stem + scèneveld `"say"` = fonetische Spaanse spelling
+  (alleen voor TTS, ondertitels tonen `text`). Voorbeelden die werken: "Ai am véri embárrast", "Iés! Ai diclér! Ai lav dis guúman!",
+  "Uát fáaader" (NIET "Uat fáder": klonk als "What the f***"), Lola: "Pépe, dís is nat ínglich."
+  Test elke nieuwe zin met Whisper; zwakke scènes los opnieuw met `gen/redo.py`-aanpak (max 12 takes, stop bij ≥90%).
+- `"voice": "<id>"` in een scène = andere stem dan de spreker (mond beweegt bij de spreker).
+- Nieuwe bijrollen (`extras2.js`): `examiner` (Mr. Brown), `officer` (Officer Jones), `peggy` (serveerster).
+- Nieuwe decors (`usa.js`): `escuela` (examenlokaal), `aeropuerto` (aankomsthal + douanebalie), `diner`.
+  Koffer met 40 tamales: scène `"suitcase": "closed|open"` (open op kw0, `suitcase_at`, `suitcase_pos`).
+- Labels (`labels`) krimpen en schuiven nu zelf zodat lange tekst altijd in beeld past.
+- Formule: verteller-hook → Pepe's foute Engels (letterlijke vertaling / valse vriend) met label "SPAANS = BETEKENIS" →
+  reactie → twist → vraag. Captions Engels met één Spaanse regel tussen haakjes. Reeks `Pepe Learns English #N`.

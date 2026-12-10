@@ -231,7 +231,7 @@
   {
    "speaker": "pepe",
    "emotion": "blij",
-   "text": "Yes! Very, very *embarrassed*!",
+   "text": "Yes! I am very, very *embarrassed*!",
    "cast": [
     "pepe",
     "lola"
@@ -239,7 +239,7 @@
    "cast_emotion": {
     "lola": "geschokt"
    },
-   "say": "Iés! Véri, véri embárrast!",
+   "say": "Iés! Ai am véri véri embárrast!",
    "id": 10,
    "background": "sala"
   },

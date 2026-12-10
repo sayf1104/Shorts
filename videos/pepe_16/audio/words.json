@@ -1,0 +1,402 @@
+{
+  "1": {
+    "heard": "Pepe just won a trip to America.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "just",
+        "start": 0.24,
+        "end": 0.42
+      },
+      {
+        "word": "*won*",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "word": "a",
+        "start": 0.6,
+        "end": 0.72
+      },
+      {
+        "word": "trip",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "word": "to",
+        "start": 0.88,
+        "end": 1.08
+      },
+      {
+        "word": "America!",
+        "start": 1.08,
+        "end": 1.3
+      }
+    ]
+  },
+  "2": {
+    "heard": "One problem, he speaks zero English.",
+    "words": [
+      {
+        "word": "One",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "problem:",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "word": "he",
+        "start": 0.88,
+        "end": 1.0
+      },
+      {
+        "word": "speaks",
+        "start": 1.0,
+        "end": 1.26
+      },
+      {
+        "word": "zero",
+        "start": 1.26,
+        "end": 1.64
+      },
+      {
+        "word": "*English*.",
+        "start": 1.64,
+        "end": 1.94
+      }
+    ]
+  },
+  "3": {
+    "heard": "So he downloads an app",
+    "words": [
+      {
+        "word": "So",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "he",
+        "start": 0.22,
+        "end": 0.44
+      },
+      {
+        "word": "downloads",
+        "start": 0.44,
+        "end": 0.9
+      },
+      {
+        "word": "an",
+        "start": 0.9,
+        "end": 1.1
+      },
+      {
+        "word": "*app*.",
+        "start": 1.1,
+        "end": 1.36
+      }
+    ]
+  },
+  "4": {
+    "heard": "lesson 1 repeat after me hello",
+    "words": [
+      {
+        "word": "Lesson",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "one.",
+        "start": 0.28,
+        "end": 0.66
+      },
+      {
+        "word": "Repeat",
+        "start": 0.66,
+        "end": 1.18
+      },
+      {
+        "word": "after",
+        "start": 1.18,
+        "end": 1.56
+      },
+      {
+        "word": "me:",
+        "start": 1.56,
+        "end": 1.74
+      },
+      {
+        "word": "*hello*.",
+        "start": 1.74,
+        "end": 2.02
+      }
+    ]
+  },
+  "5": {
+    "heard": "Hello, my name is Pepe",
+    "words": [
+      {
+        "word": "Hello!",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "My",
+        "start": 1.04,
+        "end": 1.42
+      },
+      {
+        "word": "name",
+        "start": 1.42,
+        "end": 1.74
+      },
+      {
+        "word": "is",
+        "start": 1.74,
+        "end": 2.08
+      },
+      {
+        "word": "*Pepe*!",
+        "start": 2.08,
+        "end": 2.56
+      }
+    ]
+  },
+  "6": {
+    "heard": "Lesson 2 feelings, how do you feel?",
+    "words": [
+      {
+        "word": "Lesson",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "two:",
+        "start": 0.4,
+        "end": 0.66
+      },
+      {
+        "word": "*feelings*.",
+        "start": 0.66,
+        "end": 1.24
+      },
+      {
+        "word": "How",
+        "start": 1.72,
+        "end": 1.84
+      },
+      {
+        "word": "do",
+        "start": 1.84,
+        "end": 1.96
+      },
+      {
+        "word": "you",
+        "start": 1.96,
+        "end": 2.1
+      },
+      {
+        "word": "feel?",
+        "start": 2.1,
+        "end": 2.36
+      }
+    ]
+  },
+  "7": {
+    "heard": "I am very embarrassed",
+    "words": [
+      {
+        "word": "Lola!",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "I",
+        "start": 0.12,
+        "end": 0.82
+      },
+      {
+        "word": "am",
+        "start": 0.82,
+        "end": 1.14
+      },
+      {
+        "word": "very",
+        "start": 1.14,
+        "end": 1.48
+      },
+      {
+        "word": "*embarrassed*!",
+        "start": 1.48,
+        "end": 1.98
+      }
+    ]
+  },
+  "8": {
+    "heard": "Embarazada",
+    "words": [
+      {
+        "word": "*¡¿Embarazada?!*",
+        "start": 0.0,
+        "end": 0.58
+      }
+    ]
+  },
+  "9": {
+    "heard": "In Spanish, embarazada means pregnant.",
+    "words": [
+      {
+        "word": "In",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Spanish,",
+        "start": 0.12,
+        "end": 0.52
+      },
+      {
+        "word": "*embarazada*",
+        "start": 0.82,
+        "end": 1.42
+      },
+      {
+        "word": "means…",
+        "start": 1.42,
+        "end": 1.68
+      },
+      {
+        "word": "*pregnant*.",
+        "start": 1.68,
+        "end": 2.02
+      }
+    ]
+  },
+  "10": {
+    "heard": "Yes, I am very very embarrassed",
+    "words": [
+      {
+        "word": "Yes!",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "I",
+        "start": 0.72,
+        "end": 0.94
+      },
+      {
+        "word": "am",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "word": "very,",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "word": "very",
+        "start": 1.46,
+        "end": 1.68
+      },
+      {
+        "word": "*embarrassed*!",
+        "start": 1.68,
+        "end": 2.08
+      }
+    ]
+  },
+  "11": {
+    "heard": "The next day, the whole town brings him baby gifts.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "next",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "day,",
+        "start": 0.24,
+        "end": 0.54
+      },
+      {
+        "word": "the",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "word": "whole",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "word": "town",
+        "start": 0.96,
+        "end": 1.18
+      },
+      {
+        "word": "brings",
+        "start": 1.18,
+        "end": 1.52
+      },
+      {
+        "word": "him",
+        "start": 1.52,
+        "end": 1.74
+      },
+      {
+        "word": "baby",
+        "start": 1.74,
+        "end": 1.96
+      },
+      {
+        "word": "*gifts*.",
+        "start": 1.96,
+        "end": 2.26
+      }
+    ]
+  },
+  "12": {
+    "heard": "What English word confused you?",
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "English",
+        "start": 0.12,
+        "end": 0.32
+      },
+      {
+        "word": "word",
+        "start": 0.32,
+        "end": 0.66
+      },
+      {
+        "word": "*confused*",
+        "start": 0.66,
+        "end": 1.08
+      },
+      {
+        "word": "you?",
+        "start": 1.08,
+        "end": 1.32
+      }
+    ]
+  }
+}

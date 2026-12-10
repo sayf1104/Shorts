@@ -1,0 +1,457 @@
+{
+  "1": {
+    "heard": "Today is Pepe's Big English Test",
+    "words": [
+      {
+        "word": "Today",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "is",
+        "start": 0.22,
+        "end": 0.54
+      },
+      {
+        "word": "Pepe's",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "word": "big",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "word": "English",
+        "start": 1.14,
+        "end": 1.54
+      },
+      {
+        "word": "*test*.",
+        "start": 1.54,
+        "end": 1.88
+      }
+    ]
+  },
+  "2": {
+    "heard": "if he fails no trip to America.",
+    "words": [
+      {
+        "word": "If",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "he",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "fails…",
+        "start": 0.24,
+        "end": 0.52
+      },
+      {
+        "word": "*no*",
+        "start": 0.52,
+        "end": 0.76
+      },
+      {
+        "word": "trip",
+        "start": 0.76,
+        "end": 0.98
+      },
+      {
+        "word": "to",
+        "start": 0.98,
+        "end": 1.18
+      },
+      {
+        "word": "America.",
+        "start": 1.18,
+        "end": 1.42
+      }
+    ]
+  },
+  "3": {
+    "heard": "Good morning, how are you today?",
+    "words": [
+      {
+        "word": "Good",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "morning.",
+        "start": 0.12,
+        "end": 0.44
+      },
+      {
+        "word": "How",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "word": "are",
+        "start": 0.84,
+        "end": 0.98
+      },
+      {
+        "word": "you",
+        "start": 0.98,
+        "end": 1.1
+      },
+      {
+        "word": "*today*?",
+        "start": 1.1,
+        "end": 1.3
+      }
+    ]
+  },
+  "4": {
+    "heard": "Pepe has a cold in Spanish constipado",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "has",
+        "start": 0.26,
+        "end": 0.42
+      },
+      {
+        "word": "a",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "word": "cold.",
+        "start": 0.54,
+        "end": 0.84
+      },
+      {
+        "word": "In",
+        "start": 0.84,
+        "end": 1.06
+      },
+      {
+        "word": "Spanish:",
+        "start": 1.06,
+        "end": 1.46
+      },
+      {
+        "word": "*constipado*.",
+        "start": 1.46,
+        "end": 2.36
+      }
+    ]
+  },
+  "5": {
+    "heard": "I am very very constipated",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "am",
+        "start": 0.16,
+        "end": 0.38
+      },
+      {
+        "word": "very,",
+        "start": 0.38,
+        "end": 0.62
+      },
+      {
+        "word": "very",
+        "start": 0.62,
+        "end": 0.8
+      },
+      {
+        "word": "*constipated*!",
+        "start": 0.8,
+        "end": 1.74
+      }
+    ]
+  },
+  "6": {
+    "heard": "Oh, okay, too much information",
+    "words": [
+      {
+        "word": "Oh.",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "Okay.",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "word": "Too",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "word": "much",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "word": "*information*.",
+        "start": 1.28,
+        "end": 1.5
+      }
+    ]
+  },
+  "7": {
+    "heard": "Next question, where is your passport?",
+    "words": [
+      {
+        "word": "Next",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "question.",
+        "start": 0.2,
+        "end": 0.6
+      },
+      {
+        "word": "Where",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "word": "is",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "word": "your",
+        "start": 1.2,
+        "end": 1.32
+      },
+      {
+        "word": "*passport*?",
+        "start": 1.32,
+        "end": 1.48
+      }
+    ]
+  },
+  "8": {
+    "heard": "In my carpet",
+    "words": [
+      {
+        "word": "In",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "my",
+        "start": 0.16,
+        "end": 0.42
+      },
+      {
+        "word": "*carpet*!",
+        "start": 0.42,
+        "end": 0.94
+      }
+    ]
+  },
+  "9": {
+    "heard": "Last question, what is your dream?",
+    "words": [
+      {
+        "word": "Last",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "question.",
+        "start": 0.16,
+        "end": 0.54
+      },
+      {
+        "word": "What",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "word": "is",
+        "start": 1.04,
+        "end": 1.16
+      },
+      {
+        "word": "your",
+        "start": 1.16,
+        "end": 1.28
+      },
+      {
+        "word": "*dream*?",
+        "start": 1.28,
+        "end": 1.48
+      }
+    ]
+  },
+  "10": {
+    "heard": "I want a big exit in America",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "want",
+        "start": 0.18,
+        "end": 0.44
+      },
+      {
+        "word": "a",
+        "start": 0.44,
+        "end": 0.68
+      },
+      {
+        "word": "big",
+        "start": 0.68,
+        "end": 0.92
+      },
+      {
+        "word": "*exit*",
+        "start": 0.92,
+        "end": 1.36
+      },
+      {
+        "word": "in",
+        "start": 1.36,
+        "end": 1.86
+      },
+      {
+        "word": "America!",
+        "start": 1.86,
+        "end": 2.3
+      }
+    ]
+  },
+  "11": {
+    "heard": "The exit is right there",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "exit…",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "word": "is",
+        "start": 0.3,
+        "end": 0.52
+      },
+      {
+        "word": "right",
+        "start": 0.52,
+        "end": 0.74
+      },
+      {
+        "word": "*there*.",
+        "start": 0.74,
+        "end": 1.02
+      }
+    ]
+  },
+  "12": {
+    "heard": "Pepe is sure he failed",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "is",
+        "start": 0.26,
+        "end": 0.54
+      },
+      {
+        "word": "sure",
+        "start": 0.54,
+        "end": 0.8
+      },
+      {
+        "word": "he",
+        "start": 0.8,
+        "end": 1.06
+      },
+      {
+        "word": "*failed*.",
+        "start": 1.06,
+        "end": 1.34
+      }
+    ]
+  },
+  "13": {
+    "heard": "Paesano you pass",
+    "words": [
+      {
+        "word": "*¡Órale,*",
+        "start": 0.0,
+        "end": 0.375
+      },
+      {
+        "word": "paisano!",
+        "start": 0.375,
+        "end": 0.9
+      },
+      {
+        "word": "You",
+        "start": 0.9,
+        "end": 1.22
+      },
+      {
+        "word": "pass!",
+        "start": 1.22,
+        "end": 1.46
+      }
+    ]
+  },
+  "14": {
+    "heard": "Would you pass this test?",
+    "words": [
+      {
+        "word": "Would",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "*you*",
+        "start": 0.12,
+        "end": 0.28
+      },
+      {
+        "word": "pass",
+        "start": 0.28,
+        "end": 0.54
+      },
+      {
+        "word": "this",
+        "start": 0.54,
+        "end": 0.78
+      },
+      {
+        "word": "test?",
+        "start": 0.78,
+        "end": 1.0
+      }
+    ]
+  }
+}

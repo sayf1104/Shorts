@@ -41,9 +41,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "lola": "neutraal",
@@ -64,9 +64,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "lola": "neutraal",
@@ -86,9 +86,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "sluw",
@@ -121,9 +121,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "lola": "geschokt",
@@ -140,7 +140,7 @@
      ]
     }
    ],
-   "say": "¡Iés! Ai diclér… ¡ai lov dis wúman!",
+   "say": "Iés! Ai diclér! Ai lav dis guúman!",
    "id": 5,
    "background": "aeropuerto"
   },
@@ -154,9 +154,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "verliefd",
@@ -177,9 +177,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "geschokt",
@@ -192,23 +192,23 @@
   {
    "speaker": "pepe",
    "emotion": "sluw",
-   "text": "Food? No… only a *little*.",
+   "text": "Food? No, no. Only a *little*.",
    "cast": [
     "lola",
     "pepe",
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "lola": "bang",
     "officer": "neutraal"
    },
    "suitcase": "closed",
-   "say": "¿Fud? Nou… ounli a lírel.",
+   "say": "Fud? Nou nou. Ónli a lítol.",
    "id": 8,
    "background": "aeropuerto"
   },
@@ -222,9 +222,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "blij",
@@ -265,9 +265,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "sluw",
@@ -287,9 +287,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "blij",
@@ -322,9 +322,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "blij",
@@ -356,9 +356,9 @@
     "officer"
    ],
    "cast_x": {
-    "lola": -1.7,
-    "pepe": -0.5,
-    "officer": 1.4
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
    },
    "cast_emotion": {
     "pepe": "blij",

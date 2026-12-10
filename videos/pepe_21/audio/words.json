@@ -1,0 +1,367 @@
+{
+  "1": {
+    "heard": "Now Pepe teaches Spanish to Americans.",
+    "words": [
+      {
+        "word": "Now",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "Pepe",
+        "start": 0.16,
+        "end": 0.5
+      },
+      {
+        "word": "*teaches*",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "word": "Spanish",
+        "start": 0.86,
+        "end": 1.36
+      },
+      {
+        "word": "to",
+        "start": 1.36,
+        "end": 1.66
+      },
+      {
+        "word": "Americans.",
+        "start": 1.66,
+        "end": 1.98
+      }
+    ]
+  },
+  "2": {
+    "heard": "lesson one very easy ahorita",
+    "words": [
+      {
+        "word": "Lesson",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "one.",
+        "start": 0.28,
+        "end": 0.62
+      },
+      {
+        "word": "Very",
+        "start": 0.62,
+        "end": 1.36
+      },
+      {
+        "word": "easy:",
+        "start": 1.36,
+        "end": 1.78
+      },
+      {
+        "word": "*ahorita*!",
+        "start": 1.78,
+        "end": 2.54
+      }
+    ]
+  },
+  "3": {
+    "heard": "a horridor means right now",
+    "words": [
+      {
+        "word": "Ahorita",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "means…",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "word": "right",
+        "start": 0.66,
+        "end": 0.92
+      },
+      {
+        "word": "*now*?",
+        "start": 0.92,
+        "end": 1.16
+      }
+    ]
+  },
+  "4": {
+    "heard": "Yes, only in five minutes, or tomorrow, or never.",
+    "words": [
+      {
+        "word": "Yes!",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "Or",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "word": "in",
+        "start": 1.22,
+        "end": 1.4
+      },
+      {
+        "word": "five",
+        "start": 1.4,
+        "end": 1.66
+      },
+      {
+        "word": "minutes.",
+        "start": 1.66,
+        "end": 2.12
+      },
+      {
+        "word": "Or",
+        "start": 2.52,
+        "end": 2.76
+      },
+      {
+        "word": "tomorrow.",
+        "start": 2.76,
+        "end": 3.24
+      },
+      {
+        "word": "Or",
+        "start": 3.74,
+        "end": 3.98
+      },
+      {
+        "word": "*never*.",
+        "start": 3.98,
+        "end": 4.18
+      }
+    ]
+  },
+  "5": {
+    "heard": "That's not a word, that's a mystery",
+    "words": [
+      {
+        "word": "That's",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "not",
+        "start": 0.18,
+        "end": 0.3
+      },
+      {
+        "word": "a",
+        "start": 0.3,
+        "end": 0.46
+      },
+      {
+        "word": "word.",
+        "start": 0.46,
+        "end": 0.68
+      },
+      {
+        "word": "That's",
+        "start": 0.96,
+        "end": 1.22
+      },
+      {
+        "word": "a",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "word": "*mystery*!",
+        "start": 1.34,
+        "end": 1.5
+      }
+    ]
+  },
+  "6": {
+    "heard": "Then Officer Jones walks in. Hungry",
+    "words": [
+      {
+        "word": "Then",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "Officer",
+        "start": 0.16,
+        "end": 0.52
+      },
+      {
+        "word": "Jones",
+        "start": 0.52,
+        "end": 0.92
+      },
+      {
+        "word": "walks",
+        "start": 0.92,
+        "end": 1.2
+      },
+      {
+        "word": "in.",
+        "start": 1.2,
+        "end": 1.54
+      },
+      {
+        "word": "*Hungry*.",
+        "start": 1.64,
+        "end": 1.98
+      }
+    ]
+  },
+  "7": {
+    "heard": "Hi, when is my food ready?",
+    "words": [
+      {
+        "word": "Hi!",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "When",
+        "start": 0.4,
+        "end": 0.54
+      },
+      {
+        "word": "is",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "word": "my",
+        "start": 0.66,
+        "end": 0.82
+      },
+      {
+        "word": "food",
+        "start": 0.82,
+        "end": 1.06
+      },
+      {
+        "word": "*ready*?",
+        "start": 1.06,
+        "end": 1.28
+      }
+    ]
+  },
+  "8": {
+    "heard": "Ahorita",
+    "words": [
+      {
+        "word": "*Ahorita!*",
+        "start": 0.0,
+        "end": 0.6
+      }
+    ]
+  },
+  "9": {
+    "heard": "Two hours later he is still waiting.",
+    "words": [
+      {
+        "word": "Two",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "hours",
+        "start": 0.14,
+        "end": 0.46
+      },
+      {
+        "word": "later…",
+        "start": 0.46,
+        "end": 0.86
+      },
+      {
+        "word": "he",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "word": "is",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "word": "still",
+        "start": 1.2,
+        "end": 1.4
+      },
+      {
+        "word": "*waiting*.",
+        "start": 1.4,
+        "end": 1.72
+      }
+    ]
+  },
+  "10": {
+    "heard": "Perfect, she speaks Mexican now",
+    "words": [
+      {
+        "word": "Perfect!",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "She",
+        "start": 0.9,
+        "end": 1.3
+      },
+      {
+        "word": "speaks",
+        "start": 1.3,
+        "end": 1.8
+      },
+      {
+        "word": "*Mexican*",
+        "start": 1.8,
+        "end": 2.5
+      },
+      {
+        "word": "now!",
+        "start": 2.5,
+        "end": 3.02
+      }
+    ]
+  },
+  "11": {
+    "heard": "What Spanish word should Americans learn?",
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Spanish",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "word",
+        "start": 0.4,
+        "end": 0.76
+      },
+      {
+        "word": "should",
+        "start": 0.76,
+        "end": 0.98
+      },
+      {
+        "word": "Americans",
+        "start": 0.98,
+        "end": 1.32
+      },
+      {
+        "word": "*learn*?",
+        "start": 1.32,
+        "end": 1.72
+      }
+    ]
+  }
+}

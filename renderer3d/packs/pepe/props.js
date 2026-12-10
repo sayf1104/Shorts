@@ -442,8 +442,13 @@ function labelsOverlay(t, sc, project) {
     else w = V3(...L.pos);
     let [x, y, z] = project(w);
     if (z >= 1 || !isFinite(x)) continue;
-    x = clamp(x, 220, 860); y = clamp(y, 480, 1250);
-    const p = easeOutBack(clamp((tr - a) / 0.3, 0, 1)), size = L.size || 80;
+    // lange tekst: kleiner maken tot hij binnen 820 px past, dan zo schuiven dat hij helemaal in beeld blijft (rechts vrij voor de app-knoppen)
+    let size = L.size || 80;
+    const est = (n) => [...L.text].length * n * 0.56;
+    if (est(size) > 820) size = 820 / ([...L.text].length * 0.56);
+    const half = est(size) / 2;
+    x = half > 400 ? 500 : clamp(x, Math.max(220, 60 + half), Math.min(860, 930 - half)); y = clamp(y, 480, 1250);
+    const p = easeOutBack(clamp((tr - a) / 0.3, 0, 1));
     const wob = Math.sin(t * 6) * 2;
     s += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(L.rot ?? -4) + wob}) scale(${p.toFixed(3)})">
       <text text-anchor="middle" font-family="Luckiest Guy" font-size="${size}" fill="${L.color || "#fff"}" stroke="#000" stroke-width="${size * 0.18}" paint-order="stroke">${esc(L.text)}</text></g>`;

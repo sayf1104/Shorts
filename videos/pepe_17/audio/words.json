@@ -1,0 +1,457 @@
+{
+  "1": {
+    "heard": "Pepe found a secret trick to learn English.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "found",
+        "start": 0.24,
+        "end": 0.54
+      },
+      {
+        "word": "a",
+        "start": 0.54,
+        "end": 0.74
+      },
+      {
+        "word": "secret",
+        "start": 0.74,
+        "end": 0.96
+      },
+      {
+        "word": "*trick*",
+        "start": 0.96,
+        "end": 1.24
+      },
+      {
+        "word": "to",
+        "start": 1.24,
+        "end": 1.42
+      },
+      {
+        "word": "learn",
+        "start": 1.42,
+        "end": 1.66
+      },
+      {
+        "word": "English.",
+        "start": 1.66,
+        "end": 1.96
+      }
+    ]
+  },
+  "2": {
+    "heard": "Translate every Spanish word one by one.",
+    "words": [
+      {
+        "word": "Translate",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "every",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "word": "Spanish",
+        "start": 0.8,
+        "end": 1.16
+      },
+      {
+        "word": "word…",
+        "start": 1.16,
+        "end": 1.54
+      },
+      {
+        "word": "one",
+        "start": 1.54,
+        "end": 1.78
+      },
+      {
+        "word": "by",
+        "start": 1.78,
+        "end": 1.96
+      },
+      {
+        "word": "*one*.",
+        "start": 1.96,
+        "end": 2.22
+      }
+    ]
+  },
+  "3": {
+    "heard": "Monday Lola makes his favorite tamales",
+    "words": [
+      {
+        "word": "Monday.",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "Lola",
+        "start": 0.3,
+        "end": 0.84
+      },
+      {
+        "word": "makes",
+        "start": 0.84,
+        "end": 1.06
+      },
+      {
+        "word": "his",
+        "start": 1.06,
+        "end": 1.26
+      },
+      {
+        "word": "favorite",
+        "start": 1.26,
+        "end": 1.54
+      },
+      {
+        "word": "*tamales*.",
+        "start": 1.54,
+        "end": 2.04
+      }
+    ]
+  },
+  "4": {
+    "heard": "What father",
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "*father*!",
+        "start": 0.24,
+        "end": 0.64
+      }
+    ]
+  },
+  "5": {
+    "heard": "Tuesday, Lola tells him to hurry up.",
+    "words": [
+      {
+        "word": "Tuesday.",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "Lola",
+        "start": 0.62,
+        "end": 0.84
+      },
+      {
+        "word": "tells",
+        "start": 0.84,
+        "end": 1.04
+      },
+      {
+        "word": "him",
+        "start": 1.04,
+        "end": 1.3
+      },
+      {
+        "word": "to",
+        "start": 1.3,
+        "end": 1.44
+      },
+      {
+        "word": "hurry",
+        "start": 1.44,
+        "end": 1.62
+      },
+      {
+        "word": "*up*.",
+        "start": 1.62,
+        "end": 1.8
+      }
+    ]
+  },
+  "6": {
+    "heard": "Okay, okay, I put on my batteries",
+    "words": [
+      {
+        "word": "Okay,",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "word": "okay!",
+        "start": 0.78,
+        "end": 1.08
+      },
+      {
+        "word": "I",
+        "start": 1.48,
+        "end": 1.72
+      },
+      {
+        "word": "put",
+        "start": 1.72,
+        "end": 2.1
+      },
+      {
+        "word": "on",
+        "start": 2.1,
+        "end": 2.54
+      },
+      {
+        "word": "my",
+        "start": 2.54,
+        "end": 2.88
+      },
+      {
+        "word": "*batteries*!",
+        "start": 2.88,
+        "end": 3.44
+      }
+    ]
+  },
+  "7": {
+    "heard": "Wednesday Lola explains the lesson again",
+    "words": [
+      {
+        "word": "Wednesday.",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "Lola",
+        "start": 0.4,
+        "end": 0.86
+      },
+      {
+        "word": "explains",
+        "start": 0.86,
+        "end": 1.22
+      },
+      {
+        "word": "the",
+        "start": 1.22,
+        "end": 1.5
+      },
+      {
+        "word": "lesson",
+        "start": 1.5,
+        "end": 1.76
+      },
+      {
+        "word": "*again*.",
+        "start": 1.76,
+        "end": 2.06
+      }
+    ]
+  },
+  "8": {
+    "heard": "Oh, now the twenty fell on me",
+    "words": [
+      {
+        "word": "Oh!",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "Now",
+        "start": 0.46,
+        "end": 0.78
+      },
+      {
+        "word": "the",
+        "start": 0.78,
+        "end": 1.04
+      },
+      {
+        "word": "*twenty*",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "word": "fell",
+        "start": 1.44,
+        "end": 1.88
+      },
+      {
+        "word": "on",
+        "start": 1.88,
+        "end": 2.08
+      },
+      {
+        "word": "me!",
+        "start": 2.08,
+        "end": 2.34
+      }
+    ]
+  },
+  "9": {
+    "heard": "Pepe, this is Nat Inglis.",
+    "words": [
+      {
+        "word": "Pepe,",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "this",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "word": "is",
+        "start": 0.58,
+        "end": 0.72
+      },
+      {
+        "word": "*not*",
+        "start": 0.72,
+        "end": 0.918
+      },
+      {
+        "word": "English.",
+        "start": 0.918,
+        "end": 1.38
+      }
+    ]
+  },
+  "10": {
+    "heard": "Relax, eat this eaten bread",
+    "words": [
+      {
+        "word": "Relax!",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "It",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "word": "is",
+        "start": 1.12,
+        "end": 1.3
+      },
+      {
+        "word": "eaten",
+        "start": 1.3,
+        "end": 1.58
+      },
+      {
+        "word": "*bread*!",
+        "start": 1.58,
+        "end": 1.9
+      }
+    ]
+  },
+  "11": {
+    "heard": "then his English app updates.",
+    "words": [
+      {
+        "word": "Then",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "his",
+        "start": 0.16,
+        "end": 0.3
+      },
+      {
+        "word": "English",
+        "start": 0.3,
+        "end": 0.56
+      },
+      {
+        "word": "app",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "word": "*updates*…",
+        "start": 0.88,
+        "end": 1.2
+      }
+    ]
+  },
+  "12": {
+    "heard": "lesson 5 what father, put on your batteries",
+    "words": [
+      {
+        "word": "Lesson",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "five:",
+        "start": 0.3,
+        "end": 0.72
+      },
+      {
+        "word": "What",
+        "start": 0.72,
+        "end": 1.02
+      },
+      {
+        "word": "*father*!",
+        "start": 1.02,
+        "end": 1.38
+      },
+      {
+        "word": "Put",
+        "start": 1.74,
+        "end": 1.86
+      },
+      {
+        "word": "on",
+        "start": 1.86,
+        "end": 2.02
+      },
+      {
+        "word": "your",
+        "start": 2.02,
+        "end": 2.14
+      },
+      {
+        "word": "*batteries*!",
+        "start": 2.14,
+        "end": 2.56
+      }
+    ]
+  },
+  "13": {
+    "heard": "Which translation is your favorite?",
+    "words": [
+      {
+        "word": "Which",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "translation",
+        "start": 0.12,
+        "end": 0.56
+      },
+      {
+        "word": "is",
+        "start": 0.56,
+        "end": 0.98
+      },
+      {
+        "word": "your",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "word": "*favorite*?",
+        "start": 1.14,
+        "end": 1.36
+      }
+    ]
+  }
+}
