@@ -260,13 +260,33 @@ def render(video_dir: Path, workers: int) -> Path:
     return out
 
 
+def speed_up(src: Path, dst: Path, speed: float, fps: int) -> None:
+    """Versnelde kopie, opnieuw op -14 LUFS / -1 dBTP gezet (twee passes)."""
+    af = f"atempo={speed}"
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af",
+                           af + ",loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+    ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", f"setpts=PTS/{speed}", "-r", str(fps),
+                    "-af", af + "," + ln + ",aresample=48000",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(dst)],
+                   check=True)
+
+
 def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     """Upload-klare map: video, cover (thumbnail) en captions per platform als losse tekstbestanden."""
     script = json.loads((video_dir / "script.json").read_text())
     post = ROOT / "output" / "post" / tl["video_id"]
     shutil.rmtree(post, ignore_errors=True)
     post.mkdir(parents=True)
-    shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
+    speed = float(script.get("speed", 1.0))
+    if speed != 1.0:   # "speed": 1.25 = hele video sneller afspelen (beeld + geluid, toonhoogte blijft gelijk)
+        speed_up(mp4, post / f"{tl['video_id']}.mp4", speed, tl["fps"])
+    else:
+        shutil.copy(mp4, post / f"{tl['video_id']}.mp4")
     if tl.get("mode") == "trend" and not tl.get("silent"):
         # zelfde video met alleen geluidseffecten (geen beat): hierop zet je in TikTok/Reels/Shorts het originele nummer
         fx = video_dir / "audio" / "sfx.wav"
