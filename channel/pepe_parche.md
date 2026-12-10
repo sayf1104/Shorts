@@ -201,4 +201,4 @@ Animación 3D · ¿Genio o desastre? 👇
 - Gebruiker wil de ¿Y si…?-video's "iets te snel": `"speed": 1.25` in script.json.
 - Alleen de post-video (`output/post/<id>/<id>.mp4`) wordt versneld (beeld + stem/muziek via atempo, toonhoogte gelijk,
   opnieuw -14 LUFS). `output/<id>.mp4` blijft op normale snelheid. Na wijziging: `--from post` (geen nieuwe render).
-- Script mag daardoor tot ~70 s ruwe duur zijn voor ≤ 56 s eindduur; houd rekening met de max_seconds-check op de ruwe tijdlijn.
+- max_seconds (60) geldt voor de ruwe tijdlijn, dus bij 1,25x is de eindvideo max 48 s.
