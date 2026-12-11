@@ -286,3 +286,4 @@ Geen idee herhalen dat al een video was.
 - Geen afsluitende vraag-scène ("¿Y tú…?", "What would you…?") in de video: die vraag gaat in de caption/vastgepinde reactie.
 - Geen uitloop na de punchline: `"tail"` kort (± 0,4 s), geen lege pauzes, geen intro/verteller-opbouw.
 - De 45 s-grens van de pipeline blijft alleen een technisch maximum, geen doel.
+- **Anything extra kills retention.** Alles wat niet nodig is voor het verhaal (intro, uitleg, slotvraag, uitloop, herhaling) eruit.

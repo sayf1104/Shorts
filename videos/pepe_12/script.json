@@ -303,36 +303,6 @@
    "twist": true,
    "set_prop": "tamal_plate",
    "id": 11
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "¿Y tú? ¿Qué harías si fueras *invisible*?",
-   "background": "sala",
-   "cast": [
-    "pepe",
-    "lola"
-   ],
-   "cast_x": {
-    "pepe": 0,
-    "lola": 1.6
-   },
-   "cast_emotion": {
-    "pepe": "bang",
-    "lola": "boos"
-   },
-   "hold": {
-    "pepe": "x"
-   },
-   "held": {
-    "pepe": [
-     [
-      0,
-      "tamal"
-     ]
-    ]
-   },
-   "id": 12
   }
  ],
  "thumb": {
@@ -352,5 +322,6 @@
    "r": 175,
    "ry": 270
   }
- }
+ },
+ "tail": 0.4
 }

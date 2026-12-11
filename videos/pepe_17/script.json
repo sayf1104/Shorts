@@ -286,21 +286,6 @@
    },
    "id": 12,
    "background": "sala"
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "Which translation is your *favorite*?",
-   "cast": [
-    "pepe",
-    "lola"
-   ],
-   "cast_emotion": {
-    "pepe": "blij",
-    "lola": "boos"
-   },
-   "id": 13,
-   "background": "sala"
   }
  ],
  "thumb": {
@@ -319,5 +304,6 @@
    "y": 900,
    "r": 125
   }
- }
+ },
+ "tail": 0.4
 }

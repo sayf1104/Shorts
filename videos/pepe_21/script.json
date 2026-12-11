@@ -225,28 +225,6 @@
    "say": "¡Pérfect! Shi spiks Méxican nau!",
    "id": 10,
    "background": "diner"
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "What Spanish word should Americans *learn*?",
-   "cast": [
-    "pepe",
-    "peggy",
-    "officer"
-   ],
-   "cast_x": {
-    "pepe": -1.5,
-    "peggy": 0,
-    "officer": 1.5
-   },
-   "cast_emotion": {
-    "pepe": "blij",
-    "peggy": "blij",
-    "officer": "verdrietig"
-   },
-   "id": 11,
-   "background": "diner"
   }
  ],
  "thumb": {
@@ -266,5 +244,6 @@
    "angle": 200,
    "s": 0.9
   }
- }
+ },
+ "tail": 0.4
 }

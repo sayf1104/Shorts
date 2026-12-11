@@ -281,19 +281,6 @@
     }
    ],
    "id": 11
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "What English word *confused* you?",
-   "cast": [
-    "pepe"
-   ],
-   "background": "pueblo",
-   "cast_emotion": {
-    "pepe": "verdrietig"
-   },
-   "id": 12
   }
  ],
  "thumb": {
@@ -320,5 +307,6 @@
    "s": 0.9
   },
   "no_labels": true
- }
+ },
+ "tail": 0.4
 }

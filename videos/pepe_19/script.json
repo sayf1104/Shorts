@@ -345,40 +345,6 @@
    "twist": true,
    "id": 12,
    "background": "aeropuerto"
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "What would *you* bring in your suitcase?",
-   "cast": [
-    "lola",
-    "pepe",
-    "officer"
-   ],
-   "cast_x": {
-    "lola": -1.5,
-    "pepe": -0.35,
-    "officer": 1.2
-   },
-   "cast_emotion": {
-    "pepe": "blij",
-    "lola": "boos",
-    "officer": "blij"
-   },
-   "suitcase": "open",
-   "hold": {
-    "officer": "x"
-   },
-   "held": {
-    "officer": [
-     [
-      0,
-      "tamal"
-     ]
-    ]
-   },
-   "id": 13,
-   "background": "aeropuerto"
   }
  ],
  "thumb": {
@@ -404,5 +370,6 @@
    "angle": 150,
    "s": 0.9
   }
- }
+ },
+ "tail": 0.4
 }

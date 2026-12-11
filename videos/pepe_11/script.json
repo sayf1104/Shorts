@@ -333,25 +333,6 @@
    "twist": true,
    "pause": 0.3,
    "id": 13
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "¿Y tú? ¿Podrías vivir sin *hablar*?",
-   "background": "sala",
-   "cast": [
-    "pepe",
-    "lola"
-   ],
-   "cast_x": {
-    "pepe": 0,
-    "lola": 1.6
-   },
-   "cast_emotion": {
-    "pepe": "sluw",
-    "lola": "geschokt"
-   },
-   "id": 14
   }
  ],
  "thumb": {
@@ -370,5 +351,6 @@
    "y": 800,
    "r": 125
   }
- }
+ },
+ "tail": 0.4
 }

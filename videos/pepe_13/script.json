@@ -255,25 +255,6 @@
     ]
    },
    "id": 11
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "¿Y tú? ¿Qué pensamiento te daría más *vergüenza*?",
-   "background": "sala",
-   "cast": [
-    "pepe",
-    "lola"
-   ],
-   "cast_x": {
-    "pepe": 0,
-    "lola": 1.6
-   },
-   "cast_emotion": {
-    "pepe": "verliefd",
-    "lola": "blij"
-   },
-   "id": 12
   }
  ],
  "thumb": {
@@ -294,5 +275,6 @@
    "r": 170,
    "ry": 115
   }
- }
+ },
+ "tail": 0.4
 }

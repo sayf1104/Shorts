@@ -339,40 +339,6 @@
     ]
    ],
    "id": 10
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "¿Y tú? ¿Aceptarías este *poder*?",
-   "background": "sala",
-   "cast": [
-    "pepe"
-   ],
-   "cast_x": {
-    "pepe": -1.2
-   },
-   "cast_emotion": {
-    "pepe": "bang"
-   },
-   "tamalini": {
-    "pos": [
-     0.7,
-     1.9,
-     -0.4
-    ]
-   },
-   "cams": [
-    [
-     0,
-     "prop",
-     {
-      "d": 5.2,
-      "dx": -1.0,
-      "y": 0.9
-     }
-    ]
-   ],
-   "id": 11
   }
  ],
  "thumb": {
@@ -391,5 +357,6 @@
    "y": 1337,
    "r": 135
   }
- }
+ },
+ "tail": 0.4
 }

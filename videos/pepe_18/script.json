@@ -285,25 +285,6 @@
    "say": "¡Órale, paisano! ¡Iu pas!",
    "id": 13,
    "background": "escuela"
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "Would *you* pass this test?",
-   "cast": [
-    "pepe",
-    "examiner"
-   ],
-   "cast_x": {
-    "pepe": -0.85,
-    "examiner": 0.95
-   },
-   "cast_emotion": {
-    "pepe": "blij",
-    "examiner": "blij"
-   },
-   "id": 14,
-   "background": "escuela"
   }
  ],
  "thumb": {
@@ -323,5 +304,6 @@
    "y": 760,
    "r": 115
   }
- }
+ },
+ "tail": 0.4
 }

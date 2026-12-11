@@ -234,36 +234,6 @@
    "say": "¿¡Tuénti for dólars!? In Méxicou, dats tuénti for tamales!",
    "id": 10,
    "background": "diner"
-  },
-  {
-   "speaker": "verteller",
-   "emotion": "neutraal",
-   "text": "Tamal or *tamale*? Comment!",
-   "cast": [
-    "pepe",
-    "peggy"
-   ],
-   "cast_x": {
-    "pepe": -0.85,
-    "peggy": 0.9
-   },
-   "cast_emotion": {
-    "pepe": "boos",
-    "peggy": "blij"
-   },
-   "hold": {
-    "pepe": "x"
-   },
-   "held": {
-    "pepe": [
-     [
-      0,
-      "tamal"
-     ]
-    ]
-   },
-   "id": 11,
-   "background": "diner"
   }
  ],
  "thumb": {
@@ -283,5 +253,6 @@
    "r": 150,
    "ry": 120
   }
- }
+ },
+ "tail": 0.4
 }
