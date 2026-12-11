@@ -228,3 +228,14 @@ Animación 3D · ¿Genio o desastre? 👇
   `voz_mx` `em_santa` (es) · Rosa `ef_dora` · Rafa `em_santa`.
 - Korte uitroepjes worden slecht verstaan; zet er een woord bij ("What father, Lola!" i.p.v. "What father!").
 - Spaanse video's (`pepe_parche`) gebruiken nog Piper; vraag de gebruiker voordat die ook naar Kokoro gaan.
+
+## Sinds 11 dec 2026: upgrade beeld/geluid + clickbait-thumbnails
+- **Lipsync:** Rhubarb Lip Sync (MIT, `models/rhubarb`, via `setup.sh`) maakt per frame een mondvorm (A–H, X) →
+  `timeline.json` `"visemes"`; `buildFace` toont die mondvormen (tanden/tong). Zonder Rhubarb: oude mond-envelop.
+- **Toon-contouren:** OutlineEffect (three.js addon) om alles; uitzetten met `style.outline: false`.
+- **Animatie:** handheld-camera (sterker in close-ups), spreker veert (squash & stretch) op elk keyword.
+- **Sfeergeluid per decor** (`pipeline/sfx.py` → `ambience_track`): diner (geroezemoes + bestek), aeropuerto (hal + gong),
+  escuela (klas + klok), pueblo (wind + vogeltjes), sala_noche (krekels), anders zachte kamertoon. Uit: `style.ambience: false`.
+- **Clickbait-thumbnail:** script-veld `"thumb"`: `time`, `zoom {x,y,s}`, `text` (1–3 korte regels), `text_y`,
+  `circle {x,y,r,ry}`, `arrow {x,y,angle,s}` (punt op x,y), `no_labels`. Coördinaten in het eindbeeld (na zoom).
+  Regel: nieuwsgierig makend maar **waar** (de video moet het waarmaken).
