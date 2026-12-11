@@ -255,3 +255,12 @@ Gebruikerswens: elke nieuwe video heeft een format dat je **in 1 seconde** snapt
 - Dezelfde situatie twee keer naast elkaar, telkens om de beurt een beat (boven → onder → boven…), eindigt met een punchline.
 - Tweetalig begrijpelijk: weinig dialoog, korte woorden, tekst in beeld in het Engels én Spaans waar nodig.
 - Reeks: **Mexico vs USA #N**. Geen vlaggen of logo's: alleen tekstlabels en kleuren (groen-wit-rood vs blauw-rood als kleurvlak).
+
+### Ideetoets (vóór elk script, alle 5 moeten "ja" zijn; anders idee schrappen)
+De eerste ~1000 kijkers beslissen of een Short verder gaat (wegswipen in de eerste seconde, % bekeken, herhalingen, delen).
+1. **1 seconde:** snap je het concept zonder geluid aan het eerste beeld?
+2. **Open lus:** is er een vraag die pas aan het eind beantwoord wordt? (Snappen ≠ uitgekeken: anders swipen ze omdat ze het al weten.)
+3. **Escalatie:** wordt elke beat erger/groter dan de vorige (geen herhaling op hetzelfde niveau)?
+4. **Onverwachte laatste beat** (twist) in de laatste 2 s, en het einde loopt terug naar het begin.
+5. **Herkenbaar/deelbaar:** zou iemand het naar een vriend/familielid sturen ("dit is mijn moeder")?
+Lengte 15–20 s. Geen idee herhalen dat al een video was.
