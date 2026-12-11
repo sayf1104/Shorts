@@ -239,3 +239,19 @@ Animación 3D · ¿Genio o desastre? 👇
 - **Clickbait-thumbnail:** script-veld `"thumb"`: `time`, `zoom {x,y,s}`, `text` (1–3 korte regels), `text_y`,
   `circle {x,y,r,ry}`, `arrow {x,y,angle,s}` (punt op x,y), `no_labels`. Coördinaten in het eindbeeld (na zoom).
   Regel: nieuwsgierig makend maar **waar** (de video moet het waarmaken).
+
+## VASTE REGEL (sinds 11 dec 2026): format dat kijkers in 1 seconde begrijpen
+Gebruikerswens: elke nieuwe video heeft een format dat je **in 1 seconde** snapt, ook zonder geluid.
+- **Frame 1 = het hele concept.** Geen opbouw ("Pepe vond een trucje…"), meteen de situatie.
+- **Kopregel max. 4–5 woorden**, zelfde sjabloon elke aflevering (herkenbare reeks).
+- **Beeld vertelt het, niet de verteller:** het contrast/de grap is zichtbaar zonder tekst te lezen.
+- **Werkt met geluid uit:** tekst in beeld draagt het verhaal.
+- 15–25 s, één premisse per video, einde loopt terug naar het begin (loop).
+- Thumbnail = hetzelfde beeld als frame 1.
+
+### Gekozen format: "MÉXICO vs USA" (split-screen)
+- Scherm horizontaal in tweeën: **boven MÉXICO, onder USA**, groot label in elke helft. Kopregel = de situatie
+  (bv. "PARTY AT 8PM", "1 TAMAL", "AHORITA").
+- Dezelfde situatie twee keer naast elkaar, telkens om de beurt een beat (boven → onder → boven…), eindigt met een punchline.
+- Tweetalig begrijpelijk: weinig dialoog, korte woorden, tekst in beeld in het Engels én Spaans waar nodig.
+- Reeks: **Mexico vs USA #N**. Geen vlaggen of logo's: alleen tekstlabels en kleuren (groen-wit-rood vs blauw-rood als kleurvlak).
