@@ -263,6 +263,12 @@ Kijker ziet de eerste frames **zonder geluid** en moet op allebei "ja" kunnen ze
 Eén "nee" = slechte video: idee schrappen. "Raar" moet je **zien** (overdreven, onmogelijk, verkeerde schaal,
 verkeerde plek), niet horen of lezen. Iets dat alleen herkenbaar of normaal is (gewoon een slipper, gewoon een taart) is niet raar.
 
+### Het gekste moment eerst (gebruikerseis)
+Het **gekste moment van het verhaal staat aan het begin** van de video (frame 1 = dat moment, midden in de actie).
+Opbouw: 1) gekste moment (1–2 s, beantwoordt de twee vragen) → 2) snelle terugspoel-wipe + "how?" / "¿cómo?"
+→ 3) escalatie ernaartoe → 4) het gekste moment komt terug (loop naar het begin) **of** wordt nog overtroffen
+door een laatste twist. Nooit het beste bewaren voor het eind: wie het begin niet raar vindt, is al weg.
+
 ### Ideetoets (vóór elk script, alle 5 moeten "ja" zijn; anders idee schrappen)
 De eerste ~1000 kijkers beslissen of een Short verder gaat (wegswipen in de eerste seconde, % bekeken, herhalingen, delen).
 1. **1 seconde, eerste frame, zonder geluid:** zie je aan het allereerste frame waar het over gaat en wat het is?
