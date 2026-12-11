@@ -2,66 +2,66 @@
   {
     "id": 1,
     "file": "audio/scene_01.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 2,
     "file": "audio/scene_02.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 3,
     "file": "audio/scene_03.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:am_onyx"
   },
   {
     "id": 4,
     "file": "audio/scene_04.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 5,
     "file": "audio/scene_05.wav",
-    "engine": "piper:es_MX-ald-medium (beste van 3, 100%)"
+    "engine": "kokoro:em_alex"
   },
   {
     "id": 6,
     "file": "audio/scene_06.wav",
-    "engine": "piper:es_ES-sharvard-medium (beste van 3, 50%)"
+    "engine": "kokoro:ef_dora"
   },
   {
     "id": 7,
     "file": "audio/scene_07.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 2, 83%)"
+    "engine": "kokoro:am_onyx"
   },
   {
     "id": 8,
     "file": "audio/scene_08.wav",
-    "engine": "piper:es_MX-ald-medium (beste van 4, 77%)"
+    "engine": "kokoro:em_alex"
   },
   {
     "id": 9,
     "file": "audio/scene_09.wav",
-    "engine": "piper:en_US-ryan-high (beste van 2, 83%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 10,
     "file": "audio/scene_10.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:am_onyx"
   },
   {
     "id": 11,
     "file": "audio/scene_11.wav",
-    "engine": "piper:en_US-ryan-high (beste van 2, 67%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 12,
     "file": "audio/scene_12.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:am_onyx"
   },
   {
     "id": 13,
     "file": "audio/scene_13.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   }
 ]

@@ -10,32 +10,32 @@
       {
         "word": "just",
         "start": 0.24,
-        "end": 0.42
+        "end": 0.56
       },
       {
         "word": "*won*",
-        "start": 0.42,
-        "end": 0.6
-      },
-      {
-        "word": "a",
-        "start": 0.6,
-        "end": 0.72
-      },
-      {
-        "word": "trip",
-        "start": 0.72,
+        "start": 0.56,
         "end": 0.88
       },
       {
-        "word": "to",
+        "word": "a",
         "start": 0.88,
-        "end": 1.08
+        "end": 1.02
+      },
+      {
+        "word": "trip",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "word": "to",
+        "start": 1.22,
+        "end": 1.42
       },
       {
         "word": "America!",
-        "start": 1.08,
-        "end": 1.3
+        "start": 1.42,
+        "end": 1.7
       }
     ]
   },
@@ -45,97 +45,97 @@
       {
         "word": "One",
         "start": 0.0,
-        "end": 0.16
+        "end": 0.18
       },
       {
         "word": "problem:",
-        "start": 0.16,
-        "end": 0.56
+        "start": 0.18,
+        "end": 0.66
       },
       {
         "word": "he",
-        "start": 0.88,
-        "end": 1.0
+        "start": 1.06,
+        "end": 1.18
       },
       {
         "word": "speaks",
-        "start": 1.0,
-        "end": 1.26
+        "start": 1.18,
+        "end": 1.46
       },
       {
         "word": "zero",
-        "start": 1.26,
-        "end": 1.64
+        "start": 1.46,
+        "end": 1.82
       },
       {
         "word": "*English*.",
-        "start": 1.64,
-        "end": 1.94
+        "start": 1.82,
+        "end": 2.2
       }
     ]
   },
   "3": {
-    "heard": "So he downloads an app",
+    "heard": "so he downloads an app.",
     "words": [
       {
         "word": "So",
         "start": 0.0,
-        "end": 0.22
+        "end": 0.12
       },
       {
         "word": "he",
-        "start": 0.22,
-        "end": 0.44
+        "start": 0.12,
+        "end": 0.24
       },
       {
         "word": "downloads",
-        "start": 0.44,
-        "end": 0.9
+        "start": 0.24,
+        "end": 0.74
       },
       {
         "word": "an",
-        "start": 0.9,
-        "end": 1.1
+        "start": 0.74,
+        "end": 0.98
       },
       {
         "word": "*app*.",
-        "start": 1.1,
-        "end": 1.36
+        "start": 0.98,
+        "end": 1.22
       }
     ]
   },
   "4": {
-    "heard": "lesson 1 repeat after me hello",
+    "heard": "lesson one repeat after me hello",
     "words": [
       {
         "word": "Lesson",
         "start": 0.0,
-        "end": 0.28
+        "end": 0.24
       },
       {
         "word": "one.",
-        "start": 0.28,
-        "end": 0.66
+        "start": 0.24,
+        "end": 0.62
       },
       {
         "word": "Repeat",
-        "start": 0.66,
-        "end": 1.18
+        "start": 0.62,
+        "end": 1.82
       },
       {
         "word": "after",
-        "start": 1.18,
-        "end": 1.56
+        "start": 1.82,
+        "end": 2.28
       },
       {
         "word": "me:",
-        "start": 1.56,
-        "end": 1.74
+        "start": 2.28,
+        "end": 2.54
       },
       {
         "word": "*hello*.",
-        "start": 1.74,
-        "end": 2.02
+        "start": 2.54,
+        "end": 3.0
       }
     ]
   },
@@ -145,97 +145,97 @@
       {
         "word": "Hello!",
         "start": 0.0,
-        "end": 0.5
+        "end": 0.22
       },
       {
         "word": "My",
-        "start": 1.04,
-        "end": 1.42
+        "start": 0.42,
+        "end": 0.56
       },
       {
         "word": "name",
-        "start": 1.42,
-        "end": 1.74
+        "start": 0.56,
+        "end": 0.72
       },
       {
         "word": "is",
-        "start": 1.74,
-        "end": 2.08
+        "start": 0.72,
+        "end": 0.9
       },
       {
         "word": "*Pepe*!",
-        "start": 2.08,
-        "end": 2.56
+        "start": 0.9,
+        "end": 1.2
       }
     ]
   },
   "6": {
-    "heard": "Lesson 2 feelings, how do you feel?",
+    "heard": "Lesson 2 Feelings How do you feel?",
     "words": [
       {
         "word": "Lesson",
         "start": 0.0,
-        "end": 0.4
+        "end": 0.32
       },
       {
         "word": "two:",
-        "start": 0.4,
-        "end": 0.66
+        "start": 0.32,
+        "end": 0.62
       },
       {
         "word": "*feelings*.",
-        "start": 0.66,
-        "end": 1.24
+        "start": 0.62,
+        "end": 1.6
       },
       {
         "word": "How",
-        "start": 1.72,
-        "end": 1.84
+        "start": 1.6,
+        "end": 2.54
       },
       {
         "word": "do",
-        "start": 1.84,
-        "end": 1.96
+        "start": 2.54,
+        "end": 2.68
       },
       {
         "word": "you",
-        "start": 1.96,
-        "end": 2.1
+        "start": 2.68,
+        "end": 2.8
       },
       {
         "word": "feel?",
-        "start": 2.1,
-        "end": 2.36
+        "start": 2.8,
+        "end": 3.08
       }
     ]
   },
   "7": {
-    "heard": "I am very embarrassed",
+    "heard": "Lola I am very embarrassed.",
     "words": [
       {
         "word": "Lola!",
         "start": 0.0,
-        "end": 0.12
+        "end": 0.3
       },
       {
         "word": "I",
-        "start": 0.12,
-        "end": 0.82
+        "start": 0.3,
+        "end": 0.54
       },
       {
         "word": "am",
-        "start": 0.82,
-        "end": 1.14
+        "start": 0.54,
+        "end": 0.76
       },
       {
         "word": "very",
-        "start": 1.14,
-        "end": 1.48
+        "start": 0.76,
+        "end": 0.96
       },
       {
         "word": "*embarrassed*!",
-        "start": 1.48,
-        "end": 1.98
+        "start": 0.96,
+        "end": 1.22
       }
     ]
   },
@@ -245,12 +245,12 @@
       {
         "word": "*¡¿Embarazada?!*",
         "start": 0.0,
-        "end": 0.58
+        "end": 0.66
       }
     ]
   },
   "9": {
-    "heard": "In Spanish, embarazada means pregnant.",
+    "heard": "in Spanish embarazada means pregnant.",
     "words": [
       {
         "word": "In",
@@ -260,57 +260,57 @@
       {
         "word": "Spanish,",
         "start": 0.12,
-        "end": 0.52
+        "end": 0.56
       },
       {
         "word": "*embarazada*",
-        "start": 0.82,
-        "end": 1.42
+        "start": 0.56,
+        "end": 1.48
       },
       {
         "word": "means…",
-        "start": 1.42,
-        "end": 1.68
+        "start": 1.48,
+        "end": 1.74
       },
       {
         "word": "*pregnant*.",
-        "start": 1.68,
-        "end": 2.02
+        "start": 1.74,
+        "end": 2.12
       }
     ]
   },
   "10": {
-    "heard": "Yes, I am very very embarrassed",
+    "heard": "Yes, I am very, very embarrassed.",
     "words": [
       {
         "word": "Yes!",
         "start": 0.0,
-        "end": 0.24
+        "end": 0.16
       },
       {
         "word": "I",
-        "start": 0.72,
-        "end": 0.94
+        "start": 0.34,
+        "end": 0.46
       },
       {
         "word": "am",
-        "start": 0.94,
-        "end": 1.2
+        "start": 0.46,
+        "end": 0.64
       },
       {
         "word": "very,",
-        "start": 1.2,
-        "end": 1.46
+        "start": 0.64,
+        "end": 0.88
       },
       {
         "word": "very",
-        "start": 1.46,
-        "end": 1.68
+        "start": 0.88,
+        "end": 1.12
       },
       {
         "word": "*embarrassed*!",
-        "start": 1.68,
-        "end": 2.08
+        "start": 1.12,
+        "end": 1.36
       }
     ]
   },
@@ -325,52 +325,52 @@
       {
         "word": "next",
         "start": 0.12,
-        "end": 0.24
+        "end": 0.26
       },
       {
         "word": "day,",
-        "start": 0.24,
-        "end": 0.54
+        "start": 0.26,
+        "end": 0.6
       },
       {
         "word": "the",
-        "start": 0.68,
-        "end": 0.8
+        "start": 0.84,
+        "end": 0.98
       },
       {
         "word": "whole",
-        "start": 0.8,
-        "end": 0.96
-      },
-      {
-        "word": "town",
-        "start": 0.96,
+        "start": 0.98,
         "end": 1.18
       },
       {
-        "word": "brings",
+        "word": "town",
         "start": 1.18,
-        "end": 1.52
+        "end": 1.58
+      },
+      {
+        "word": "brings",
+        "start": 1.58,
+        "end": 1.92
       },
       {
         "word": "him",
-        "start": 1.52,
-        "end": 1.74
+        "start": 1.92,
+        "end": 2.12
       },
       {
         "word": "baby",
-        "start": 1.74,
-        "end": 1.96
+        "start": 2.12,
+        "end": 2.44
       },
       {
         "word": "*gifts*.",
-        "start": 1.96,
-        "end": 2.26
+        "start": 2.44,
+        "end": 2.8
       }
     ]
   },
   "12": {
-    "heard": "What English word confused you?",
+    "heard": "what English word confused you.",
     "words": [
       {
         "word": "What",
@@ -380,22 +380,22 @@
       {
         "word": "English",
         "start": 0.12,
-        "end": 0.32
+        "end": 0.4
       },
       {
         "word": "word",
-        "start": 0.32,
-        "end": 0.66
+        "start": 0.4,
+        "end": 0.78
       },
       {
         "word": "*confused*",
-        "start": 0.66,
-        "end": 1.08
+        "start": 0.78,
+        "end": 1.28
       },
       {
         "word": "you?",
-        "start": 1.08,
-        "end": 1.32
+        "start": 1.28,
+        "end": 1.4
       }
     ]
   }

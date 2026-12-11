@@ -12,7 +12,7 @@
    "fps": 30,
    "max_seconds": 60
   },
-  "note": "Zelfde kanaal/personages als pepe_parche, maar Engelse verteller. Pepe/Lola spreken Engels met Mexicaans accent via scène-veld 'say' (fonetische Spaanse spelling, alleen TTS)."
+  "note": "Zelfde personages als pepe_parche, Engelse reeks. Stemmen: Kokoro (models/kokoro) voor ALLE personages; Pepe/Lola Spaanse Kokoro-stem + 'say' (fonetisch Spaans) = Engels met Mexicaans accent. Piper-instellingen blijven als reserve."
  },
  "style": {
   "description": "3D toy/clay look, bright saturated sitcom palette, cozy living room. Absurd everyday 'solutions' that make viewers yell at the screen.",
@@ -64,6 +64,11 @@
      "model": "en_US-ryan-high",
      "length_scale": 0.95,
      "takes": 2
+    },
+    "kokoro": {
+     "voice": "am_michael",
+     "lang": "en-us",
+     "speed": 1.0
     }
    }
   },
@@ -85,6 +90,11 @@
      "pitch": 1.03,
      "sentence_silence": 0.12,
      "warm": true
+    },
+    "kokoro": {
+     "voice": "em_alex",
+     "lang": "es",
+     "speed": 1.0
     }
    }
   },
@@ -103,6 +113,11 @@
      "speaker": 1,
      "length_scale": 0.95,
      "takes": 3
+    },
+    "kokoro": {
+     "voice": "ef_dora",
+     "lang": "es",
+     "speed": 1.0
     }
    }
   },
@@ -139,6 +154,11 @@
      "model": "es_ES-sharvard-medium",
      "speaker": 1,
      "length_scale": 0.95
+    },
+    "kokoro": {
+     "voice": "ef_dora",
+     "lang": "es",
+     "speed": 1.05
     }
    }
   },
@@ -160,6 +180,11 @@
      "pitch": 1.03,
      "sentence_silence": 0.12,
      "warm": true
+    },
+    "kokoro": {
+     "voice": "em_santa",
+     "lang": "es",
+     "speed": 1.0
     }
    }
   },
@@ -176,6 +201,11 @@
      "length_scale": 1.0,
      "pitch": 0.94,
      "takes": 2
+    },
+    "kokoro": {
+     "voice": "bm_george",
+     "lang": "en-gb",
+     "speed": 0.97
     }
    }
   },
@@ -192,6 +222,11 @@
      "length_scale": 1.02,
      "pitch": 0.86,
      "takes": 2
+    },
+    "kokoro": {
+     "voice": "am_onyx",
+     "lang": "en-us",
+     "speed": 0.97
     }
    }
   },
@@ -207,6 +242,11 @@
      "model": "en_US-kristin-medium",
      "length_scale": 0.95,
      "takes": 3
+    },
+    "kokoro": {
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 1.03
     }
    }
   },
@@ -222,6 +262,11 @@
      "model": "es_MX-claude-high",
      "length_scale": 0.97,
      "takes": 3
+    },
+    "kokoro": {
+     "voice": "em_santa",
+     "lang": "es",
+     "speed": 1.0
     }
    }
   },
@@ -239,6 +284,12 @@
      "pitch": 1.1,
      "robot": true,
      "takes": 2
+    },
+    "kokoro": {
+     "voice": "af_nicole",
+     "lang": "en-us",
+     "speed": 1.0,
+     "robot": true
     }
    }
   }

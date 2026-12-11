@@ -2,71 +2,71 @@
   {
     "id": 1,
     "file": "audio/scene_01.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 2,
     "file": "audio/scene_02.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 3,
     "file": "audio/scene_03.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:bm_george"
   },
   {
     "id": 4,
     "file": "audio/scene_04.wav",
-    "engine": "piper:en_US-ryan-high (beste van 2, 86%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 5,
     "file": "audio/scene_05.wav",
-    "engine": "piper:es_MX-ald-medium (beste van 1, 100%)"
+    "engine": "kokoro:em_alex"
   },
   {
     "id": 6,
     "file": "audio/scene_06.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 2, 100%)"
+    "engine": "kokoro:bm_george"
   },
   {
     "id": 7,
     "file": "audio/scene_07.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:bm_george"
   },
   {
     "id": 8,
     "file": "audio/scene_08.wav",
-    "engine": "piper:es_MX-ald-medium (beste van 2, 100%)"
+    "engine": "kokoro:em_alex"
   },
   {
     "id": 9,
     "file": "audio/scene_09.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:bm_george"
   },
   {
     "id": 10,
     "file": "audio/scene_10.wav",
-    "engine": "piper:es_MX-ald-medium (beste van 2, 100%)"
+    "engine": "kokoro:em_alex"
   },
   {
     "id": 11,
     "file": "audio/scene_11.wav",
-    "engine": "piper:en_GB-northern_english_male-medium (beste van 1, 100%)"
+    "engine": "kokoro:bm_george"
   },
   {
     "id": 12,
     "file": "audio/scene_12.wav",
-    "engine": "piper:en_US-ryan-high (beste van 2, 80%)"
+    "engine": "kokoro:am_michael"
   },
   {
     "id": 13,
     "file": "audio/scene_13.wav",
-    "engine": "piper:es_MX-claude-high (beste van 3, 67%)"
+    "engine": "kokoro:em_santa"
   },
   {
     "id": 14,
     "file": "audio/scene_14.wav",
-    "engine": "piper:en_US-ryan-high (beste van 1, 100%)"
+    "engine": "kokoro:am_michael"
   }
 ]

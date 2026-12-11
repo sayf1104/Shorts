@@ -218,3 +218,13 @@ Animación 3D · ¿Genio o desastre? 👇
 - Labels (`labels`) krimpen en schuiven nu zelf zodat lange tekst altijd in beeld past.
 - Formule: verteller-hook → Pepe's foute Engels (letterlijke vertaling / valse vriend) met label "SPAANS = BETEKENIS" →
   reactie → twist → vraag. Captions Engels met één Spaanse regel tussen haakjes. Reeks `Pepe Learns English #N`.
+
+## Sinds 11 dec 2026: Kokoro-stemmen voor "Pepe Learns English"
+- Gebruiker vond Pepe's Piper-stem te robotachtig en koos **Kokoro** (open source, `models/kokoro`, via `./setup.sh`).
+- In `channel/pepe_english.json` heeft elk personage een `"kokoro"`-stem; die heeft voorrang op edge-tts en Piper
+  (één engine per reeks). Kokoro is deterministisch: geen meerdere takes, een zwakke zin los herschrijven.
+- Stemmen: verteller `am_michael` (en-us) · **Pepe `em_alex` (lang `es`) + `say` = Engels met Mexicaans accent (gekozen: optie B)** ·
+  Lola `ef_dora` (es) · examinator `bm_george` (en-gb) · douanier `am_onyx` · Peggy `af_heart` · app `af_nicole` + robot ·
+  `voz_mx` `em_santa` (es) · Rosa `ef_dora` · Rafa `em_santa`.
+- Korte uitroepjes worden slecht verstaan; zet er een woord bij ("What father, Lola!" i.p.v. "What father!").
+- Spaanse video's (`pepe_parche`) gebruiken nog Piper; vraag de gebruiker voordat die ook naar Kokoro gaan.

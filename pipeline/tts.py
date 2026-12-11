@@ -41,6 +41,31 @@ def _piper(text: str, cfg: dict, out_wav: Path) -> None:
     if "speaker" in cfg:  # modellen met meerdere sprekers (bv. es_ES-sharvard: 0=M, 1=F)
         cmd += ["--speaker", str(cfg["speaker"])]
     subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
+    _post(out_wav, cfg)
+
+
+_KOKORO = None
+
+
+def _kokoro(text: str, cfg: dict, out_wav: Path) -> None:
+    """Kokoro (open source, Apache-2.0; model van de GitHub-releases van thewh1teagle/kokoro-onnx).
+    Veel natuurlijker dan Piper. cfg: {"voice": "em_alex", "lang": "es"|"en-us"|"en-gb", "speed": 1.0}.
+    Spaanse stem + lang "es" + fonetische Spaanse spelling ("say") = Engels met Mexicaans accent."""
+    global _KOKORO
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    if _KOKORO is None:
+        d = MODELS / "kokoro"
+        if not (d / "kokoro-v1.0.onnx").exists():
+            raise FileNotFoundError(f"Kokoro-model ontbreekt in {d} (draai ./setup.sh --kokoro)")
+        _KOKORO = Kokoro(str(d / "kokoro-v1.0.onnx"), str(d / "voices-v1.0.bin"))
+    a, sr = _KOKORO.create(text, voice=cfg["voice"], speed=cfg.get("speed", 1.0), lang=cfg.get("lang", "en-us"))
+    sf.write(str(out_wav), a, sr)
+    _post(out_wav, cfg)
+
+
+def _post(out_wav: Path, cfg: dict) -> None:
+    """Karakterfilters na de stem: toonhoogte, robot (telefoon), warm."""
     if cfg.get("pitch", 1.0) != 1.0:  # toonhoogte (factor) zonder tempo te veranderen: karakterstem
         f = cfg["pitch"]
         raw = out_wav.with_suffix(".raw.wav")
@@ -115,7 +140,7 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
         spoken = sc.get("say") or apply_pronunciation(sc["text"].replace("*", ""), channel.get("pronunciation", {}))
         out = audio_dir / f"scene_{sc['id']:02d}.wav"
         used = None
-        if edge_ok:
+        if edge_ok and "kokoro" not in voice:
             tmp = audio_dir / f"scene_{sc['id']:02d}.edge.mp3"
             try:
                 _edge(spoken, voice["edge"], tmp)
@@ -128,6 +153,12 @@ def synthesize(video_dir: Path, engine: str = "auto") -> list[dict]:
                 edge_ok = False
             finally:
                 tmp.unlink(missing_ok=True)
+        if used is None and "kokoro" in voice:   # Kokoro heeft voorrang (ook als edge-tts werkt): één engine per reeks
+            tmp = audio_dir / f"scene_{sc['id']:02d}.kokoro.wav"
+            _kokoro(spoken, voice["kokoro"], tmp)
+            to_wav48(tmp, out)
+            tmp.unlink(missing_ok=True)
+            used = "kokoro:" + voice["kokoro"]["voice"]
         if used is None:
             tmp = audio_dir / f"scene_{sc['id']:02d}.piper.wav"
             cfg = voice["piper"]
