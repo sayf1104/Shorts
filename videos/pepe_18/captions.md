@@ -1,37 +1,37 @@
-# Captions pepe_18 (Pepe Learns English #3, Engels + Spaans, voor Engelstaligen én Latino's)
+# Captions pepe_18 (Pepe Learns English #3, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-Pepe's English test went TERRIBLY 😳 #shorts
+Pepe told the English examiner he's CONSTIPATED 💀 #shorts
 ```
 Beschrijving:
 ```
-One test. One trip to America. Three very wrong words.
-(Constipado, carpeta, éxito… 💀)
+If Pepe fails this English test, there's NO trip to America 😬
+He has a cold. In Spanish: "constipado". You can guess what he said… (Constipado ≠ constipated 💀)
 
 Would YOU pass this test? 👇
 Follow for part 4 of Pepe Learns English.
 
 Pepe Learns English #3
-#shorts #pepelearnsenglish #spanglish #falsefriends #englishtest #animation
+#shorts #pepelearnsenglish #spanglish #animation #storytime
 ```
 
 ## Instagram Reels
 ```
-One test. One trip to America. Three very wrong words.
-(Constipado, carpeta, éxito… 💀)
+If Pepe fails this English test, there's NO trip to America 😬
+He has a cold. In Spanish: "constipado". You can guess what he said… (Constipado ≠ constipated 💀)
 
 Would YOU pass this test? 👇
 Part 3 of Pepe Learns English. Follow for the next one 🔧
-#pepelearnsenglish #spanglish #falsefriends #englishtest #animation #3danimation #funny #storytime #plottwist #humorlatino
+#pepelearnsenglish #spanglish #englishlearning #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
 ```
 
 ## TikTok
 ```
-pepe's english test went terribly 😳 pt. 3 #pepelearnsenglish #spanglish #animation #fyp
+pepe told the examiner he's CONSTIPATED 💀 pt. 3 #pepelearnsenglish #spanglish #animation #fyp
 ```
 Vastgepinde reactie:
 ```
-Constipado means a cold. I swear. 😭 Would you pass? 👇
+Did he pass or fail? Guess before the end 👀👇
 ```

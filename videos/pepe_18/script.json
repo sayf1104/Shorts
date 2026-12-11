@@ -305,5 +305,23 @@
    "id": 14,
    "background": "escuela"
   }
- ]
+ ],
+ "thumb": {
+  "time": 22.5,
+  "zoom": {
+   "x": 540,
+   "y": 950,
+   "s": 1.15
+  },
+  "text": [
+   "I AM VERY",
+   "CONSTIPATED!"
+  ],
+  "text_y": 200,
+  "circle": {
+   "x": 885,
+   "y": 760,
+   "r": 115
+  }
+ }
 }

@@ -1,4 +1,5 @@
-{"speed": 1.25, 
+{
+ "speed": 1.25,
  "channel": "pepe_parche",
  "renderer": "3d",
  "music": {
@@ -274,5 +275,24 @@
    },
    "id": 12
   }
- ]
+ ],
+ "thumb": {
+  "time": 23.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.1
+  },
+  "text": [
+   "LO QUE PENSÓ",
+   "DE ROSA..."
+  ],
+  "text_y": 1120,
+  "circle": {
+   "x": 402,
+   "y": 440,
+   "r": 170,
+   "ry": 115
+  }
+ }
 }

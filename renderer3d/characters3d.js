@@ -78,7 +78,13 @@ export function buildFace(p) {
   const mouthOpen = mesh(sph(p.mouthW * 0.5), mouthIn, [0, p.mouthY, p.mouthZ], [1, 0.3, 0.35]);
   const tongue = mesh(sph(p.mouthW * 0.22), mat(0xe0707a), [0, p.mouthY - p.mouthW * 0.08, p.mouthZ + p.mouthW * 0.12], [1.2, 0.6, 0.6]);
   const smile = mesh(new THREE.TorusGeometry(p.mouthW * 0.45, p.mouthW * 0.06, 10, 28, Math.PI * 0.7), lip, [0, p.mouthY, p.mouthZ + p.mouthW * 0.1]);
-  g.add(mouthOpen, tongue, smile);
+  const teeth = mesh(rbox(p.mouthW * 0.62, p.mouthW * 0.12, p.mouthW * 0.08, p.mouthW * 0.04), mat(0xffffff, { roughness: 0.3 }),
+                     [0, p.mouthY + p.mouthW * 0.07, p.mouthZ + p.mouthW * 0.13]);
+  g.add(mouthOpen, tongue, smile, teeth);
+  // Rhubarb-vormen: [breedte, hoogte, tanden, tong]  A=M/B/P dicht · B=tanden (S,T,EE) · C=open (EH) · D=wijd (AA)
+  // E=rond half (O) · F=getuit (OE, W) · G=F/V (tanden op lip) · H=L (tong omhoog) · X=rust
+  const VIS = { A: [0.85, 0.07, 0, 0], B: [1.0, 0.32, 1, 0], C: [1.0, 0.58, 0, 0], D: [1.08, 0.95, 0, 1],
+                E: [0.72, 0.62, 0, 0], F: [0.45, 0.46, 0, 0], G: [0.92, 0.26, 1, 0], H: [0.95, 0.6, 0, 2] };
 
   g.update = (st) => {
     const e = emo(st.emotion);
@@ -94,6 +100,16 @@ export function buildFace(p) {
       if (e.oneBrow && side === 1) { ang = -0.3; dy += 0.03; }
       b.rotation.z = -side * ang;
       b.position.y = p.browY + dy * (p.eyeR / 0.075);
+    }
+    teeth.visible = false;
+    const v = st.vis && VIS[st.vis];
+    if (v) {   // echte lip-sync: vaste mondvorm per klank
+      mouthOpen.visible = true; smile.visible = false;
+      mouthOpen.scale.set(v[0], v[1], 0.35);
+      teeth.visible = !!v[2]; teeth.scale.x = v[0];
+      tongue.visible = v[3] > 0;
+      tongue.position.y = p.mouthY + (v[3] === 2 ? p.mouthW * 0.06 : -p.mouthW * 0.08);
+      return;
     }
     const open = Math.min(1, e.open + st.mouth * 0.95);
     const showOpen = open > 0.08 || e.oMouth;

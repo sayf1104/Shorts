@@ -1,37 +1,37 @@
-# Captions pepe_14 (Y si… #4, verteller-verhaal "¿Y si…?", doelgroep 12–17 + algemeen)
+# Captions pepe_14 (Y si… #4, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-¿Y si todo lo que tocas fuera tamal? 🫔 #shorts
+Todo lo que Pepe toca se vuelve TAMAL… hasta su celular 😱 #shorts
 ```
 Beschrijving:
 ```
-Todo lo que Pepe toca… se vuelve tamal 🫔
-Comida gratis el primer día. El celular, el control, las llaves… y luego llegó él.
+Todo lo que Pepe toca se vuelve TAMAL 🫔 Suena genial… ¿verdad?
+El celular, el control, las llaves… y luego Lola le pidió un abrazo.
 
-¿Aceptarías este poder? Comenta 👇
+¿Aceptarías este poder? Sí o no 👇
 Sígueme para el próximo "¿Y si…?".
 
 Y si… #4
-#shorts #ysi #animacion #tamales #pepeparche
+#shorts #ysi #tamales #animacion #pepeparche
 ```
 
 ## Instagram Reels
 ```
-Todo lo que Pepe toca… se vuelve tamal 🫔
-Comida gratis el primer día. El celular, el control, las llaves… y luego llegó él.
+Todo lo que Pepe toca se vuelve TAMAL 🫔 Suena genial… ¿verdad?
+El celular, el control, las llaves… y luego Lola le pidió un abrazo.
 
-¿Aceptarías este poder? Comenta 👇
-Parte 4 de ¿Y si…? Sígueme para la siguiente 🔧
+¿Aceptarías este poder? Sí o no 👇
+Parte 4 de ¿Y si…?. Sígueme para la siguiente 🔧
 #ysi #tamales #animacion #animacion3d #historias #humorlatino #pepeparche #storytime #plottwist
 ```
 
 ## TikTok
 ```
-¿y si todo lo que tocas fuera tamal? 🫔 pt. 4 #ysi #tamales #animacion #parati
+todo lo que pepe toca se vuelve TAMAL 😱 pt. 4 #ysi #tamales #animacion #parati
 ```
 Vastgepinde reactie:
 ```
-Tamalini Tamalón volvió 🌽💀 ¿Aceptarías este poder? 👇
+¿Quién crees que tocó la puerta al final? 👀👇
 ```

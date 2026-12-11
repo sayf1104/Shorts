@@ -4,6 +4,7 @@
 //  en de gedeelde overlay (ondertitels/kopregel/FX) uit renderer/overlay.js.
 // =====================================================================
 import * as THREE from "three";
+import { OutlineEffect } from "./vendor/addons/effects/OutlineEffect.js";
 
 // Per kanaal een eigen 'pack' met personages + decor (channel.json -> channel.pack).
 // dorp = Dorpsdrama (Henk & Truus, herfstdorp); pepe = Pepe Parche (woonkamer).
@@ -22,6 +23,8 @@ renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.NeutralToneMapping;
 renderer.toneMappingExposure = 1.05;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+// Toon-contour (cartoonlook): donkerbruine omlijning om elk object; materialen kunnen opt-out met userData.outlineParameters
+const outline = new OutlineEffect(renderer, { defaultThickness: 0.006, defaultColor: [0.17, 0.11, 0.08], defaultAlpha: 1 });
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 120);
@@ -182,8 +185,10 @@ function placeCamera(sc, t) {
     if (e.type === "impact" || e.type === "poof" || e.type === "crash") shake += 0.05 * decay(t - e.t, 0.35);
     if (e.type === "sting") shake += 0.04 * decay(t - e.t - 0.56, 0.5);
   }
-  pos.x += Math.sin(t * 0.9) * 0.01 + Math.sin(t * 71) * shake;
-  pos.y += Math.cos(t * 0.7) * 0.01 + Math.cos(t * 63) * shake;
+  // handheld: langzame, organische drift (som van sinussen), sterker in close-ups
+  const hh = shot.type === "close" ? 0.022 : 0.014;
+  pos.x += (Math.sin(t * 0.9) + 0.5 * Math.sin(t * 2.3 + 1.1)) * hh + Math.sin(t * 71) * shake;
+  pos.y += (Math.cos(t * 0.7) + 0.4 * Math.sin(t * 1.9 + 0.4)) * hh * 0.8 + Math.cos(t * 63) * shake;
   camera.position.copy(pos);
   camera.fov = fov; camera.updateProjectionMatrix();
   camera.lookAt(look);
@@ -220,7 +225,8 @@ function renderFrame(n) {
     const pose = (sc.cast_pose && sc.cast_pose[it.id]) || "stand";
     const hold = (sc.hold && sc.hold[it.id]) || null;   // voorwerp in de handen (bv. "tin", "cookie")
     const age = (sc.age && sc.age[it.id]) || null;
-    model.update({ t, mouth: talking ? m : 0, emotion, look, talking, seed, since: t - sc.start, pose, hold, age });
+    const vis = talking && TLd.visemes ? TLd.visemes[n] || "X" : null;   // Rhubarb-mondvorm (A-H, X)
+    model.update({ t, mouth: talking ? m : 0, vis, emotion, look, talking, seed, since: t - sc.start, pose, hold, age });
     // POOF: plat drukken, wolk, nieuwe vorm springt tevoorschijn
     const p = it.kind === "char" && poofOf(it.id);
     let s = 1;
@@ -240,6 +246,12 @@ function renderFrame(n) {
         });
       }
     } else model.group.scale.set(1, 1, 1);
+    // squash & stretch: de spreker 'veert' op elk keyword (nadruk)
+    if (talking && !(p && t - p.t < 0.45)) {
+      let k = 0;
+      for (const w of sc.words) if (w.kw) k = Math.max(k, decay(t - w.start, 0.28));
+      if (k > 0.001) { const b = Math.sin(Math.min(1, (1 - k) * 3) * Math.PI) * 0.05 + 0.03 * k; model.group.scale.y *= 1 + b; model.group.scale.x *= 1 - b * 0.5; model.group.scale.z *= 1 - b * 0.5; }
+    }
     if (it.kind === "char") fxList.push({ model, emotion, seed });
   }
   if (!TLd.events.some((e) => e.type === "poof" && t - e.t >= 0 && t - e.t < 0.7)) puffs.forEach((pf) => (pf.visible = false));
@@ -274,7 +286,7 @@ function renderFrame(n) {
   if (WORLD.overlayFx) fx += WORLD.overlayFx({ t, sc, tl: TLd, models: MODELS, project: (v) => project(v) });
   // flashback ("flashback": true): warme sepia-look, zachtere kleuren
   canvas.style.filter = sc.flashback ? "sepia(0.55) saturate(1.15) contrast(1.05)" : "";
-  renderer.render(scene, camera);
+  if (TLd.style.outline === false) renderer.render(scene, camera); else outline.render(scene, camera);
 
   let lines = 0, flash = 0, red = 0;
   for (const e of TLd.events) {

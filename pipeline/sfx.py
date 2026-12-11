@@ -291,3 +291,78 @@ def build_track(events: list[dict], duration: float) -> np.ndarray:
         i = max(0, int(start * SR))
         track[i:i + len(s)] += s[: len(track) - i]
     return track[: int(duration * SR)]
+
+
+# ---------- sfeergeluid per decor (ambience), ook zelf gesynthetiseerd ----------
+def _band(n, lo, hi, seed):
+    """Ruis met alleen frequenties tussen lo en hi Hz (FFT-masker, snel voor lange stukken)."""
+    r = np.random.default_rng(seed)
+    spec = np.fft.rfft(r.standard_normal(n))
+    f = np.fft.rfftfreq(n, 1 / SR)
+    spec[(f < lo) | (f > hi)] = 0
+    x = np.fft.irfft(spec, n)
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def _slow(n, rate, seed, depth=0.5):
+    """Langzame amplitude-golf (mensen die door elkaar praten zwellen aan en af)."""
+    r = np.random.default_rng(seed)
+    pts = r.uniform(1 - depth, 1, int(n / SR * rate) + 3)
+    return np.interp(np.arange(n) / SR * rate, np.arange(len(pts)), pts)
+
+
+def _ambience(kind, dur, seed=7):
+    n = int(dur * SR)
+    r = np.random.default_rng(seed)
+    if kind == "diner":   # geroezemoes + bestek dat tikt + koffiemachine-ruis
+        x = 0.22 * _band(n, 250, 1400, seed) * _slow(n, 3.0, seed + 1, 0.6) + 0.05 * _band(n, 60, 200, seed + 2)
+        c = clink(0.3)
+        for t0 in np.cumsum(r.uniform(0.9, 2.6, int(dur) + 2)):
+            i = int(t0 * SR)
+            if i < n: x[i:i + len(c)] += 0.12 * r.uniform(0.4, 1) * c[: n - i]
+        return x
+    if kind == "aeropuerto":   # grote hal: lage galm, verre stemmen, af en toe een omroep-gong
+        x = 0.18 * _band(n, 40, 300, seed) + 0.1 * _band(n, 300, 1200, seed + 3) * _slow(n, 1.5, seed + 4, 0.5)
+        t = _t(1.4)
+        gong = sum(np.sin(2 * np.pi * f * t[: len(t)]) * np.exp(-3 * t) for f in (659, 523))
+        for t0 in (1.5, 9.0, 17.0):
+            i = int(t0 * SR)
+            if i < n: x[i:i + len(gong)] += 0.07 * gong[: n - i]
+        return x
+    if kind == "escuela":   # klaslokaal: zacht roezemoes + klok die tikt
+        x = 0.1 * _band(n, 300, 1600, seed) * _slow(n, 2.0, seed + 5, 0.6) + 0.04 * _band(n, 50, 200, seed + 6)
+        tick = _band(int(0.012 * SR), 2000, 6000, seed + 7) * np.exp(-np.linspace(0, 6, int(0.012 * SR)))
+        for k in range(int(dur)):
+            i = int(k * SR)
+            x[i:i + len(tick)] += 0.15 * tick[: n - i]
+        return x
+    if kind.startswith("pueblo"):   # buiten: wind + af en toe een vogeltje
+        x = 0.12 * _band(n, 80, 600, seed) * _slow(n, 0.5, seed + 8, 0.6)
+        t = _t(0.18)
+        for t0 in np.cumsum(r.uniform(1.5, 4, int(dur) + 2)):
+            i = int(t0 * SR)
+            f0 = r.uniform(2600, 3600)
+            chirp = np.sin(2 * np.pi * (f0 + 1500 * np.sin(np.pi * t / 0.18)) * t) * np.sin(np.pi * t / 0.18)
+            if i < n: x[i:i + len(chirp)] += 0.05 * chirp[: n - i]
+        return x
+    if kind == "sala_noche":   # nacht: krekels
+        x = 0.03 * _band(n, 60, 300, seed)
+        t = np.arange(n) / SR
+        x += 0.03 * np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 28 * t) > 0.3) * (np.sin(2 * np.pi * 0.7 * t) > 0)
+        return x
+    return 0.05 * _band(n, 60, 400, seed)   # binnen (sala e.d.): zachte kamertoon
+
+
+def ambience_track(scenes: list[dict], duration: float, gain=0.5) -> np.ndarray:
+    """Sfeergeluid per scène (op het decor), met korte crossfades; ligt zacht onder stem en muziek."""
+    track = np.zeros(int(duration * SR))
+    fade = int(0.15 * SR)
+    for k, sc in enumerate(scenes):
+        a, b = sc["start"], scenes[k + 1]["start"] if k + 1 < len(scenes) else duration
+        i, j = int(a * SR), min(len(track), int(b * SR) + fade)
+        if j <= i: continue
+        x = _ambience(sc.get("background", ""), (j - i) / SR + 0.01, seed=7 + sum(map(ord, sc.get("background", ""))) % 50)[: j - i]
+        env = np.ones(j - i); m = min(fade, (j - i) // 2)
+        env[:m] = np.linspace(0, 1, m); env[-m:] = np.linspace(1, 0, m)
+        track[i:j] += gain * x * env
+    return track

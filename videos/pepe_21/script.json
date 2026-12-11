@@ -248,5 +248,23 @@
    "id": 11,
    "background": "diner"
   }
- ]
+ ],
+ "thumb": {
+  "time": 8.5,
+  "zoom": {
+   "x": 540,
+   "y": 900,
+   "s": 1.15
+  },
+  "text": [
+   "AHORITA",
+   "= NEVER?!"
+  ],
+  "arrow": {
+   "x": 960,
+   "y": 830,
+   "angle": 200,
+   "s": 0.9
+  }
+ }
 }

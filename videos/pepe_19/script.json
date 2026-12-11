@@ -380,5 +380,29 @@
    "id": 13,
    "background": "aeropuerto"
   }
- ]
+ ],
+ "thumb": {
+  "time": 11.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.15
+  },
+  "text": [
+   "WHAT'S IN",
+   "THE SUITCASE?!"
+  ],
+  "circle": {
+   "x": 557,
+   "y": 1395,
+   "r": 240,
+   "ry": 110
+  },
+  "arrow": {
+   "x": 820,
+   "y": 1300,
+   "angle": 150,
+   "s": 0.9
+  }
+ }
 }

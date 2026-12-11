@@ -1,4 +1,5 @@
-{"speed": 1.25, 
+{
+ "speed": 1.25,
  "channel": "pepe_parche",
  "renderer": "3d",
  "music": {
@@ -352,5 +353,22 @@
    },
    "id": 14
   }
- ]
+ ],
+ "thumb": {
+  "time": 36.5,
+  "zoom": {
+   "x": 540,
+   "y": 900,
+   "s": 1.2
+  },
+  "text": [
+   "SABE TODOS",
+   "LOS SECRETOS"
+  ],
+  "circle": {
+   "x": 836,
+   "y": 800,
+   "r": 125
+  }
+ }
 }

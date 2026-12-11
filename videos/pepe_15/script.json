@@ -1,4 +1,5 @@
-{"speed": 1.25, 
+{
+ "speed": 1.25,
  "channel": "pepe_parche",
  "renderer": "3d",
  "music": {
@@ -346,5 +347,23 @@
    "money_trees": true,
    "id": 11
   }
- ]
+ ],
+ "thumb": {
+  "time": 1.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.0
+  },
+  "text": [
+   "DINERO",
+   "GRATIS?!"
+  ],
+  "text_y": 200,
+  "circle": {
+   "x": 790,
+   "y": 690,
+   "r": 100
+  }
+ }
 }

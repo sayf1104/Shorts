@@ -1,39 +1,37 @@
-# Captions pepe_17 (Pepe Learns English #2, Engels + Spaans, voor Engelstaligen én Latino's)
+# Captions pepe_17 (Pepe Learns English #2, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-He translated Spanish word by word 😂 #shorts
+Pepe translated Spanish word for word… BIG mistake 😭 #shorts
 ```
 Beschrijving:
 ```
-Pepe's secret trick: translate every word… literally.
-Lola is NOT impressed.
-(¡Qué padre! = What father! 😂)
+Pepe found a 'secret trick' to learn English 🤓 It did NOT work.
+"What father!" "I put on my batteries!" Lola is losing her mind. (¡Qué padre! ¡Ponte las pilas!)
 
-Which translation is your favorite? 👇
+Which translation made you laugh the most? 👇
 Follow for part 3 of Pepe Learns English.
 
 Pepe Learns English #2
-#shorts #pepelearnsenglish #spanglish #translation #mexican #animation
+#shorts #pepelearnsenglish #spanglish #animation #plottwist
 ```
 
 ## Instagram Reels
 ```
-Pepe's secret trick: translate every word… literally.
-Lola is NOT impressed.
-(¡Qué padre! = What father! 😂)
+Pepe found a 'secret trick' to learn English 🤓 It did NOT work.
+"What father!" "I put on my batteries!" Lola is losing her mind. (¡Qué padre! ¡Ponte las pilas!)
 
-Which translation is your favorite? 👇
+Which translation made you laugh the most? 👇
 Part 2 of Pepe Learns English. Follow for the next one 🔧
-#pepelearnsenglish #spanglish #translation #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
+#pepelearnsenglish #spanglish #englishlearning #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
 ```
 
 ## TikTok
 ```
-he translated spanish word by word 😂 pt. 2 #pepelearnsenglish #spanglish #animation #fyp
+pepe translated spanish word for word… big mistake 😭 pt. 2 #pepelearnsenglish #spanglish #animation #fyp
 ```
 Vastgepinde reactie:
 ```
-Add one to the list 👇 (¿Cuál falta? Ponte las pilas 😂)
+Wait for what the app says at the end 💀 Which one is your favorite? 👇
 ```

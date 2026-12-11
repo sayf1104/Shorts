@@ -1,37 +1,37 @@
-# Captions pepe_12 (Y si… #2, verteller-verhaal "¿Y si…?", doelgroep 12–17 + algemeen)
+# Captions pepe_12 (Y si… #2, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-¿Y si despertaras invisible? 👻 #shorts
+Pepe se volvió INVISIBLE y Lola creyó que era un FANTASMA 👻 #shorts
 ```
 Beschrijving:
 ```
-Pepe despertó invisible… 👻
-Al principio fue genial. Luego nadie lo extrañó… ¿o sí?
+Pepe despertó INVISIBLE 👻 El primer día fue genial… el cuarto, no.
+Se comió los tamales de Lola, asustó a Rafa… y luego nadie lo notó.
 
-¿Qué harías si fueras invisible? Comenta 👇
+¿Qué harías tú si fueras invisible un día? 👇
 Sígueme para el próximo "¿Y si…?".
 
 Y si… #2
-#shorts #ysi #animacion #historias #pepeparche
+#shorts #ysi #invisible #animacion #pepeparche
 ```
 
 ## Instagram Reels
 ```
-Pepe despertó invisible… 👻
-Al principio fue genial. Luego nadie lo extrañó… ¿o sí?
+Pepe despertó INVISIBLE 👻 El primer día fue genial… el cuarto, no.
+Se comió los tamales de Lola, asustó a Rafa… y luego nadie lo notó.
 
-¿Qué harías si fueras invisible? Comenta 👇
-Parte 2 de ¿Y si…? Sígueme para la siguiente 🔧
+¿Qué harías tú si fueras invisible un día? 👇
+Parte 2 de ¿Y si…?. Sígueme para la siguiente 🔧
 #ysi #invisible #animacion #animacion3d #historias #humorlatino #pepeparche #storytime #plottwist
 ```
 
 ## TikTok
 ```
-¿y si despertaras invisible? 👻 pt. 2 #ysi #invisible #animacion #parati
+pepe se volvió invisible y lola gritó FANTASMA 👻 pt. 2 #ysi #invisible #animacion #parati
 ```
 Vastgepinde reactie:
 ```
-Lo agarraron con el último tamal 😭 ¿Qué harías tú invisible un día? 👇
+Mira bien el final… ¿qué tiene Pepe en la mano? 👀👇
 ```

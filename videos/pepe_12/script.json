@@ -1,4 +1,5 @@
-{"speed": 1.25, 
+{
+ "speed": 1.25,
  "channel": "pepe_parche",
  "renderer": "3d",
  "music": {
@@ -333,5 +334,23 @@
    },
    "id": 12
   }
- ]
+ ],
+ "thumb": {
+  "time": 20.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.15
+  },
+  "text": [
+   "¡PEPE ES",
+   "INVISIBLE!"
+  ],
+  "circle": {
+   "x": 876,
+   "y": 1060,
+   "r": 175,
+   "ry": 270
+  }
+ }
 }

@@ -42,6 +42,32 @@ def write_wav(p: Path, x: np.ndarray) -> None:
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
+RHUBARB = ROOT / "models" / "rhubarb" / "Rhubarb-Lip-Sync-1.14.0-Linux" / "rhubarb"
+
+
+def lipsync(video_dir: Path, scenes: list, n_frames: int, fps: int) -> str:
+    """Rhubarb Lip Sync (MIT): mondvorm per frame als één tekst ("X" = rust, A-H = Preston Blair-vormen).
+    'phonetic' herkenning werkt voor elke taal (ook Pepe's Engels met accent). Zonder Rhubarb: lege string (oude mond)."""
+    if not RHUBARB.exists():
+        print("  (geen Rhubarb: mond volgt alleen het volume; draai ./setup.sh)")
+        return ""
+    vis = ["X"] * n_frames
+    for sc in scenes:
+        wav = video_dir / "audio" / f"scene_{sc['id']:02d}.wav"
+        dlg = video_dir / "audio" / f"scene_{sc['id']:02d}.txt"
+        dlg.write_text(sc["text"].replace("*", ""))
+        r = subprocess.run([str(RHUBARB), "-f", "json", "-r", "phonetic", "--extendedShapes", "GHX", "-d", str(dlg), str(wav)],
+                           capture_output=True, text=True)
+        dlg.unlink(missing_ok=True)
+        if r.returncode != 0:
+            continue
+        for c in json.loads(r.stdout)["mouthCues"]:
+            a, b = int((sc["speech_start"] + c["start"]) * fps), int((sc["speech_start"] + c["end"]) * fps)
+            for f in range(max(0, a), min(n_frames, b + 1)):
+                vis[f] = c["value"]
+    return "".join(vis)
+
+
 def build_timeline(video_dir: Path) -> dict:
     channel = load_channel(video_dir)
     script = json.loads((video_dir / "script.json").read_text())
@@ -84,6 +110,7 @@ def build_timeline(video_dir: Path) -> dict:
     mouth = np.convolve(mouth, [0.25, 0.5, 0.25], mode="same")
 
     events, mutes = make_events(scenes, duration)
+    visemes = lipsync(video_dir, scenes, n_frames, fps)
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
           "renderer": script.get("renderer", "2d"), "ending": script.get("ending"),
@@ -91,7 +118,7 @@ def build_timeline(video_dir: Path) -> dict:
           "cta": script.get("cta"), "cta_start": round(scenes[-1]["speech_end"] + 0.9, 3),
           "events": events, "music_mutes": mutes, "fps": fps,
           "width": fmt["width"], "height": fmt["height"], "duration": round(duration, 3),
-          "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth],
+          "frames": n_frames, "scenes": scenes, "mouth": [round(float(m), 3) for m in mouth], "visemes": visemes,
           "style": channel["style"], "characters": channel["characters"]}
     (video_dir / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
     print(f"  duur {duration:.2f}s, {n_frames} frames, {len(scenes)} scènes")
@@ -220,7 +247,10 @@ def render(video_dir: Path, workers: int) -> Path:
     mood = json.loads((video_dir / "script.json").read_text()).get("music", {}).get("mood", "mysterious")
     music.generate(tl["duration"], mood, mus, energy=True, mutes=tl.get("music_mutes", []))
     fx = video_dir / "audio" / "sfx.wav"
-    write_wav(fx, sfx.build_track(tl.get("events", []), tl["duration"]))
+    fx_track = sfx.build_track(tl.get("events", []), tl["duration"])
+    if tl["style"].get("ambience", True):   # sfeergeluid per decor (diner, vliegveld, klas, buiten...)
+        fx_track = fx_track + sfx.ambience_track(tl["scenes"], tl["duration"])
+    write_wav(fx, fx_track)
     if tl.get("silent"):   # "silent": true = helemaal stil (geen beat, geen effecten); het nummer komt er in de app onder
         write_wav(mus, np.zeros(int(tl["duration"] * SR)))
         write_wav(fx, np.zeros(int(tl["duration"] * SR)))
@@ -297,9 +327,11 @@ def make_post(video_dir: Path, tl: dict, mp4: Path) -> Path:
     # Cover: schoon frame (zonder ondertitels) + grote titel. Standaard 1 s na de eerste transformatie, anders de hook.
     poof = next((e for e in tl.get("events", []) if e["type"] == "poof"), None)
     t_cover = script.get("cover_time", poof["t"] + 1.0 if poof else tl["scenes"][0]["speech_end"] - 0.3)
+    thumb = script.get("thumb")   # clickbait-thumbnail: inzoomen, 1-3 grote regels, rode cirkel/pijl, vollere kleuren
+    if thumb: t_cover = thumb.get("time", t_cover)
     subprocess.run(["node", str(ROOT / "renderer" / "cover.js"), str(video_dir / "timeline.json"), str(post / "cover.png"),
                     str(int(t_cover * tl["fps"])), script.get("cover_text", tl.get("headline", tl["title"])),
-                    script.get("series", "")], check=True)
+                    script.get("series", ""), json.dumps(thumb) if thumb else ""], check=True)
     cap = video_dir / "captions.md"
     if cap.exists():
         import re

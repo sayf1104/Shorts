@@ -1,37 +1,37 @@
-# Captions pepe_13 (Y si… #3, verteller-verhaal "¿Y si…?", doelgroep 12–17 + algemeen)
+# Captions pepe_13 (Y si… #3, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-¿Y si todos oyeran tus pensamientos? 🧠 #shorts
+Lola escuchó lo que Pepe PENSABA de Rosa 😳 #shorts
 ```
 Beschrijving:
 ```
-Todos pueden oír lo que Pepe piensa… 🧠
-La sopa, el peinado de Rafa, Rosa… y Lola estaba justo detrás.
+Ahora todos oyen lo que Pepe piensa 😳 TODO.
+La sopa, el peinado de Rafa… y lo que pensó cuando pasó Rosa.
 
-¿Qué pensamiento te daría más vergüenza? Comenta 👇
+¿Qué pensamiento te daría más vergüenza? 👇
 Sígueme para el próximo "¿Y si…?".
 
 Y si… #3
-#shorts #ysi #animacion #historias #pepeparche
+#shorts #ysi #animacion #humor #pepeparche
 ```
 
 ## Instagram Reels
 ```
-Todos pueden oír lo que Pepe piensa… 🧠
-La sopa, el peinado de Rafa, Rosa… y Lola estaba justo detrás.
+Ahora todos oyen lo que Pepe piensa 😳 TODO.
+La sopa, el peinado de Rafa… y lo que pensó cuando pasó Rosa.
 
-¿Qué pensamiento te daría más vergüenza? Comenta 👇
-Parte 3 de ¿Y si…? Sígueme para la siguiente 🔧
-#ysi #pensamientos #animacion #animacion3d #historias #humorlatino #pepeparche #storytime #plottwist
+¿Qué pensamiento te daría más vergüenza? 👇
+Parte 3 de ¿Y si…?. Sígueme para la siguiente 🔧
+#ysi #animacion #animacion3d #historias #humor #humorlatino #pepeparche #storytime #plottwist
 ```
 
 ## TikTok
 ```
-¿y si todos oyeran tus pensamientos? 🧠 pt. 3 #ysi #animacion #historias #parati
+lola escuchó lo que pepe pensaba 😳 pt. 3 #ysi #animacion #humor #parati
 ```
 Vastgepinde reactie:
 ```
-El último pensamiento lo salvó 🥹 ¿Qué pensamiento te daría más vergüenza? 👇
+Pepe corrió… pero Lola corrió más rápido 💀 ¿Team Pepe o Team Lola? 👇
 ```

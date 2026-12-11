@@ -1,39 +1,37 @@
-# Captions pepe_19 (Pepe Learns English #4, Engels + Spaans, voor Engelstaligen én Latino's)
+# Captions pepe_19 (Pepe Learns English #4, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-"Anything to declare?" 😂 #shorts
+Customs found 40 TAMALES in Pepe's suitcase 😳 #shorts
 ```
 Beschrijving:
 ```
-Pepe and Lola land in America. Customs asks one question…
-Pepe answers the wrong one. And then there's the suitcase. 🧳
-(Declarar ≠ declararse 💘)
+"Anything to declare?" Pepe knows only ONE meaning of declare 😳
+Then the officer asked about food… and Pepe opened the suitcase. (¿Algo que declarar?)
 
-What's in YOUR suitcase? 👇
+What would YOU sneak in your suitcase? 👇
 Follow for part 5 of Pepe Learns English.
 
 Pepe Learns English #4
-#shorts #pepelearnsenglish #spanglish #airport #tamales #animation
+#shorts #pepelearnsenglish #tamales #animation #storytime
 ```
 
 ## Instagram Reels
 ```
-Pepe and Lola land in America. Customs asks one question…
-Pepe answers the wrong one. And then there's the suitcase. 🧳
-(Declarar ≠ declararse 💘)
+"Anything to declare?" Pepe knows only ONE meaning of declare 😳
+Then the officer asked about food… and Pepe opened the suitcase. (¿Algo que declarar?)
 
-What's in YOUR suitcase? 👇
+What would YOU sneak in your suitcase? 👇
 Part 4 of Pepe Learns English. Follow for the next one 🔧
-#pepelearnsenglish #spanglish #airport #tamales #animation #3danimation #funny #storytime #plottwist #humorlatino
+#pepelearnsenglish #spanglish #tamales #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
 ```
 
 ## TikTok
 ```
-"anything to declare?" 😂 pt. 4 #pepelearnsenglish #spanglish #animation #fyp
+customs found 40 TAMALES in pepe's suitcase 😳 pt. 4 #pepelearnsenglish #tamales #animation #fyp
 ```
 Vastgepinde reactie:
 ```
-40 tamales is 'a little' 🫔 What would YOU bring? 👇
+"Only a little" 💀 How many tamales is a little? 👇
 ```

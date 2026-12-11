@@ -1,39 +1,37 @@
-# Captions pepe_20 (Pepe Learns English #5, Engels + Spaans, voor Engelstaligen én Latino's)
+# Captions pepe_20 (Pepe Learns English #5, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-It's TAMAL, not tamale! 😤 #shorts
+This diner charged Pepe $24 for 2 tamales 😱 #shorts
 ```
 Beschrijving:
 ```
-Pepe's first meal in America. He orders one tamal…
-The waitress has other ideas. 🫔
-(Un tamal, dos tamales. ¡No existe 'tamale'!)
+Pepe's first meal in America… and the waitress said a word he's NEVER heard 😱
+"One tamale, coming right up!" Tamale?! Then the bill arrived. (¿Tamal o tamale?)
 
-Tamal or tamale? 👇
+Tamal or tamale? Settle this in the comments 👇
 Follow for part 6 of Pepe Learns English.
 
 Pepe Learns English #5
-#shorts #pepelearnsenglish #tamales #spanglish #mexicanfood #animation
+#shorts #pepelearnsenglish #tamales #animation #spanglish
 ```
 
 ## Instagram Reels
 ```
-Pepe's first meal in America. He orders one tamal…
-The waitress has other ideas. 🫔
-(Un tamal, dos tamales. ¡No existe 'tamale'!)
+Pepe's first meal in America… and the waitress said a word he's NEVER heard 😱
+"One tamale, coming right up!" Tamale?! Then the bill arrived. (¿Tamal o tamale?)
 
-Tamal or tamale? 👇
+Tamal or tamale? Settle this in the comments 👇
 Part 5 of Pepe Learns English. Follow for the next one 🔧
-#pepelearnsenglish #tamales #spanglish #mexicanfood #animation #3danimation #funny #storytime #plottwist #humorlatino
+#pepelearnsenglish #spanglish #tamales #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
 ```
 
 ## TikTok
 ```
-it's tamal, not tamale! 😤 pt. 5 #pepelearnsenglish #tamales #animation #fyp
+this diner charged pepe $24 for 2 tamales 😱 pt. 5 #pepelearnsenglish #tamales #spanglish #fyp
 ```
 Vastgepinde reactie:
 ```
-Settle this once and for all: TAMAL or TAMALE? 👇
+TAMAL or TAMALE? Comment and settle it forever 👇
 ```

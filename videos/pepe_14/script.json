@@ -1,4 +1,5 @@
-{"speed": 1.25, 
+{
+ "speed": 1.25,
  "channel": "pepe_parche",
  "renderer": "3d",
  "music": {
@@ -373,5 +374,22 @@
    ],
    "id": 11
   }
- ]
+ ],
+ "thumb": {
+  "time": 1.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.0
+  },
+  "text": [
+   "TODO LO QUE",
+   "TOCA = TAMAL"
+  ],
+  "circle": {
+   "x": 547,
+   "y": 1337,
+   "r": 135
+  }
+ }
 }

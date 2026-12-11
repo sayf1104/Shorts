@@ -1,39 +1,37 @@
-# Captions pepe_21 (Pepe Learns English #6, Engels + Spaans, voor Engelstaligen én Latino's)
+# Captions pepe_21 (Pepe Learns English #6, clickbait-versie: nieuwsgierig makend maar waar)
 
 ## YouTube Shorts
 Titel:
 ```
-Pepe teaches Americans the word "ahorita" 💀 #shorts
+Pepe taught Americans the most CONFUSING Spanish word 😂 #shorts
 ```
 Beschrijving:
 ```
-Lesson one: ahorita. It means now. Or in five minutes. Or tomorrow. Or never.
-Officer Jones learns it the hard way. ⏳
-(Ahorita = ¿cuándo? Nadie sabe 😂)
+Now Pepe teaches Spanish to Americans 😂 Lesson one: AHORITA.
+Right now? In five minutes? Tomorrow? Never? Officer Jones found out the hard way.
 
-What Spanish word should Americans learn? 👇
-Follow for part 7 of Pepe Learns English.
+What Spanish word should Americans learn next? 👇
+Follow for more Pepe 🔧
 
 Pepe Learns English #6
-#shorts #pepelearnsenglish #ahorita #spanglish #mexican #animation
+#shorts #pepelearnsenglish #spanglish #animation #ahorita
 ```
 
 ## Instagram Reels
 ```
-Lesson one: ahorita. It means now. Or in five minutes. Or tomorrow. Or never.
-Officer Jones learns it the hard way. ⏳
-(Ahorita = ¿cuándo? Nadie sabe 😂)
+Now Pepe teaches Spanish to Americans 😂 Lesson one: AHORITA.
+Right now? In five minutes? Tomorrow? Never? Officer Jones found out the hard way.
 
-What Spanish word should Americans learn? 👇
-Part 6 of Pepe Learns English. Follow for the next one 🔧
-#pepelearnsenglish #ahorita #spanglish #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
+What Spanish word should Americans learn next? 👇
+Part 6 of Pepe Learns English. Follow for more Pepe 🔧
+#pepelearnsenglish #spanglish #learnspanish #mexican #animation #3danimation #funny #storytime #plottwist #humorlatino
 ```
 
 ## TikTok
 ```
-pepe teaches americans the word "ahorita" 💀 pt. 6 #pepelearnsenglish #ahorita #animation #fyp
+pepe taught americans the most confusing spanish word 😂 pt. 6 #pepelearnsenglish #spanglish #ahorita #fyp
 ```
 Vastgepinde reactie:
 ```
-Officer Jones is still waiting 💀 Teach Americans ONE word 👇
+Ahorita = now, later, or never? 😂 Explain it to the Americans 👇
 ```
