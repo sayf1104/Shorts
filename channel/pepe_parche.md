@@ -258,7 +258,10 @@ Gebruikerswens: elke nieuwe video heeft een format dat je **in 1 seconde** snapt
 
 ### Ideetoets (vóór elk script, alle 5 moeten "ja" zijn; anders idee schrappen)
 De eerste ~1000 kijkers beslissen of een Short verder gaat (wegswipen in de eerste seconde, % bekeken, herhalingen, delen).
-1. **1 seconde:** snap je het concept zonder geluid aan het eerste beeld?
+1. **1 seconde, eerste frame, zonder geluid:** zie je aan het allereerste frame waar het over gaat en wat het is?
+   Zo niet: idee is **klaar** (schrappen, niet repareren met tekst of verteller). Frame 1 = de kern al in beeld,
+   midden in de actie (de chancla vliegt al, de taart staat al voor zijn gezicht), nooit een opbouw of een leeg decor.
+   Test: maak eerst alleen frame 1 en beoordeel dat zonder context, pas daarna het hele script.
 2. **Open lus:** is er een vraag die pas aan het eind beantwoord wordt? (Snappen ≠ uitgekeken: anders swipen ze omdat ze het al weten.)
 3. **Escalatie:** wordt elke beat erger/groter dan de vorige (geen herhaling op hetzelfde niveau)?
 4. **Onverwachte laatste beat** (twist) in de laatste 2 s, en het einde loopt terug naar het begin.
