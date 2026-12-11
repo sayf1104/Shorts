@@ -181,7 +181,7 @@ Animación 3D · ¿Genio o desastre? 👇
   `"base": {"pos": [x,z]}` (plateau "BASE DE PEPE" op het plein). Camera `"prop"` in `cams` = op Tamalini (`d`, `y`, `dx`).
 - `walk` met `"run": true` = rennen (sneller, voorover). Nieuwe geluiden: `alarm`, `wahwah`.
 - **Uitspraak:** `brainrot` → "breinrot" (`pronunciation`). Een keyword met leestekens: zet de sterretjes eromheen (`*¡ahora!*`).
-- **Posttijd brainrot:** na school, 16:00–18:00 CDMX (= 23:00–01:00 NL in de winter).
+- **Posttijd:** maakt niet uit (gebruikerseis sinds 11 dec 2026): ochtend, middag, avond en dag van de week doen er niet toe. Geen posttijden meer adviseren.
 
 ## What-If Story Engine (`/nieuwe-short`)
 - Werkwijze voor nieuwe video's: lengte/doelgroep → 5 "¿Y si…?"-ideeën → plan + akkoord → script + render → uploadpakket. Eén vraag per stap.
