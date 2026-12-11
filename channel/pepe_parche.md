@@ -256,6 +256,13 @@ Gebruikerswens: elke nieuwe video heeft een format dat je **in 1 seconde** snapt
 - Tweetalig begrijpelijk: weinig dialoog, korte woorden, tekst in beeld in het Engels én Spaans waar nodig.
 - Reeks: **Mexico vs USA #N**. Geen vlaggen of logo's: alleen tekstlabels en kleuren (groen-wit-rood vs blauw-rood als kleurvlak).
 
+### DE TWEE VRAGEN (belangrijkste regel, gebruikerseis)
+Kijker ziet de eerste frames **zonder geluid** en moet op allebei "ja" kunnen zeggen:
+1. **What is going on?** (wat gebeurt hier?)
+2. **Why is it strange?** (wat is hier raar/onmogelijk/overdreven?)
+Eén "nee" = slechte video: idee schrappen. "Raar" moet je **zien** (overdreven, onmogelijk, verkeerde schaal,
+verkeerde plek), niet horen of lezen. Iets dat alleen herkenbaar of normaal is (gewoon een slipper, gewoon een taart) is niet raar.
+
 ### Ideetoets (vóór elk script, alle 5 moeten "ja" zijn; anders idee schrappen)
 De eerste ~1000 kijkers beslissen of een Short verder gaat (wegswipen in de eerste seconde, % bekeken, herhalingen, delen).
 1. **1 seconde, eerste frame, zonder geluid:** zie je aan het allereerste frame waar het over gaat en wat het is?
