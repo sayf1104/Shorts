@@ -246,7 +246,7 @@ Gebruikerswens: elke nieuwe video heeft een format dat je **in 1 seconde** snapt
 - **Kopregel max. 4–5 woorden**, zelfde sjabloon elke aflevering (herkenbare reeks).
 - **Beeld vertelt het, niet de verteller:** het contrast/de grap is zichtbaar zonder tekst te lezen.
 - **Werkt met geluid uit:** tekst in beeld draagt het verhaal.
-- 15–25 s, één premisse per video, einde loopt terug naar het begin (loop).
+- Eén premisse per video, einde loopt terug naar het begin (loop).
 - Thumbnail = hetzelfde beeld als frame 1.
 
 ### Gekozen format: "MÉXICO vs USA" (split-screen)
@@ -279,4 +279,10 @@ De eerste ~1000 kijkers beslissen of een Short verder gaat (wegswipen in de eers
 3. **Escalatie:** wordt elke beat erger/groter dan de vorige (geen herhaling op hetzelfde niveau)?
 4. **Onverwachte laatste beat** (twist) in de laatste 2 s, en het einde loopt terug naar het begin.
 5. **Herkenbaar/deelbaar:** zou iemand het naar een vriend/familielid sturen ("dit is mijn moeder")?
-Lengte 15–20 s. Geen idee herhalen dat al een video was.
+Geen idee herhalen dat al een video was.
+
+### Lengte (gebruikerseis): zo lang als het verhaal nodig heeft, geen seconde langer
+- Geen streeflengte. Elke scène/zin die het verhaal niet vooruit helpt: schrappen.
+- Geen afsluitende vraag-scène ("¿Y tú…?", "What would you…?") in de video: die vraag gaat in de caption/vastgepinde reactie.
+- Geen uitloop na de punchline: `"tail"` kort (± 0,4 s), geen lege pauzes, geen intro/verteller-opbouw.
+- De 45 s-grens van de pipeline blijft alleen een technisch maximum, geen doel.
