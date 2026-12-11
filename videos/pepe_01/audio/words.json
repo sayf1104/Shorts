@@ -1,0 +1,337 @@
+{
+  "1": {
+    "heard": "Pepe perdió el control remoto por quinta vez hoy.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "perdió",
+        "start": 0.2,
+        "end": 0.58
+      },
+      {
+        "word": "el",
+        "start": 0.58,
+        "end": 0.7
+      },
+      {
+        "word": "control",
+        "start": 0.7,
+        "end": 1.06
+      },
+      {
+        "word": "remoto.",
+        "start": 1.06,
+        "end": 1.54
+      },
+      {
+        "word": "Por",
+        "start": 1.54,
+        "end": 1.9
+      },
+      {
+        "word": "*quinta*",
+        "start": 1.9,
+        "end": 2.28
+      },
+      {
+        "word": "vez",
+        "start": 2.28,
+        "end": 2.42
+      },
+      {
+        "word": "hoy.",
+        "start": 2.42,
+        "end": 2.64
+      }
+    ]
+  },
+  "2": {
+    "heard": "Se acabó. Tengo la solución perfecta.",
+    "words": [
+      {
+        "word": "¡Se",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "acabó!",
+        "start": 0.16,
+        "end": 0.54
+      },
+      {
+        "word": "Tengo",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "word": "la",
+        "start": 0.82,
+        "end": 0.94
+      },
+      {
+        "word": "solución",
+        "start": 0.94,
+        "end": 1.4
+      },
+      {
+        "word": "*perfecta*.",
+        "start": 1.4,
+        "end": 1.96
+      }
+    ]
+  },
+  "3": {
+    "heard": "lo ató al ventilador del techo.",
+    "words": [
+      {
+        "word": "Lo",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "ató",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "word": "al",
+        "start": 0.3,
+        "end": 0.42
+      },
+      {
+        "word": "*ventilador*",
+        "start": 0.42,
+        "end": 0.92
+      },
+      {
+        "word": "del",
+        "start": 0.92,
+        "end": 1.08
+      },
+      {
+        "word": "techo.",
+        "start": 1.08,
+        "end": 1.4
+      }
+    ]
+  },
+  "4": {
+    "heard": "No pasa cada tres segundos. Ni me levanto. Genio.",
+    "words": [
+      {
+        "word": "Pasa",
+        "start": 0.16,
+        "end": 0.28
+      },
+      {
+        "word": "cada",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "word": "tres",
+        "start": 0.4,
+        "end": 0.68
+      },
+      {
+        "word": "segundos.",
+        "start": 0.68,
+        "end": 1.1
+      },
+      {
+        "word": "¡Ni",
+        "start": 1.32,
+        "end": 1.52
+      },
+      {
+        "word": "me",
+        "start": 1.52,
+        "end": 1.64
+      },
+      {
+        "word": "levanto!",
+        "start": 1.64,
+        "end": 2.14
+      },
+      {
+        "word": "*Genio*.",
+        "start": 2.18,
+        "end": 2.56
+      }
+    ]
+  },
+  "5": {
+    "heard": "Y si lo dejas en la mesa, te pe.",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "si",
+        "start": 0.11,
+        "end": 0.23
+      },
+      {
+        "word": "lo",
+        "start": 0.23,
+        "end": 0.35
+      },
+      {
+        "word": "dejas",
+        "start": 0.35,
+        "end": 0.5
+      },
+      {
+        "word": "en",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "word": "la",
+        "start": 0.66,
+        "end": 0.78
+      },
+      {
+        "word": "*mesa*,",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "word": "Pepe?",
+        "start": 1.06,
+        "end": 1.28
+      }
+    ]
+  },
+  "6": {
+    "heard": "Caminar dos pasos Camás Modo turbo para que llegue de más rápido",
+    "words": [
+      {
+        "word": "¿Caminar",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "dos",
+        "start": 0.36,
+        "end": 0.54
+      },
+      {
+        "word": "pasos?",
+        "start": 0.54,
+        "end": 1.04
+      },
+      {
+        "word": "¡Jamás!",
+        "start": 1.04,
+        "end": 1.4
+      },
+      {
+        "word": "Modo",
+        "start": 1.4,
+        "end": 1.8
+      },
+      {
+        "word": "*turbo*...",
+        "start": 1.8,
+        "end": 2.0
+      },
+      {
+        "word": "para",
+        "start": 2.0,
+        "end": 2.24
+      },
+      {
+        "word": "que",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "word": "llegue",
+        "start": 2.4,
+        "end": 2.66
+      },
+      {
+        "word": "más",
+        "start": 2.66,
+        "end": 2.8
+      },
+      {
+        "word": "rápido.",
+        "start": 2.8,
+        "end": 3.06
+      }
+    ]
+  },
+  "7": {
+    "heard": "Ahora el control pasa cada 3 segundos por la casa del vecino.",
+    "words": [
+      {
+        "word": "Ahora",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "el",
+        "start": 0.2,
+        "end": 0.32
+      },
+      {
+        "word": "control",
+        "start": 0.32,
+        "end": 0.66
+      },
+      {
+        "word": "pasa",
+        "start": 0.66,
+        "end": 1.0
+      },
+      {
+        "word": "cada",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "word": "tres",
+        "start": 1.22,
+        "end": 1.52
+      },
+      {
+        "word": "segundos...",
+        "start": 1.52,
+        "end": 1.86
+      },
+      {
+        "word": "por",
+        "start": 1.86,
+        "end": 2.14
+      },
+      {
+        "word": "la",
+        "start": 2.14,
+        "end": 2.26
+      },
+      {
+        "word": "casa",
+        "start": 2.26,
+        "end": 2.5
+      },
+      {
+        "word": "del",
+        "start": 2.5,
+        "end": 2.68
+      },
+      {
+        "word": "*vecino*.",
+        "start": 2.68,
+        "end": 3.06
+      }
+    ]
+  }
+}

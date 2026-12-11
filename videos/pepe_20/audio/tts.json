@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "kokoro:am_michael"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "kokoro:af_heart"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "kokoro:af_heart"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 6,
+    "file": "audio/scene_06.wav",
+    "engine": "kokoro:am_michael"
+  },
+  {
+    "id": 7,
+    "file": "audio/scene_07.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 8,
+    "file": "audio/scene_08.wav",
+    "engine": "kokoro:af_heart"
+  },
+  {
+    "id": 9,
+    "file": "audio/scene_09.wav",
+    "engine": "kokoro:am_michael"
+  },
+  {
+    "id": 10,
+    "file": "audio/scene_10.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 11,
+    "file": "audio/scene_11.wav",
+    "engine": "kokoro:am_michael"
+  }
+]

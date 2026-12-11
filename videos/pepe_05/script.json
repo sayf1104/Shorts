@@ -1,0 +1,664 @@
+{
+ "video_id": "pepe_05",
+ "channel": "pepe_parche",
+ "mode": "trend",
+ "silent": true,
+ "bpm": 60,
+ "tail": 3.0,
+ "title": "Todo por ella",
+ "headline": "TODO POR ELLA 💐",
+ "topic": "Pepe está enamorado de Rosa y no deja de pensar en ella. Quiere regalarle flores: se cae en el barro, el viento se las lleva, las recoge por tercera vez... y cuando por fin llega, Rosa está con Rafa. Pepe, solo en el banco. Sin sonido: 'Golden Brown' se añade en la app.",
+ "renderer": "3d",
+ "series": "Lo Arreglo Yo #5",
+ "cta": "¿Te ha pasado?|¡Comenta!",
+ "music": {
+  "mood": "none"
+ },
+ "cover_text": "Todo por ella",
+ "cover_time": 9.2,
+ "scenes": [
+  {
+   "id": 1,
+   "secs": 3.0,
+   "background": "pueblo",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verliefd"
+   },
+   "pos": {
+    "pepe": [
+     -0.6,
+     0,
+     0
+    ]
+   },
+   "thought": true,
+   "thought_t": 0.15,
+   "cams": [
+    [
+     0,
+     "close"
+    ],
+    [
+     1.7,
+     "med"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "secs": 2.6,
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "rosa"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verliefd",
+    "rosa": "blij"
+   },
+   "pos": {
+    "pepe": [
+     -0.6,
+     0,
+     0
+    ]
+   },
+   "cams": [
+    [
+     0,
+     "two",
+     {
+      "a": "pepe",
+      "b": "rosa",
+      "d": 5.0,
+      "dx": 0.2
+     }
+    ],
+    [
+     1.3,
+     "close"
+    ]
+   ],
+   "pops": [
+    [
+     1.35,
+     "¡ELLA!"
+    ]
+   ],
+   "walk": {
+    "rosa": {
+     "from": [
+      1.7,
+      -3.5
+     ],
+     "to": [
+      0.7,
+      -3.0
+     ],
+     "t": [
+      0,
+      1.0
+     ],
+     "face": -0.3
+    }
+   }
+  },
+  {
+   "id": 3,
+   "secs": 3.8,
+   "background": "campo",
+   "sticker": "Intento 1",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "walk": {
+    "pepe": {
+     "from": [
+      -3.2,
+      0.6
+     ],
+     "to": [
+      0,
+      0.6
+     ],
+     "t": [
+      0,
+      1.3
+     ],
+     "face": 0
+    }
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "pick",
+     "t": [
+      1.4,
+      3.3
+     ]
+    },
+    {
+     "who": "pepe",
+     "do": "show",
+     "t": [
+      3.3,
+      3.8
+     ]
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "n": [
+      0,
+      9
+     ],
+     "per": 3
+    }
+   },
+   "cams": [
+    [
+     0,
+     "track"
+    ],
+    [
+     1.4,
+     "med"
+    ],
+    [
+     3.2,
+     "close"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "secs": 3.0,
+   "background": "campo",
+   "cast": [
+    "pepe"
+   ],
+   "hold": {
+    "pepe": "flowers"
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "emo_at": {
+    "pepe": [
+     [
+      1.0,
+      "geschokt"
+     ]
+    ]
+   },
+   "walk": {
+    "pepe": {
+     "from": [
+      -1.8,
+      0.35
+     ],
+     "to": [
+      1.0,
+      0.35
+     ],
+     "t": [
+      0,
+      1.0
+     ]
+    }
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "fall",
+     "t": [
+      1.0,
+      3.0
+     ]
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "state": "scatter",
+     "at": 1.0
+    }
+   },
+   "dust": 1.4,
+   "cams": [
+    [
+     0,
+     "track"
+    ],
+    [
+     1.55,
+     "side",
+     {
+      "dx": 1.4,
+      "lx": 1.2
+     }
+    ]
+   ],
+   "pops": [
+    [
+     1.45,
+     "¡PLAF!"
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "secs": 3.2,
+   "background": "campo",
+   "sticker": "Intento 2",
+   "cast": [
+    "pepe"
+   ],
+   "dirty": true,
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "emo_at": {
+    "pepe": [
+     [
+      2.5,
+      "blij"
+     ]
+    ]
+   },
+   "pos": {
+    "pepe": [
+     0.3,
+     0.6,
+     0
+    ]
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "pick",
+     "t": [
+      0,
+      2.5
+     ]
+    },
+    {
+     "who": "pepe",
+     "do": "show",
+     "t": [
+      2.6,
+      3.2
+     ]
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "n": [
+      0,
+      9
+     ],
+     "per": 3
+    }
+   },
+   "cams": [
+    [
+     0,
+     "med"
+    ],
+    [
+     1.6,
+     "close"
+    ],
+    [
+     2.6,
+     "low"
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "secs": 3.0,
+   "background": "campo",
+   "cast": [
+    "pepe"
+   ],
+   "dirty": true,
+   "hold": {
+    "pepe": "flowers"
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "emo_at": {
+    "pepe": [
+     [
+      1.0,
+      "geschokt"
+     ]
+    ]
+   },
+   "pos": {
+    "pepe": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "wind": 0.6,
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "wind",
+     "t": [
+      0.6,
+      3.0
+     ]
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "state": "wind",
+     "at": 1.0
+    }
+   },
+   "cams": [
+    [
+     0,
+     "med"
+    ],
+    [
+     1.1,
+     "wide"
+    ],
+    [
+     2.1,
+     "close"
+    ]
+   ],
+   "pops": [
+    [
+     1.0,
+     "¡FIUUU!"
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "secs": 3.2,
+   "background": "campo",
+   "sticker": "Intento 3",
+   "cast": [
+    "pepe"
+   ],
+   "dirty": true,
+   "hot": true,
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "pos": {
+    "pepe": [
+     -0.2,
+     0.6,
+     0
+    ]
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "pick",
+     "t": [
+      0,
+      3.2
+     ],
+     "tired": true
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "n": [
+      0,
+      6
+     ],
+     "per": 3
+    }
+   },
+   "cams": [
+    [
+     0,
+     "wide"
+    ],
+    [
+     1.3,
+     "close"
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "secs": 2.6,
+   "background": "pueblo_tarde",
+   "cast": [
+    "pepe"
+   ],
+   "dirty": true,
+   "hold": {
+    "pepe": "flowers"
+   },
+   "cast_emotion": {
+    "pepe": "verliefd"
+   },
+   "walk": {
+    "pepe": {
+     "from": [
+      -3.4,
+      1.2
+     ],
+     "to": [
+      -1.6,
+      0.9
+     ],
+     "t": [
+      0,
+      2.6
+     ],
+     "tired": true
+    }
+   },
+   "bouquet": {
+    "pepe": {
+     "n": [
+      6,
+      6
+     ]
+    }
+   },
+   "cams": [
+    [
+     0,
+     "track"
+    ],
+    [
+     1.3,
+     "low",
+     {
+      "ang": -0.4
+     }
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "secs": 3.8,
+   "background": "pueblo_tarde",
+   "cast": [
+    "pepe",
+    "rosa",
+    "rafa"
+   ],
+   "dirty": true,
+   "hold": {
+    "pepe": "flowers",
+    "rafa": "flowers"
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "rosa": "verliefd",
+    "rafa": "blij"
+   },
+   "emo_at": {
+    "pepe": [
+     [
+      0.9,
+      "geschokt"
+     ],
+     [
+      2.6,
+      "verdrietig"
+     ]
+    ]
+   },
+   "pos": {
+    "pepe": [
+     -1.6,
+     0.9,
+     1.74
+    ],
+    "rosa": [
+     2.0,
+     0.1,
+     0.9
+    ],
+    "rafa": [
+     2.9,
+     0.3,
+     -1.0
+    ]
+   },
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "freeze",
+     "t": [
+      0.9,
+      3.8
+     ],
+     "drop": 1.8
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "n": [
+      6,
+      6
+     ],
+     "state": "wilt",
+     "at": 2.6
+    },
+    "rafa": {
+     "big": true
+    }
+   },
+   "cams": [
+    [
+     0,
+     "ots",
+     {
+      "at": "rosa"
+     }
+    ],
+    [
+     1.0,
+     "close",
+     {
+      "ang": -0.5
+     }
+    ],
+    [
+     1.8,
+     "two",
+     {
+      "a": "rosa",
+      "b": "rafa"
+     }
+    ],
+    [
+     2.6,
+     "close",
+     {
+      "ang": -0.5
+     }
+    ]
+   ],
+   "pops": [
+    [
+     1.0,
+     "¿¡QUÉ!?"
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "secs": 4.6,
+   "background": "pueblo_tarde",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "dirty": true,
+   "hold": {
+    "pepe": "flowers"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "pos": {
+    "pepe": [
+     -0.6,
+     0,
+     0
+    ]
+   },
+   "raincloud": true,
+   "raincloud_t": 0.6,
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "slump",
+     "t": [
+      0,
+      4.6
+     ]
+    }
+   ],
+   "bouquet": {
+    "pepe": {
+     "n": [
+      6,
+      6
+     ],
+     "state": "wilt",
+     "at": -5
+    }
+   },
+   "cams": [
+    [
+     0,
+     "pull"
+    ]
+   ]
+  }
+ ]
+}

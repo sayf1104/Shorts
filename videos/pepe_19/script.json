@@ -1,0 +1,408 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_19",
+ "title": "Pepe Learns English: Anything to Declare?",
+ "headline": "WHAT'S IN PEPE'S SUITCASE?",
+ "topic": "Douane: 'Anything to declare?' Pepe verklaart zijn liefde aan Lola. Koffer: 40 tamales. Twist: de douanier eet mee.",
+ "series": "Pepe Learns English #4",
+ "cta": "What's in|YOUR suitcase?|Comment!",
+ "cover_text": "ANYTHING TO DECLARE?",
+ "cover_time": 1.0,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "blij",
+   "text": "Pepe and Lola finally land in *America*!",
+   "cast": [
+    "lola",
+    "pepe"
+   ],
+   "cast_emotion": {
+    "lola": "blij",
+    "pepe": "blij"
+   },
+   "suitcase": "closed",
+   "id": 1,
+   "background": "aeropuerto",
+   "camera": "punch"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "First stop: *customs*.",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "lola": "neutraal",
+    "pepe": "bang",
+    "officer": "neutraal"
+   },
+   "suitcase": "closed",
+   "id": 2,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "officer",
+   "emotion": "neutraal",
+   "text": "Passports, please. Anything to *declare*?",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "lola": "neutraal",
+    "pepe": "neutraal"
+   },
+   "suitcase": "closed",
+   "id": 3,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Pepe knows only one meaning of *declare*.",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "sluw",
+    "lola": "neutraal",
+    "officer": "neutraal"
+   },
+   "suitcase": "closed",
+   "labels": [
+    {
+     "text": "DECLARARSE = CONFESS YOUR LOVE",
+     "on": "pepe",
+     "t": [
+      0.5,
+      30
+     ],
+     "color": "#3BFF7A",
+     "size": 0.8
+    }
+   ],
+   "id": 4,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "verliefd",
+   "text": "Yes! I declare… I *love* this woman!",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "lola": "geschokt",
+    "officer": "geschokt"
+   },
+   "suitcase": "closed",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "hug",
+     "t": [
+      1.2,
+      9
+     ]
+    }
+   ],
+   "say": "Iés! Ai diclér! Ai lav dis guúman!",
+   "id": 5,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "lola",
+   "emotion": "verliefd",
+   "text": "Ay, *Pepe*!",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "verliefd",
+    "officer": "neutraal"
+   },
+   "suitcase": "closed",
+   "say": "¡Ay, Pepe!",
+   "id": 6,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "officer",
+   "emotion": "boos",
+   "text": "Sir. I mean *food*. Any food?",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "neutraal"
+   },
+   "suitcase": "closed",
+   "id": 7,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Food? No, no. Only a *little*.",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "lola": "bang",
+    "officer": "neutraal"
+   },
+   "suitcase": "closed",
+   "say": "Fud? Nou nou. Ónli a lítol.",
+   "id": 8,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "He opens the suitcase… *forty* tamales.",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "bang",
+    "officer": "geschokt"
+   },
+   "suitcase": "open",
+   "fx": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "kw": 0,
+     "lead": 0.3,
+     "hold": 2.2
+    }
+   ],
+   "labels": [
+    {
+     "text": "40 TAMALES",
+     "on": "pepe",
+     "t": [
+      "kw0",
+      30
+     ],
+     "color": "#FFD60A"
+    }
+   ],
+   "id": 9,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "officer",
+   "emotion": "geschokt",
+   "text": "Forty?! Sir, that is not a *little*!",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "sluw",
+    "lola": "bang"
+   },
+   "suitcase": "open",
+   "id": 10,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Ten minutes *later*…",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "neutraal",
+    "officer": "blij"
+   },
+   "suitcase": "open",
+   "sticker": "10 min later",
+   "hold": {
+    "officer": "x"
+   },
+   "held": {
+    "officer": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 11,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "officer",
+   "emotion": "blij",
+   "text": "Welcome to America, *amigo*!",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "geschokt"
+   },
+   "suitcase": "open",
+   "hold": {
+    "officer": "x"
+   },
+   "held": {
+    "officer": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "twist": true,
+   "id": 12,
+   "background": "aeropuerto"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "What would *you* bring in your suitcase?",
+   "cast": [
+    "lola",
+    "pepe",
+    "officer"
+   ],
+   "cast_x": {
+    "lola": -1.5,
+    "pepe": -0.35,
+    "officer": 1.2
+   },
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "boos",
+    "officer": "blij"
+   },
+   "suitcase": "open",
+   "hold": {
+    "officer": "x"
+   },
+   "held": {
+    "officer": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 13,
+   "background": "aeropuerto"
+  }
+ ],
+ "thumb": {
+  "time": 11.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.15
+  },
+  "text": [
+   "WHAT'S IN",
+   "THE SUITCASE?!"
+  ],
+  "circle": {
+   "x": 557,
+   "y": 1395,
+   "r": 240,
+   "ry": 110
+  },
+  "arrow": {
+   "x": 820,
+   "y": 1300,
+   "angle": 150,
+   "s": 0.9
+  }
+ }
+}

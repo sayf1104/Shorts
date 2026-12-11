@@ -1,0 +1,233 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_06",
+ "title": "El aguinaldo",
+ "headline": "¿DÓNDE QUEDÓ EL AGUINALDO?",
+ "topic": "Diciembre en México: el aguinaldo desaparece el mismo día. Pepe esconde su aguinaldo en la lata de costura (callback a la lata azul, su video más visto). Lola lo encuentra 'porque se le cayó un botón'.",
+ "series": "Lo Arreglo Yo #6",
+ "cta": "¿Cuánto te duró|tu aguinaldo?|¡Comenta!",
+ "cover_text": "¿Y mi aguinaldo?",
+ "scenes": [
+  {
+   "id": 1,
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "¡¿Dónde está mi *aguinaldo*?!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "hold": {
+    "pepe": "tin"
+   },
+   "tin": {
+    "contents": "hilos",
+    "label": true,
+    "open": "start"
+   },
+   "camera": "punch"
+  },
+  {
+   "id": 2,
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Una hora antes, Pepe cobró su *aguinaldo*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "sticker": "1 hora antes",
+   "hold": {
+    "pepe": "tin"
+   },
+   "tin": {
+    "contents": "billetes",
+    "open": true,
+    "glow": true
+   },
+   "fx": [
+    {
+     "type": "cash",
+     "at": "start",
+     "dt": 0.15
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Lola se lo gasta todo en *regalos*. ¡Este año no!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "sticker": "1 hora antes"
+  },
+  {
+   "id": 4,
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Lo escondió en la lata de *costura*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "hold": {
+    "pepe": "tin"
+   },
+   "tin": {
+    "contents": "billetes",
+    "label": true
+   },
+   "fx": [
+    {
+     "type": "cam",
+     "kw": 0,
+     "dt": -0.15,
+     "shot": "insert",
+     "angle": "front",
+     "focus": "label",
+     "hold": 1.3
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Nadie abre la lata de costura. ¡*Nadie*!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "hold": {
+    "pepe": "tin"
+   },
+   "tin": {
+    "contents": "billetes",
+    "label": true
+   }
+  },
+  {
+   "id": 6,
+   "speaker": "lola",
+   "emotion": "blij",
+   "text": "¡Amor! Ya compré todos los *regalos*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "neutraal"
+   }
+  },
+  {
+   "id": 7,
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "¿Y con qué *dinero*, Lola?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "lola": "blij"
+   }
+  },
+  {
+   "id": 8,
+   "speaker": "lola",
+   "emotion": "sluw",
+   "text": "Se me cayó un *botón*.",
+   "pause": 0.3,
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "fx": [
+    {
+     "type": "scratch",
+     "at": "end",
+     "dt": 0.05,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Y así desaparece cada aguinaldo de *México*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig",
+    "lola": "blij"
+   },
+   "twist": true
+  }
+ ]
+}

@@ -11,6 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
+from pipeline.channel import load_channel
+
 ROOT = Path(__file__).resolve().parent.parent
 LOCAL_MODEL = ROOT / "models" / "faster-whisper-small"
 
@@ -83,7 +85,7 @@ def align(script_words: list[str], whisper_words: list[dict], duration: float) -
 
 def transcribe(video_dir: Path) -> dict:
     script = json.loads((video_dir / "script.json").read_text())
-    channel = json.loads((ROOT / "channel" / "channel.json").read_text())
+    channel = load_channel(video_dir)
     lang = channel["channel"]["language"]
     # Namen van personages als hotwords: helpt Whisper bij niet-Engelse namen (Henk, Truus).
     hot = " ".join(c["display"].split()[-1] for k, c in channel["characters"].items() if c.get("on_screen"))
@@ -94,8 +96,9 @@ def transcribe(video_dir: Path) -> dict:
         audio = load_audio16k(wav)
         # Geen initial_prompt: die laat Whisper soms korte woorden ('Ik?') overslaan.
         # De spelling komt toch uit het script via align().
+        kws = " ".join(w.strip("*¡!¿?.,") for w in sc["text"].split() if w.startswith("*") or "*" in w)
         segs, _ = m.transcribe(audio, language=lang, word_timestamps=True, beam_size=5,
-                               hotwords=hot)
+                               hotwords=(hot + " " + kws).strip())   # namen + keywords van de scène: betere timing
         ww = [{"word": w.word.strip(), "start": w.start, "end": w.end} for s in segs for w in s.words]
         heard = " ".join(w["word"] for w in ww)
         words = align(sc["text"].split(), ww, len(audio) / 16000)

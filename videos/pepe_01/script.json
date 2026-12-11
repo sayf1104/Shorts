@@ -1,0 +1,167 @@
+{
+  "video_id": "pepe_01",
+  "channel": "pepe_parche",
+  "title": "Pepe y el control remoto",
+  "headline": "¿GENIO O DESASTRE?",
+  "topic": "Pepe pierde siempre el control remoto y lo ata al ventilador del techo",
+  "renderer": "3d",
+  "gag": "fan_remote",
+  "series": "Lo Arreglo Yo #1",
+  "music": {
+    "mood": "playful"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Pepe perdió el control remoto. Por *quinta* vez hoy.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "verdrietig"
+      },
+      "camera": "punch"
+    },
+    {
+      "id": 2,
+      "speaker": "pepe",
+      "emotion": "boos",
+      "text": "¡Se acabó! Tengo la solución *perfecta*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      }
+    },
+    {
+      "id": 3,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Lo ató al *ventilador* del techo.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "sluw"
+      },
+      "fan": "attach"
+    },
+    {
+      "id": 4,
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "Pasa cada tres segundos. ¡Ni me levanto! *Genio*.",
+      "background": "sala",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "fx": [
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": 0,
+          "shot": "wide",
+          "lead": 2.3,
+          "hold": 1.9
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "lola",
+      "emotion": "boos",
+      "text": "¿Y si lo dejas en la *mesa*, Pepe?",
+      "background": "sala",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "neutraal"
+      }
+    },
+    {
+      "id": 6,
+      "speaker": "pepe",
+      "emotion": "sluw",
+      "text": "¿Caminar dos pasos? ¡Jamás! Modo *turbo*... para que llegue más rápido.",
+      "background": "sala",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "lola": "boos"
+      },
+      "fan": "max",
+      "fx": [
+        {
+          "type": "whirr",
+          "kw": 0,
+          "dt": 0,
+          "shot": "wide",
+          "lead": 0.05,
+          "hold": 2.2
+        },
+        {
+          "type": "crash",
+          "kw": 0,
+          "dt": 1.45
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "verteller",
+      "emotion": "geschokt",
+      "text": "Ahora el control pasa cada tres segundos... por la casa del *vecino*.",
+      "background": "sala",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "geschokt",
+        "lola": "boos"
+      },
+      "twist": true
+    }
+  ],
+  "cover_time": 8.4
+}

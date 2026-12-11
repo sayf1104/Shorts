@@ -1,0 +1,712 @@
+{
+  "1": {
+    "heard": "Imagina que despierta si nadie te puede ver.",
+    "words": [
+      {
+        "word": "Imagina",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "que",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "word": "despiertas…",
+        "start": 0.78,
+        "end": 1.453
+      },
+      {
+        "word": "y",
+        "start": 1.453,
+        "end": 1.573
+      },
+      {
+        "word": "nadie",
+        "start": 1.573,
+        "end": 1.8
+      },
+      {
+        "word": "te",
+        "start": 1.8,
+        "end": 2.0
+      },
+      {
+        "word": "puede",
+        "start": 2.0,
+        "end": 2.26
+      },
+      {
+        "word": "*ver*.",
+        "start": 2.26,
+        "end": 2.52
+      }
+    ]
+  },
+  "2": {
+    "heard": "Pepe se mira a las manos Nada",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "se",
+        "start": 0.22,
+        "end": 0.34
+      },
+      {
+        "word": "mira",
+        "start": 0.34,
+        "end": 0.6
+      },
+      {
+        "word": "las",
+        "start": 0.7,
+        "end": 0.84
+      },
+      {
+        "word": "manos.",
+        "start": 0.84,
+        "end": 1.16
+      },
+      {
+        "word": "*Nada*.",
+        "start": 1.16,
+        "end": 1.72
+      }
+    ]
+  },
+  "3": {
+    "heard": "El primer Dila, es genial, se come los tamales de Lola y nadie lo nota.",
+    "words": [
+      {
+        "word": "El",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "primer",
+        "start": 0.12,
+        "end": 0.38
+      },
+      {
+        "word": "día,",
+        "start": 0.38,
+        "end": 0.84
+      },
+      {
+        "word": "¡es",
+        "start": 1.16,
+        "end": 1.42
+      },
+      {
+        "word": "*genial*!",
+        "start": 1.42,
+        "end": 1.74
+      },
+      {
+        "word": "Se",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "word": "come",
+        "start": 2.24,
+        "end": 2.44
+      },
+      {
+        "word": "los",
+        "start": 2.44,
+        "end": 2.62
+      },
+      {
+        "word": "tamales",
+        "start": 2.62,
+        "end": 3.14
+      },
+      {
+        "word": "de",
+        "start": 3.14,
+        "end": 3.34
+      },
+      {
+        "word": "Lola…",
+        "start": 3.34,
+        "end": 3.6
+      },
+      {
+        "word": "y",
+        "start": 3.6,
+        "end": 3.72
+      },
+      {
+        "word": "nadie",
+        "start": 3.72,
+        "end": 3.88
+      },
+      {
+        "word": "lo",
+        "start": 3.88,
+        "end": 4.14
+      },
+      {
+        "word": "*nota*.",
+        "start": 4.14,
+        "end": 4.4
+      }
+    ]
+  },
+  "4": {
+    "heard": "hasta que Lola ve un tamal flotando.",
+    "words": [
+      {
+        "word": "Hasta",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "que",
+        "start": 0.24,
+        "end": 0.44
+      },
+      {
+        "word": "Lola",
+        "start": 0.44,
+        "end": 0.72
+      },
+      {
+        "word": "ve",
+        "start": 0.72,
+        "end": 0.94
+      },
+      {
+        "word": "un",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "word": "tamal…",
+        "start": 1.2,
+        "end": 1.58
+      },
+      {
+        "word": "*flotando*.",
+        "start": 1.58,
+        "end": 2.1
+      }
+    ]
+  },
+  "5": {
+    "heard": "Lola corre por toda la casa gritando, un fantasma.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "corre",
+        "start": 0.2,
+        "end": 0.52
+      },
+      {
+        "word": "por",
+        "start": 0.52,
+        "end": 0.76
+      },
+      {
+        "word": "toda",
+        "start": 0.76,
+        "end": 0.98
+      },
+      {
+        "word": "la",
+        "start": 0.98,
+        "end": 1.18
+      },
+      {
+        "word": "casa",
+        "start": 1.18,
+        "end": 1.42
+      },
+      {
+        "word": "gritando:",
+        "start": 1.42,
+        "end": 2.02
+      },
+      {
+        "word": "“¡Un",
+        "start": 2.4,
+        "end": 2.58
+      },
+      {
+        "word": "*fantasma*!”",
+        "start": 2.58,
+        "end": 3.14
+      }
+    ]
+  },
+  "6": {
+    "heard": "Al segundo día, Lola cena sola y nadie pregunta por Pepe.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "segundo",
+        "start": 0.12,
+        "end": 0.42
+      },
+      {
+        "word": "día,",
+        "start": 0.42,
+        "end": 0.78
+      },
+      {
+        "word": "Lola",
+        "start": 1.08,
+        "end": 1.34
+      },
+      {
+        "word": "cena",
+        "start": 1.34,
+        "end": 1.62
+      },
+      {
+        "word": "*sola*.",
+        "start": 1.62,
+        "end": 2.04
+      },
+      {
+        "word": "Y",
+        "start": 2.04,
+        "end": 2.42
+      },
+      {
+        "word": "nadie",
+        "start": 2.42,
+        "end": 2.66
+      },
+      {
+        "word": "pregunta",
+        "start": 2.66,
+        "end": 3.14
+      },
+      {
+        "word": "por",
+        "start": 3.14,
+        "end": 3.46
+      },
+      {
+        "word": "*Pepe*.",
+        "start": 3.46,
+        "end": 3.76
+      }
+    ]
+  },
+  "7": {
+    "heard": "al tercer día. En el pueblo dicen que Pepe se fue y Rafa se sienta en su banca.",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tercer",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.7
+      },
+      {
+        "word": "en",
+        "start": 1.14,
+        "end": 1.38
+      },
+      {
+        "word": "el",
+        "start": 1.38,
+        "end": 1.5
+      },
+      {
+        "word": "pueblo",
+        "start": 1.5,
+        "end": 1.78
+      },
+      {
+        "word": "dicen",
+        "start": 1.78,
+        "end": 2.14
+      },
+      {
+        "word": "que",
+        "start": 2.14,
+        "end": 2.34
+      },
+      {
+        "word": "Pepe",
+        "start": 2.34,
+        "end": 2.7
+      },
+      {
+        "word": "se",
+        "start": 2.7,
+        "end": 2.82
+      },
+      {
+        "word": "*fue*.",
+        "start": 2.82,
+        "end": 3.06
+      },
+      {
+        "word": "Y",
+        "start": 3.06,
+        "end": 3.4
+      },
+      {
+        "word": "Rafa",
+        "start": 3.4,
+        "end": 3.7
+      },
+      {
+        "word": "se",
+        "start": 3.7,
+        "end": 3.9
+      },
+      {
+        "word": "sienta",
+        "start": 3.9,
+        "end": 4.32
+      },
+      {
+        "word": "en",
+        "start": 4.32,
+        "end": 4.44
+      },
+      {
+        "word": "*su*",
+        "start": 4.44,
+        "end": 4.58
+      },
+      {
+        "word": "banca.",
+        "start": 4.58,
+        "end": 4.98
+      }
+    ]
+  },
+  "8": {
+    "heard": "Pepe le sopla en la oreja y Rafa sale corriendo",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "le",
+        "start": 0.24,
+        "end": 0.36
+      },
+      {
+        "word": "sopla",
+        "start": 0.36,
+        "end": 0.74
+      },
+      {
+        "word": "en",
+        "start": 0.74,
+        "end": 1.0
+      },
+      {
+        "word": "la",
+        "start": 1.0,
+        "end": 1.14
+      },
+      {
+        "word": "oreja…",
+        "start": 1.14,
+        "end": 1.48
+      },
+      {
+        "word": "y",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "word": "Rafa",
+        "start": 1.6,
+        "end": 1.88
+      },
+      {
+        "word": "sale",
+        "start": 1.88,
+        "end": 2.22
+      },
+      {
+        "word": "*corriendo*.",
+        "start": 2.22,
+        "end": 2.78
+      }
+    ]
+  },
+  "9": {
+    "heard": "Al cuarto dira, nadie lo ve, nadie lo escucha, ser invisible ya no es divertido, Pepe está solo",
+    "words": [
+      {
+        "word": "Al",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "cuarto",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "día,",
+        "start": 0.34,
+        "end": 0.8
+      },
+      {
+        "word": "nadie",
+        "start": 1.16,
+        "end": 1.54
+      },
+      {
+        "word": "lo",
+        "start": 1.54,
+        "end": 1.8
+      },
+      {
+        "word": "ve.",
+        "start": 1.8,
+        "end": 1.98
+      },
+      {
+        "word": "Nadie",
+        "start": 2.3,
+        "end": 2.56
+      },
+      {
+        "word": "lo",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "word": "escucha.",
+        "start": 2.72,
+        "end": 3.34
+      },
+      {
+        "word": "Ser",
+        "start": 3.52,
+        "end": 3.74
+      },
+      {
+        "word": "invisible",
+        "start": 3.74,
+        "end": 4.24
+      },
+      {
+        "word": "ya",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "word": "no",
+        "start": 4.56,
+        "end": 4.78
+      },
+      {
+        "word": "es",
+        "start": 4.78,
+        "end": 4.94
+      },
+      {
+        "word": "*divertido*.",
+        "start": 4.94,
+        "end": 5.62
+      },
+      {
+        "word": "Pepe",
+        "start": 5.82,
+        "end": 6.1
+      },
+      {
+        "word": "está",
+        "start": 6.1,
+        "end": 6.3
+      },
+      {
+        "word": "*solo*.",
+        "start": 6.3,
+        "end": 6.66
+      }
+    ]
+  },
+  "10": {
+    "heard": "Entonces Lola dice Bajito, extraño a Pepe.",
+    "words": [
+      {
+        "word": "Entonces",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "Lola",
+        "start": 0.42,
+        "end": 0.86
+      },
+      {
+        "word": "dice",
+        "start": 0.86,
+        "end": 1.1
+      },
+      {
+        "word": "bajito:",
+        "start": 1.1,
+        "end": 1.68
+      },
+      {
+        "word": "“Extraño",
+        "start": 2.02,
+        "end": 2.64
+      },
+      {
+        "word": "a",
+        "start": 2.64,
+        "end": 2.78
+      },
+      {
+        "word": "*Pepe*.”",
+        "start": 2.78,
+        "end": 3.04
+      }
+    ]
+  },
+  "11": {
+    "heard": "Y Pepe vuelve a ser visible justo con la mano en el último tamal.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Pepe",
+        "start": 0.12,
+        "end": 0.36
+      },
+      {
+        "word": "vuelve",
+        "start": 0.36,
+        "end": 0.78
+      },
+      {
+        "word": "a",
+        "start": 0.78,
+        "end": 0.9
+      },
+      {
+        "word": "ser",
+        "start": 0.9,
+        "end": 1.08
+      },
+      {
+        "word": "*visible*…",
+        "start": 1.08,
+        "end": 1.52
+      },
+      {
+        "word": "justo",
+        "start": 1.52,
+        "end": 1.78
+      },
+      {
+        "word": "con",
+        "start": 1.78,
+        "end": 2.14
+      },
+      {
+        "word": "la",
+        "start": 2.14,
+        "end": 2.26
+      },
+      {
+        "word": "mano",
+        "start": 2.26,
+        "end": 2.64
+      },
+      {
+        "word": "en",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "word": "el",
+        "start": 3.12,
+        "end": 3.24
+      },
+      {
+        "word": "*último*",
+        "start": 3.24,
+        "end": 3.62
+      },
+      {
+        "word": "tamal.",
+        "start": 3.62,
+        "end": 4.14
+      }
+    ]
+  },
+  "12": {
+    "heard": "¿Y tú qué harías si fueras invisible?",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "tú?",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "¿Qué",
+        "start": 0.24,
+        "end": 0.6
+      },
+      {
+        "word": "harías",
+        "start": 0.6,
+        "end": 1.02
+      },
+      {
+        "word": "si",
+        "start": 1.02,
+        "end": 1.2
+      },
+      {
+        "word": "fueras",
+        "start": 1.2,
+        "end": 1.62
+      },
+      {
+        "word": "*invisible*?",
+        "start": 1.62,
+        "end": 1.84
+      }
+    ]
+  }
+}

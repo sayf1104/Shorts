@@ -38,9 +38,10 @@ const EMO = {
   sluw:       { brow: 0.2,   browY: 0,      eye: 1.0,  pupil: 1.0,  corner: 0.8,  open: 0,    lid: 0.45, oneBrow: true },
   bang:       { brow: -0.4,  browY: 0.03,   eye: 1.2,  pupil: 0.55, corner: -0.5, open: 0.3,  lid: 0 },
   verdrietig: { brow: -0.35, browY: 0.01,   eye: 0.95, pupil: 1.0,  corner: -1,   open: 0,    lid: 0.25 },
+  verliefd:   { brow: -0.12, browY: 0.04,   eye: 1.1,  pupil: 1.35, corner: 1,    open: 0.2,  lid: 0.08 },
   mysterieus: { brow: 0.15,  browY: 0,      eye: 1.0,  pupil: 1.0,  corner: 0.5,  open: 0,    lid: 0.35 },
 };
-const emo = (e) => EMO[e] || EMO.neutraal;
+export const emo = (e) => EMO[e] || EMO.neutraal;
 
 function blinkAmount(t, seed) {
   const period = 3.3 + (seed % 7) * 0.17;
@@ -77,7 +78,13 @@ export function buildFace(p) {
   const mouthOpen = mesh(sph(p.mouthW * 0.5), mouthIn, [0, p.mouthY, p.mouthZ], [1, 0.3, 0.35]);
   const tongue = mesh(sph(p.mouthW * 0.22), mat(0xe0707a), [0, p.mouthY - p.mouthW * 0.08, p.mouthZ + p.mouthW * 0.12], [1.2, 0.6, 0.6]);
   const smile = mesh(new THREE.TorusGeometry(p.mouthW * 0.45, p.mouthW * 0.06, 10, 28, Math.PI * 0.7), lip, [0, p.mouthY, p.mouthZ + p.mouthW * 0.1]);
-  g.add(mouthOpen, tongue, smile);
+  const teeth = mesh(rbox(p.mouthW * 0.62, p.mouthW * 0.12, p.mouthW * 0.08, p.mouthW * 0.04), mat(0xffffff, { roughness: 0.3 }),
+                     [0, p.mouthY + p.mouthW * 0.07, p.mouthZ + p.mouthW * 0.13]);
+  g.add(mouthOpen, tongue, smile, teeth);
+  // Rhubarb-vormen: [breedte, hoogte, tanden, tong]  A=M/B/P dicht · B=tanden (S,T,EE) · C=open (EH) · D=wijd (AA)
+  // E=rond half (O) · F=getuit (OE, W) · G=F/V (tanden op lip) · H=L (tong omhoog) · X=rust
+  const VIS = { A: [0.85, 0.07, 0, 0], B: [1.0, 0.32, 1, 0], C: [1.0, 0.58, 0, 0], D: [1.08, 0.95, 0, 1],
+                E: [0.72, 0.62, 0, 0], F: [0.45, 0.46, 0, 0], G: [0.92, 0.26, 1, 0], H: [0.95, 0.6, 0, 2] };
 
   g.update = (st) => {
     const e = emo(st.emotion);
@@ -93,6 +100,16 @@ export function buildFace(p) {
       if (e.oneBrow && side === 1) { ang = -0.3; dy += 0.03; }
       b.rotation.z = -side * ang;
       b.position.y = p.browY + dy * (p.eyeR / 0.075);
+    }
+    teeth.visible = false;
+    const v = st.vis && VIS[st.vis];
+    if (v) {   // echte lip-sync: vaste mondvorm per klank
+      mouthOpen.visible = true; smile.visible = false;
+      mouthOpen.scale.set(v[0], v[1], 0.35);
+      teeth.visible = !!v[2]; teeth.scale.x = v[0];
+      tongue.visible = v[3] > 0;
+      tongue.position.y = p.mouthY + (v[3] === 2 ? p.mouthW * 0.06 : -p.mouthW * 0.08);
+      return;
     }
     const open = Math.min(1, e.open + st.mouth * 0.95);
     const showOpen = open > 0.08 || e.oMouth;
@@ -113,7 +130,7 @@ export function buildFace(p) {
 }
 
 // ---------- lichaamsbeweging (ademen, emotiehouding) ----------
-function bodyMotion(root, st, baseScale = 1) {
+export function bodyMotion(root, st, baseScale = 1) {
   const t = st.t;
   const breath = Math.sin(t * 2 * Math.PI / 3.2 + st.seed);
   let sx = 1 + breath * 0.008, sy = 1 + breath * 0.016, dx = 0, dy = 0, rz = Math.sin(t * 1.3 + st.seed) * 0.012;
@@ -125,14 +142,14 @@ function bodyMotion(root, st, baseScale = 1) {
   root.position.x = dx; root.position.y = dy; root.rotation.z = rz;
 }
 
-function arm(color, handColor, len, r, handR) {
+export function arm(color, handColor, len, r, handR) {
   const pivot = new THREE.Group();
   pivot.add(mesh(new THREE.CapsuleGeometry(r, len, 8, 20), mat(color), [0, -len / 2 - r * 0.3, 0]));
   pivot.add(mesh(sph(handR), mat(handColor), [0, -len - r * 1.2, 0]));
   return pivot;
 }
 
-function poseArms(L, R, st, kind) {
+export function poseArms(L, R, st, kind) {
   const t = st.t, sw = Math.sin(t * 1.6) * 0.06;
   let l = { z: -0.25 - sw, x: 0 }, r = { z: 0.25 + sw, x: 0 };
   if (st.emotion === "boos") { l = { z: -2.6 + Math.sin(t * 22) * 0.15, x: 0 }; r = { z: 0.5, x: -0.4 }; }

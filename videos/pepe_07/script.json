@@ -1,0 +1,255 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_07",
+ "title": "El regalo que nadie abre",
+ "headline": "¿QUÉ HAY EN LA CAJA?",
+ "topic": "Intercambio navideño / posada: un regalo lleva cinco años pasando de mano en mano sin abrirse. Cuando Pepe por fin lo abre, dentro está su control remoto perdido (callback al video 1).",
+ "series": "Lo Arreglo Yo #7",
+ "cta": "¿Qué te tocó en|el intercambio?|¡Comenta!",
+ "cover_text": "5 años sin abrirlo",
+ "scenes": [
+  {
+   "id": 1,
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Este regalo lleva *cinco* años sin abrirse.",
+   "background": "pueblo",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "camera": "punch"
+  },
+  {
+   "id": 2,
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "En cada intercambio, alguien lo vuelve a *regalar*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "hold": {
+    "pepe": "gift"
+   }
+  },
+  {
+   "id": 3,
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Feliz Navidad, Rafa. Lo escogí con *amor*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "rafa"
+   ],
+   "cast_x": {
+    "pepe": -0.6,
+    "rafa": 0.9
+   },
+   "cast_emotion": {
+    "rafa": "blij"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "sticker": "2022"
+  },
+  {
+   "id": 4,
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Rafa se lo dio a Rosa. Y Rosa... a *Lola*.",
+   "background": "pueblo",
+   "cast": [
+    "rafa",
+    "rosa"
+   ],
+   "cast_emotion": {
+    "rafa": "sluw",
+    "rosa": "blij"
+   },
+   "hold": {
+    "rosa": "gift"
+   },
+   "sticker": "2023 - 2025"
+  },
+  {
+   "id": 5,
+   "speaker": "lola",
+   "emotion": "blij",
+   "text": "Feliz Navidad, mi amor. ¡Ábrelo *ya*!",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "sticker": "2026"
+  },
+  {
+   "id": 6,
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "¿Otra vez esta *caja*?",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "lola": "blij"
+   },
+   "hold": {
+    "pepe": "gift"
+   }
+  },
+  {
+   "id": 7,
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Este año, Pepe por fin lo *abre*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "neutraal",
+    "lola": "blij"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "gift": {
+    "open": "kw0"
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "kw": 0,
+     "dt": 0.0
+    },
+    {
+     "type": "cam",
+     "kw": 0,
+     "dt": -0.15,
+     "shot": "insert",
+     "angle": "high",
+     "focus": "gift",
+     "hold": 1.4
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "¡Es mi *control remoto*!",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "lola": "geschokt"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "gift": {
+    "open": true
+   },
+   "fx": [
+    {
+     "type": "cam",
+     "at": "start",
+     "shot": "insert",
+     "angle": "front",
+     "focus": "gift",
+     "hold": 0.9
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Lo estuvo buscando *cinco* años.",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig",
+    "lola": "geschokt"
+   },
+   "hold": {
+    "pepe": "gift"
+   },
+   "gift": {
+    "open": true
+   },
+   "twist": true
+  }
+ ]
+}

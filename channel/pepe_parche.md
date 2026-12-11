@@ -1,0 +1,241 @@
+# Kanaal 2: Pepe Parche (Spaans, 3D)
+
+Lees dit vóór elke Pepe-video. Algemene pipeline, retentie-editing, captions- en post-regels staan in
+`CLAUDE.md` en gelden hier ook; dit bestand beschrijft alleen wat anders is.
+
+## Merk
+- **Naam:** Pepe Parche · handle `@PepeParche` · slogan *"Lo arreglo yo."*
+  (Dec 2026 gezocht: geen kanaal of creator met deze naam gevonden. Controleer de handle zelf bij aanmaken.)
+- **Niche:** 3D-sitcomshorts over alledaagse problemen met absurde "geniale" oplossingen.
+  Ragebait zit in de logica: de oplossing is lui/omslachtig/verspillend, de kijker ziet de echte oplossing
+  meteen (bv. de afstandsbediening ligt gewoon naast hem) en móét reageren. Altijd met een twist die het erger maakt.
+- **Waarom deze niche:** Spaanstalige Shorts met een terugkerend 3D-personage + absurde lifehacks zijn
+  nauwelijks bezet (wel 2D/stock "life hacks" en Engelstalige 3D-kanalen). Groot publiek (LatAm + Spanje).
+- **Taal:** neutraal Latijns-Amerikaans Spaans ("control remoto", geen vosotros/vos). Overleg met de gebruiker in het Nederlands.
+- **Profielfoto:** `node renderer3d/avatar.js pepe pepe sluw output/pepe_parche/profielfoto.png`
+  (Pepe op gele zonnestralen, 1080x1080, geschikt voor ronde uitsnede).
+- **Reeks:** `Lo Arreglo Yo #N` (YouTube), `Parte N` (Reels), `pt. N` (TikTok).
+  Captions in het Spaans; vaste hashtags `#animacion #humor #plottwist`, aangevuld per onderwerp.
+  Comment-bait: "¿Genio o desastre?", "¿Equipo Pepe o Equipo Lola?".
+
+## Formule per video (20–30 s)
+1. Hook (verteller, `punch`): het probleem + een detail waar de kijker zich aan ergert.
+2. Pepe: "¡Se acabó! Lo arreglo yo / tengo la solución perfecta."
+3. De absurde oplossing in beeld (gag in `world.js`), Pepe trots ("¡Genio!").
+4. Lola geeft de normale oplossing. Pepe wuift het weg en maakt het nog extremer.
+5. Twist (verteller, `twist: true`): het loopt uit de hand. Bij voorkeur een callback naar een eerdere zin (loop).
+
+## Personages (vast; `renderer3d/packs/pepe/characters.js`, nooit per video aanpassen)
+| id | Naam | Uiterlijk | Stem Piper | Stem edge-tts |
+|---|---|---|---|---|
+| `verteller` | Narrador | niet in beeld | es_MX-claude-high, 0.9 | es-MX-JorgeNeural |
+| `pepe` | Pepe Parche | klein en rond, kaal met donker zijhaar, borstelige wenkbrauwen, dun snorretje, grote neus, **wit pleister-kruis op zijn hoofd**, mosterdgeel hemdje, blauwe short, witte sokken in bruine sandalen, gereedschapsriem met ducttape en moersleutel. Lui, trots, denkt dat hij een genie is | **sinds video 6: es_MX-ald-medium** (Mexicaans, gekozen door de gebruiker als 'B2'): length 0.97, noise 0.9, noise_w 1.1, pitch 1.03, warm. Daarvoor es_ES-sharvard (Spanje) | es-MX-JorgeNeural +6Hz |
+| `lola` | Lola | slank, grote donkerrode krullenbos, gouden oorringen, koraalrood topje, spijkerbroek, witte sneakers. Pepe's vrouw, nuchter, snel geïrriteerd (handen in de zij / wijsvinger) | es_ES-sharvard-medium (speaker 1 = F), 0.92 (sinds video 3; es_AR-daniela was onverstaanbaar bij 'llegó', 'helado') | es-MX-DaliaNeural |
+| `rosa` | Rosa | slank, lang zwart haar met een roze bloem, geel zomerjurkje met witte ceintuur, rode schoentjes, wimpers, rode lippen. Pepe's grote liefde (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
+| `rafa` | Rafa | lang, brede schouders (V-vorm), glanzende zwarte kuif, sterke kaak, wit open overhemd met gouden kettinkje, donkerblauwe broek, stralende witte glimlach. De knappe rivaal (`extras.js`, sinds video 5) | (nog niet gesproken) | - |
+- Eén TTS-engine per kanaal: in de cloud is dat Piper (edge-tts geblokkeerd). Blijf bij Piper, tenzij de gebruiker
+  besluit alles opnieuw met edge-tts te doen.
+- Pepe zit meestal op de bank: `"cast_pose": {"pepe": "sit"}`, `"cast_x": {"pepe": 0, "lola": 1.6}`.
+
+## Decor en gags (`renderer3d/packs/pepe/world.js`)
+- Woonkamer: perzik muren, petrolblauwe bank in het midden (x=0), salontafel, rood vloerkleed, raam links achter
+  met het roze huis van de buren erachter, plafondventilator, staande lamp, plant, ducttape-"kunst".
+- Gag per video met `"gag"` in script.json. Bestaand: `fan_remote` (scène `"fan": "attach"` = afstandsbediening aan
+  de ventilator op het eerste keyword, `"fan": "max"` = turbo; event `crash` = touwtje knapt, door het raam).
+- Nieuwe gag = nieuwe functie in `world.js`, aangestuurd vanuit scènevelden + `fx`-events.
+- `"fx": [{"type": "crash|whirr|cam", "kw": 0, "dt": 1.4, "shot": "wide", "lead": 0.05, "hold": 2}]` in een scène:
+  geluid op keyword + dt; `shot`/`hold` houdt de camera even in totaal zodat de gag goed te zien is.
+- Geen vallende blaadjes binnen (`style.ambient: "none"`). Kopregel geel kader.
+
+## Kanaalbeschrijvingen (Spaans)
+YouTube:
+```
+¿Un problema? Pepe tiene la solución. La peor. 🔧
+
+Pepe Parche no lee instrucciones, no llama a nadie y nunca se levanta del sofá. Cada problema de todos los días (el control remoto, la ropa, la cocina, el wifi…) lo arregla a su manera: con cinta, con ingenio y con un desastre garantizado. Lola, su esposa, ya no puede más.
+
+🎬 Nuevos Shorts animados en 3D cada semana.
+💬 ¿Genio o desastre? Tú decides en los comentarios.
+
+Lo arreglo yo.
+```
+TikTok-bio (max 80):
+```
+Lo arreglo yo 🔧 Soluciones geniales. Bueno… casi. 🤦
+```
+Instagram-bio (max 150):
+```
+🔧 Lo arreglo yo.
+Problemas de todos los días, soluciones absurdas.
+Animación 3D · ¿Genio o desastre? 👇
+```
+
+## Sinds video 2
+- Gag `tin`: blauw koekjesblik (eigen generiek ontwerp, géén merk), inhoud `hilos`/`galletas`, ducttape-etiket "COSTURA",
+  deksel `open`: `kw0|start|slow|true`, `glow` = schatgloed. Vasthouden: `"hold": {"pepe": "tin"}`, Lola eet: `"hold": {"lola": "cookie"}`.
+- `"background": "sala_noche"` = nacht (donker, maanlicht, alleen de lamp aan).
+- Insert-shot: fx `{"type": "cam", "shot": "insert", "focus": "tin|label", "angle": "front|high|top", "at": "start", "hold": 1.5}`.
+- Geluiden: `scratch` (plaatkras, met `"mute": true` stopt de muziek = onderbroken resultaat), `clink`, `crunch`, `sparkle`.
+- Formule die werkt: herkenbare gedeelde ervaring uit de Spaanstalige wereld als hook → Pepe's plan → opbouw (nacht, gloed,
+  sparkle) → plaatkras → twist die "verklaart" waarom iets overal zo is.
+- **Vraag aan de kijker aan het eind (standaard sinds video 2):** `"cta": "¿Qué hay en|tu lata?|¡Comenta!"` in script.json
+  (`|` = nieuwe regel). Geel blok + stuiterende pijl na de laatste zin; uitloop wordt dan 3,0 s. Kies een vraag over de kijker
+  zelf of een vraag waar mensen het oneens over zijn (video 1 kreeg 0 reacties zonder vraag).
+
+## Sinds video 3
+- Gag `plastic`: scène met `"wrap": true` pakt bank, tafel, lamp en plant in op het eerste keyword (krimpt strak, `crinkle`).
+  Koffievlek op de bank; `"cast_pose": {"pepe": "stuck"}` = vastgeplakt (probeert op te staan, `squelch`);
+  `"age": {"pepe": "old"}` = witte baard + spinnenwebben; `"hold": {"lola": "icecream"}`.
+- `"background": "sala_calor"` + `"hot": true` = hittegolf (oranje licht, zweetdruppels, trillende lucht, thermometer 40°). `jingle` = eigen ijscodeuntje.
+- Lola heeft sinds video 3 de stem es_ES-sharvard F (video 2 is daarmee ook opnieuw gerenderd; video 1 staat al online met de oude stem).
+
+## Sinds video 3 ("Cada mentira, un pelo"), formaat "En este pueblo..."
+- Format: verteller opent met een absurde dorpsregel ("En este pueblo, cada mentira te arranca un pelo."),
+  dan meteen het bewijs ("Por eso Pepe está calvo."), flashback, en een twist die de regel omdraait.
+- Decor `pueblo` (`renderer3d/packs/pepe/pueblo.js`): plein met gekleurde gevels, kerk, jacaranda's, bankje
+  (zithoogte 0,43), wapperend papel picado. Buiten = daglicht, woonkamer wordt verborgen.
+- Haar-gag (`hair.js`): scène `"hair": "full"` = Pepe met kuif (7 plukken). Elk fx-event `pluck` laat één
+  pluk wegvliegen; pleister zichtbaar zodra ≤ 2 plukken over. fx `wig` = Lola's pruik vliegt eraf (blijft weg).
+- `"flashback": true` = sepia-filter; `"sticker": "Hace 20 años"` = papieren briefje linksboven.
+- `"pause": s` = extra stilte na een zin (komische timing). Tempo nu `speech_tempo` 1.0 (video 1–2: 1.08).
+- **Cold open (standaard vanaf video 3):** het eerste frame toont al het absurde moment, nooit een rustig shot.
+  Video 3: Pepe met één lange haar (`"hair": "one"`, model.lone) roept "¡Yo nunca miento!" en de haar vliegt eraf
+  na 1,2 s, dwarrelt daarna als een veertje omlaag. Pas dán legt de verteller de regel uit.
+- Cover: `"cover_text"` met twee zinnen ("¡Cada mentira! ¡Un pelo!") = twee regels groot (geel/rood), leesbaarder dan de headline.
+- Analytics video 1 (28 dgn): 38% bleef kijken (hook = zwakke punt), maar gem. 16 van 21 s gekeken (verhaal werkt).
+
+## Sinds video 4: trend-video's op de beat ("mode": "trend")
+- Na-maken van een virale trend met Pepe en Lola. Geen stem: scènes duren `"bars"` maten op `"bpm"` (tel 1 op t=0).
+  `"rap": [van, tot]` = mond beweegt op zestienden (playback), `"pops": [[tel, "WOORD"]]` = eigen tekst in beeld,
+  `"fx": [{"type": "...", "beat": n, "mute": true}]`. Muziek `"mood": "dembow"` = eigen rechtenvrije beat (118 BPM).
+- **Het originele nummer zit NIET in onze video** (auteursrecht, en Content ID zou hem claimen/dempen). De gebruiker zet het
+  in de app eronder (TikTok/Reels/Shorts-geluidsbibliotheek): daarvoor `output/post/<id>/<id>_sin_musica.mp4` (alleen SFX).
+  Ook geen songteksten in beeld of in de captions.
+- Decor `club` (`club.js`): rode club-ingang "LA RUMBA", loper, gouden paaltjes, 4 bodyguards, publiek met telefoons.
+  `"stage": push|meet|party|end`, `"cams": [[tel, "pov|ots|pepe|pepe_close|low|two|wide|guard|final"]]`,
+  `"dance": {"pepe": "cool|rap|dance|shades", "lola": "push|hype|dance"}`, `"outfit": {"pepe": "star"}` (zonnebril + ketting),
+  `"hold": {"lola": "speaker"}` (speaker + telefoon). Personages zelf ongewijzigd (alleen `parts` blootgesteld voor dansen).
+- **Herkenbaarheid van een trend** (video 4): kopieer de *compositie* en de *bewegingsvolgorde* van het origineel, niet alleen de sfeer.
+  Origineel = één doorlopend handheld-shot achter de schouder van de fan (`"cams": [[0, "fan_ots"]]`), artiest op een trede
+  (stage `main`), bodyguards erachter op de trap. Pepe-modus `"bulin"` doet de 7 bewegingen op volgorde per 4 tellen:
+  rappen met open hand → naar de telefoon buigen → hand op het hoofd → lachend wijzen → schouders ("dame hombro") →
+  opzij naar het oor → lachen met hand op de schouder. Lola-modi `fan_push` / `fan` (`"hold": {"lola": "fan"}`: telefoon met
+  scherm naar de camera, speaker laag). Eind: stage `exit` = ster loopt weg, fan draait zich om naar de camera (`end_lola`).
+  `"filmer": [van, tot]` = iemand uit het publiek houdt een telefoon omhoog. `"outfit": {"pepe": "star"}` = zonnebril, ketting, roze mesh-overhemd.
+
+## Sinds video 5: stil verhaal ("Todo por ella", sound "Golden Brown" in de app)
+- `"mode": "trend"` + `"silent": true` + `"bpm": 60` (dan is 1 tel = 1 seconde) en per scène `"secs"` i.p.v. `"bars"`.
+  Geen beat, geen SFX: `output/post/<id>/<id>.mp4` heeft een stil audiospoor, de gebruiker zet de sound er in de app onder.
+- Nieuwe personages Rosa en Rafa (zie tabel). Emotie `verliefd` (grote pupillen, zachte glimlach, zwevende hartjes) voor iedereen.
+- Decor `campo` (`campo.js`): bloemenveld met honderden bloemen, heuvels, boom, hek, een steen (x 1,2) en modderplas (x 1,9);
+  het pad (z −0,45…1,0) is vrij om over te lopen. `"background": "pueblo_tarde"` = dorpsplein in de schemering (paarse lucht).
+- Verhaalacties in `story.js` (scènevelden, tijden in s vanaf het begin van de scène):
+  `"pos": {"pepe": [x, z, rotY]}`, `"walk": {"pepe": {"from", "to", "t": [a, b], "tired", "face"}}`,
+  `"acts": [{"who", "do": "pick|show|fall|wind|freeze|slump", "t": [a, b], "tired", "drop"}]`,
+  `"bouquet": {"pepe": {"n": [van, tot], "per": 3, "state": "scatter|wind|wilt", "at": t}, "rafa": {"big": true}}`,
+  `"dirty": true` (modder), `"thought": true` (denkwolkje met Rosa), `"raincloud": true`, `"wind": t`, `"dust": t`,
+  `"emo_at": {"pepe": [[t, "geschokt"]]}` (emotie wisselt binnen de scène), `"sticker": "Intento 1"`.
+- Camera's: `"cams": [[t, "close|med|wide|low|pull|track|side|high|ots|two", {"ang": -0.5, "at": "rosa", "a": .., "b": ..}]]`.
+  close/med/wide/low/pull staan vóór het personage; `ang` draait de camera om hem heen (nodig als hij van de camera
+  wegkijkt: anders zie je zijn achterhoofd, of staat de camera in een boom). `two` kiest zelf een afstand waarop beide passen.
+- Les: in 9:16 is profiel = "achterkant" (Pepe's zijhaar en achterhoofd domineren). Reactieshots altijd ≤ 30° van voren.
+
+## Publiek en postschema (YouTube-analytics, december 2026)
+- Landen: Mexico 40%, Argentinië 14%, Peru 10%. Leeftijd: 25–34 = 42%, 35–44 = 30%, 18–24 = 17%. Man/vrouw 49/50.
+  Schrijf dus voor volwassenen in Latijns-Amerika (Mexicaans Spaans; relatie-/huishoudhumor werkt), niet voor kinderen.
+- Best bekeken tot nu toe: het koekjesblik met naaigerei (2,0K) en de afstandsbediening (1,9K): herkenbare situatie uit het huishouden + nieuwsgierige vraag in de kopregel.
+- **Vanaf 9 december: 2 video's per dag.** Ingepland voor Mexico-Stad (UTC−6, geen zomertijd):
+  12:30 CDMX (lunchpauze; 19:30 NL in de winter) en 19:30 CDMX (avond; 02:30 NL, dus inplannen in YouTube Studio / TikTok Studio).
+  Vanaf eind maart (zomertijd NL) wordt het 20:30 en 03:30 NL.
+
+## Retentie-regels (vanaf video 6, verplicht bij elk script)
+1. **Frame 1 = het spannendste moment** (cold open met de climax of een schreeuw), nooit een intro. Daarna "X tiempo antes".
+2. **Open lus binnen 2 s**: een vraag die pas op het eind beantwoord wordt (kopregel = die vraag).
+3. **Elke 3–5 s een nieuwe kleine lus** (nieuwe verdachte, nieuw plan, nieuw probleem) zodat er altijd iets onbeantwoord is.
+4. **15–25 s.** Elke zin max ~8 woorden, geen opvulling. Schrappen tot het pijn doet.
+5. **Laatste zin loopt naadloos over in de eerste** (Shorts telt herhalingen): eind van #8 "estaba buenísimo" → begin "¡¿Quién se comió el último tamal?!".
+6. **Inzet die iedereen kent**: geld, eten, liefde, schoonmoeder, december. Herkenning > absurditeit.
+7. **Callbacks naar eerdere video's** (de naailatrommel, de afstandsbediening): vaste kijkers voelen zich slim, nieuwe kijkers gaan terugkijken.
+8. **Eindig met iets waar mensen over gaan ruziën** in de reacties (wie was het, team Pepe of Lola).
+
+## Sinds video 6: stem en props
+- Pepe praat Mexicaans (es_MX-ald, zie tabel). Lola blijft es_ES-sharvard (geen gratis Mexicaanse vrouwenstem in Piper).
+  Nieuwe stem `ia` (slimme speaker): es_MX-claude, pitch 1.18, `robot` (telefoonband + metalen echo).
+- TTS maakt per zin meerdere takes (`"takes"`, standaard 4 bij expressieve stemmen) en kiest de take die Whisper het best verstaat.
+  Opties per stem: `noise_scale`, `noise_w`, `sentence_silence`, `warm`, `robot`.
+- Props (`props.js`): `"hold": {"pepe": "gift"}` + `"gift": {"open": "kw0"}` (cadeau met de verloren afstandsbediening),
+  `"set_prop": "tamal_plate"`, `"set_prop": "ia_speaker"` (ring licht op als `ia` praat). Blik: `"tin": {"contents": "billetes"}`.
+- SFX: `burp`, `cash`.
+
+## Sinds video 10: brainrot-lijn (doelgroep 12–17)
+- **Lengte Pepe Parche:** max 60 s (`max_seconds` in `channel/pepe_parche.json`; Dorpsdrama blijft 45 s).
+- **Doelgroep:** 12–17 (Roblox-generatie), níet jonger dan 13: dan moet YouTube "Gemaakt voor kinderen" aan en gaan reacties/meldingen uit.
+  Eén van de twee dagelijkse video's wordt een brainrot/gamevideo, de andere blijft het gewone formaat (testen via de statistieken).
+- **Regels:** eigen figuurtjes en eigen spelparodieën; geen namen, logo's of geluiden van bestaande spellen of bestaande brainrot-figuren.
+  Kort (±15 s), snel tempo, absurde naam als hook, eindigen met een vraag ("¿Cuál es tu brainrot favorito?").
+- **Tamalini Tamalón** (`props.js`): tamal met sneakers, gouden ketting, grijns. Vast figuurtje van het kanaal, niet per video aanpassen.
+  `"tamalini": {"at": "table"}` | `{"hold": "pepe", "grab": t}` | `{"pos": [x,z,rotY], "y": 0.08, "walk": {...}}` (rent met trappelende beentjes).
+- **Spelkaartje** boven Tamalini: `"card": {"name", "rarity", "cash", "t", "swap": {"kw": 0, "rarity": "COMÚN", "cash": "$1/s"}}`
+  (regenboog bij SECRETO, grijs na de wissel, "+$" die opstijgen). Alleen zichtbaar als Tamalini goed in beeld is.
+- **Basis-gags:** `"lasers": true` (rode lasers om de salontafel), `"alarm": t` (rood knipperen + `fx` `alarm`),
+  `"base": {"pos": [x,z]}` (plateau "BASE DE PEPE" op het plein). Camera `"prop"` in `cams` = op Tamalini (`d`, `y`, `dx`).
+- `walk` met `"run": true` = rennen (sneller, voorover). Nieuwe geluiden: `alarm`, `wahwah`.
+- **Uitspraak:** `brainrot` → "breinrot" (`pronunciation`). Een keyword met leestekens: zet de sterretjes eromheen (`*¡ahora!*`).
+- **Posttijd brainrot:** na school, 16:00–18:00 CDMX (= 23:00–01:00 NL in de winter).
+
+## What-If Story Engine (`/nieuwe-short`)
+- Werkwijze voor nieuwe video's: lengte/doelgroep → 5 "¿Y si…?"-ideeën → plan + akkoord → script + render → uploadpakket. Eén vraag per stap.
+- Formaat "¿Y si…?": één magische regel draagt de hele video (bewezen met video 3 "Cada mentira, un pelo"). Hook, escalatie, twist.
+- Blijft altijd: onze 3D-Pepe, Spaanse stem, eigen render (geen externe AI-videotools, geen ander Pepe-uiterlijk).
+
+## Sinds video 11: "¿Y si…?"-reeks (verteller vertelt, Pepe zwijgt)
+- Opbouw: "Imagina que…" (hook) → El primer día / Al segundo día / Al tercer día… (elke dag een nieuw probleem, nieuwe personages) → twist → vraag aan de kijker. ±45–55 s.
+- **Uitspraak:** "Día uno." aan het begin van een zin wordt slecht uitgesproken; gebruik "El primer día, …" / "Al tercer día, …".
+  Vermijd ook "¿Dejarías…?" en "un día invisible" (onduidelijk); test twijfelzinnen met Piper + `_clarity`.
+- Nieuwe scènevelden (`props.js`): `held` (voorwerp in de hand dat op tijd/keyword wisselt met een poef: remote, phone, tamal, bills, leaves;
+  tijden mogen `"kw1"` zijn), `ghost` (half doorzichtige Pepe), `labels` (tekst in beeld boven iemand of op een plek),
+  `money_trees` / `money_rain` (plein). `thought_text` = tekst in het gedachtewolkje (regels met `|`). Acts: `wave`, `shrug`, `hug`.
+- Stickers "Día N" linksboven; niet in een scène met het kaartje van Tamalini (overlapt).
+
+## Sinds video 11: afspeelsnelheid 1,25x
+- Gebruiker wil de ¿Y si…?-video's "iets te snel": `"speed": 1.25` in script.json.
+- Alleen de post-video (`output/post/<id>/<id>.mp4`) wordt versneld (beeld + stem/muziek via atempo, toonhoogte gelijk,
+  opnieuw -14 LUFS). `output/<id>.mp4` blijft op normale snelheid. Na wijziging: `--from post` (geen nieuwe render).
+- max_seconds (60) geldt voor de ruwe tijdlijn, dus bij 1,25x is de eindvideo max 48 s.
+
+## Sinds video 16: "Pepe Learns English" (Engels, voor Engelstaligen + Latino's)
+- `"channel": "pepe_english"` → `channel/pepe_english.json`: zelfde pack/personages, maar taal `en` (Whisper),
+  verteller `en_US-ryan-high`. Nieuwe stemmen: `examiner` + `officer` (en_GB-northern, lagere pitch), `peggy` (en_US-kristin),
+  `app` (kristin + robot-filter, buiten beeld), `voz_mx` (alleen stem, es_MX-claude: iemand die ineens Mexicaans blijkt).
+- **Pepe en Lola spreken Engels met Mexicaans accent**: hun Spaanse stem + scèneveld `"say"` = fonetische Spaanse spelling
+  (alleen voor TTS, ondertitels tonen `text`). Voorbeelden die werken: "Ai am véri embárrast", "Iés! Ai diclér! Ai lav dis guúman!",
+  "Uát fáaader" (NIET "Uat fáder": klonk als "What the f***"), Lola: "Pépe, dís is nat ínglich."
+  Test elke nieuwe zin met Whisper; zwakke scènes los opnieuw met `gen/redo.py`-aanpak (max 12 takes, stop bij ≥90%).
+- `"voice": "<id>"` in een scène = andere stem dan de spreker (mond beweegt bij de spreker).
+- Nieuwe bijrollen (`extras2.js`): `examiner` (Mr. Brown), `officer` (Officer Jones), `peggy` (serveerster).
+- Nieuwe decors (`usa.js`): `escuela` (examenlokaal), `aeropuerto` (aankomsthal + douanebalie), `diner`.
+  Koffer met 40 tamales: scène `"suitcase": "closed|open"` (open op kw0, `suitcase_at`, `suitcase_pos`).
+- Labels (`labels`) krimpen en schuiven nu zelf zodat lange tekst altijd in beeld past.
+- Formule: verteller-hook → Pepe's foute Engels (letterlijke vertaling / valse vriend) met label "SPAANS = BETEKENIS" →
+  reactie → twist → vraag. Captions Engels met één Spaanse regel tussen haakjes. Reeks `Pepe Learns English #N`.
+
+## Sinds 11 dec 2026: Kokoro-stemmen voor "Pepe Learns English"
+- Gebruiker vond Pepe's Piper-stem te robotachtig en koos **Kokoro** (open source, `models/kokoro`, via `./setup.sh`).
+- In `channel/pepe_english.json` heeft elk personage een `"kokoro"`-stem; die heeft voorrang op edge-tts en Piper
+  (één engine per reeks). Kokoro is deterministisch: geen meerdere takes, een zwakke zin los herschrijven.
+- Stemmen: verteller `am_michael` (en-us) · **Pepe `em_alex` (lang `es`) + `say` = Engels met Mexicaans accent (gekozen: optie B)** ·
+  Lola `ef_dora` (es) · examinator `bm_george` (en-gb) · douanier `am_onyx` · Peggy `af_heart` · app `af_nicole` + robot ·
+  `voz_mx` `em_santa` (es) · Rosa `ef_dora` · Rafa `em_santa`.
+- Korte uitroepjes worden slecht verstaan; zet er een woord bij ("What father, Lola!" i.p.v. "What father!").
+- Spaanse video's (`pepe_parche`) gebruiken nog Piper; vraag de gebruiker voordat die ook naar Kokoro gaan.
+
+## Sinds 11 dec 2026: upgrade beeld/geluid + clickbait-thumbnails
+- **Lipsync:** Rhubarb Lip Sync (MIT, `models/rhubarb`, via `setup.sh`) maakt per frame een mondvorm (A–H, X) →
+  `timeline.json` `"visemes"`; `buildFace` toont die mondvormen (tanden/tong). Zonder Rhubarb: oude mond-envelop.
+- **Toon-contouren:** OutlineEffect (three.js addon) om alles; uitzetten met `style.outline: false`.
+- **Animatie:** handheld-camera (sterker in close-ups), spreker veert (squash & stretch) op elk keyword.
+- **Sfeergeluid per decor** (`pipeline/sfx.py` → `ambience_track`): diner (geroezemoes + bestek), aeropuerto (hal + gong),
+  escuela (klas + klok), pueblo (wind + vogeltjes), sala_noche (krekels), anders zachte kamertoon. Uit: `style.ambience: false`.
+- **Clickbait-thumbnail:** script-veld `"thumb"`: `time`, `zoom {x,y,s}`, `text` (1–3 korte regels), `text_y`,
+  `circle {x,y,r,ry}`, `arrow {x,y,angle,s}` (punt op x,y), `no_labels`. Coördinaten in het eindbeeld (na zoom).
+  Regel: nieuwsgierig makend maar **waar** (de video moet het waarmaken).

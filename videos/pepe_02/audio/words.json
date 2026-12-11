@@ -1,0 +1,367 @@
+{
+  "1": {
+    "heard": "Todas las casas tienen esta lata azul y nunca hay galletas.",
+    "words": [
+      {
+        "word": "Todas",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "las",
+        "start": 0.28,
+        "end": 0.42
+      },
+      {
+        "word": "casas",
+        "start": 0.42,
+        "end": 0.88
+      },
+      {
+        "word": "tienen",
+        "start": 0.88,
+        "end": 1.16
+      },
+      {
+        "word": "esta",
+        "start": 1.16,
+        "end": 1.42
+      },
+      {
+        "word": "lata",
+        "start": 1.42,
+        "end": 1.66
+      },
+      {
+        "word": "azul.",
+        "start": 1.66,
+        "end": 1.98
+      },
+      {
+        "word": "Y",
+        "start": 1.98,
+        "end": 2.24
+      },
+      {
+        "word": "*nunca*",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "word": "hay",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "word": "galletas.",
+        "start": 2.8,
+        "end": 3.22
+      }
+    ]
+  },
+  "2": {
+    "heard": "Galletas, hilos, otra vez",
+    "words": [
+      {
+        "word": "¡Galletas!",
+        "start": 0.0,
+        "end": 0.46
+      },
+      {
+        "word": "¿*Hilos*?",
+        "start": 0.66,
+        "end": 0.86
+      },
+      {
+        "word": "¡¿Otra",
+        "start": 0.98,
+        "end": 1.14
+      },
+      {
+        "word": "vez?!",
+        "start": 1.14,
+        "end": 1.32
+      }
+    ]
+  },
+  "3": {
+    "heard": "Tranquilo Pepe. Tengo un plan perfecto.",
+    "words": [
+      {
+        "word": "Tranquilo,",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "Pepe.",
+        "start": 0.42,
+        "end": 0.88
+      },
+      {
+        "word": "Tengo",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "word": "un",
+        "start": 1.2,
+        "end": 1.34
+      },
+      {
+        "word": "plan",
+        "start": 1.34,
+        "end": 1.52
+      },
+      {
+        "word": "*perfecto*.",
+        "start": 1.52,
+        "end": 2.08
+      }
+    ]
+  },
+  "4": {
+    "heard": "escondió sus galletas en una lata que dice costura.",
+    "words": [
+      {
+        "word": "Escondió",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "sus",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "word": "galletas",
+        "start": 0.6,
+        "end": 1.06
+      },
+      {
+        "word": "en",
+        "start": 1.06,
+        "end": 1.24
+      },
+      {
+        "word": "una",
+        "start": 1.24,
+        "end": 1.38
+      },
+      {
+        "word": "lata",
+        "start": 1.38,
+        "end": 1.62
+      },
+      {
+        "word": "que",
+        "start": 1.62,
+        "end": 1.76
+      },
+      {
+        "word": "dice...",
+        "start": 1.76,
+        "end": 1.98
+      },
+      {
+        "word": "*COSTURA*.",
+        "start": 1.98,
+        "end": 2.44
+      }
+    ]
+  },
+  "5": {
+    "heard": "Nadie abre la lata de costura, nadie.",
+    "words": [
+      {
+        "word": "Nadie",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "abre",
+        "start": 0.36,
+        "end": 0.52
+      },
+      {
+        "word": "la",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "word": "lata",
+        "start": 0.66,
+        "end": 0.84
+      },
+      {
+        "word": "de",
+        "start": 0.84,
+        "end": 1.0
+      },
+      {
+        "word": "costura.",
+        "start": 1.0,
+        "end": 1.38
+      },
+      {
+        "word": "¡*Nadie*!",
+        "start": 1.52,
+        "end": 1.72
+      }
+    ]
+  },
+  "6": {
+    "heard": "Esa noche, Pepe fue por su premio.",
+    "words": [
+      {
+        "word": "Esa",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "noche,",
+        "start": 0.22,
+        "end": 0.46
+      },
+      {
+        "word": "Pepe",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "word": "fue",
+        "start": 1.02,
+        "end": 1.22
+      },
+      {
+        "word": "por",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "word": "su",
+        "start": 1.42,
+        "end": 1.56
+      },
+      {
+        "word": "*premio*.",
+        "start": 1.56,
+        "end": 1.92
+      }
+    ]
+  },
+  "7": {
+    "heard": "Y los otra vez",
+    "words": [
+      {
+        "word": "¿*Hilos*?",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "¿Otra",
+        "start": 0.26,
+        "end": 0.56
+      },
+      {
+        "word": "vez?",
+        "start": 0.56,
+        "end": 0.78
+      }
+    ]
+  },
+  "8": {
+    "heard": "Perdón mi amor, se me cayó un botón.",
+    "words": [
+      {
+        "word": "Perdón,",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "mi",
+        "start": 0.36,
+        "end": 0.64
+      },
+      {
+        "word": "amor.",
+        "start": 0.64,
+        "end": 0.84
+      },
+      {
+        "word": "Se",
+        "start": 1.1,
+        "end": 1.22
+      },
+      {
+        "word": "me",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "word": "cayó",
+        "start": 1.34,
+        "end": 1.68
+      },
+      {
+        "word": "un",
+        "start": 1.68,
+        "end": 1.8
+      },
+      {
+        "word": "*botón*.",
+        "start": 1.8,
+        "end": 2.12
+      }
+    ]
+  },
+  "9": {
+    "heard": "y asinaciocada lata de costura del mundo.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "así",
+        "start": 0.12,
+        "end": 0.33
+      },
+      {
+        "word": "nació",
+        "start": 0.33,
+        "end": 0.713
+      },
+      {
+        "word": "cada",
+        "start": 0.713,
+        "end": 1.02
+      },
+      {
+        "word": "lata",
+        "start": 1.02,
+        "end": 1.56
+      },
+      {
+        "word": "de",
+        "start": 1.56,
+        "end": 1.78
+      },
+      {
+        "word": "costura",
+        "start": 1.78,
+        "end": 2.18
+      },
+      {
+        "word": "del",
+        "start": 2.18,
+        "end": 2.34
+      },
+      {
+        "word": "*mundo*.",
+        "start": 2.34,
+        "end": 2.6
+      }
+    ]
+  }
+}

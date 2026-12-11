@@ -1,0 +1,405 @@
+{
+  "video_id": "pepe_03",
+  "channel": "pepe_parche",
+  "title": "Cada mentira, un pelo",
+  "headline": "¿POR QUÉ PEPE ES CALVO?",
+  "topic": "En este pueblo cada mentira te arranca un pelo: así se quedó calvo Pepe. Twist: Lola lleva peluca.",
+  "renderer": "3d",
+  "series": "Lo Arreglo Yo #3",
+  "cta": "¿Cuántos pelos te|quedarían a ti?|¡Comenta!",
+  "music": {
+    "mood": "playful"
+  },
+  "scenes": [
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "¡Yo *nunca* miento!",
+      "cast": [
+        "pepe"
+      ],
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "camera": "punch",
+      "hair": "one",
+      "pause": 0.25,
+      "fx": [
+        {
+          "type": "pluck",
+          "at": "end",
+          "dt": 0.12
+        },
+        {
+          "type": "cam",
+          "at": "end",
+          "dt": 0.0,
+          "shot": "close",
+          "target": "pepe",
+          "hold": 1.0
+        }
+      ],
+      "id": 1
+    },
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "verteller",
+      "emotion": "mysterieus",
+      "text": "En este pueblo, cada mentira te arranca un *pelo*.",
+      "cast": [
+        "pepe"
+      ],
+      "cast_emotion": {
+        "pepe": "geschokt"
+      },
+      "id": 2
+    },
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Hace veinte años, tenía un *pelazo*.",
+      "cast": [
+        "pepe"
+      ],
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "id": 3
+    },
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "lola",
+      "emotion": "blij",
+      "text": "Amor, ¿te gusta mi *sopa*?",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_emotion": {
+        "pepe": "neutraal"
+      },
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "id": 4
+    },
+    {
+      "id": 5,
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "¡*Deliciosa*!",
+      "pause": 0.3,
+      "background": "pueblo",
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      },
+      "fx": [
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.35
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.05,
+          "shot": "close",
+          "target": "pepe",
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "lola",
+      "emotion": "blij",
+      "text": "¿Y mi *mamá*?",
+      "background": "pueblo",
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "bang"
+      }
+    },
+    {
+      "id": 7,
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "¡Mi suegra es un *ángel*!",
+      "pause": 0.3,
+      "background": "pueblo",
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      },
+      "fx": [
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.3
+        },
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.5
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.05,
+          "shot": "close",
+          "target": "pepe",
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "lola",
+      "emotion": "sluw",
+      "text": "¿Y me veo *gorda*?",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_emotion": {
+        "pepe": "bang"
+      },
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "id": 8
+    },
+    {
+      "background": "pueblo",
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "speaker": "pepe",
+      "emotion": "blij",
+      "text": "¡Para *nada*!",
+      "pause": 0.3,
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_emotion": {
+        "lola": "blij"
+      },
+      "fx": [
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.25
+        },
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.4
+        },
+        {
+          "type": "pluck",
+          "kw": 0,
+          "dt": 0.55
+        },
+        {
+          "type": "cam",
+          "kw": 0,
+          "dt": -0.05,
+          "shot": "close",
+          "target": "pepe",
+          "hold": 1.5
+        }
+      ],
+      "flashback": true,
+      "sticker": "Hace 20 años",
+      "hair": "full",
+      "id": 9
+    },
+    {
+      "id": 10,
+      "speaker": "verteller",
+      "emotion": "neutraal",
+      "text": "Pasaron *veinte* años.",
+      "background": "pueblo",
+      "flashback": true,
+      "hair": "full",
+      "cast": [
+        "pepe"
+      ],
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "fx": [
+        {
+          "type": "pluck",
+          "at": "start",
+          "dt": 0.6
+        }
+      ],
+      "sticker": "Hace 20 años"
+    },
+    {
+      "id": 11,
+      "speaker": "pepe",
+      "emotion": "verdrietig",
+      "text": "Lola... ¿me quieres aunque esté *calvo*?",
+      "background": "pueblo",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "lola": "neutraal"
+      }
+    },
+    {
+      "id": 12,
+      "speaker": "lola",
+      "emotion": "blij",
+      "text": "Claro que *sí*, mi amor.",
+      "pause": 0.2,
+      "background": "pueblo",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "blij"
+      },
+      "fx": [
+        {
+          "type": "wig",
+          "at": "end",
+          "dt": 0.05
+        },
+        {
+          "type": "scratch",
+          "at": "end",
+          "dt": 0.05,
+          "mute": true
+        },
+        {
+          "type": "cam",
+          "at": "end",
+          "dt": -0.35,
+          "shot": "close",
+          "target": "lola",
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "verteller",
+      "emotion": "geschokt",
+      "text": "Lola lleva veinte años con *peluca*.",
+      "background": "pueblo",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cast_x": {
+        "pepe": 0,
+        "lola": 1.6
+      },
+      "cast_pose": {
+        "pepe": "sit"
+      },
+      "cast_emotion": {
+        "pepe": "geschokt",
+        "lola": "geschokt"
+      },
+      "twist": true
+    }
+  ],
+  "cover_text": "¡Cada mentira! ¡Un pelo!"
+}

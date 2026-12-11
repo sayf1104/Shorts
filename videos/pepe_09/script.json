@@ -1,0 +1,196 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_09",
+ "title": "Pepe contra la IA",
+ "headline": "¿LA IA LO VA A SALVAR?",
+ "topic": "Pepe olvidó su aniversario y le pide ayuda a una bocina con inteligencia artificial. La IA le manda a Lola exactamente lo que no debía. Guiño al meme 'México vs. IA'.",
+ "series": "Lo Arreglo Yo #9",
+ "cta": "¿Le confiarías tu|relación a la IA?|¡Comenta!",
+ "cover_text": "Pepe vs. la IA",
+ "scenes": [
+  {
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "¡No, no, no! ¡No lo *mandes*!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "set_prop": "ia_speaker",
+   "camera": "punch",
+   "id": 1
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Dos minutos antes. Pepe olvidó su *aniversario*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "set_prop": "ia_speaker",
+   "sticker": "2 minutos antes",
+   "id": 2
+  },
+  {
+   "id": 3,
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Tranquilo. Lo arreglo yo... con *inteligencia artificial*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "set_prop": "ia_speaker"
+  },
+  {
+   "id": 4,
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Oye, IA. ¿Qué le digo a *Lola*?",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "set_prop": "ia_speaker"
+  },
+  {
+   "id": 5,
+   "speaker": "ia",
+   "emotion": "neutraal",
+   "text": "Dile la verdad. Que se te *olvidó*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "set_prop": "ia_speaker",
+   "fx": [
+    {
+     "type": "cam",
+     "at": "start",
+     "shot": "insert",
+     "angle": "front",
+     "focus": "speaker",
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "speaker": "pepe",
+   "emotion": "boos",
+   "text": "¡No! ¡Algo *romántico*!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "set_prop": "ia_speaker"
+  },
+  {
+   "id": 7,
+   "speaker": "ia",
+   "emotion": "neutraal",
+   "text": "Entendido. Enviando a Lola: se me olvidó, mi *amor*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "set_prop": "ia_speaker",
+   "fx": [
+    {
+     "type": "sparkle",
+     "at": "end",
+     "dt": 0.0
+    },
+    {
+     "type": "cam",
+     "at": "start",
+     "shot": "insert",
+     "angle": "front",
+     "focus": "speaker",
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "¿Que se te *olvidó*, Pepe?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "set_prop": "ia_speaker"
+  },
+  {
+   "id": 9,
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Inteligencia artificial: uno. Pepe: *cero*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig",
+    "lola": "boos"
+   },
+   "set_prop": "ia_speaker",
+   "twist": true
+  }
+ ]
+}

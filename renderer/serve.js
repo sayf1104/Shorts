@@ -21,7 +21,7 @@ async function openPage(browser, base, tl) {
   page.on("console", (m) => { if (m.type() === "error") console.error("Console:", m.text()); });
   await page.goto(base + pageFor(tl));
   await page.waitForFunction(() => typeof window.setup === "function" && typeof window.renderFrame === "function");
-  await page.evaluate(async (data) => { setup(data); await document.fonts.load("100px 'Luckiest Guy'"); await document.fonts.ready; }, tl);
+  await page.evaluate(async (data) => { await setup(data); await document.fonts.load("100px 'Luckiest Guy'"); await document.fonts.ready; }, tl);
   return page;
 }
 module.exports = { serve, openPage };

@@ -1,0 +1,337 @@
+{
+  "1": {
+    "heard": "donde esta mi aguinaldo",
+    "words": [
+      {
+        "word": "¡¿Dónde",
+        "start": 0.0,
+        "end": 0.311
+      },
+      {
+        "word": "está",
+        "start": 0.311,
+        "end": 0.56
+      },
+      {
+        "word": "mi",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "word": "*aguinaldo*?!",
+        "start": 0.78,
+        "end": 1.44
+      }
+    ]
+  },
+  "2": {
+    "heard": "Una hora antes, Pepe cobró su aguinaldo.",
+    "words": [
+      {
+        "word": "Una",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "hora",
+        "start": 0.18,
+        "end": 0.44
+      },
+      {
+        "word": "antes,",
+        "start": 0.44,
+        "end": 0.96
+      },
+      {
+        "word": "Pepe",
+        "start": 1.34,
+        "end": 1.6
+      },
+      {
+        "word": "cobró",
+        "start": 1.6,
+        "end": 1.94
+      },
+      {
+        "word": "su",
+        "start": 1.94,
+        "end": 2.08
+      },
+      {
+        "word": "*aguinaldo*.",
+        "start": 2.08,
+        "end": 2.66
+      }
+    ]
+  },
+  "3": {
+    "heard": "Lola se lo gasta todo en regalos este año, no!",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "se",
+        "start": 0.24,
+        "end": 0.46
+      },
+      {
+        "word": "lo",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "word": "gasta",
+        "start": 0.6,
+        "end": 0.94
+      },
+      {
+        "word": "todo",
+        "start": 0.94,
+        "end": 1.22
+      },
+      {
+        "word": "en",
+        "start": 1.22,
+        "end": 1.44
+      },
+      {
+        "word": "*regalos*.",
+        "start": 1.44,
+        "end": 2.06
+      },
+      {
+        "word": "¡Este",
+        "start": 2.06,
+        "end": 2.46
+      },
+      {
+        "word": "año",
+        "start": 2.46,
+        "end": 2.78
+      },
+      {
+        "word": "no!",
+        "start": 3.06,
+        "end": 3.2
+      }
+    ]
+  },
+  "4": {
+    "heard": "lo escondió en la lata de costura.",
+    "words": [
+      {
+        "word": "Lo",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "escondió",
+        "start": 0.12,
+        "end": 0.54
+      },
+      {
+        "word": "en",
+        "start": 0.54,
+        "end": 0.66
+      },
+      {
+        "word": "la",
+        "start": 0.66,
+        "end": 0.78
+      },
+      {
+        "word": "lata",
+        "start": 0.78,
+        "end": 0.98
+      },
+      {
+        "word": "de",
+        "start": 0.98,
+        "end": 1.12
+      },
+      {
+        "word": "*costura*.",
+        "start": 1.12,
+        "end": 1.58
+      }
+    ]
+  },
+  "5": {
+    "heard": "Nadie abre la lata de costura Nadie",
+    "words": [
+      {
+        "word": "Nadie",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "word": "abre",
+        "start": 0.38,
+        "end": 0.74
+      },
+      {
+        "word": "la",
+        "start": 0.74,
+        "end": 0.94
+      },
+      {
+        "word": "lata",
+        "start": 0.94,
+        "end": 1.2
+      },
+      {
+        "word": "de",
+        "start": 1.2,
+        "end": 1.34
+      },
+      {
+        "word": "costura.",
+        "start": 1.34,
+        "end": 1.88
+      },
+      {
+        "word": "¡*Nadie*!",
+        "start": 1.88,
+        "end": 2.74
+      }
+    ]
+  },
+  "6": {
+    "heard": "Amor, ya compré todos los regalos.",
+    "words": [
+      {
+        "word": "¡Amor!",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "Ya",
+        "start": 0.48,
+        "end": 0.6
+      },
+      {
+        "word": "compré",
+        "start": 0.6,
+        "end": 0.96
+      },
+      {
+        "word": "todos",
+        "start": 0.96,
+        "end": 1.14
+      },
+      {
+        "word": "los",
+        "start": 1.14,
+        "end": 1.38
+      },
+      {
+        "word": "*regalos*.",
+        "start": 1.38,
+        "end": 1.92
+      }
+    ]
+  },
+  "7": {
+    "heard": "y con que dinero Lola",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "con",
+        "start": 0.12,
+        "end": 0.28
+      },
+      {
+        "word": "qué",
+        "start": 0.28,
+        "end": 0.52
+      },
+      {
+        "word": "*dinero*,",
+        "start": 0.52,
+        "end": 0.9
+      },
+      {
+        "word": "Lola?",
+        "start": 0.9,
+        "end": 1.58
+      }
+    ]
+  },
+  "8": {
+    "heard": "Se me cayó un botón.",
+    "words": [
+      {
+        "word": "Se",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "me",
+        "start": 0.14,
+        "end": 0.32
+      },
+      {
+        "word": "cayó",
+        "start": 0.32,
+        "end": 0.68
+      },
+      {
+        "word": "un",
+        "start": 0.68,
+        "end": 0.8
+      },
+      {
+        "word": "*botón*.",
+        "start": 0.8,
+        "end": 1.16
+      }
+    ]
+  },
+  "9": {
+    "heard": "y la si desaparece cada aguinaldo de México.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "así",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "desaparece",
+        "start": 0.34,
+        "end": 1.04
+      },
+      {
+        "word": "cada",
+        "start": 1.04,
+        "end": 1.32
+      },
+      {
+        "word": "aguinaldo",
+        "start": 1.32,
+        "end": 1.92
+      },
+      {
+        "word": "de",
+        "start": 1.92,
+        "end": 2.04
+      },
+      {
+        "word": "*México*.",
+        "start": 2.04,
+        "end": 2.26
+      }
+    ]
+  }
+}

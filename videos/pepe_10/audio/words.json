@@ -1,0 +1,207 @@
+{
+  "1": {
+    "heard": "Tamalini Tamalón el brenrot más caro",
+    "words": [
+      {
+        "word": "*Tamalini",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "Tamalón*.",
+        "start": 0.4,
+        "end": 1.06
+      },
+      {
+        "word": "El",
+        "start": 1.06,
+        "end": 1.38
+      },
+      {
+        "word": "brainrot",
+        "start": 1.38,
+        "end": 1.82
+      },
+      {
+        "word": "más",
+        "start": 1.82,
+        "end": 2.1
+      },
+      {
+        "word": "*caro*.",
+        "start": 2.1,
+        "end": 2.58
+      }
+    ]
+  },
+  "2": {
+    "heard": "Y Pepe lo quiere robar.",
+    "words": [
+      {
+        "word": "Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "Pepe",
+        "start": 0.12,
+        "end": 0.3
+      },
+      {
+        "word": "lo",
+        "start": 0.3,
+        "end": 0.44
+      },
+      {
+        "word": "quiere",
+        "start": 0.44,
+        "end": 0.74
+      },
+      {
+        "word": "*robar*.",
+        "start": 0.74,
+        "end": 1.18
+      }
+    ]
+  },
+  "3": {
+    "heard": "3, 2, 1, ahora",
+    "words": [
+      {
+        "word": "Tres...",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "word": "dos...",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "word": "uno...",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "word": "*¡ahora!*",
+        "start": 0.96,
+        "end": 1.1
+      }
+    ]
+  },
+  "4": {
+    "heard": "Pepe, mi brainrot",
+    "words": [
+      {
+        "word": "¡PEPE!",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "¡Mi",
+        "start": 0.42,
+        "end": 0.54
+      },
+      {
+        "word": "*brainrot*!",
+        "start": 0.54,
+        "end": 0.94
+      }
+    ]
+  },
+  "5": {
+    "heard": "Pepe corre a su base",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "corre",
+        "start": 0.18,
+        "end": 0.52
+      },
+      {
+        "word": "a",
+        "start": 0.52,
+        "end": 0.76
+      },
+      {
+        "word": "su",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "word": "*base*...",
+        "start": 0.9,
+        "end": 1.14
+      }
+    ]
+  },
+  "6": {
+    "heard": "pelo en la base de Pepe Vale, un peso.",
+    "words": [
+      {
+        "word": "Pero",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "en",
+        "start": 0.18,
+        "end": 0.34
+      },
+      {
+        "word": "la",
+        "start": 0.34,
+        "end": 0.46
+      },
+      {
+        "word": "base",
+        "start": 0.46,
+        "end": 0.72
+      },
+      {
+        "word": "de",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "word": "Pepe...",
+        "start": 0.88,
+        "end": 1.18
+      },
+      {
+        "word": "vale",
+        "start": 1.18,
+        "end": 1.46
+      },
+      {
+        "word": "*un",
+        "start": 1.86,
+        "end": 1.98
+      },
+      {
+        "word": "peso*.",
+        "start": 1.98,
+        "end": 2.22
+      }
+    ]
+  },
+  "7": {
+    "heard": "Un peso",
+    "words": [
+      {
+        "word": "*¡¿Un",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "peso?!*",
+        "start": 0.3,
+        "end": 0.76
+      }
+    ]
+  }
+}

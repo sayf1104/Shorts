@@ -1,0 +1,178 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "mysterious"
+ },
+ "video_id": "pepe_08",
+ "title": "El último tamal",
+ "headline": "¿QUIÉN SE COMIÓ EL TAMAL?",
+ "topic": "Misterio navideño: alguien se comió el último tamal. Cuatro sospechosos con coartada. Twist meta: fue el narrador.",
+ "series": "Lo Arreglo Yo #8",
+ "cta": "¿Quién crees|que fue?|¡Comenta!",
+ "cover_text": "¿Quién fue?",
+ "scenes": [
+  {
+   "id": 1,
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "¡¿Quién se comió el último *tamal*?!",
+   "background": "sala",
+   "cast": [
+    "lola"
+   ],
+   "set_prop": "tamal_plate",
+   "camera": "punch",
+   "fx": [
+    {
+     "type": "cam",
+     "kw": 0,
+     "dt": -0.1,
+     "shot": "insert",
+     "angle": "high",
+     "focus": "plate",
+     "hold": 1.0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Hay *cuatro* sospechosos.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "boos"
+   },
+   "set_prop": "tamal_plate"
+  },
+  {
+   "id": 3,
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "¡Yo no fui! Estaba *dormido*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "sticker": "Sospechoso 1"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Pero tenía hoja de tamal en el *bigote*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "sticker": "Sospechoso 1",
+   "id": 4
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "¡Eso es de *ayer*!",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "sticker": "Sospechoso 1",
+   "id": 5
+  },
+  {
+   "id": 6,
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Rosa está a *dieta*. Rafa solo come *ensalada*.",
+   "background": "pueblo",
+   "cast": [
+    "rosa",
+    "rafa"
+   ],
+   "cast_emotion": {
+    "rosa": "blij",
+    "rafa": "sluw"
+   },
+   "sticker": "Sospechosos 2 y 3"
+  },
+  {
+   "id": 7,
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "Yo tampoco fui. Entonces... ¿quién *fue*?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "set_prop": "tamal_plate",
+   "sticker": "Sospechosa 4"
+  },
+  {
+   "id": 8,
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Perdón... es que estaba *buenísimo*.",
+   "pause": 0.3,
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "geschokt"
+   },
+   "set_prop": "tamal_plate",
+   "twist": true,
+   "fx": [
+    {
+     "type": "burp",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  }
+ ]
+}

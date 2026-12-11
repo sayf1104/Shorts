@@ -1,0 +1,342 @@
+{
+  "1": {
+    "heard": "Pepe's first meal in America.",
+    "words": [
+      {
+        "word": "Pepe's",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "first",
+        "start": 0.36,
+        "end": 0.58
+      },
+      {
+        "word": "meal",
+        "start": 0.58,
+        "end": 0.94
+      },
+      {
+        "word": "in",
+        "start": 0.94,
+        "end": 1.26
+      },
+      {
+        "word": "*America*.",
+        "start": 1.26,
+        "end": 1.54
+      }
+    ]
+  },
+  "2": {
+    "heard": "Hi, Han, what can I get you?",
+    "words": [
+      {
+        "word": "Hi,",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "hon!",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "word": "What",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "word": "can",
+        "start": 0.86,
+        "end": 1.0
+      },
+      {
+        "word": "I",
+        "start": 1.0,
+        "end": 1.12
+      },
+      {
+        "word": "*get*",
+        "start": 1.12,
+        "end": 1.26
+      },
+      {
+        "word": "you?",
+        "start": 1.26,
+        "end": 1.42
+      }
+    ]
+  },
+  "3": {
+    "heard": "Hello, one tamal please.",
+    "words": [
+      {
+        "word": "Hello!",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "One",
+        "start": 0.44,
+        "end": 0.58
+      },
+      {
+        "word": "*tamal*,",
+        "start": 0.58,
+        "end": 1.0
+      },
+      {
+        "word": "please!",
+        "start": 1.0,
+        "end": 1.22
+      }
+    ]
+  },
+  "4": {
+    "heard": "One tamale coming right up.",
+    "words": [
+      {
+        "word": "One",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "*tamale*,",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "word": "coming",
+        "start": 0.64,
+        "end": 1.06
+      },
+      {
+        "word": "right",
+        "start": 1.06,
+        "end": 1.3
+      },
+      {
+        "word": "up!",
+        "start": 1.3,
+        "end": 1.46
+      }
+    ]
+  },
+  "5": {
+    "heard": "Tamale",
+    "words": [
+      {
+        "word": "*Tamale?!*",
+        "start": 0.0,
+        "end": 0.36
+      }
+    ]
+  },
+  "6": {
+    "heard": "Pepe has never heard this word in his life.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "has",
+        "start": 0.3,
+        "end": 0.6
+      },
+      {
+        "word": "never",
+        "start": 0.6,
+        "end": 0.88
+      },
+      {
+        "word": "heard",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "word": "this",
+        "start": 1.2,
+        "end": 1.42
+      },
+      {
+        "word": "word",
+        "start": 1.42,
+        "end": 1.74
+      },
+      {
+        "word": "in",
+        "start": 1.74,
+        "end": 1.94
+      },
+      {
+        "word": "his",
+        "start": 1.94,
+        "end": 2.06
+      },
+      {
+        "word": "*life*.",
+        "start": 2.06,
+        "end": 2.32
+      }
+    ]
+  },
+  "7": {
+    "heard": "No, no, one tamal, two tamales.",
+    "words": [
+      {
+        "word": "No,",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "no!",
+        "start": 0.32,
+        "end": 0.44
+      },
+      {
+        "word": "One",
+        "start": 0.46,
+        "end": 0.58
+      },
+      {
+        "word": "*tamal*!",
+        "start": 0.58,
+        "end": 1.0
+      },
+      {
+        "word": "Two",
+        "start": 1.08,
+        "end": 1.2
+      },
+      {
+        "word": "*tamales*!",
+        "start": 1.2,
+        "end": 1.56
+      }
+    ]
+  },
+  "8": {
+    "heard": "Got it, Han, two tamales.",
+    "words": [
+      {
+        "word": "Got",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "it,",
+        "start": 0.14,
+        "end": 0.3
+      },
+      {
+        "word": "hon.",
+        "start": 0.34,
+        "end": 0.48
+      },
+      {
+        "word": "Two",
+        "start": 0.82,
+        "end": 0.94
+      },
+      {
+        "word": "*tamales*.",
+        "start": 0.94,
+        "end": 1.34
+      }
+    ]
+  },
+  "9": {
+    "heard": "then the bill arrives.",
+    "words": [
+      {
+        "word": "Then",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "the",
+        "start": 0.18,
+        "end": 0.3
+      },
+      {
+        "word": "bill",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "word": "*arrives*.",
+        "start": 0.5,
+        "end": 0.92
+      }
+    ]
+  },
+  "10": {
+    "heard": "$24 in Mexico, that's $24 tamales.",
+    "words": [
+      {
+        "word": "Twenty-four",
+        "start": 0.0,
+        "end": 0.247
+      },
+      {
+        "word": "dollars?!",
+        "start": 0.247,
+        "end": 0.42
+      },
+      {
+        "word": "In",
+        "start": 0.42,
+        "end": 1.3
+      },
+      {
+        "word": "Mexico,",
+        "start": 1.3,
+        "end": 1.76
+      },
+      {
+        "word": "that's",
+        "start": 1.9,
+        "end": 2.16
+      },
+      {
+        "word": "twenty-four",
+        "start": 2.16,
+        "end": 2.62
+      },
+      {
+        "word": "*tamales*!",
+        "start": 2.62,
+        "end": 3.02
+      }
+    ]
+  },
+  "11": {
+    "heard": "or tamale comment",
+    "words": [
+      {
+        "word": "Tamal",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "or",
+        "start": 0.12,
+        "end": 0.4
+      },
+      {
+        "word": "*tamale*?",
+        "start": 0.4,
+        "end": 0.92
+      },
+      {
+        "word": "Comment!",
+        "start": 0.92,
+        "end": 1.34
+      }
+    ]
+  }
+}

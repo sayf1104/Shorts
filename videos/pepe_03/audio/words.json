@@ -1,0 +1,357 @@
+{
+  "1": {
+    "heard": "Yo Nunca Miento",
+    "words": [
+      {
+        "word": "¡Yo",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "*nunca*",
+        "start": 0.18,
+        "end": 0.54
+      },
+      {
+        "word": "miento!",
+        "start": 0.54,
+        "end": 0.88
+      }
+    ]
+  },
+  "2": {
+    "heard": "En este pueblo, cada mentira te arranca un pelo.",
+    "words": [
+      {
+        "word": "En",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "este",
+        "start": 0.12,
+        "end": 0.28
+      },
+      {
+        "word": "pueblo,",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "word": "cada",
+        "start": 1.02,
+        "end": 1.26
+      },
+      {
+        "word": "mentira",
+        "start": 1.26,
+        "end": 1.8
+      },
+      {
+        "word": "te",
+        "start": 1.8,
+        "end": 1.94
+      },
+      {
+        "word": "arranca",
+        "start": 1.94,
+        "end": 2.42
+      },
+      {
+        "word": "un",
+        "start": 2.42,
+        "end": 2.8
+      },
+      {
+        "word": "*pelo*.",
+        "start": 2.8,
+        "end": 3.06
+      }
+    ]
+  },
+  "3": {
+    "heard": "Hace veinte años, tenida un pelazo.",
+    "words": [
+      {
+        "word": "Hace",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "veinte",
+        "start": 0.22,
+        "end": 0.56
+      },
+      {
+        "word": "años,",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "word": "tenía",
+        "start": 1.38,
+        "end": 1.86
+      },
+      {
+        "word": "un",
+        "start": 1.86,
+        "end": 2.08
+      },
+      {
+        "word": "*pelazo*.",
+        "start": 2.08,
+        "end": 2.5
+      }
+    ]
+  },
+  "4": {
+    "heard": "Amor te gusta mi sopa.",
+    "words": [
+      {
+        "word": "Amor,",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "¿te",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "word": "gusta",
+        "start": 0.5,
+        "end": 0.74
+      },
+      {
+        "word": "mi",
+        "start": 0.74,
+        "end": 0.98
+      },
+      {
+        "word": "*sopa*?",
+        "start": 0.98,
+        "end": 1.34
+      }
+    ]
+  },
+  "5": {
+    "heard": "¡Deliciosa!",
+    "words": [
+      {
+        "word": "¡*Deliciosa*!",
+        "start": 0.0,
+        "end": 0.72
+      }
+    ]
+  },
+  "6": {
+    "heard": "Y mi mamá",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "mi",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "*mamá*?",
+        "start": 0.24,
+        "end": 0.58
+      }
+    ]
+  },
+  "7": {
+    "heard": "Mi suegra es un angel",
+    "words": [
+      {
+        "word": "¡Mi",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "suegra",
+        "start": 0.14,
+        "end": 0.58
+      },
+      {
+        "word": "es",
+        "start": 0.58,
+        "end": 0.7
+      },
+      {
+        "word": "un",
+        "start": 0.7,
+        "end": 0.86
+      },
+      {
+        "word": "*ángel*!",
+        "start": 0.86,
+        "end": 1.06
+      }
+    ]
+  },
+  "8": {
+    "heard": "Y me veo gorda",
+    "words": [
+      {
+        "word": "¿Y",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "me",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "veo",
+        "start": 0.24,
+        "end": 0.36
+      },
+      {
+        "word": "*gorda*?",
+        "start": 0.36,
+        "end": 0.76
+      }
+    ]
+  },
+  "9": {
+    "heard": "Para nada",
+    "words": [
+      {
+        "word": "¡Para",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "*nada*!",
+        "start": 0.16,
+        "end": 0.32
+      }
+    ]
+  },
+  "10": {
+    "heard": "Pasaron 20 Daños",
+    "words": [
+      {
+        "word": "Pasaron",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "word": "*veinte*",
+        "start": 0.38,
+        "end": 0.848
+      },
+      {
+        "word": "años.",
+        "start": 0.848,
+        "end": 1.16
+      }
+    ]
+  },
+  "11": {
+    "heard": "Lola me quieres aunque esté calvo",
+    "words": [
+      {
+        "word": "Lola...",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "¿me",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "word": "quieres",
+        "start": 0.4,
+        "end": 0.62
+      },
+      {
+        "word": "aunque",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "word": "esté",
+        "start": 0.96,
+        "end": 1.22
+      },
+      {
+        "word": "*calvo*?",
+        "start": 1.22,
+        "end": 1.64
+      }
+    ]
+  },
+  "12": {
+    "heard": "Claro que sí, mi amor.",
+    "words": [
+      {
+        "word": "Claro",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "que",
+        "start": 0.18,
+        "end": 0.38
+      },
+      {
+        "word": "*sí*,",
+        "start": 0.38,
+        "end": 0.6
+      },
+      {
+        "word": "mi",
+        "start": 0.8,
+        "end": 0.92
+      },
+      {
+        "word": "amor.",
+        "start": 0.92,
+        "end": 1.12
+      }
+    ]
+  },
+  "13": {
+    "heard": "Lola lleva 20 años con peluca.",
+    "words": [
+      {
+        "word": "Lola",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "lleva",
+        "start": 0.2,
+        "end": 0.48
+      },
+      {
+        "word": "veinte",
+        "start": 0.48,
+        "end": 0.9
+      },
+      {
+        "word": "años",
+        "start": 0.9,
+        "end": 1.3
+      },
+      {
+        "word": "con",
+        "start": 1.3,
+        "end": 1.62
+      },
+      {
+        "word": "*peluca*.",
+        "start": 1.62,
+        "end": 2.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,395 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "title": "¿Y si todo lo que tocas fuera tamal?",
+ "headline": "¿Y SI TODO FUERA TAMAL?",
+ "topic": "What-if: todo lo que Pepe toca se vuelve tamal. Comida gratis, luego pierde celular, control y abrazos. Twist: Tamalini.",
+ "series": "¿Y si...? #4",
+ "cta": "¿Aceptarías|este poder?|¡Comenta!",
+ "cover_text": "¡Todo es tamal!",
+ "cover_time": 2.5,
+ "video_id": "pepe_14",
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Imagina que todo lo que *tocas*… se vuelve *tamal*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "camera": "punch",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "remote"
+     ],
+     [
+      "kw1",
+      "tamal"
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "type": "poof",
+     "kw": 1
+    }
+   ],
+   "id": 1
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "El primer día, ¡comida *gratis*! La taza, el plato, la almohada… todo tamal. Pepe come tamales todo el *día*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "sticker": "Día 1",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "labels": [
+    {
+     "text": "+1 TAMAL",
+     "on": "pepe",
+     "t": [
+      0.6,
+      9
+     ],
+     "color": "#FFD60A"
+    }
+   ],
+   "id": 2
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Al segundo día, Pepe agarra su *celular*… *¡Tamal!*",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "sticker": "Día 2",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ],
+     [
+      "kw1",
+      "tamal"
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "type": "poof",
+     "kw": 1
+    }
+   ],
+   "id": 3
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Su control *remoto*… *¡Tamal!*",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "sticker": "Día 2",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "remote"
+     ],
+     [
+      "kw1",
+      "tamal"
+     ]
+    ]
+   },
+   "fx": [
+    {
+     "type": "poof",
+     "kw": 1
+    }
+   ],
+   "id": 4
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Las llaves… tamal. Ya no puede ver la tele. Ni salir de casa. Ni llamar a *nadie*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "sticker": "Día 2",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 5
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Al tercer día, Lola le pide un *abrazo*.",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "verliefd"
+   },
+   "sticker": "Día 3",
+   "acts": [
+    {
+     "who": "lola",
+     "do": "hug",
+     "t": [
+      0.3,
+      9
+     ]
+    }
+   ],
+   "id": 6
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Pero Pepe tiene *miedo*. ¿Y si Lola se vuelve… *tamal*?",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "cast_emotion": {
+    "pepe": "bang",
+    "lola": "verdrietig"
+   },
+   "sticker": "Día 3",
+   "acts": [
+    {
+     "who": "pepe",
+     "do": "shrug",
+     "t": [
+      0.5,
+      9
+     ]
+    }
+   ],
+   "id": 7
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Lola se va triste. Pepe llora. Y se queda solo… con mil tamales *calientitos*.",
+   "background": "sala_noche",
+   "cast": [
+    "pepe"
+   ],
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_emotion": {
+    "pepe": "verdrietig"
+   },
+   "sticker": "Día 3",
+   "set_prop": "tamal_plate",
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 8
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Al cuarto día, alguien toca la *puerta*. Pepe abre con el codo… para no tocar *nada*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_x": {
+    "pepe": -0.8
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "sticker": "Día 4",
+   "id": 9
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Es *Tamalini Tamalón*. Y viene por su *poder*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_x": {
+    "pepe": -1.2
+   },
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "twist": true,
+   "tamalini": {
+    "pos": [
+     0.7,
+     1.9,
+     -0.4
+    ]
+   },
+   "card": {
+    "name": "Tamalini Tamalón",
+    "rarity": "PODER: TAMAL",
+    "cash": "$1M/s",
+    "t": 0.3
+   },
+   "cams": [
+    [
+     0,
+     "prop",
+     {
+      "d": 2.6
+     }
+    ],
+    [
+     2.2,
+     "prop",
+     {
+      "d": 4.6,
+      "dx": -1.0,
+      "y": 0.8
+     }
+    ]
+   ],
+   "id": 10
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "¿Y tú? ¿Aceptarías este *poder*?",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_x": {
+    "pepe": -1.2
+   },
+   "cast_emotion": {
+    "pepe": "bang"
+   },
+   "tamalini": {
+    "pos": [
+     0.7,
+     1.9,
+     -0.4
+    ]
+   },
+   "cams": [
+    [
+     0,
+     "prop",
+     {
+      "d": 5.2,
+      "dx": -1.0,
+      "y": 0.9
+     }
+    ]
+   ],
+   "id": 11
+  }
+ ],
+ "thumb": {
+  "time": 1.5,
+  "zoom": {
+   "x": 540,
+   "y": 1000,
+   "s": 1.0
+  },
+  "text": [
+   "TODO LO QUE",
+   "TOCA = TAMAL"
+  ],
+  "circle": {
+   "x": 547,
+   "y": 1337,
+   "r": 135
+  }
+ }
+}

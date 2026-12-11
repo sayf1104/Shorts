@@ -1,0 +1,135 @@
+{
+  "video_id": "pepe_04",
+  "channel": "pepe_parche",
+  "mode": "trend",
+  "bpm": 118,
+  "title": "Pepe, la estrella",
+  "headline": "LE PONES SU CANCIÓN A PEPE",
+  "topic": "Trend: una fan se cuela entre los guardaespaldas con un altavoz y le pone a la estrella su propia canción. Pepe (con gafas de sol y cadena de oro) la rapea y todos acaban bailando. Sonido: 'Dame Hombro' de Bulin 47 (se añade en la app).",
+  "renderer": "3d",
+  "series": "Lo Arreglo Yo #4",
+  "cta": "¿Pepe o Bulin?|¡Comenta!",
+  "music": {
+    "mood": "dembow"
+  },
+  "cover_text": "¡Le puse su canción!",
+  "scenes": [
+    {
+      "background": "club",
+      "outfit": {
+        "pepe": "star"
+      },
+      "id": 1,
+      "bars": 2,
+      "stage": "push",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cams": [
+        [
+          0,
+          "pov"
+        ]
+      ],
+      "dance": {
+        "lola": "fan_push",
+        "pepe": "cool"
+      },
+      "hold": {
+        "lola": "fan"
+      },
+      "speaker": "lola",
+      "emotion": "blij",
+      "rap": [
+        0,
+        8
+      ],
+      "rap_who": [
+        "lola"
+      ],
+      "cast_emotion": {
+        "pepe": "neutraal"
+      }
+    },
+    {
+      "background": "club",
+      "outfit": {
+        "pepe": "star"
+      },
+      "id": 2,
+      "bars": 8,
+      "stage": "main",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cams": [
+        [
+          0,
+          "fan_ots"
+        ]
+      ],
+      "dance": {
+        "lola": "fan",
+        "pepe": "bulin"
+      },
+      "hold": {
+        "lola": "fan"
+      },
+      "filmer": [
+        19.5,
+        24.5
+      ],
+      "speaker": "pepe",
+      "emotion": "blij",
+      "rap": [
+        0,
+        32
+      ],
+      "rap_who": [
+        "pepe",
+        "lola"
+      ],
+      "cast_emotion": {
+        "lola": "blij"
+      }
+    },
+    {
+      "background": "club",
+      "outfit": {
+        "pepe": "star"
+      },
+      "id": 3,
+      "bars": 1.5,
+      "stage": "exit",
+      "cast": [
+        "pepe",
+        "lola"
+      ],
+      "cams": [
+        [
+          0,
+          "fan_ots"
+        ],
+        [
+          2,
+          "end_lola"
+        ]
+      ],
+      "dance": {
+        "lola": "fan"
+      },
+      "hold": {
+        "lola": "fan"
+      },
+      "speaker": "none",
+      "emotion": "blij",
+      "cast_emotion": {
+        "lola": "sluw",
+        "pepe": "blij"
+      }
+    }
+  ],
+  "cover_time": 6.5
+}

@@ -1,0 +1,417 @@
+{
+  "1": {
+    "heard": "Pepe and Lola finally land in America.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "and",
+        "start": 0.28,
+        "end": 0.42
+      },
+      {
+        "word": "Lola",
+        "start": 0.42,
+        "end": 0.78
+      },
+      {
+        "word": "finally",
+        "start": 0.78,
+        "end": 1.28
+      },
+      {
+        "word": "land",
+        "start": 1.28,
+        "end": 1.74
+      },
+      {
+        "word": "in",
+        "start": 1.74,
+        "end": 1.92
+      },
+      {
+        "word": "*America*!",
+        "start": 1.92,
+        "end": 2.16
+      }
+    ]
+  },
+  "2": {
+    "heard": "First stop customs",
+    "words": [
+      {
+        "word": "First",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "stop:",
+        "start": 0.2,
+        "end": 0.54
+      },
+      {
+        "word": "*customs*.",
+        "start": 0.54,
+        "end": 0.92
+      }
+    ]
+  },
+  "3": {
+    "heard": "Passports, please, anything to declare.",
+    "words": [
+      {
+        "word": "Passports,",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": "please.",
+        "start": 0.58,
+        "end": 0.82
+      },
+      {
+        "word": "Anything",
+        "start": 1.12,
+        "end": 1.34
+      },
+      {
+        "word": "to",
+        "start": 1.34,
+        "end": 1.66
+      },
+      {
+        "word": "*declare*?",
+        "start": 1.66,
+        "end": 2.0
+      }
+    ]
+  },
+  "4": {
+    "heard": "Pepe knows only one meaning of declare.",
+    "words": [
+      {
+        "word": "Pepe",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "knows",
+        "start": 0.24,
+        "end": 0.54
+      },
+      {
+        "word": "only",
+        "start": 0.54,
+        "end": 0.98
+      },
+      {
+        "word": "one",
+        "start": 0.98,
+        "end": 1.28
+      },
+      {
+        "word": "meaning",
+        "start": 1.28,
+        "end": 1.58
+      },
+      {
+        "word": "of",
+        "start": 1.58,
+        "end": 1.74
+      },
+      {
+        "word": "*declare*.",
+        "start": 1.74,
+        "end": 1.98
+      }
+    ]
+  },
+  "5": {
+    "heard": "Yes, I declare I love this woman.",
+    "words": [
+      {
+        "word": "Yes!",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "I",
+        "start": 0.28,
+        "end": 0.4
+      },
+      {
+        "word": "declare…",
+        "start": 0.4,
+        "end": 0.58
+      },
+      {
+        "word": "I",
+        "start": 0.58,
+        "end": 0.94
+      },
+      {
+        "word": "*love*",
+        "start": 0.94,
+        "end": 1.16
+      },
+      {
+        "word": "this",
+        "start": 1.16,
+        "end": 1.42
+      },
+      {
+        "word": "woman!",
+        "start": 1.42,
+        "end": 1.66
+      }
+    ]
+  },
+  "6": {
+    "heard": "Hi Pepe",
+    "words": [
+      {
+        "word": "Ay,",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "*Pepe*!",
+        "start": 0.18,
+        "end": 0.52
+      }
+    ]
+  },
+  "7": {
+    "heard": "Sir I mean food, any food",
+    "words": [
+      {
+        "word": "Sir.",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "I",
+        "start": 0.18,
+        "end": 0.32
+      },
+      {
+        "word": "mean",
+        "start": 0.32,
+        "end": 0.46
+      },
+      {
+        "word": "*food*.",
+        "start": 0.46,
+        "end": 0.86
+      },
+      {
+        "word": "Any",
+        "start": 1.04,
+        "end": 1.16
+      },
+      {
+        "word": "food?",
+        "start": 1.16,
+        "end": 1.46
+      }
+    ]
+  },
+  "8": {
+    "heard": "Food no no only a little",
+    "words": [
+      {
+        "word": "Food?",
+        "start": 0.0,
+        "end": 0.18
+      },
+      {
+        "word": "No,",
+        "start": 0.18,
+        "end": 0.44
+      },
+      {
+        "word": "no.",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "word": "Only",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "word": "a",
+        "start": 0.96,
+        "end": 1.08
+      },
+      {
+        "word": "*little*.",
+        "start": 1.08,
+        "end": 1.24
+      }
+    ]
+  },
+  "9": {
+    "heard": "He opens the suitcase forty tamales.",
+    "words": [
+      {
+        "word": "He",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "opens",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "word": "the",
+        "start": 0.34,
+        "end": 0.58
+      },
+      {
+        "word": "suitcase…",
+        "start": 0.58,
+        "end": 1.06
+      },
+      {
+        "word": "*forty*",
+        "start": 1.06,
+        "end": 1.68
+      },
+      {
+        "word": "tamales.",
+        "start": 1.68,
+        "end": 2.28
+      }
+    ]
+  },
+  "10": {
+    "heard": "Forty sir that is not a little",
+    "words": [
+      {
+        "word": "Forty?!",
+        "start": 0.0,
+        "end": 0.36
+      },
+      {
+        "word": "Sir,",
+        "start": 0.36,
+        "end": 0.6
+      },
+      {
+        "word": "that",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "word": "is",
+        "start": 0.82,
+        "end": 1.0
+      },
+      {
+        "word": "not",
+        "start": 1.0,
+        "end": 1.22
+      },
+      {
+        "word": "a",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "word": "*little*!",
+        "start": 1.42,
+        "end": 1.6
+      }
+    ]
+  },
+  "11": {
+    "heard": "10 minutes later.",
+    "words": [
+      {
+        "word": "Ten",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "minutes",
+        "start": 0.2,
+        "end": 0.4
+      },
+      {
+        "word": "*later*…",
+        "start": 0.4,
+        "end": 0.72
+      }
+    ]
+  },
+  "12": {
+    "heard": "Welcome to America amigo",
+    "words": [
+      {
+        "word": "Welcome",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "word": "to",
+        "start": 0.24,
+        "end": 0.52
+      },
+      {
+        "word": "America,",
+        "start": 0.52,
+        "end": 0.92
+      },
+      {
+        "word": "*amigo*!",
+        "start": 0.92,
+        "end": 1.54
+      }
+    ]
+  },
+  "13": {
+    "heard": "What would you bring in your suitcase?",
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "word": "would",
+        "start": 0.12,
+        "end": 0.24
+      },
+      {
+        "word": "*you*",
+        "start": 0.24,
+        "end": 0.36
+      },
+      {
+        "word": "bring",
+        "start": 0.36,
+        "end": 0.6
+      },
+      {
+        "word": "in",
+        "start": 0.6,
+        "end": 0.76
+      },
+      {
+        "word": "your",
+        "start": 0.76,
+        "end": 0.88
+      },
+      {
+        "word": "suitcase?",
+        "start": 0.88,
+        "end": 1.1
+      }
+    ]
+  }
+}

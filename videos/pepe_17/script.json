@@ -1,0 +1,323 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_17",
+ "title": "Pepe Learns English: What Father!",
+ "headline": "WHAT FATHER?!",
+ "topic": "Pepe vertaalt alles letterlijk: What father, put on your batteries, the twenty fell on me, it is eaten bread. Twist: de app praat nu zoals Pepe.",
+ "series": "Pepe Learns English #2",
+ "cta": "Your favorite|translation?|Comment!",
+ "cover_text": "WHAT FATHER?!",
+ "cover_time": 4.0,
+ "scenes": [
+  {
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Pepe found a secret *trick* to learn English.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "id": 1,
+   "background": "sala",
+   "camera": "punch"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Translate every Spanish word… one by *one*.",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "id": 2,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Monday. Lola makes his favorite *tamales*.",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "blij",
+    "pepe": "blij"
+   },
+   "sticker": "Monday",
+   "hold": {
+    "lola": "x"
+   },
+   "held": {
+    "lola": [
+     [
+      0,
+      "tamal"
+     ]
+    ]
+   },
+   "id": 3,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "What *father*, Lola!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "geschokt"
+   },
+   "sticker": "Monday",
+   "labels": [
+    {
+     "text": "¡QUÉ PADRE!",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "¡Guát fáder, Lola!",
+   "id": 4,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Tuesday. Lola tells him to hurry *up*.",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "boos",
+    "pepe": "neutraal"
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "sticker": "Tuesday",
+   "id": 5,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Okay, okay! I put on my *batteries*!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "boos"
+   },
+   "cast_pose": {
+    "pepe": "sit"
+   },
+   "cast_x": {
+    "pepe": 0,
+    "lola": 1.6
+   },
+   "sticker": "Tuesday",
+   "labels": [
+    {
+     "text": "¡PONTE LAS PILAS!",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "Okéi, okéi! Ai put on mai báteris!",
+   "id": 6,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Wednesday. Lola explains the lesson *again*.",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "boos",
+    "pepe": "verdrietig"
+   },
+   "sticker": "Wednesday",
+   "id": 7,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "blij",
+   "text": "Oh! Now the *twenty* fell on me!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "geschokt"
+   },
+   "sticker": "Wednesday",
+   "labels": [
+    {
+     "text": "¡ME CAYÓ EL VEINTE!",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "¡Oh! Nau de tuénti fel on mi!",
+   "id": 8,
+   "background": "sala"
+  },
+  {
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "Pepe, this is *not* English.",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "say": "Pépe, dís is nat ínglich.",
+   "id": 9,
+   "background": "sala"
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Relax! It is eaten *bread*!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "lola": "boos"
+   },
+   "labels": [
+    {
+     "text": "¡ES PAN COMIDO!",
+     "on": "pepe",
+     "t": [
+      0.2,
+      30
+     ],
+     "color": "#3BFF7A"
+    }
+   ],
+   "say": "Rilax, it is íten bréd!",
+   "id": 10,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Then his English app *updates*…",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "neutraal"
+   },
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 11,
+   "background": "sala"
+  },
+  {
+   "speaker": "app",
+   "emotion": "neutraal",
+   "text": "Lesson five: What *father*! Put on your *batteries*!",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "geschokt"
+   },
+   "twist": true,
+   "hold": {
+    "pepe": "x"
+   },
+   "held": {
+    "pepe": [
+     [
+      0,
+      "phone"
+     ]
+    ]
+   },
+   "id": 12,
+   "background": "sala"
+  },
+  {
+   "speaker": "verteller",
+   "emotion": "neutraal",
+   "text": "Which translation is your *favorite*?",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "blij",
+    "lola": "boos"
+   },
+   "id": 13,
+   "background": "sala"
+  }
+ ],
+ "thumb": {
+  "time": 8.5,
+  "zoom": {
+   "x": 540,
+   "y": 900,
+   "s": 1.2
+  },
+  "text": [
+   "WHAT",
+   "FATHER?!"
+  ],
+  "circle": {
+   "x": 940,
+   "y": 900,
+   "r": 125
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "channel": "pepe_parche",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_10",
+ "title": "Pepe roba un brainrot",
+ "headline": "¿PEPE LO PUEDE ROBAR?",
+ "topic": "Parodia propia del género 'robar un brainrot': Pepe roba a Tamalini Tamalón (secreto, $1M/s) de la base de Lola. En su base vale un peso.",
+ "series": "Lo Arreglo Yo #10",
+ "cta": "¿Cuál es tu|brainrot favorito?|¡Comenta!",
+ "cover_text": "¡Lo voy a robar!",
+ "scenes": [
+  {
+   "id": 1,
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "*Tamalini Tamalón*. El brainrot más *caro*.",
+   "background": "sala",
+   "cast": [],
+   "lasers": true,
+   "tamalini": {
+    "at": "table"
+   },
+   "card": {
+    "name": "Tamalini Tamalón",
+    "rarity": "SECRETO",
+    "cash": "$1M/s",
+    "t": 0.15
+   },
+   "cams": [
+    [
+     0,
+     "prop",
+     {
+      "d": 2.3
+     }
+    ],
+    [
+     1.6,
+     "prop",
+     {
+      "d": 3.6,
+      "y": 0.6
+     }
+    ]
+   ],
+   "fx": [
+    {
+     "type": "cash",
+     "kw": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "speaker": "verteller",
+   "emotion": "sluw",
+   "text": "Y Pepe lo quiere *robar*.",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "sluw"
+   },
+   "lasers": true,
+   "pos": {
+    "pepe": [
+     -0.7,
+     -1.15,
+     0.35
+    ]
+   },
+   "tamalini": {
+    "at": "table"
+   },
+   "card": {
+    "name": "Tamalini Tamalón",
+    "rarity": "SECRETO",
+    "cash": "$1M/s",
+    "t": 0
+   },
+   "cams": [
+    [
+     0,
+     "wide",
+     {
+      "world": true,
+      "on": "pepe"
+     }
+    ],
+    [
+     0.7,
+     "close",
+     {
+      "world": true
+     }
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "speaker": "pepe",
+   "emotion": "sluw",
+   "text": "Tres... dos... uno... *¡ahora!*",
+   "background": "sala",
+   "cast": [
+    "pepe"
+   ],
+   "lasers": true,
+   "pos": {
+    "pepe": [
+     -0.7,
+     -1.15,
+     0.35
+    ]
+   },
+   "tamalini": {
+    "at": "table"
+   },
+   "cams": [
+    [
+     0,
+     "close",
+     {
+      "world": true
+     }
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "¡PEPE! ¡Mi *brainrot*!",
+   "background": "sala",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt"
+   },
+   "lasers": true,
+   "alarm": 0,
+   "pos": {
+    "pepe": [
+     -0.35,
+     1.95,
+     0.25
+    ],
+    "lola": [
+     1.9,
+     1.7,
+     -0.6
+    ]
+   },
+   "hold": {
+    "pepe": "tamalini"
+   },
+   "tamalini": {
+    "hold": "pepe"
+   },
+   "cams": [
+    [
+     0,
+     "med",
+     {
+      "world": true,
+      "on": "pepe"
+     }
+    ],
+    [
+     0.45,
+     "close",
+     {
+      "world": true,
+      "on": "lola"
+     }
+    ]
+   ],
+   "fx": [
+    {
+     "type": "alarm",
+     "at": "start",
+     "dt": 0.05
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "speaker": "verteller",
+   "emotion": "geschokt",
+   "text": "Pepe corre a su *base*...",
+   "background": "pueblo",
+   "cast": [
+    "pepe",
+    "lola"
+   ],
+   "cast_emotion": {
+    "pepe": "geschokt",
+    "lola": "boos"
+   },
+   "walk": {
+    "pepe": {
+     "from": [
+      -2.6,
+      -1.4
+     ],
+     "to": [
+      0.4,
+      1.6
+     ],
+     "t": [
+      0,
+      1.5
+     ],
+     "run": true
+    },
+    "lola": {
+     "from": [
+      -4.4,
+      -2.6
+     ],
+     "to": [
+      -1.4,
+      0.2
+     ],
+     "t": [
+      0,
+      1.5
+     ],
+     "run": true
+    }
+   },
+   "hold": {
+    "pepe": "tamalini"
+   },
+   "tamalini": {
+    "hold": "pepe"
+   },
+   "cams": [
+    [
+     0,
+     "track",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "speaker": "verteller",
+   "emotion": "mysterieus",
+   "text": "Pero en la base de Pepe... vale *un peso*.",
+   "background": "pueblo",
+   "cast": [
+    "pepe"
+   ],
+   "cast_emotion": {
+    "pepe": "blij"
+   },
+   "twist": true,
+   "base": {
+    "pos": [
+     1.3,
+     0.6
+    ]
+   },
+   "pos": {
+    "pepe": [
+     0.1,
+     1.0,
+     0.5
+    ]
+   },
+   "tamalini": {
+    "pos": [
+     1.3,
+     0.62,
+     0
+    ],
+    "y": 0.08
+   },
+   "card": {
+    "name": "Tamalini Tamalón",
+    "rarity": "SECRETO",
+    "cash": "$1M/s",
+    "t": 0,
+    "swap": {
+     "kw": 0,
+     "rarity": "COMÚN",
+     "cash": "$1/s"
+    }
+   },
+   "cams": [
+    [
+     0,
+     "prop",
+     {
+      "d": 3.2,
+      "dx": -0.5,
+      "y": 0.5
+     }
+    ]
+   ],
+   "fx": [
+    {
+     "type": "wahwah",
+     "kw": 0,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "speaker": "pepe",
+   "emotion": "geschokt",
+   "text": "*¡¿Un peso?!*",
+   "background": "pueblo",
+   "cast": [
+    "pepe"
+   ],
+   "base": {
+    "pos": [
+     1.3,
+     0.6
+    ]
+   },
+   "pos": {
+    "pepe": [
+     0.1,
+     1.0,
+     0.3
+    ]
+   },
+   "tamalini": {
+    "pos": [
+     1.3,
+     0.62,
+     0
+    ],
+    "y": 0.08,
+    "walk": {
+     "from": [
+      1.3,
+      0.62
+     ],
+     "to": [
+      -4.5,
+      2.2
+     ],
+     "t": [
+      1.6,
+      3.6
+     ]
+    }
+   },
+   "card": {
+    "name": "Tamalini Tamalón",
+    "rarity": "COMÚN",
+    "cash": "$1/s",
+    "t": 0
+   },
+   "cams": [
+    [
+     0,
+     "close",
+     {
+      "world": true
+     }
+    ],
+    [
+     1.5,
+     "wide",
+     {
+      "world": true,
+      "dx": 0.6
+     }
+    ]
+   ]
+  }
+ ]
+}
