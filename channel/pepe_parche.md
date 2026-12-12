@@ -327,3 +327,15 @@ Aan via `"style": {"motion": "motivated"}` in `channel/pepe_parche.json` en `pep
 - **Herkenbaar menselijk moment:** iemand die zorgt/zeurt (Lola: "One more jacket!"), en één emotioneel moment met
   push-in op het gezicht (`"push": 0.3` in de helft) voordat de twist komt.
 - Ondertitels boven in het split-screen staan rechts naast het label (y 830), niet over de gezichten.
+
+## VASTE REGEL (12 dec 2026): open en close loops in elk verhaal (gebruikerseis: "anders gaat het niet viraal")
+Een open loop = een vraag die de kijker in zijn hoofd krijgt en die pas later beantwoord wordt. Een close loop = het antwoord.
+Regels:
+- **Frame 1 opent de grote loop (A)** met het gekste moment zonder uitleg (bv. Pepe in een ijsblok + "How did this happen?").
+- **Daarna terug in de tijd** (`"rewind": "3 DAYS EARLIER"` in de scène: terugspoel-strepen + tijdlabel).
+- **Kleine loops tussendoor (B, C…)**: elke 3–5 s een nieuwe vraag openen vóór de vorige dicht gaat
+  (wat doet Pepe bij 59 graden? → jassen; gaat hij naar Brad? → ...). Nooit een moment zonder open vraag.
+- **Close loops met escalatie**: elk antwoord is groter/erger dan verwacht.
+- **Laatste beat sluit loop A** (zo werd hij een ijsblok) en **het eindbeeld = het beginbeeld**: de video loopt naadloos rond.
+- Titel/caption herhalen loop A als vraag ("How did Pepe turn into an ICE CUBE?"), zonder het antwoord te verklappen.
+- Schrijf per script de loops op in `topic` (A open/dicht, B open/dicht, ...) en check: is er op elk moment één open?

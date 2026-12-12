@@ -1,46 +1,146 @@
 {
   "1": {
-    "heard": "Lola it's freezing.",
+    "heard": "Pepe buddy how did this happen?",
     "words": [
       {
-        "word": "Lola...",
+        "word": "Pepe?",
         "start": 0.0,
-        "end": 0.32
+        "end": 0.22
       },
       {
-        "word": "it's",
-        "start": 0.32,
-        "end": 0.68
+        "word": "Buddy?!",
+        "start": 0.22,
+        "end": 0.52
       },
       {
-        "word": "*freezing*!",
-        "start": 0.68,
-        "end": 0.92
+        "word": "How",
+        "start": 0.52,
+        "end": 0.74
+      },
+      {
+        "word": "did",
+        "start": 0.74,
+        "end": 0.88
+      },
+      {
+        "word": "this",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "word": "*happen*?",
+        "start": 1.04,
+        "end": 1.34
       }
     ]
   },
   "2": {
-    "heard": "on shorts weather.",
+    "heard": "Pepe, tomorrow it's 59 degrees.",
     "words": [
       {
-        "word": "Ahh...",
+        "word": "Pepe!",
         "start": 0.0,
-        "end": 0.12
+        "end": 0.24
       },
       {
-        "word": "*shorts*",
-        "start": 0.12,
-        "end": 0.42
+        "word": "Tomorrow",
+        "start": 0.38,
+        "end": 0.66
       },
       {
-        "word": "weather!",
-        "start": 0.42,
-        "end": 0.74
+        "word": "it's",
+        "start": 0.66,
+        "end": 1.04
+      },
+      {
+        "word": "*59*",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "word": "degrees!",
+        "start": 1.44,
+        "end": 1.74
       }
     ]
   },
   "3": {
-    "heard": "Pepe one more jacket",
+    "heard": "Lola get all the jackets",
+    "words": [
+      {
+        "word": "Lola!",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "word": "Get",
+        "start": 0.34,
+        "end": 0.58
+      },
+      {
+        "word": "ALL",
+        "start": 0.58,
+        "end": 0.76
+      },
+      {
+        "word": "the",
+        "start": 0.76,
+        "end": 0.9
+      },
+      {
+        "word": "*jackets*!",
+        "start": 0.9,
+        "end": 1.12
+      }
+    ]
+  },
+  "4": {
+    "heard": "5 degrees Shorts Weather",
+    "words": [
+      {
+        "word": "Five",
+        "start": 0.0,
+        "end": 0.14
+      },
+      {
+        "word": "degrees!",
+        "start": 0.14,
+        "end": 0.42
+      },
+      {
+        "word": "*Shorts*",
+        "start": 0.42,
+        "end": 0.86
+      },
+      {
+        "word": "weather!",
+        "start": 0.86,
+        "end": 1.08
+      }
+    ]
+  },
+  "5": {
+    "heard": "One more jacket",
+    "words": [
+      {
+        "word": "One",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "more",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "word": "*jacket*!",
+        "start": 0.4,
+        "end": 0.72
+      }
+    ]
+  },
+  "6": {
+    "heard": "Pepe come visit me",
     "words": [
       {
         "word": "Pepe!",
@@ -48,83 +148,63 @@
         "end": 0.26
       },
       {
-        "word": "One",
+        "word": "Come",
         "start": 0.26,
-        "end": 0.52
-      },
-      {
-        "word": "more",
-        "start": 0.52,
-        "end": 0.76
-      },
-      {
-        "word": "*jacket*!",
-        "start": 0.76,
-        "end": 1.04
-      }
-    ]
-  },
-  "4": {
-    "heard": "Time for ice cream",
-    "words": [
-      {
-        "word": "Time",
-        "start": 0.0,
-        "end": 0.16
-      },
-      {
-        "word": "for",
-        "start": 0.16,
-        "end": 0.3
-      },
-      {
-        "word": "*ice",
-        "start": 0.3,
         "end": 0.5
       },
       {
-        "word": "cream*!",
+        "word": "*visit*",
         "start": 0.5,
-        "end": 0.78
+        "end": 0.72
+      },
+      {
+        "word": "me!",
+        "start": 0.72,
+        "end": 0.94
       }
     ]
   },
-  "5": {
-    "heard": "It's el my mother I love her.",
+  "7": {
+    "heard": "Okay, tell my mother I love her",
     "words": [
       {
-        "word": "Tell",
+        "word": "Okay...",
         "start": 0.0,
-        "end": 0.16
+        "end": 0.26
+      },
+      {
+        "word": "tell",
+        "start": 0.44,
+        "end": 0.58
       },
       {
         "word": "my",
-        "start": 0.16,
-        "end": 0.38
+        "start": 0.58,
+        "end": 0.82
       },
       {
-        "word": "mother...",
-        "start": 0.38,
-        "end": 0.76
+        "word": "mother",
+        "start": 0.82,
+        "end": 1.1
       },
       {
         "word": "I",
-        "start": 0.76,
-        "end": 1.14
+        "start": 1.1,
+        "end": 1.28
       },
       {
         "word": "*love*",
-        "start": 1.14,
-        "end": 1.34
+        "start": 1.28,
+        "end": 1.46
       },
       {
         "word": "her.",
-        "start": 1.34,
-        "end": 1.56
+        "start": 1.46,
+        "end": 1.64
       }
     ]
   },
-  "6": {
+  "8": {
     "heard": "Welcome to Chicago buddy",
     "words": [
       {

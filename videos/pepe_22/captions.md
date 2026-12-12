@@ -1,15 +1,15 @@
-# Captions pepe_22 (Mexico vs USA #1: kou)
+# Captions pepe_22 (Mexico vs USA #1: kou), open loop: hoe werd Pepe een ijsblok?
 
 ## YouTube Shorts
 Titel:
 ```
-59°F in Mexico vs 5°F in the USA 🥶 #shorts
+How did Pepe turn into an ICE CUBE? 🥶 #shorts
 ```
 Beschrijving:
 ```
-Mexico at 59°F: EIGHT jackets and a goodbye message 🥶
+Mexico at 59°F: EIGHT jackets 🥶
 USA at 5°F: shorts and ice cream 🍦
-Then Pepe visited Chicago...
+Then Brad said: "Come visit me!"
 
 Team Mexico or Team USA? 👇
 Follow for Mexico vs USA #2
@@ -20,9 +20,9 @@ Mexico vs USA #1
 
 ## Instagram Reels
 ```
-Mexico at 59°F: eight jackets and a goodbye message 🥶
-USA at 5°F: shorts and ice cream 🍦
-Then Pepe visited Chicago...
+How did Pepe turn into an ice cube? 🥶
+Mexico at 59°F: eight jackets. USA at 5°F: shorts and ice cream 🍦
+Then Brad said: "Come visit me!"
 
 Team Mexico or Team USA? 👇
 Part 1 of Mexico vs USA. Follow for Part 2 🔧
@@ -31,7 +31,7 @@ Part 1 of Mexico vs USA. Follow for Part 2 🔧
 
 ## TikTok
 ```
-59°F in mexico vs 5°F in the usa 🥶 pt. 1 #mexicovsusa #mexican #winter #fyp
+how did pepe turn into an ice cube 🥶 mexico vs usa pt. 1 #mexicovsusa #mexican #winter #fyp
 ```
 Vastgepinde reactie:
 ```

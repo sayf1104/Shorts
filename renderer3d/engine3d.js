@@ -384,6 +384,7 @@ function overlay(sc, t, fx, shot) {
       <radialGradient id="redvig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.45" stop-color="#C00000" stop-opacity="0"/><stop offset="1" stop-color="#C00000" stop-opacity="0.75"/></radialGradient>
       ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
       ${sc.halves ? splitOverlay(sc, t) : ""}
+      ${sc.rewind ? rewindFx(sc, t) : ""}
       ${headline(t)}
       ${sticker(sc, t)}
       ${sc.halves && inTop && !sc.subtitle_y ? subtitle(sc, t, subY, 690, 520) : subtitle(sc, t, subY)}   <!-- split boven: naast het label, onder de gezichten -->
@@ -391,6 +392,23 @@ function overlay(sc, t, fx, shot) {
       ${progressBar(t)}
       ${flash > 0.01 ? `<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>` : ""}
     </svg>`;
+}
+
+// terugspoelen ("rewind": "3 DAYS EARLIER"): tijdsprong naar het begin van het verhaal = open loop zichtbaar maken.
+// 0,7 s strepen + ◀◀, daarna blijft het tijdlabel nog even staan.
+function rewindFx(sc, t) {
+  const d = t - sc.start;
+  if (d > 1.8) return "";
+  const a = d < 0.7 ? 1 : 0;
+  let s = "";
+  if (a) for (let k = 0; k < 9; k++) { const y = ((k * 223 + d * 2600) % H); s += `<rect x="0" y="${y.toFixed(0)}" width="${W}" height="${14 + (k % 3) * 8}" fill="#fff" opacity="0.28"/>`; }
+  const p = easeOutBack(clamp(d / 0.25, 0, 1)), fade = clamp((1.8 - d) / 0.3, 0, 1);
+  const txt = String(sc.rewind).toUpperCase();
+  return `${a ? `<rect width="${W}" height="${H}" fill="#1b2a4a" opacity="0.25"/>${s}
+    <g transform="translate(540 700)" fill="#fff" stroke="#1a1a1a" stroke-width="12" stroke-linejoin="round"><path d="M-10 -80 L-150 0 L-10 80 Z"/><path d="M140 -80 L0 0 L140 80 Z"/></g>` : ""}
+    <g transform="translate(540 1250) rotate(-3) scale(${(p * fade).toFixed(3)})">
+      <rect x="-330" y="-62" width="660" height="124" rx="20" fill="#1a1a1a"/>
+      <text y="26" text-anchor="middle" font-family="Luckiest Guy" font-size="78" fill="#FFD60A">${txt}</text></g>`;
 }
 
 // scheidingslijn + labels per helft (land + temperatuur) + VS-badge. Geen vlaggen: alleen tekst en kleur.

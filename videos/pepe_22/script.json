@@ -8,75 +8,58 @@
  "title": "Mexico vs USA: Cold",
  "headline": "WHEN IT'S \"COLD\"",
  "series": "Mexico vs USA #1",
- "topic": "Split-screen: in Mexico bij 15°C zit Pepe in steeds meer jassen, in de VS bij -15°C eet buurman Brad een ijsje in korte broek. Twist: Pepe gaat naar Chicago en bevriest in een ijsblok.",
- "tail": 1.4,
+ "topic": "Open loop: Pepe is een ijsblok naast Brad (hoe?). 3 dagen eerder: Mexico 59°F (Pepe 0->8 jassen, Lola) vs USA 5°F (Brad in korte broek). Brad nodigt Pepe uit -> Chicago -> ijsblok (loop dicht, eindbeeld = beginbeeld).",
+ "tail": 1.2,
  "cover_text": "59°F VS 5°F",
- "cover_time": 1.2,
+ "cover_time": 4.0,
  "scenes": [
   {
-   "speaker": "pepe",
-   "emotion": "bang",
-   "text": "Lola... it's *freezing*!",
-   "say": "Lola... ¡its fríising!",
-   "pause": 0.5,
-   "split": {
-    "top": {
-     "background": "pueblo",
-     "cast": [
-      "pepe"
-     ],
-     "label": [
-      "MEXICO",
-      "59°F"
-     ],
-     "cast_emotion": {
-      "pepe": "bang"
-     },
-     "layers": {
-      "pepe": 4
-     }
-    },
-    "bottom": {
-     "background": "usa_nieve",
-     "cast": [
-      "brad"
-     ],
-     "label": [
-      "USA",
-      "5°F"
-     ],
-     "hold": {
-      "brad": "icecream"
-     },
-     "cast_emotion": {
-      "brad": "blij"
-     }
-    }
+   "speaker": "brad",
+   "emotion": "geschokt",
+   "text": "Pepe? Buddy?! How did this *happen*?",
+   "background": "usa_nieve",
+   "cast": [
+    "pepe_ice",
+    "brad"
+   ],
+   "cast_x": {
+    "pepe_ice": -0.45,
+    "brad": 1.0
    },
-   "id": 1,
-   "background": "pueblo",
-   "cast": []
+   "cast_emotion": {
+    "brad": "geschokt"
+   },
+   "snow": "heavy",
+   "pause": 0.3,
+   "id": 1
   },
   {
-   "speaker": "brad",
-   "emotion": "blij",
-   "text": "Ahh... *shorts* weather!",
-   "pause": 0.5,
+   "speaker": "lola",
+   "emotion": "geschokt",
+   "text": "Pepe! Tomorrow it's *59* degrees!",
+   "say": "¡Pepe! Tumórou its fífti nain dígris!",
+   "rewind": "3 DAYS EARLIER",
+   "pause": 0.4,
    "split": {
     "top": {
      "background": "pueblo",
      "cast": [
-      "pepe"
+      "pepe",
+      "lola"
      ],
      "label": [
       "MEXICO",
       "59°F"
      ],
-     "cast_emotion": {
-      "pepe": "bang"
+     "cast_x": {
+      "pepe": -0.45,
+      "lola": 1.35
      },
-     "layers": {
-      "pepe": 4
+     "cam_d": 7.4,
+     "cam_y": 1.95,
+     "cast_emotion": {
+      "pepe": "geschokt",
+      "lola": "geschokt"
      }
     },
     "bottom": {
@@ -101,11 +84,11 @@
    "cast": []
   },
   {
-   "speaker": "lola",
-   "emotion": "boos",
-   "text": "Pepe! One more *jacket*!",
-   "say": "¡Pepe! Uan mor yáket!",
-   "pause": 0.6,
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "Lola! Get ALL the *jackets*!",
+   "say": "¡Lola! ¡Guet ol de yákets!",
+   "pause": 0.5,
    "split": {
     "top": {
      "background": "pueblo",
@@ -121,19 +104,19 @@
       "pepe": -0.45,
       "lola": 1.35
      },
+     "cam_d": 7.4,
+     "cam_y": 1.95,
      "cast_emotion": {
       "pepe": "bang",
-      "lola": "boos"
+      "lola": "neutraal"
      },
      "layers": {
       "pepe": [
+       0,
        4,
-       6,
        "kw0"
       ]
-     },
-     "cam_d": 7.4,
-     "cam_y": 1.95
+     }
     },
     "bottom": {
      "background": "usa_nieve",
@@ -159,7 +142,7 @@
   {
    "speaker": "brad",
    "emotion": "blij",
-   "text": "Time for *ice cream*!",
+   "text": "Five degrees! *Shorts* weather!",
    "pause": 0.5,
    "split": {
     "top": {
@@ -173,6 +156,105 @@
      ],
      "cast_emotion": {
       "pepe": "bang"
+     },
+     "layers": {
+      "pepe": 4
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     }
+    }
+   },
+   "id": 4,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "One more *jacket*!",
+   "say": "¡Uan mor yáket!",
+   "pause": 0.5,
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe",
+      "lola"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_x": {
+      "pepe": -0.45,
+      "lola": 1.35
+     },
+     "cam_d": 7.4,
+     "cam_y": 1.95,
+     "cast_emotion": {
+      "pepe": "bang",
+      "lola": "boos"
+     },
+     "layers": {
+      "pepe": [
+       4,
+       6,
+       "kw0"
+      ]
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     }
+    }
+   },
+   "id": 5,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "brad",
+   "emotion": "blij",
+   "text": "Pepe! Come *visit* me!",
+   "pause": 0.5,
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "geschokt"
      },
      "layers": {
       "pepe": 6
@@ -196,15 +278,15 @@
      "snow": "heavy"
     }
    },
-   "id": 4,
+   "id": 6,
    "background": "pueblo",
    "cast": []
   },
   {
    "speaker": "pepe",
    "emotion": "verdrietig",
-   "text": "Tell my mother... I *love* her.",
-   "say": "Tel mai máder... ai lof her.",
+   "text": "Okay... tell my mother I *love* her.",
+   "say": "Okéi... tel mai máder ai lof her.",
    "pause": 0.6,
    "split": {
     "top": {
@@ -246,7 +328,7 @@
      "snow": "heavy"
     }
    },
-   "id": 5,
+   "id": 7,
    "background": "pueblo",
    "cast": []
   },
@@ -275,10 +357,9 @@
     "into": "pepe_ice"
    },
    "twist": true,
-   "sticker": "PEPE VISITS USA",
    "snow": "heavy",
-   "id": 6
+   "id": 8
   }
  ],
- "lead_in": 0.6
+ "lead_in": 0.3
 }
