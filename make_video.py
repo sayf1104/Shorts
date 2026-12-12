@@ -109,7 +109,7 @@ def build_timeline(video_dir: Path) -> dict:
     mouth[mouth < 0.12] = 0
     mouth = np.convolve(mouth, [0.25, 0.5, 0.25], mode="same")
 
-    events, mutes = make_events(scenes, duration)
+    events, mutes = make_events(scenes, duration, channel["style"].get("motion") == "motivated")
     visemes = lipsync(video_dir, scenes, n_frames, fps)
 
     tl = {"video_id": script["video_id"], "title": script["title"], "headline": script.get("headline", ""),
@@ -199,11 +199,12 @@ def build_trend_timeline(video_dir: Path) -> dict:
     return tl
 
 
-def make_events(scenes: list, duration: float):
-    """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen."""
+def make_events(scenes: list, duration: float, motivated: bool = False):
+    """Dopamine-momenten: geluid + beeld op dezelfde tijdstippen.
+    motivated: alleen effecten met een reden (whoosh/flits alleen bij een andere plek, anders een gewone cut)."""
     ev, mutes = [{"t": 0.0, "type": "impact"}], []
     for i, sc in enumerate(scenes):
-        if i > 0:
+        if i > 0 and not (motivated and sc.get("background") == scenes[i - 1].get("background")):
             ev.append({"t": sc["start"], "type": "whoosh"})
         shocked = sc["emotion"] == "geschokt" and sc["speaker"] != "verteller"
         if i > 0 and shocked:

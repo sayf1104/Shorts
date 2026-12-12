@@ -287,3 +287,17 @@ Geen idee herhalen dat al een video was.
 - Geen uitloop na de punchline: `"tail"` kort (± 0,4 s), geen lege pauzes, geen intro/verteller-opbouw.
 - De 45 s-grens van de pipeline blijft alleen een technisch maximum, geen doel.
 - **Anything extra kills retention and your chances of going viral.** Alles wat niet nodig is voor het verhaal (intro, uitleg, slotvraag, uitloop, herhaling) eruit.
+
+## VASTE REGEL (sinds 12 dec 2026): edit, animatie en stem kloppen met elkaar, geen onnodige beweging
+Gebruikerseis: montagestijl, animatie en stem horen bij elkaar; elke beweging heeft een reden.
+Aan via `"style": {"motion": "motivated"}` in `channel/pepe_parche.json` en `pepe_english.json`:
+- **Camera:** statief (geen handheld-drift), geen zoom-tik op elk keyword, geen zijwaartse verschuiving per shot.
+  Schudden alleen bij een echte klap (impact/crash/poof/sting). Punch-in alleen op de hook en de twist.
+- **Cuts:** alleen na een zin/komma, minstens 2 s uit elkaar, en alleen naar een reactie (luisteraar met een emotie)
+  en terug naar de spreker. Geen willekeurige close→wide→medium-wissels meer.
+- **Overgangen:** whoosh + witte flits alleen als de plek verandert; zelfde decor = gewone cut.
+- **Personage volgt de stem:** hoofd beweegt mee met hoe luid de stem is (niet een vaste wiebel);
+  veren op een keyword alleen bij een uitroep ("!") of een boze/geschokte zin.
+- **Ondertitels:** keyword-kleur en pop-in blijven, het trillen is weg.
+- Emotie-FX en emotiehoudingen blijven: die hebben een reden (de emotie in stem en script).
+- Script schrijven: kies de emotie die je in de stem hoort; zet `*keyword*` alleen op woorden die de stem ook benadrukt.

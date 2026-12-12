@@ -108,7 +108,8 @@ function subtitle(sc, t, y) {
   const size = Math.min(base, 800 / (word.length * 0.6));
   const p = clamp((t - cur.start + 0.03) / 0.14, 0, 1);
   const sc2 = (kw ? 0.3 : 0.55) + (kw ? 0.7 : 0.45) * easeOutBack(p);
-  const rot = kw ? Math.sin(t * 30) * 3 * (1 - p) - 4 : ((word.length * 7) % 5) - 2;
+  const calm = TL.style.motion === "motivated";   // geen trillende woorden: alleen de pop-in
+  const rot = kw ? (calm ? -4 : Math.sin(t * 30) * 3 * (1 - p) - 4) : ((word.length * 7) % 5) - 2;
   return `<g transform="translate(540 ${y}) rotate(${ov1(rot)}) scale(${sc2.toFixed(3)})">
     <text x="8" y="18" text-anchor="middle" dominant-baseline="middle" font-family="${st.font}" font-size="${size.toFixed(0)}"
       fill="#000" opacity="0.4">${word}</text>

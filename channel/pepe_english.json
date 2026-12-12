@@ -47,7 +47,8 @@
    "bottom_from": 1500,
    "right_from_x": 940
   },
-  "ambient": "none"
+  "ambient": "none",
+  "motion": "motivated"
  },
  "characters": {
   "verteller": {

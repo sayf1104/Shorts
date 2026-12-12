@@ -150,7 +150,8 @@ export function buildPepe() {
         armL.rotation.set(-1.15 + shake, 0, 0.62); armR.rotation.set(-1.15 - shake, 0, -0.62);
       }
       head.position.y = 1.52 + (st.talking ? st.mouth * 0.025 : 0);
-      head.rotation.z = st.talking ? Math.sin(st.t * 7) * 0.05 : 0;
+      // calm: hoofd beweegt mee met de stem (luider = meer), niet met een vaste wiebel
+      head.rotation.z = st.talking ? (st.calm ? Math.sin(st.t * 2.2 + st.seed) * 0.035 * st.mouth : Math.sin(st.t * 7) * 0.05) : 0;
       head.rotation.y = st.look * 0.25;
       face.update(st);
       model.headY = 1.52 + root.position.y;
@@ -224,7 +225,7 @@ export function buildLola() {
         if (!st.talking && st.hold === "cookie") st = { ...st, mouth: 0.35 * Math.abs(Math.sin(t * 8)) };   // kauwen
       }
       head.position.y = 1.76 + (st.talking ? st.mouth * 0.02 : 0);
-      head.rotation.z = st.talking ? Math.sin(t * 6) * 0.05 : (st.emotion === "boos" ? 0.12 : 0);
+      head.rotation.z = st.talking ? (st.calm ? Math.sin(t * 2.2 + st.seed) * 0.035 * st.mouth : Math.sin(t * 6) * 0.05) : (st.emotion === "boos" ? 0.12 : 0);
       head.rotation.y = st.look * 0.25;
       face.update(st);
       model.headY = 1.76 + root.position.y;

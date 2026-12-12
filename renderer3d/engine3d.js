@@ -90,7 +90,20 @@ function planShots(sc) {
     ? [{ type: "close", target: speaker || chars[0] }, { type: "medium", target: listener || chars[0] }, { type: "wide", target: null }]
     : [{ type: "close", target: main }, { type: "wide", target: null }, { type: "medium", target: main }];
   let ci = firstType === "close" ? 1 : 0, last = sc.start;
-  sc.words.forEach((w, k) => {
+  // "motion": "motivated" = elke cut heeft een reden: alleen na een zin/komma, niet vaker dan elke 2 s,
+  // en alleen naar een reactie (luisteraar die iets voelt) of terug naar de spreker. Geen willekeurige wide/medium-wissels.
+  const MOT = TLd.style.motion === "motivated";
+  const lemo = listener && sc.cast_emotion ? sc.cast_emotion[listener.id] : null;
+  const motCycle = listener && lemo && lemo !== "neutraal" && sc.speaker !== "verteller"
+    ? [{ type: "close", target: listener }, { type: "close", target: speaker || main }] : [];
+  if (MOT) sc.words.forEach((w, k) => {
+    const prev = sc.words[k - 1];
+    if (motCycle.length && prev && /[.,!?…]$/.test(prev.word) && w.start - last >= 2.0 && sc.end - w.start > 1.0 && !w.kw) {
+      shots.push({ t: w.start - 0.03, ...motCycle[ci++ % motCycle.length] });
+      last = w.start;
+    }
+  });
+  else sc.words.forEach((w, k) => {
     const prev = sc.words[k - 1];
     const afterPunct = prev && /[.,!?…]$/.test(prev.word);
     if (w.start - last >= (afterPunct ? 0.9 : 1.4) && sc.end - w.start > 0.6 && !w.kw) {
@@ -118,7 +131,7 @@ function planShots(sc) {
     if (kw) shots.push({ t: kw.start - 0.02, type: "twist", target: null });
   }
   shots.sort((a, b) => a.t - b.t);
-  shots.forEach((s, k) => (s.side = s.hold ? 0 : [0, 1, -1][k % 3]));
+  shots.forEach((s, k) => (s.side = s.hold || MOT ? 0 : [0, 1, -1][k % 3]));
   return shots;
 }
 
@@ -177,16 +190,19 @@ function placeCamera(sc, t) {
   // langzame dolly naar voren
   const dolly = Math.min(0.1, 0.03 * dt);
   pos.lerp(look, dolly);
-  let fov = 36 * (1 - 0.07 * decay(dt, 0.18));
+  const MOT = TLd.style.motion === "motivated";
+  // punch-in bij een cut: bij "motivated" alleen op de hook (camera punch) en de twist; geen zoom-tik op elk keyword
+  const punchIn = !MOT || (sc.camera === "punch" && shot === sc.shots[0]);
+  let fov = 36 * (1 - (punchIn ? 0.07 : 0) * decay(dt, 0.18));
   if (shot.type === "twist") fov *= 1 + 0.18 * (1 - easeOutBack(clamp(dt / 0.35, 0, 1)));
-  for (const w of sc.words) if (w.kw) fov *= 1 - 0.06 * decay(t - w.start, 0.22);
+  if (!MOT) for (const w of sc.words) if (w.kw) fov *= 1 - 0.06 * decay(t - w.start, 0.22);
   let shake = 0;
   for (const e of TLd.events) {
     if (e.type === "impact" || e.type === "poof" || e.type === "crash") shake += 0.05 * decay(t - e.t, 0.35);
     if (e.type === "sting") shake += 0.04 * decay(t - e.t - 0.56, 0.5);
   }
   // handheld: langzame, organische drift (som van sinussen), sterker in close-ups
-  const hh = shot.type === "close" ? 0.022 : 0.014;
+  const hh = MOT ? 0 : shot.type === "close" ? 0.022 : 0.014;   // motivated: statief, alleen schudden bij een klap
   pos.x += (Math.sin(t * 0.9) + 0.5 * Math.sin(t * 2.3 + 1.1)) * hh + Math.sin(t * 71) * shake;
   pos.y += (Math.cos(t * 0.7) + 0.4 * Math.sin(t * 1.9 + 0.4)) * hh * 0.8 + Math.cos(t * 63) * shake;
   camera.position.copy(pos);
@@ -226,7 +242,7 @@ function renderFrame(n) {
     const hold = (sc.hold && sc.hold[it.id]) || null;   // voorwerp in de handen (bv. "tin", "cookie")
     const age = (sc.age && sc.age[it.id]) || null;
     const vis = talking && TLd.visemes ? TLd.visemes[n] || "X" : null;   // Rhubarb-mondvorm (A-H, X)
-    model.update({ t, mouth: talking ? m : 0, vis, emotion, look, talking, seed, since: t - sc.start, pose, hold, age });
+    model.update({ t, mouth: talking ? m : 0, vis, emotion, look, talking, seed, since: t - sc.start, pose, hold, age, calm: TLd.style.motion === "motivated" });
     // POOF: plat drukken, wolk, nieuwe vorm springt tevoorschijn
     const p = it.kind === "char" && poofOf(it.id);
     let s = 1;
@@ -249,7 +265,9 @@ function renderFrame(n) {
     // squash & stretch: de spreker 'veert' op elk keyword (nadruk)
     if (talking && !(p && t - p.t < 0.45)) {
       let k = 0;
-      for (const w of sc.words) if (w.kw) k = Math.max(k, decay(t - w.start, 0.28));
+      // motivated: alleen veren als de stem het ook doet (uitroep "!" of een boze/geschokte zin)
+      const loud = (w) => TLd.style.motion !== "motivated" || /!/.test(w.word) || /!/.test(sc.text) && ["geschokt", "boos"].includes(sc.emotion);
+      for (const w of sc.words) if (w.kw && loud(w)) k = Math.max(k, decay(t - w.start, 0.28));
       if (k > 0.001) { const b = Math.sin(Math.min(1, (1 - k) * 3) * Math.PI) * 0.05 + 0.03 * k; model.group.scale.y *= 1 + b; model.group.scale.x *= 1 - b * 0.5; model.group.scale.z *= 1 - b * 0.5; }
     }
     if (it.kind === "char") fxList.push({ model, emotion, seed });
