@@ -89,7 +89,7 @@ function progressBar(t) {
           <circle cx="${ov1(OW * u)}" cy="8" r="13" fill="#FFD60A" stroke="${OV}" stroke-width="4"/>`;
 }
 
-function subtitle(sc, t, y) {
+function subtitle(sc, t, y, x = 540, maxW = 800) {
   const st = TL.style.subtitles;
   const ws = sc.words;
   let cur = null;
@@ -105,12 +105,12 @@ function subtitle(sc, t, y) {
   const fill = kw ? colors[cur.kwIndex % colors.length] : st.color;
   const base = kw ? st.size * 1.3 : st.size;
   // max ~800 px breed: blijft buiten de knoppenbalk rechts (TikTok/Shorts/Reels)
-  const size = Math.min(base, 800 / (word.length * 0.6));
+  const size = Math.min(base, maxW / (word.length * 0.6));
   const p = clamp((t - cur.start + 0.03) / 0.14, 0, 1);
   const sc2 = (kw ? 0.3 : 0.55) + (kw ? 0.7 : 0.45) * easeOutBack(p);
   const calm = TL.style.motion === "motivated";   // geen trillende woorden: alleen de pop-in
   const rot = kw ? (calm ? -4 : Math.sin(t * 30) * 3 * (1 - p) - 4) : ((word.length * 7) % 5) - 2;
-  return `<g transform="translate(540 ${y}) rotate(${ov1(rot)}) scale(${sc2.toFixed(3)})">
+  return `<g transform="translate(${x} ${y}) rotate(${ov1(rot)}) scale(${sc2.toFixed(3)})">
     <text x="8" y="18" text-anchor="middle" dominant-baseline="middle" font-family="${st.font}" font-size="${size.toFixed(0)}"
       fill="#000" opacity="0.4">${word}</text>
     <text x="0" y="8" text-anchor="middle" dominant-baseline="middle" font-family="${st.font}" font-size="${size.toFixed(0)}"

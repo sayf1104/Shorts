@@ -233,10 +233,16 @@ function halfCamera(sc, t) {
   const cx = sc.items.length ? sc.items.reduce((a, b) => a + b.x, 0) / sc.items.length : 0;
   const many = sc.items.length > 1;
   let d = (sc.cam_d || (many ? 7.2 : 6.4));
-  const talking = sc.items.some((i) => i.id === sc.speaker);
-  if (talking) d *= 1 - 0.07 * clamp((t - sc.speech_start) / 1.5, 0, 1);
-  const lookY = sc.cam_y ?? (sc.half === "top" ? 1.85 : 1.35);   // boven: personage lager, onder de kopregel
-  const pos = new THREE.Vector3(cx, lookY + 0.15, d), look = new THREE.Vector3(cx, lookY, 0);
+  const spk = sc.items.find((i) => i.id === sc.speaker);
+  let lookY = sc.cam_y ?? (sc.half === "top" ? 1.85 : 1.35);   // boven: personage lager, onder de kopregel
+  let x = cx;
+  if (spk) {
+    // "push": hoe ver de camera naar wie praat toe schuift (standaard klein; groot = emotioneel moment, gezicht vult de helft)
+    const u = clamp((t - sc.speech_start + 0.2) / 1.2, 0, 1), k = (1 - Math.cos(Math.PI * u)) / 2, push = sc.push ?? 0.07;
+    d *= 1 - push * k;
+    if (push > 0.2) { x += (spk.x - cx) * k; lookY += (headWorld(spk, t).y - 0.1 - lookY) * k; }
+  }
+  const pos = new THREE.Vector3(x, lookY + 0.15, d), look = new THREE.Vector3(x, lookY, 0);
   let shake = 0;
   for (const e of TLd.events) if ((e.type === "impact" || e.type === "poof" || e.type === "crash") && (!e.half || e.half === sc.half)) shake += 0.05 * decay(t - e.t, 0.35);
   pos.x += Math.sin(t * 71) * shake; pos.y += Math.cos(t * 63) * shake;
@@ -366,7 +372,7 @@ function overlay(sc, t, fx, shot) {
   }
   // split: ondertitel in de helft van wie praat (oog blijft bij de spreker)
   const inTop = sc.halves && sc.halves.top.items.some((i) => i.id === sc.speaker);
-  const subY = sc.subtitle_y || (sc.halves ? (inTop ? 660 : 1420) : shot.type === "twist" ? 1400 : TLd.style.subtitles.y);
+  const subY = sc.subtitle_y || (sc.halves ? (inTop ? 830 : 1420) : shot.type === "twist" ? 1400 : TLd.style.subtitles.y);
   document.getElementById("ov").innerHTML = `
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       ${fx}
@@ -380,7 +386,7 @@ function overlay(sc, t, fx, shot) {
       ${sc.halves ? splitOverlay(sc, t) : ""}
       ${headline(t)}
       ${sticker(sc, t)}
-      ${subtitle(sc, t, subY)}
+      ${sc.halves && inTop && !sc.subtitle_y ? subtitle(sc, t, subY, 690, 520) : subtitle(sc, t, subY)}   <!-- split boven: naast het label, onder de gezichten -->
       ${callToAction(t)}
       ${progressBar(t)}
       ${flash > 0.01 ? `<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>` : ""}
@@ -393,12 +399,12 @@ function splitOverlay(sc, t) {
   const tag = (lab, y, col, up) => {
     if (!lab) return "";
     const [name, sub] = Array.isArray(lab) ? lab : [lab, ""];
-    const w = Math.max(name.length * 46, (sub || "").length * 38) + 60;
-    const h = sub ? 132 : 80, top = up ? y - h : y;
+    const w = Math.max(name.length * 50, (sub || "").length * 70) + 70;
+    const h = sub ? 190 : 86, top = up ? y - h : y;
     return `<g><rect x="34" y="${top + 6}" width="${w}" height="${h}" rx="18" fill="#000" opacity="0.35"/>
       <rect x="28" y="${top}" width="${w}" height="${h}" rx="18" fill="${col}" stroke="#1a1a1a" stroke-width="7"/>
-      <text x="${28 + w / 2}" y="${top + 62}" text-anchor="middle" font-family="Luckiest Guy" font-size="62" fill="#fff" stroke="#1a1a1a" stroke-width="10" paint-order="stroke">${esc(name)}</text>
-      ${sub ? `<text x="${28 + w / 2}" y="${top + 116}" text-anchor="middle" font-family="Luckiest Guy" font-size="50" fill="#FFD60A" stroke="#1a1a1a" stroke-width="9" paint-order="stroke">${esc(sub)}</text>` : ""}</g>`;
+      <text x="${28 + w / 2}" y="${top + 62}" text-anchor="middle" font-family="Luckiest Guy" font-size="66" fill="#fff" stroke="#1a1a1a" stroke-width="10" paint-order="stroke">${esc(name)}</text>
+      ${sub ? `<text x="${28 + w / 2}" y="${top + 166}" text-anchor="middle" font-family="Luckiest Guy" font-size="104" fill="#FFD60A" stroke="#1a1a1a" stroke-width="14" paint-order="stroke">${esc(sub)}</text>` : ""}</g>`;
   };
   const T = sc.split.top, B = sc.split.bottom;
   return `<rect x="0" y="${H / 2 - 9}" width="${W}" height="18" fill="#fff" stroke="#1a1a1a" stroke-width="6"/>

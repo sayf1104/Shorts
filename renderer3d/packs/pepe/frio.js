@@ -26,15 +26,16 @@ const COAT_COLORS = [0xd62828, 0x2a9d8f, 0x7b2cbf, 0xf77f00, 0x1d4ed8, 0x2b9348,
 function coatKit(root, armL, armR, head) {
   const kit = { shells: [], sleeves: [[], []], hat: new THREE.Group(), scarf: new THREE.Group() };
   for (let i = 0; i < 9; i++) {
-    const c = COAT_COLORS[i], r = 0.47 + i * 0.075;
-    const g = new THREE.Group(); g.position.set(0, 0.86, 0);
-    g.add(mesh(sph(r, 40, 28), mat(c, { roughness: 0.55 }), [0, 0, 0], [1, 1.02, 0.92]));
+    // dikker = vooral breder en lager: het gezicht blijft altijd vrij (verbinding met de kijker)
+    const c = COAT_COLORS[i], r = 0.47 + i * 0.06, cy = 0.86 - 0.045 * i, sy = 1.02 - 0.03 * i;
+    const g = new THREE.Group(); g.position.set(0, cy, 0);
+    g.add(mesh(sph(r, 40, 28), mat(c, { roughness: 0.55 }), [0, 0, 0], [1, sy, 0.92]));
     for (const y of [-0.45, 0, 0.45]) {   // stiksels: dat maakt het een donsjas
       const rr = Math.sqrt(1 - y * y) * r;
-      g.add(mesh(new THREE.TorusGeometry(rr * 1.0, 0.018 + i * 0.002, 8, 48), mat(new THREE.Color(c).multiplyScalar(0.75).getHex(), { roughness: 0.6 }), [0, y * r * 1.02, 0], [1, 0.92, 1], [Math.PI / 2, 0, 0]));
+      g.add(mesh(new THREE.TorusGeometry(rr * 1.0, 0.018 + i * 0.002, 8, 48), mat(new THREE.Color(c).multiplyScalar(0.75).getHex(), { roughness: 0.6 }), [0, y * r * sy, 0], [1, 0.92, 1], [Math.PI / 2, 0, 0]));
     }
     // kraag: elke jas een ring hoger, tot aan de kin
-    g.add(mesh(new THREE.TorusGeometry(0.2 + i * 0.012, 0.06, 12, 36), mat(c, { roughness: 0.55 }), [0, r * 0.78 + 0.02 + i * 0.015, 0.03], [1, 1, 0.9], [Math.PI / 2 - 0.15, 0, 0]));
+    g.add(mesh(new THREE.TorusGeometry(0.2 + i * 0.012, 0.06, 12, 36), mat(c, { roughness: 0.55 }), [0, 1.17 + i * 0.012 - cy, 0.03], [1, 1, 0.9], [Math.PI / 2 - 0.15, 0, 0]));
     // rits
     g.add(mesh(rbox(0.03, r * 1.3, 0.02, 0.01), mat(0xd8d8d8, { metalness: 0.6, roughness: 0.3 }), [0, 0, r * 0.92]));
     g.visible = false; root.add(g); kit.shells.push(g);
@@ -71,7 +72,7 @@ function dressCoats(kit, n, armL, armR, shiver, t) {
   kit.hat.visible = kit.scarf.visible = n > 0.01;
   if (n > 0.01) {
     // armen om zichzelf heen (het is koud), wijder naarmate de jassen dikker worden; bibberen = kou
-    const w = 0.4 + 0.075 * Math.min(n, 9);
+    const w = 0.4 + 0.06 * Math.min(n, 9);
     const sh = Math.sin(t * 46) * 0.035 * shiver;
     armL.position.x = -w; armR.position.x = w;
     armL.rotation.set(-0.9 + sh, 0, 0.75 + 0.05 * n); armR.rotation.set(-0.9 - sh, 0, -0.75 - 0.05 * n);

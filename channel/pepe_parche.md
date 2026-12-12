@@ -317,3 +317,13 @@ Aan via `"style": {"motion": "motivated"}` in `channel/pepe_parche.json` en `pep
 - **Brad** (Amerikaanse buurman, vast bijpersonage): groot, rozig verbrand, blond flat-top, wit hemdje, rode zwembroek,
   slippers, zonnebril op het voorhoofd. Altijd ontspannen. Kokoro `am_puck`. `"hold": {"brad": "icecream"}`.
 - pepe_22 = Mexico vs USA #1 (kou): 7,1 s, Pepe 4→6→8 jassen bij 59°F, Brad ijsje bij 5°F, twist: Chicago = ijsblok.
+
+## Tempo en verbinding (gebruikersfeedback op pepe_22 v1, 12 dec 2026)
+"Mensen moeten gelijk zien waar de video over gaat, het gaat iets te snel, ik voel nog geen verbinding." Daarom:
+- **Geen versnelling** (`speed` weg, 1.0) bij dit format. Na elke zin `"pause": 0.5–0.6` zodat het beeld (nieuwe jas, reactie) kan landen.
+- **`"lead_in": 0.6`** (script): eerst even kijken; frame 1 legt het uit (grote labels), dan pas de eerste zin.
+- **Het kernidee groot in beeld:** de temperaturen zijn het grootste op het scherm (label 104 px), niet de kopregel.
+- **Gezicht altijd zichtbaar:** geen kostuum/prop over het gezicht; verbinding = ogen en uitdrukking kunnen lezen.
+- **Herkenbaar menselijk moment:** iemand die zorgt/zeurt (Lola: "One more jacket!"), en één emotioneel moment met
+  push-in op het gezicht (`"push": 0.3` in de helft) voordat de twist komt.
+- Ondertitels boven in het split-screen staan rechts naast het label (y 830), niet over de gezichten.

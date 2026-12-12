@@ -77,11 +77,12 @@ def build_timeline(video_dir: Path) -> dict:
 
     # uitloop na de laatste zin; langer bij een eindgag (vork) of een vraag aan de kijker ("cta")
     tail = script.get("tail", 3.0 if script.get("cta") else TAIL)
-    parts, scenes, t = [np.zeros(int(LEAD_IN * SR))], [], LEAD_IN
+    lead = script.get("lead_in", LEAD_IN)   # "lead_in": eerst even kijken (beeld uitleggen) vóór de eerste zin
+    parts, scenes, t = [np.zeros(int(lead * SR))], [], lead
     for i, sc in enumerate(script["scenes"]):
         a = read_wav(video_dir / "audio" / f"scene_{sc['id']:02d}.wav")
         dur = len(a) / SR
-        start = t - (LEAD_IN if i == 0 else JCUT)
+        start = t - (lead if i == 0 else JCUT)
         speech_start = t
         t += dur
         gap = GAP + sc.get("pause", 0)   # "pause": extra stilte na de zin (komische timing)

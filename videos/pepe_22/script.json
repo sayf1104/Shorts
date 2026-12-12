@@ -1,5 +1,4 @@
 {
- "speed": 1.25,
  "channel": "pepe_english",
  "renderer": "3d",
  "music": {
@@ -10,15 +9,16 @@
  "headline": "WHEN IT'S \"COLD\"",
  "series": "Mexico vs USA #1",
  "topic": "Split-screen: in Mexico bij 15°C zit Pepe in steeds meer jassen, in de VS bij -15°C eet buurman Brad een ijsje in korte broek. Twist: Pepe gaat naar Chicago en bevriest in een ijsblok.",
- "tail": 1.0,
+ "tail": 1.4,
  "cover_text": "59°F VS 5°F",
  "cover_time": 1.2,
  "scenes": [
   {
    "speaker": "pepe",
    "emotion": "bang",
-   "text": "It's *freezing*!",
-   "say": "¡Its fríising!",
+   "text": "Lola... it's *freezing*!",
+   "say": "Lola... ¡its fríising!",
+   "pause": 0.5,
    "split": {
     "top": {
      "background": "pueblo",
@@ -60,7 +60,8 @@
   {
    "speaker": "brad",
    "emotion": "blij",
-   "text": "Finally! *Shorts* weather!",
+   "text": "Ahh... *shorts* weather!",
+   "pause": 0.5,
    "split": {
     "top": {
      "background": "pueblo",
@@ -100,22 +101,29 @@
    "cast": []
   },
   {
-   "speaker": "pepe",
-   "emotion": "bang",
-   "text": "One more *jacket*!",
-   "say": "¡Uan mor yáket!",
+   "speaker": "lola",
+   "emotion": "boos",
+   "text": "Pepe! One more *jacket*!",
+   "say": "¡Pepe! Uan mor yáket!",
+   "pause": 0.6,
    "split": {
     "top": {
      "background": "pueblo",
      "cast": [
-      "pepe"
+      "pepe",
+      "lola"
      ],
      "label": [
       "MEXICO",
       "59°F"
      ],
+     "cast_x": {
+      "pepe": -0.45,
+      "lola": 1.35
+     },
      "cast_emotion": {
-      "pepe": "bang"
+      "pepe": "bang",
+      "lola": "boos"
      },
      "layers": {
       "pepe": [
@@ -123,7 +131,9 @@
        6,
        "kw0"
       ]
-     }
+     },
+     "cam_d": 7.4,
+     "cam_y": 1.95
     },
     "bottom": {
      "background": "usa_nieve",
@@ -149,7 +159,8 @@
   {
    "speaker": "brad",
    "emotion": "blij",
-   "text": "*Perfect* day for ice cream!",
+   "text": "Time for *ice cream*!",
+   "pause": 0.5,
    "split": {
     "top": {
      "background": "pueblo",
@@ -192,8 +203,9 @@
   {
    "speaker": "pepe",
    "emotion": "verdrietig",
-   "text": "Tell my *mother*... I love her.",
+   "text": "Tell my mother... I *love* her.",
    "say": "Tel mai máder... ai lof her.",
+   "pause": 0.6,
    "split": {
     "top": {
      "background": "pueblo",
@@ -205,15 +217,16 @@
       "59°F"
      ],
      "cast_emotion": {
-      "pepe": "bang"
+      "pepe": "verdrietig"
      },
      "layers": {
       "pepe": [
        6,
        8,
-       "kw0"
+       0
       ]
-     }
+     },
+     "push": 0.3
     },
     "bottom": {
      "background": "usa_nieve",
@@ -246,6 +259,10 @@
     "pepe",
     "brad"
    ],
+   "cast_x": {
+    "pepe": -0.45,
+    "brad": 1.0
+   },
    "cast_emotion": {
     "pepe": "bang",
     "brad": "blij"
@@ -260,11 +277,8 @@
    "twist": true,
    "sticker": "PEPE VISITS USA",
    "snow": "heavy",
-   "id": 6,
-   "cast_x": {
-    "pepe": -0.45,
-    "brad": 1.0
-   }
+   "id": 6
   }
- ]
+ ],
+ "lead_in": 0.6
 }

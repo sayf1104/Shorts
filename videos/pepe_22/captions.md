@@ -7,7 +7,7 @@ Titel:
 ```
 Beschrijving:
 ```
-Mexico at 59°F: SIX jackets and a goodbye letter 🥶
+Mexico at 59°F: EIGHT jackets and a goodbye message 🥶
 USA at 5°F: shorts and ice cream 🍦
 Then Pepe visited Chicago...
 
@@ -20,7 +20,7 @@ Mexico vs USA #1
 
 ## Instagram Reels
 ```
-Mexico at 59°F: six jackets and a goodbye letter 🥶
+Mexico at 59°F: eight jackets and a goodbye message 🥶
 USA at 5°F: shorts and ice cream 🍦
 Then Pepe visited Chicago...
 
