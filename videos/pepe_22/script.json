@@ -1,0 +1,270 @@
+{
+ "speed": 1.25,
+ "channel": "pepe_english",
+ "renderer": "3d",
+ "music": {
+  "mood": "playful"
+ },
+ "video_id": "pepe_22",
+ "title": "Mexico vs USA: Cold",
+ "headline": "WHEN IT'S \"COLD\"",
+ "series": "Mexico vs USA #1",
+ "topic": "Split-screen: in Mexico bij 15°C zit Pepe in steeds meer jassen, in de VS bij -15°C eet buurman Brad een ijsje in korte broek. Twist: Pepe gaat naar Chicago en bevriest in een ijsblok.",
+ "tail": 1.0,
+ "cover_text": "59°F VS 5°F",
+ "cover_time": 1.2,
+ "scenes": [
+  {
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "It's *freezing*!",
+   "say": "¡Its fríising!",
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "bang"
+     },
+     "layers": {
+      "pepe": 4
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     }
+    }
+   },
+   "id": 1,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "brad",
+   "emotion": "blij",
+   "text": "Finally! *Shorts* weather!",
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "bang"
+     },
+     "layers": {
+      "pepe": 4
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     }
+    }
+   },
+   "id": 2,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "bang",
+   "text": "One more *jacket*!",
+   "say": "¡Uan mor yáket!",
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "bang"
+     },
+     "layers": {
+      "pepe": [
+       4,
+       6,
+       "kw0"
+      ]
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     }
+    }
+   },
+   "id": 3,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "brad",
+   "emotion": "blij",
+   "text": "*Perfect* day for ice cream!",
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "bang"
+     },
+     "layers": {
+      "pepe": 6
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "blij"
+     },
+     "snow": "heavy"
+    }
+   },
+   "id": 4,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "pepe",
+   "emotion": "verdrietig",
+   "text": "Tell my *mother*... I love her.",
+   "say": "Tel mai máder... ai lof her.",
+   "split": {
+    "top": {
+     "background": "pueblo",
+     "cast": [
+      "pepe"
+     ],
+     "label": [
+      "MEXICO",
+      "59°F"
+     ],
+     "cast_emotion": {
+      "pepe": "bang"
+     },
+     "layers": {
+      "pepe": [
+       6,
+       8,
+       "kw0"
+      ]
+     }
+    },
+    "bottom": {
+     "background": "usa_nieve",
+     "cast": [
+      "brad"
+     ],
+     "label": [
+      "USA",
+      "5°F"
+     ],
+     "hold": {
+      "brad": "icecream"
+     },
+     "cast_emotion": {
+      "brad": "neutraal"
+     },
+     "snow": "heavy"
+    }
+   },
+   "id": 5,
+   "background": "pueblo",
+   "cast": []
+  },
+  {
+   "speaker": "brad",
+   "emotion": "blij",
+   "text": "Welcome to *Chicago*, *buddy*!",
+   "background": "usa_nieve",
+   "cast": [
+    "pepe",
+    "brad"
+   ],
+   "cast_emotion": {
+    "pepe": "bang",
+    "brad": "blij"
+   },
+   "layers": {
+    "pepe": 3
+   },
+   "transform": {
+    "who": "pepe",
+    "into": "pepe_ice"
+   },
+   "twist": true,
+   "sticker": "PEPE VISITS USA",
+   "snow": "heavy",
+   "id": 6,
+   "cast_x": {
+    "pepe": -0.45,
+    "brad": 1.0
+   }
+  }
+ ]
+}

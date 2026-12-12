@@ -8,6 +8,7 @@ import { RoundedBoxGeometry } from "../../vendor/addons/RoundedBoxGeometry.js";
 import { mat, mesh, buildFace, bodyMotion, arm } from "../../characters3d.js";
 import { buildRosa, buildRafa } from "./extras.js";
 import { buildExaminer, buildOfficer, buildPeggy } from "./extras2.js";
+import { buildBrad, makePepeIce } from "./frio.js";
 
 export const COLORS = {
   pepe: { skin: 0xe9b48c, nose: 0xe0937a, cheek: 0xf08a7a, hair: 0x3a2618, shirt: 0xf5b700, shirtDark: 0xd99a00,
@@ -235,6 +236,6 @@ export function buildLola() {
 }
 
 export const BUILDERS = { pepe: buildPepe, lola: buildLola, rosa: buildRosa, rafa: buildRafa,
-  examiner: buildExaminer, officer: buildOfficer, peggy: buildPeggy };
-export const FOODS = {};
+  examiner: buildExaminer, officer: buildOfficer, peggy: buildPeggy, brad: buildBrad };
+export const FOODS = { pepe_ice: () => makePepeIce(buildPepe) };
 export const PROP_BUILDERS = {};

@@ -1,0 +1,147 @@
+{
+  "1": {
+    "heard": "It's freezing.",
+    "words": [
+      {
+        "word": "It's",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "word": "*freezing*!",
+        "start": 0.26,
+        "end": 0.54
+      }
+    ]
+  },
+  "2": {
+    "heard": "Finally Shorts Weather",
+    "words": [
+      {
+        "word": "Finally!",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "*Shorts*",
+        "start": 0.28,
+        "end": 0.64
+      },
+      {
+        "word": "weather!",
+        "start": 0.64,
+        "end": 0.86
+      }
+    ]
+  },
+  "3": {
+    "heard": "One more jacket",
+    "words": [
+      {
+        "word": "One",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "more",
+        "start": 0.2,
+        "end": 0.42
+      },
+      {
+        "word": "*jacket*!",
+        "start": 0.42,
+        "end": 0.74
+      }
+    ]
+  },
+  "4": {
+    "heard": "Perfect day for ice cream.",
+    "words": [
+      {
+        "word": "*Perfect*",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "day",
+        "start": 0.2,
+        "end": 0.46
+      },
+      {
+        "word": "for",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "word": "ice",
+        "start": 0.64,
+        "end": 0.84
+      },
+      {
+        "word": "cream!",
+        "start": 0.84,
+        "end": 1.1
+      }
+    ]
+  },
+  "5": {
+    "heard": "It's el my mother I love her.",
+    "words": [
+      {
+        "word": "Tell",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "my",
+        "start": 0.16,
+        "end": 0.38
+      },
+      {
+        "word": "*mother*...",
+        "start": 0.38,
+        "end": 0.76
+      },
+      {
+        "word": "I",
+        "start": 0.76,
+        "end": 1.14
+      },
+      {
+        "word": "love",
+        "start": 1.14,
+        "end": 1.34
+      },
+      {
+        "word": "her.",
+        "start": 1.34,
+        "end": 1.56
+      }
+    ]
+  },
+  "6": {
+    "heard": "Welcome to Chicago buddy",
+    "words": [
+      {
+        "word": "Welcome",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "word": "to",
+        "start": 0.22,
+        "end": 0.4
+      },
+      {
+        "word": "*Chicago*,",
+        "start": 0.4,
+        "end": 0.74
+      },
+      {
+        "word": "*buddy*!",
+        "start": 0.74,
+        "end": 1.12
+      }
+    ]
+  }
+}

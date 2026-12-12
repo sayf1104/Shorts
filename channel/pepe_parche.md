@@ -301,3 +301,19 @@ Aan via `"style": {"motion": "motivated"}` in `channel/pepe_parche.json` en `pep
 - **Ondertitels:** keyword-kleur en pop-in blijven, het trillen is weg.
 - Emotie-FX en emotiehoudingen blijven: die hebben een reden (de emotie in stem en script).
 - Script schrijven: kies de emotie die je in de stem hoort; zet `*keyword*` alleen op woorden die de stem ook benadrukt.
+
+## Mexico vs USA: techniek (sinds pepe_22, Engels kanaal `pepe_english`)
+- **Split-screen in script.json:** per scène `"split": {"top": {...}, "bottom": {...}}`. Elke helft is een halve scène met
+  eigen `background`, `cast`, `cast_emotion`, `hold`, `layers`, `snow`, `label` (bv. `["MEXICO","59°F"]`), optioneel
+  `label_color`, `cam_d`, `cam_y`. Tekst/stem/`speaker` horen bij de scène; de spreker staat in één helft.
+  Renderer: twee keer tekenen per frame (viewport/scissor), vaste kadrering per helft, rustige push-in alleen in de
+  helft van wie praat. Ondertitel in de helft van de spreker (boven y=660, onder y=1420). Witte scheidingslijn,
+  labels links bij de naad, rode "VS"-badge in het midden. Geen vlaggen.
+- Een scène zonder `split` (bv. de twist) is gewoon schermvullend.
+- **Decor `usa_nieve`:** besneeuwde voortuin (houten huis, wit hekje, dennen, sneeuwpop), vallende sneeuw; `"snow": "heavy"` = meer.
+- **`"layers": {"pepe": n}`** of `[van, naar, "kw0"]`: winterjassen over elkaar (elke jas een kleur, muts + sjaal),
+  nieuwe jas ploft erover op het keyword. Armen om zichzelf heen + bibberen (kou = reden voor de beweging).
+- **Transformatie `pepe_ice`:** Pepe (3 jassen) bevroren in een ijsblok.
+- **Brad** (Amerikaanse buurman, vast bijpersonage): groot, rozig verbrand, blond flat-top, wit hemdje, rode zwembroek,
+  slippers, zonnebril op het voorhoofd. Altijd ontspannen. Kokoro `am_puck`. `"hold": {"brad": "icecream"}`.
+- pepe_22 = Mexico vs USA #1 (kou): 7,1 s, Pepe 4→6→8 jassen bij 59°F, Brad ijsje bij 5°F, twist: Chicago = ijsblok.

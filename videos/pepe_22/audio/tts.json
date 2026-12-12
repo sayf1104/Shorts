@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "file": "audio/scene_01.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 2,
+    "file": "audio/scene_02.wav",
+    "engine": "kokoro:am_puck"
+  },
+  {
+    "id": 3,
+    "file": "audio/scene_03.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 4,
+    "file": "audio/scene_04.wav",
+    "engine": "kokoro:am_puck"
+  },
+  {
+    "id": 5,
+    "file": "audio/scene_05.wav",
+    "engine": "kokoro:em_alex"
+  },
+  {
+    "id": 6,
+    "file": "audio/scene_06.wav",
+    "engine": "kokoro:am_puck"
+  }
+]

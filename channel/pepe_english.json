@@ -293,6 +293,28 @@
      "robot": true
     }
    }
+  },
+  "brad": {
+   "display": "Brad",
+   "on_screen": true,
+   "look": "American neighbour: big, sunburnt pink, blond flat-top, white tank top, red knee-length swim shorts, flip-flops, sunglasses on his forehead. Always relaxed, never cold.",
+   "voice": {
+    "edge": {
+     "voice": "en-US-GuyNeural",
+     "rate": "+4%",
+     "pitch": "+0Hz"
+    },
+    "piper": {
+     "model": "en_US-ryan-high",
+     "length_scale": 0.95,
+     "takes": 2
+    },
+    "kokoro": {
+     "voice": "am_puck",
+     "lang": "en-us",
+     "speed": 1.0
+    }
+   }
   }
  },
  "emotions": [
@@ -306,7 +328,8 @@
   "mysterieus"
  ],
  "backgrounds": [
-  "sala"
+  "sala",
+  "usa_nieve"
  ],
  "cameras": [
   "zoom_in",

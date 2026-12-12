@@ -143,6 +143,16 @@ async function setup(tl) {
     sc.items = layout(sc);
     for (const w of sc.words) if (w.kw) w.kwIndex = kwCount++;
     sc.shots = planShots(sc);
+    // split-screen ("Mexico vs USA"): "split": {"top": {...}, "bottom": {...}} = twee halve scènes tegelijk.
+    // Elke helft heeft een eigen decor/cast/emoties/rekwisieten; tekst, stem en woorden zijn van de scène.
+    if (sc.split) {
+      sc.halves = {};
+      for (const k of ["top", "bottom"]) {
+        const h = { ...sc, ...sc.split[k], split: null, halves: null, half: k };
+        h.items = layout(h); h.shots = planShots(h);
+        sc.halves[k] = h;
+      }
+    }
   }
 }
 
@@ -211,14 +221,52 @@ function placeCamera(sc, t) {
   return shot;
 }
 
+let VIEW = { y0: 0, h: H };   // welk deel van het beeld nu getekend wordt (split-screen: boven/onder)
 function project(v) {
   const p = v.clone().project(camera);
-  return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H, p.z];
+  return [(p.x + 1) / 2 * W, VIEW.y0 + (1 - p.y) / 2 * VIEW.h, p.z];
+}
+
+// camera voor een helft van het split-screen: vaste kadrering op de hele cast (beeld vertelt het verhaal),
+// alleen een rustige push-in terwijl iemand in deze helft praat (beweging volgt de stem)
+function halfCamera(sc, t) {
+  const cx = sc.items.length ? sc.items.reduce((a, b) => a + b.x, 0) / sc.items.length : 0;
+  const many = sc.items.length > 1;
+  let d = (sc.cam_d || (many ? 7.2 : 6.4));
+  const talking = sc.items.some((i) => i.id === sc.speaker);
+  if (talking) d *= 1 - 0.07 * clamp((t - sc.speech_start) / 1.5, 0, 1);
+  const lookY = sc.cam_y ?? (sc.half === "top" ? 1.85 : 1.35);   // boven: personage lager, onder de kopregel
+  const pos = new THREE.Vector3(cx, lookY + 0.15, d), look = new THREE.Vector3(cx, lookY, 0);
+  let shake = 0;
+  for (const e of TLd.events) if ((e.type === "impact" || e.type === "poof" || e.type === "crash") && (!e.half || e.half === sc.half)) shake += 0.05 * decay(t - e.t, 0.35);
+  pos.x += Math.sin(t * 71) * shake; pos.y += Math.cos(t * 63) * shake;
+  camera.position.copy(pos); camera.fov = 36; camera.aspect = W / (H / 2); camera.updateProjectionMatrix(); camera.lookAt(look);
+  return { type: "medium" };
 }
 
 function renderFrame(n) {
   const t = n / TLd.fps;
   const { sc } = sceneAt(t);
+  let fx = "", shot;
+  if (sc.halves) {
+    renderer.setScissorTest(true);
+    for (const [k, y0] of [["top", 0], ["bottom", H / 2]]) {
+      VIEW = { y0, h: H / 2 };
+      renderer.setViewport(0, H / 2 - y0, W, H / 2); renderer.setScissor(0, H / 2 - y0, W, H / 2);
+      const r = drawScene(sc.halves[k], t, n);
+      fx += r.fx;
+    }
+    renderer.setScissorTest(false); renderer.setViewport(0, 0, W, H);
+    VIEW = { y0: 0, h: H }; camera.aspect = W / H; camera.updateProjectionMatrix();
+    shot = { type: "split" };
+  } else {
+    const r = drawScene(sc, t, n);
+    fx = r.fx; shot = r.shot;
+  }
+  overlay(sc, t, fx, shot);
+}
+
+function drawScene(sc, t, n) {
   const m = TLd.mouth[n] || 0;
   for (const mm of Object.values(MODELS)) mm.group.visible = false;
   // set-prop (bv. tafel met lege taartschaal)
@@ -287,7 +335,7 @@ function renderFrame(n) {
 
   // decor-gags van het pack (bv. ventilator met afstandsbediening)
   if (WORLD.updateWorld) WORLD.updateWorld({ t, sc, tl: TLd, items: sc.items, models: MODELS });
-  const shot = placeCamera(sc, t);
+  const shot = sc.half ? halfCamera(sc, t) : placeCamera(sc, t);
   // schermeffecten van het pack (denkwolkje, regenwolkje, wind...), met de camera van dit frame
   camera.updateMatrixWorld();
   // emotie-FX boven het hoofd, geprojecteerd met de camera van dít frame en de echte plek van het model (het pack kan het verplaatsen)
@@ -305,7 +353,10 @@ function renderFrame(n) {
   // flashback ("flashback": true): warme sepia-look, zachtere kleuren
   canvas.style.filter = sc.flashback ? "sepia(0.55) saturate(1.15) contrast(1.05)" : "";
   if (TLd.style.outline === false) renderer.render(scene, camera); else outline.render(scene, camera);
+  return { fx, shot };
+}
 
+function overlay(sc, t, fx, shot) {
   let lines = 0, flash = 0, red = 0;
   for (const e of TLd.events) {
     if (e.type === "impact" || e.type === "poof" || e.type === "crash") lines = Math.max(lines, decay(t - e.t, 0.45));
@@ -313,7 +364,9 @@ function renderFrame(n) {
     if (e.type === "poof") flash = Math.max(flash, 0.7 * decay(t - e.t, 0.12));
     if (e.type === "sting") { red = Math.max(red, decay(t - e.t - 0.56, 1.2)); lines = Math.max(lines, decay(t - e.t, 0.7)); }
   }
-  const subY = sc.subtitle_y || (shot.type === "twist" ? 1400 : TLd.style.subtitles.y);
+  // split: ondertitel in de helft van wie praat (oog blijft bij de spreker)
+  const inTop = sc.halves && sc.halves.top.items.some((i) => i.id === sc.speaker);
+  const subY = sc.subtitle_y || (sc.halves ? (inTop ? 660 : 1420) : shot.type === "twist" ? 1400 : TLd.style.subtitles.y);
   document.getElementById("ov").innerHTML = `
     <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       ${fx}
@@ -324,6 +377,7 @@ function renderFrame(n) {
       <rect width="${W}" height="${H}" fill="url(#vig)"/>
       <radialGradient id="redvig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.45" stop-color="#C00000" stop-opacity="0"/><stop offset="1" stop-color="#C00000" stop-opacity="0.75"/></radialGradient>
       ${red > 0.01 ? `<rect width="${W}" height="${H}" fill="url(#redvig)" opacity="${red.toFixed(2)}"/>` : ""}
+      ${sc.halves ? splitOverlay(sc, t) : ""}
       ${headline(t)}
       ${sticker(sc, t)}
       ${subtitle(sc, t, subY)}
@@ -331,6 +385,27 @@ function renderFrame(n) {
       ${progressBar(t)}
       ${flash > 0.01 ? `<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>` : ""}
     </svg>`;
+}
+
+// scheidingslijn + labels per helft (land + temperatuur) + VS-badge. Geen vlaggen: alleen tekst en kleur.
+function splitOverlay(sc, t) {
+  const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const tag = (lab, y, col, up) => {
+    if (!lab) return "";
+    const [name, sub] = Array.isArray(lab) ? lab : [lab, ""];
+    const w = Math.max(name.length * 46, (sub || "").length * 38) + 60;
+    const h = sub ? 132 : 80, top = up ? y - h : y;
+    return `<g><rect x="34" y="${top + 6}" width="${w}" height="${h}" rx="18" fill="#000" opacity="0.35"/>
+      <rect x="28" y="${top}" width="${w}" height="${h}" rx="18" fill="${col}" stroke="#1a1a1a" stroke-width="7"/>
+      <text x="${28 + w / 2}" y="${top + 62}" text-anchor="middle" font-family="Luckiest Guy" font-size="62" fill="#fff" stroke="#1a1a1a" stroke-width="10" paint-order="stroke">${esc(name)}</text>
+      ${sub ? `<text x="${28 + w / 2}" y="${top + 116}" text-anchor="middle" font-family="Luckiest Guy" font-size="50" fill="#FFD60A" stroke="#1a1a1a" stroke-width="9" paint-order="stroke">${esc(sub)}</text>` : ""}</g>`;
+  };
+  const T = sc.split.top, B = sc.split.bottom;
+  return `<rect x="0" y="${H / 2 - 9}" width="${W}" height="18" fill="#fff" stroke="#1a1a1a" stroke-width="6"/>
+    ${tag(T.label, H / 2 - 26, T.label_color || "#1f8a4c", true)}
+    ${tag(B.label, H / 2 + 26, B.label_color || "#2a4fb8", false)}
+    <g transform="translate(${W / 2} ${H / 2})"><circle r="62" fill="#E0282E" stroke="#1a1a1a" stroke-width="8"/>
+      <text y="22" text-anchor="middle" font-family="Luckiest Guy" font-size="66" fill="#fff" stroke="#1a1a1a" stroke-width="8" paint-order="stroke">VS</text></g>`;
 }
 
 window.setup = setup;
