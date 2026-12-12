@@ -1,0 +1,172 @@
+{
+ "id": "ep01",
+ "title": "Christmas Lights War",
+ "headline": "CHRISTMAS LIGHTS WAR",
+ "music": "xmas",
+ "lead_in": 0.7,
+ "pause": 0.5,
+ "tail": 1.6,
+ "cover_time": 9.0,
+ "start_state": {
+  "night": true,
+  "doug_lights": 1,
+  "gary_lights": 0,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "loops": "A open (frame 1): Doug heeft mooie lampjes, Gary staart woedend in het donker -> wat gaat Gary doen? | B open: waarom blijft Doug zo kalm? Het oranje snoer over het hek is de hele tijd te zien | A dicht + escalatie: steeds meer lampjes | B dicht (twist): het is Dougs stroom; Doug trekt de stekker eruit | einde: alleen Gary's snor-lampjes knipperen nog.",
+ "lines": [
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Tasteful. Elegant. *Classy*.",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Classy? Hold my *eggnog*.",
+   "cam": "gary",
+   "do": [
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "lights_on",
+     "shake": 6
+    },
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Cute*.",
+   "cam": "doug",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "CUTE?! *More* lights!",
+   "do": [
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 2,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "lights_on",
+     "shake": 10
+    },
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Beat THAT, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "do": [
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 3,
+     "at": "kw0",
+     "sound": "lights_on",
+     "shake": 14
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... whose *power* is that?",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   },
+   "do": [
+    {
+     "type": "cam",
+     "shot": "cord",
+     "at": "kw0",
+     "dt": 0.25
+    },
+    {
+     "type": "reveal",
+     "at": "kw0",
+     "dt": 0.25,
+     "sound": "sting"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    },
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "unplug",
+     "at": "end",
+     "dt": 0.75,
+     "sound": "click"
+    },
+    {
+     "type": "music_stop",
+     "at": "end",
+     "dt": 0.75,
+     "sound": "power_down",
+     "shake": 8
+    }
+   ],
+   "pause": 1.9
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...Merry *Christmas*?",
+   "cam": "gary",
+   "react": {
+    "doug": "smug"
+   },
+   "do": [
+    {
+     "type": "fx",
+     "at": "start",
+     "sound": "crickets",
+     "gain": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -28,7 +28,7 @@ function bush(x, y, s, c = "#3E9B4F") {
   return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 0 Q-90 -50 -45 -60 Q-35 -100 5 -88 Q40 -110 62 -70 Q100 -55 78 0Z" fill="${c}" stroke="${INK}" stroke-width="${SW}" stroke-linejoin="round"/></g>`;
 }
 
-export function setSvg(t = 0) {
+export function setSvg(t = 0, night = false) {
   // gazon links (Gary): ongelijk met gele plekken; rechts (Doug): perfecte maaistroken
   let stripes = "";
   for (let k = 0; k < 7; k++) stripes += `<path d="M${560 + k * 80} 1080 L${640 + k * 80} 1080 L${640 + k * 150} 1920 L${560 + k * 150} 1920Z" fill="${k % 2 ? "#6CC04A" : "#7ACF56"}"/>`;
@@ -47,7 +47,7 @@ export function setSvg(t = 0) {
   return `
     <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EC4F0"/><stop offset="1" stop-color="#CDEFFF"/></linearGradient></defs>
     <rect width="${W}" height="1100" fill="url(#sky)"/>
-    <circle cx="930" cy="150" r="80" fill="#FFE066" stroke="${INK}" stroke-width="7"/>
+    ${night ? "" : `<circle cx="930" cy="150" r="80" fill="#FFE066" stroke="${INK}" stroke-width="7"/>`}
     ${clouds}
     <path d="M0 1000 Q200 930 420 990 Q700 920 1080 980 L1080 1100 L0 1100Z" fill="#9AD97A" stroke="${INK}" stroke-width="6"/>
     ${house(270, "#FFD66B", "#D9483B", "#8C4A2F", "#FFFFFF", false)}
