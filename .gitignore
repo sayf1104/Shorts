@@ -4,3 +4,7 @@ videos/*/audio/*.wav
 videos/*/audio/*.mp3
 __pycache__/
 node_modules/
+
+# The Neighbours: tussenbestanden
+neighbours/episodes/*/frames/
+neighbours/episodes/*/raw.mp4
