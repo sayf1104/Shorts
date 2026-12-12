@@ -23,6 +23,7 @@ FPS = 30
 STEPS = ["voice", "timing", "timeline", "render", "mix"]
 
 CAST = {   # stemmen (Kokoro, Apache-2.0). Eén stem per personage, nooit wisselen.
+    "narrator": {"voice": "am_michael", "lang": "en-us", "speed": 1.0},   # verteller (derde persoon, niet in beeld)
     "gary": {"voice": "am_fenrir", "lang": "en-us", "speed": 1.0},
     "doug": {"voice": "bm_lewis", "lang": "en-gb", "speed": 0.95},
 }

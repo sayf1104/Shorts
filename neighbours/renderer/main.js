@@ -219,7 +219,7 @@ function subtitle(t) {
   const word = w.w.toUpperCase(), kw = w.kw;
   const size = Math.min(kw ? 190 : 150, 820 / (word.length * 0.48));
   const p = easeOutBack(clamp((t - w.s + 0.03) / 0.14, 0, 1)), sc = (kw ? 0.35 : 0.6) + (kw ? 0.65 : 0.4) * p;
-  const fill = kw ? (cur.who === "gary" ? "#FF5A3D" : "#5AC8FF") : "#FFFFFF";
+  const fill = kw ? ({ gary: "#FF5A3D", doug: "#5AC8FF" }[cur.who] || "#FFD23F") : "#FFFFFF";   // verteller: geel
   return `<g transform="translate(540 1400) rotate(${kw ? -4 : -1}) scale(${sc.toFixed(3)})">
     <text y="10" text-anchor="middle" font-family="Bangers" font-size="${size.toFixed(0)}" letter-spacing="2" fill="#000" opacity="0.45" transform="translate(7 9)">${word}</text>
     <text y="10" text-anchor="middle" font-family="Bangers" font-size="${size.toFixed(0)}" letter-spacing="2" fill="${fill}" stroke="${INK}" stroke-width="20" stroke-linejoin="round" paint-order="stroke">${word}</text></g>`;

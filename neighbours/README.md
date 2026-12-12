@@ -3,9 +3,14 @@
 Engels, wereldwijd. 2D-cartoon. Absurde mini-verhalen: twee buren willen elkaar overtreffen in iets alledaags,
 het escaleert, eindigt met een twist. Los van Dorpsdrama en Pepe Parche (eigen code in deze map).
 
+## Vorm
+Verteller vertelt het verhaal in de derde persoon (zoals bij story-shorts); Gary en Doug zeggen hun eigen korte zinnen ertussen.
+Keywords van de verteller zijn geel, van Gary rood, van Doug blauw.
+
 ## Personages (vast, niet per aflevering aanpassen)
 | id | Naam | Uiterlijk | Stem (Kokoro) |
 |---|---|---|---|
+| `narrator` | Verteller | niet in beeld; vertelt in de derde persoon, buren spreken alleen korte eigen zinnen | `am_michael` |
 | `gary` | Gary | klein, rond, kaal, gember hoefijzerkrans + enorme snor, oranje Hawaii-shirt, cargoshort, witte sokken in sandalen. Luid, opschepperig | `am_fenrir` |
 | `doug` | Doug | lang, dun, keurige bruine scheiding, navy pullover-vestje met ruitjes, wit hemd, kaki broek, instappers. Beleefd-zelfvoldaan | `bm_lewis` (0.95) |
 
