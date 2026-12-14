@@ -389,7 +389,7 @@ def step_mix(ep: Path, script: dict) -> None:
     cap = ep / "captions.md"
     if cap.exists():
         blocks = re.findall(r"```\n(.*?)```", cap.read_text(), re.S)
-        for name, b in zip(["youtube_title", "youtube_description", "reels_caption", "tiktok_caption", "tiktok_pinned_comment"], blocks):
+        for name, b in zip(["youtube_title", "youtube_description", "reels_caption", "tiktok_caption", "tiktok_pinned_comment", "youtube_tags"], blocks):
             (out / f"{name}.txt").write_text(b.strip() + "\n")
     print(f"Klaar: {mp4}")
 

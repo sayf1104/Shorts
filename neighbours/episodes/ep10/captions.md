@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to make a bigger leaf pile 🍂 #shorts
+He Raked Every Leaf On The Street 🍂
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: one neat leaf pile. Gary: every leaf on the street 🍂
 Then Doug says: check the wind...
 
 Would you jump in it? 👇
-Follow for more The Neighbours
 
-The Neighbours #20
-#shorts #autumn #neighbours #animation #funny
+The Neighbours, part 20. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #autumn #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my leaf pile 🍂 pt. 20 #autumn #neighbours #animation 
 Vastgepinde reactie:
 ```
 He meant to do that. Obviously 😂👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, autumn, fall
 ```

@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a bigger dog 🐕 #shorts
+He Adopted The Biggest Dog At The Shelter 🐕
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a small, perfectly trained dog. Gary: the BIGGEST dog at the shelter 🐕
 Then Doug mentions the mailman...
 
 Big dog or small dog? 👇
-Follow for more The Neighbours
 
-The Neighbours #10
-#shorts #dog #neighbours #animation #funny
+The Neighbours, part 10. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #dog #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to get a bigger dog than me 🐕 pt. 10 #dog #neighbours #animat
 Vastgepinde reactie:
 ```
 Gary got his steps in today 😂 Small dog or big dog? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, dog, dogs
 ```

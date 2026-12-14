@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a bigger bouncy castle 🏰 #shorts
+He Rented The Biggest Bouncy Castle 🏰
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a little bouncy castle. Gary: the BIGGEST castle they had 🏰
 Then Doug looks at Gary's feet...
 
 Bouncy castle: kids only or adults too? 👇
-Follow for more The Neighbours
 
-The Neighbours #14
-#shorts #bouncycastle #neighbours #animation #funny
+The Neighbours, part 14. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #bouncycastle #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my bouncy castle 🏰 pt. 14 #bouncycastle #neighbours #
 Vastgepinde reactie:
 ```
 Still bouncier 😂 Agree? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, bouncycastle, party
 ```

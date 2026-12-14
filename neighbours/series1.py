@@ -199,6 +199,21 @@ def script_for(e):
             "cold_open": {"line": 6, "force": {"g_level": 3}}, "start_state": start, "lines": lines}
 
 
+# YouTube-titels: derde persoon (zoals de verteller), max ~50 tekens zodat ze niet worden afgekapt, twist niet verklappen
+YT_TITLE = {
+    2: "He Bought The Biggest Grill In Town To Win 🔥", 3: "He Used ALL The Snow To Beat His Neighbour ⛄",
+    4: "He Bought The Tallest Tree In The Forest 🎄", 5: "His Inflatable Santa Got WAY Too Big 🎅",
+    6: "He Bought The Biggest Firework In Town 🎆", 7: "He Bought A Bigger Pool. Then A BIGGER One 🏊",
+    8: "He Adopted The Biggest Dog At The Shelter 🐕", 9: "He Bought A Monster Truck To Beat His Neighbour 🚙",
+    10: "He Raked Every Leaf On The Street 🍂", 11: "He Bought The Loudest Speaker Ever 🔊",
+    12: "He Built A GIANT Mailbox To Beat His Neighbour 📬", 13: "He Used A Truck Of Fertilizer On One Sunflower 🌻",
+    14: "He Got A Hot Tub The Size Of A Pool ♨️", 15: "He Grew The Biggest Pumpkin In History 🎃",
+    16: "He Rented The Biggest Bouncy Castle 🏰", 17: "He Hooked His Fountain Up To A Fire Hydrant ⛲",
+    18: "He Built A Snow CASTLE To Beat His Neighbour ❄️", 19: "He Built A Giant Statue Of Himself 🗿",
+    20: "He Painted His Lawn To Beat His Neighbour 🟩", 21: "He Bought An Entire Gnome Army 🧙",
+}
+YT_TAGS = "the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime"
+
 # postvolgorde (winter vóór kerst, vuurwerk op oudejaarsavond); het deelnummer in de captions volgt deze volgorde
 POST_ORDER = [1, 5, 4, 3, 18, 11, 17, 20, 14, 8, 12, 15, 19, 16, 2, 13, 6, 7, 9, 10, 21]
 PART = {ep: i + 1 for i, ep in enumerate(POST_ORDER)}
@@ -212,7 +227,7 @@ def captions_for(e):
 ## YouTube Shorts
 Titel:
 ```
-{e['yt']} #shorts
+{YT_TITLE[e['n']]}
 ```
 Beschrijving:
 ```
@@ -220,10 +235,10 @@ Beschrijving:
 {h2}
 
 {e['q']}
-Follow for more The Neighbours
 
-The Neighbours #{n}
-#shorts #{tags[0]} #neighbours #animation #funny
+The Neighbours, part {n}. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #{tags[0]} #animation
 ```
 
 ## Instagram Reels
@@ -243,6 +258,11 @@ The Neighbours, part {n}. Follow for part {n + 1} 🏡
 Vastgepinde reactie:
 ```
 {e['pin']}
+```
+
+## YouTube tags
+```
+{YT_TAGS}, {tags[0]}, {tags[1]}
 ```
 """
 

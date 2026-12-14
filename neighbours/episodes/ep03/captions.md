@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to build a bigger snowman ⛄ #shorts
+He Used ALL The Snow To Beat His Neighbour ⛄
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: one tidy snowman. Gary: ALL the snow on the block ⛄
 But why did Doug build his in the shade...?
 
 Who wins this one?
-Follow for more The Neighbours
 
-The Neighbours #4
-#shorts #snowman #neighbours #animation #funny
+The Neighbours, part 4. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #snowman #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my snowman ⛄ pt. 4 #snowman #neighbours #animation #fy
 Vastgepinde reactie:
 ```
 Doug's tree was there the whole time 🌲👀
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, snowman, winter
 ```

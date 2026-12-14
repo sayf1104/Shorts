@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a taller Christmas tree 🎄 #shorts
+He Bought The Tallest Tree In The Forest 🎄
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a small, perfect tree. Gary: the tallest tree in the forest 🎄
 Doug only has one question...
 
 Has this ever happened to you?
-Follow for more The Neighbours
 
-The Neighbours #3
-#shorts #christmastree #neighbours #animation #funny
+The Neighbours, part 3. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #christmastree #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my christmas tree 🎄 pt. 3 #christmastree #neighbours 
 Vastgepinde reactie:
 ```
 Doug asked ONE question 😂 Did you see it coming? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, christmastree, christmas
 ```

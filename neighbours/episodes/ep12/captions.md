@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a bigger mailbox 📬 #shorts
+He Built A GIANT Mailbox To Beat His Neighbour 📬
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a classy little mailbox. Gary: the BIGGEST mailbox on the street 📬
 But Doug knows the town rules...
 
 How big was the fine? 👇
-Follow for more The Neighbours
 
-The Neighbours #11
-#shorts #mailbox #neighbours #animation #funny
+The Neighbours, part 11. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #mailbox #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my mailbox 📬 pt. 11 #mailbox #neighbours #animation #
 Vastgepinde reactie:
 ```
 You've got mail, Gary 😂📬👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, mailbox, hoa
 ```

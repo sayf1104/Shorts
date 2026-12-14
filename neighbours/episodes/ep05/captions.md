@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to beat my inflatable Santa 🎅 #shorts
+His Inflatable Santa Got WAY Too Big 🎅
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a cute little Santa. Gary: a GIANT Santa 🎅
 But what exactly did Gary fill it with...?
 
 Would you get the ladder? 😂
-Follow for more The Neighbours
 
-The Neighbours #2
-#shorts #santa #neighbours #animation #funny
+The Neighbours, part 2. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #santa #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my inflatable santa 🎅 pt. 2 #santa #neighbours #anima
 Vastgepinde reactie:
 ```
 Gary is still up there 🎈 Should Doug help? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, santa, christmas
 ```

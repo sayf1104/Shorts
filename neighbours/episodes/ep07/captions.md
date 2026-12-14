@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a bigger pool 🏊 #shorts
+He Bought A Bigger Pool. Then A BIGGER One 🏊
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a neat little pool. Gary: the BIGGEST pool he could find 🏊
 Then Doug asks about the water...
 
 Who's cleaning this up? 👇
-Follow for more The Neighbours
 
-The Neighbours #18
-#shorts #pool #neighbours #animation #funny
+The Neighbours, part 18. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #pool #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my pool 🏊 pt. 18 #pool #neighbours #animation #fyp
 Vastgepinde reactie:
 ```
 The fence held 😂 Doug stayed dry. Team Doug? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, pool, summer
 ```

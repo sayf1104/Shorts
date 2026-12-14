@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour bought a gnome army 🧙 #shorts
+He Bought An Entire Gnome Army 🧙
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: one tasteful gnome named Gerald. Gary: a gnome ARMY 🧙
 Then Doug says they're too close...
 
 Gnome more? Or gnome way? 👇
-Follow for more The Neighbours
 
-The Neighbours #21
-#shorts #gnomes #neighbours #animation #funny
+The Neighbours, part 21. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #gnomes #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really bought a whole gnome army 🧙 pt. 21 #gnomes #neighbours #animation #
 Vastgepinde reactie:
 ```
 Gerald survived 🫡👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, gnomes, garden
 ```

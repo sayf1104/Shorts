@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to out-grill me 🍔 #shorts
+He Bought The Biggest Grill In Town To Win 🔥
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
 But Doug knows something about six o'clock...
 
 Team Gary or Team Doug?
-Follow for more The Neighbours
 
-The Neighbours #15
-#shorts #bbq #neighbours #animation #funny
+The Neighbours, part 15. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #bbq #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to out-grill me 🍔 pt. 15 #bbq #neighbours #animation #fyp
 Vastgepinde reactie:
 ```
 Would you have warned Gary? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, bbq, grill
 ```

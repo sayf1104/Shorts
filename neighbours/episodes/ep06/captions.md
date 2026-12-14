@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to beat my New Year firework 🎆 #shorts
+He Bought The Biggest Firework In Town 🎆
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: one sensible firework. Gary: the BIGGEST rocket in town 🎆
 But Doug spots a tiny problem...
 
 Happy New Year from Gary 😂 Where did he land?
-Follow for more The Neighbours
 
-The Neighbours #17
-#shorts #fireworks #neighbours #animation #funny
+The Neighbours, part 17. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #fireworks #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my firework 🎆 pt. 17 #fireworks #neighbours #animatio
 Vastgepinde reactie:
 ```
 Safety first. Always safety 🧯 Team Doug? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, fireworks, newyear
 ```

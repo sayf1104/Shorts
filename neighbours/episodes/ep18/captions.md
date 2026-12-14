@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to build a bigger snow fort ❄️ #shorts
+He Built A Snow CASTLE To Beat His Neighbour ❄️
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a cozy little snow fort. Gary: a whole snow CASTLE ❄️
 Then Doug points at Gary's roof...
 
 Who wins the snowball fight now? 👇
-Follow for more The Neighbours
 
-The Neighbours #5
-#shorts #snow #neighbours #animation #funny
+The Neighbours, part 5. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #snow #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my snow fort ❄️ pt. 5 #snow #neighbours #animation #
 Vastgepinde reactie:
 ```
 Look at Gary's roof from the start 👀👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, snow, winter
 ```

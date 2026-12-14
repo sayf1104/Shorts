@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get a bigger car 🚙 #shorts
+He Bought A Monster Truck To Beat His Neighbour 🚙
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: a sensible little car. Gary: a MONSTER TRUCK 🚙
 But Doug knows something about Gary's lawn...
 
 Should Gary have checked first? 👇
-Follow for more The Neighbours
 
-The Neighbours #19
-#shorts #car #neighbours #animation #funny
+The Neighbours, part 19. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #car #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to beat my new car 🚙 pt. 19 #car #neighbours #animation #fyp
 Vastgepinde reactie:
 ```
 Does it float? 😂 Answer wrong only 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, car, monstertruck
 ```

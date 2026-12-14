@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour painted his lawn to beat mine 🟩 #shorts
+He Painted His Lawn To Beat His Neighbour 🟩
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: the greenest lawn on the street. Gary: green PAINT 🟩
 Then Doug asks one question...
 
 Is painting your lawn cheating? 👇
-Follow for more The Neighbours
 
-The Neighbours #8
-#shorts #lawn #neighbours #animation #funny
+The Neighbours, part 8. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #lawn #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really painted his lawn to beat mine 🟩 pt. 8 #lawn #neighbours #animation 
 Vastgepinde reactie:
 ```
 Gary is the greenest now. Technically he won 😂👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, lawn, garden
 ```

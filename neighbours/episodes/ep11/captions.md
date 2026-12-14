@@ -3,7 +3,7 @@
 ## YouTube Shorts
 Titel:
 ```
-My neighbour tried to get louder speakers 🔊 #shorts
+He Bought The Loudest Speaker Ever 🔊
 ```
 Beschrijving:
 ```
@@ -11,10 +11,10 @@ Doug: soft music on a tiny speaker. Gary: the BIGGEST speaker ever 🔊
 Then Doug asks one question about the volume...
 
 Where did the moustache land? 👀
-Follow for more The Neighbours
 
-The Neighbours #6
-#shorts #speaker #neighbours #animation #funny
+The Neighbours, part 6. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #speaker #animation
 ```
 
 ## Instagram Reels
@@ -34,4 +34,9 @@ he really tried to out-loud me 🔊 pt. 6 #speaker #neighbours #animation #fyp
 Vastgepinde reactie:
 ```
 Check Doug's lawn at the end 👀 Who saw where it landed? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, speaker, music
 ```
