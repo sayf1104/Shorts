@@ -1,4 +1,4 @@
-# Captions ep21: Garden Gnomes
+# Captions ep21: Garden Gnomes (deel 21)
 
 ## YouTube Shorts
 Titel:

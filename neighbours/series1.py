@@ -178,29 +178,36 @@ def script_for(e):
         {"who": "narrator", "text": l[0], "react": {"doug": "smug", "gary": "angry"}},
         {"who": "doug", "emo": "smug", "text": l[1], "cam": "doug"},
         {"who": "narrator", "text": "Gary took that *personally*.", "cam": "gary", "react": {"gary": "angry"}},
-        {"who": "gary", "emo": "angry", "text": l[2], "cam": "gary", "pause": 0.8,
+        {"who": "gary", "emo": "angry", "text": l[2], "cam": "gary", "pause": 0.55,
          "do": [{"type": "cam", "shot": "wide", "at": "end", "dt": 0.2},
                 {"type": "set", "key": "g_level", "value": 1, "at": "end", "dt": 0.25, "sound": "grow", "shake": 5}]},
-        {"who": "doug", "emo": "smug", "text": l[3], "cam": "doug", "react": {"gary": "proud"}},
-        {"who": "narrator", "text": l[4], "react": {"gary": "angry"}, "pause": 0.8,
+        {"who": "narrator", "text": l[4], "react": {"gary": "proud"}, "pause": 0.55,
          "do": [{"type": "set", "key": "g_level", "value": 2, "at": "end", "dt": 0.2, "sound": "grow", "shake": 8}]},
-        {"who": "gary", "emo": "proud", "text": l[5], "react": {"doug": "smug"}, "pause": 0.6,
+        {"who": "gary", "emo": "proud", "text": l[5], "react": {"doug": "smug"}, "pause": 0.45,
          "do": [{"type": "set", "key": "g_level", "value": 3, "at": "kw0", "sound": "grow", "shake": 12}]},
-        {"who": "narrator", "text": "But Doug just smiled. He knew something Gary *didn't*.", "cam": "doug", "react": {"doug": "smug", "gary": "proud"}},
+        {"who": "narrator", "text": "But Doug knew something Gary *didn't*.", "cam": "doug", "react": {"doug": "smug", "gary": "proud"}},
         {"who": "doug", "emo": "smug", "text": l[6], "cam": "doug", "pause": 0.3,
          "do": [{"type": "emo", "who": "gary", "emo": "shocked", "at": "end", "dt": 0.1}]},
         {"who": "narrator", "text": l[7], "cam": e.get("twist_cam", "wide"), "react": {"gary": "shocked"},
          "pause": round(tw["dur"] * 0.75 + 0.4, 2), "do": [tev] + sounds + [{"type": "emo", "who": "gary", "emo": "scared", "at": "kw0", "dt": tw.get("dt", 0.1) + 0.2}]},
         final,
+        # loop: deze zin loopt naadloos over in de cold open (Gary die alweer overdrijft)
+        {"who": "narrator", "text": "Gary took that *personally*.", "cam": e.get("final_cam", "gary"), "react": {"gary": "angry", "doug": "smug"}, "pause": 0},
     ]
     return {"id": f"ep{e['n']:02d}", "title": e["title"], "headline": e["headline"], "music": e["music"],
-            "lead_in": 0.3, "pause": 0.35, "tail": 1.6, "cover_line": 7, "cover_dt": 0.25, "start_state": start, "lines": lines}
+            "lead_in": 0.3, "pause": 0.25, "tail": 0.35, "speed": 1.07, "cover_line": 6, "cover_dt": 0.25,
+            "cold_open": {"line": 6, "force": {"g_level": 3}}, "start_state": start, "lines": lines}
+
+
+# postvolgorde (winter vóór kerst, vuurwerk op oudejaarsavond); het deelnummer in de captions volgt deze volgorde
+POST_ORDER = [1, 5, 4, 3, 18, 11, 17, 20, 14, 8, 12, 15, 19, 16, 2, 13, 6, 7, 9, 10, 21]
+PART = {ep: i + 1 for i, ep in enumerate(POST_ORDER)}
 
 
 def captions_for(e):
-    n, tags = e["n"], e["tags"]
+    n, tags = PART[e["n"]], e["tags"]
     h1, h2 = e["hook"]
-    return f"""# Captions ep{n:02d}: {e['title']}
+    return f"""# Captions ep{e['n']:02d}: {e['title']} (deel {n})
 
 ## YouTube Shorts
 Titel:

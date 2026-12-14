@@ -1,4 +1,4 @@
-# Captions ep17: Fountain
+# Captions ep17: Fountain (deel 7)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ Then Doug asks about the off switch...
 How long was Gary up there? 👇
 Follow for more The Neighbours
 
-The Neighbours #17
+The Neighbours #7
 #shorts #fountain #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: an elegant little fountain. Gary: hooked his up to the FIRE HYDRANT ⛲
 Then Doug asks about the off switch...
 
 How long was Gary up there? 👇
-The Neighbours, part 17. Follow for part 18 🏡
+The Neighbours, part 7. Follow for part 8 🏡
 #fountain #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my fountain ⛲ pt. 17 #fountain #neighbours #animation #fyp
+he really tried to beat my fountain ⛲ pt. 7 #fountain #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

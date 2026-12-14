@@ -13,6 +13,7 @@ let HEAD = {};
 // afleveringen met voorwerpen: personages iets naar binnen, voorwerpen naast hun huis (grond y=1230)
 const PROP_AT = { gary: [205, 1230], doug: [935, 1230] };
 let TL = null, PROPS_MODE = false;
+let FORCE = null;   // cold open: toestand vastzetten op het reuzenmoment
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); };
@@ -28,6 +29,7 @@ function setup(tl) {
 // ------------------------------------------------------------ voorwerpen + twist
 // huidige schaal van een voorwerp: groeit met een kleine overshoot als het niveau omhoog gaat
 function levelAt(key, t) {
+  if (FORCE && FORCE[key] !== undefined) return { lvl: FORCE[key], lv: LEVEL_SCALE[FORCE[key]] };
   let prev = 0, cur = (TL.start_state || {})[key] || 0, tc = -9;
   for (const e of TL.events) { if (e.t > t) break; if (e.type === "set" && e.key === key) { prev = cur; cur = e.value; tc = e.t; } }
   const u = clamp((t - tc) / 0.45, 0, 1);
@@ -89,6 +91,7 @@ function stateAt(t) {
     if (e.type === "unplug") { s.plugged = false; since.unplug = e.t; }
   }
   s.since = since;
+  if (FORCE) Object.assign(s, FORCE);
   return s;
 }
 
@@ -342,8 +345,24 @@ function charSvg(id, t, s, tw = null) {
 }
 
 // ------------------------------------------------------------ frame
+// terugspoelen: VHS-strepen, blauwige tint en het spoel-icoon
+function rewindFx(u, tr) {
+  let s = `<rect width="${W}" height="${H}" fill="#3B5BFF" opacity="${0.18 + 0.1 * Math.sin(tr * 90)}"/>`;
+  for (let k = 0; k < 7; k++) { const y = ((k * 331 + tr * 4200) % H); s += `<rect x="0" y="${y.toFixed(0)}" width="${W}" height="${14 + (k % 3) * 10}" fill="#fff" opacity="0.35"/>`; }
+  s += `<g transform="translate(540 1000)"><path d="M10 -70 L-90 0 L10 70Z M120 -70 L20 0 L120 70Z" fill="#fff" stroke="${INK}" stroke-width="10" stroke-linejoin="round"/></g>`;
+  return s;
+}
+
 function renderFrame(n) {
-  const t = n / TL.fps;
+  const tReal = n / TL.fps;
+  let t = tReal, rew = 0;
+  FORCE = null;
+  if (TL.cold && tReal < TL.cold.dur) {
+    const play = TL.cold.dur - TL.cold.rewind;
+    FORCE = TL.cold.force;
+    if (tReal < play) t = TL.cold.src + tReal;
+    else { rew = (tReal - play) / TL.cold.rewind; t = TL.cold.src + play - (tReal - play) * 7; }
+  }
   const s = stateAt(t);
   const cam = cameraAt(t);
   const tw = PROPS_MODE ? twistNow(t) : null;
@@ -384,9 +403,9 @@ function renderFrame(n) {
       ${tw && tw.g.front ? charSvg("gary", t, s, tw) : ""}
       ${garyWrapped(s, t)}
     </g>
-    ${headline(t)}
-    ${subtitle(t)}
-    ${progress(t)}`;
+    ${rew > 0 ? rewindFx(rew, tReal) : ""}
+    ${headline(tReal)}
+    ${rew > 0 ? "" : subtitle(t)}`;
   document.getElementById("v").innerHTML = svg;
 }
 

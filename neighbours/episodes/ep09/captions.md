@@ -1,4 +1,4 @@
-# Captions ep09: New Car
+# Captions ep09: New Car (deel 19)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ But Doug knows something about Gary's lawn...
 Should Gary have checked first? 👇
 Follow for more The Neighbours
 
-The Neighbours #9
+The Neighbours #19
 #shorts #car #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a sensible little car. Gary: a MONSTER TRUCK 🚙
 But Doug knows something about Gary's lawn...
 
 Should Gary have checked first? 👇
-The Neighbours, part 9. Follow for part 10 🏡
+The Neighbours, part 19. Follow for part 20 🏡
 #car #monstertruck #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my new car 🚙 pt. 9 #car #neighbours #animation #fyp
+he really tried to beat my new car 🚙 pt. 19 #car #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

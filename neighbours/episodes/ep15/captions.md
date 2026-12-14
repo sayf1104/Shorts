@@ -1,4 +1,4 @@
-# Captions ep15: Giant Pumpkin
+# Captions ep15: Giant Pumpkin (deel 12)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ But Doug knows something about Gary's garden...
 Does Gary still win first prize? 👇
 Follow for more The Neighbours
 
-The Neighbours #15
+The Neighbours #12
 #shorts #pumpkin #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a neat little prize pumpkin. Gary: the biggest pumpkin in HISTORY 🎃
 But Doug knows something about Gary's garden...
 
 Does Gary still win first prize? 👇
-The Neighbours, part 15. Follow for part 16 🏡
+The Neighbours, part 12. Follow for part 13 🏡
 #pumpkin #halloween #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my pumpkin 🎃 pt. 15 #pumpkin #neighbours #animation #fyp
+he really tried to beat my pumpkin 🎃 pt. 12 #pumpkin #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

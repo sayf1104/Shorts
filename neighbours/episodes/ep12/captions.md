@@ -1,4 +1,4 @@
-# Captions ep12: Mailbox
+# Captions ep12: Mailbox (deel 11)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ But Doug knows the town rules...
 How big was the fine? 👇
 Follow for more The Neighbours
 
-The Neighbours #12
+The Neighbours #11
 #shorts #mailbox #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a classy little mailbox. Gary: the BIGGEST mailbox on the street 📬
 But Doug knows the town rules...
 
 How big was the fine? 👇
-The Neighbours, part 12. Follow for part 13 🏡
+The Neighbours, part 11. Follow for part 12 🏡
 #mailbox #hoa #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my mailbox 📬 pt. 12 #mailbox #neighbours #animation #fyp
+he really tried to beat my mailbox 📬 pt. 11 #mailbox #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

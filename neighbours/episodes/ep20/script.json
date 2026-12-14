@@ -4,10 +4,17 @@
  "headline": "GREENEST LAWN WINS",
  "music": "sunny",
  "lead_in": 0.3,
- "pause": 0.35,
- "tail": 1.6,
- "cover_line": 7,
+ "pause": 0.25,
+ "tail": 0.35,
+ "speed": 1.07,
+ "cover_line": 6,
  "cover_dt": 0.25,
+ "cold_open": {
+  "line": 6,
+  "force": {
+   "g_level": 3
+  }
+ },
  "start_state": {
   "layout": "props",
   "night": false,
@@ -50,7 +57,7 @@
    "emo": "angry",
    "text": "Hold my *paint*.",
    "cam": "gary",
-   "pause": 0.8,
+   "pause": 0.55,
    "do": [
     {
      "type": "cam",
@@ -70,21 +77,12 @@
    ]
   },
   {
-   "who": "doug",
-   "emo": "smug",
-   "text": "Hm. *Bright*.",
-   "cam": "doug",
-   "react": {
-    "gary": "proud"
-   }
-  },
-  {
    "who": "narrator",
    "text": "So Gary painted his whole *lawn*.",
    "react": {
-    "gary": "angry"
+    "gary": "proud"
    },
-   "pause": 0.8,
+   "pause": 0.55,
    "do": [
     {
      "type": "set",
@@ -104,7 +102,7 @@
    "react": {
     "doug": "smug"
    },
-   "pause": 0.6,
+   "pause": 0.45,
    "do": [
     {
      "type": "set",
@@ -118,7 +116,7 @@
   },
   {
    "who": "narrator",
-   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "text": "But Doug knew something Gary *didn't*.",
    "cam": "doug",
    "react": {
     "doug": "smug",
@@ -186,6 +184,16 @@
    "react": {
     "doug": "smug"
    }
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry",
+    "doug": "smug"
+   },
+   "pause": 0
   }
  ]
 }

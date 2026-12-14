@@ -1,4 +1,4 @@
-# Captions ep11: Speaker War
+# Captions ep11: Speaker War (deel 6)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ Then Doug asks one question about the volume...
 Where did the moustache land? 👀
 Follow for more The Neighbours
 
-The Neighbours #11
+The Neighbours #6
 #shorts #speaker #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: soft music on a tiny speaker. Gary: the BIGGEST speaker ever 🔊
 Then Doug asks one question about the volume...
 
 Where did the moustache land? 👀
-The Neighbours, part 11. Follow for part 12 🏡
+The Neighbours, part 6. Follow for part 7 🏡
 #speaker #music #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to out-loud me 🔊 pt. 11 #speaker #neighbours #animation #fyp
+he really tried to out-loud me 🔊 pt. 6 #speaker #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

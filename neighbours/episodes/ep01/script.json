@@ -4,31 +4,202 @@
  "headline": "CHRISTMAS LIGHTS WAR",
  "music": "xmas",
  "lead_in": 0.3,
- "pause": 0.35,
- "tail": 1.6,
- "cover_time": 14.0,
- "start_state": {"night": true, "doug_lights": 1, "gary_lights": 0, "emo": {"gary": "angry", "doug": "smug"}},
+ "pause": 0.25,
+ "tail": 0.35,
+ "start_state": {
+  "night": true,
+  "doug_lights": 1,
+  "gary_lights": 0,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
  "loops": "A open: Doug heeft de mooiste lampjes, Gary staart woedend -> wat gaat Gary doen? | A dicht + escalatie | B open (verteller): Doug wist iets wat Gary niet wist | B dicht: het snoer, Dougs stroom; stekker eruit.",
  "lines": [
-  {"who": "narrator", "text": "Doug had the classiest Christmas *lights* on the street.", "react": {"doug": "smug", "gary": "angry"}},
-  {"who": "doug", "emo": "smug", "text": "Tasteful. Elegant. *Classy*.", "cam": "doug"},
-  {"who": "narrator", "text": "Gary took that *personally*.", "cam": "gary", "react": {"gary": "angry"}},
-  {"who": "gary", "emo": "angry", "text": "Hold my *eggnog*.", "cam": "gary",
-   "do": [{"type": "cam", "shot": "wide", "at": "end", "dt": 0.2}, {"type": "set", "key": "gary_lights", "value": 1, "at": "end", "dt": 0.25, "sound": "lights_on", "shake": 6}], "pause": 0.8},
-  {"who": "doug", "emo": "smug", "text": "Hm. *Cute*.", "cam": "doug", "react": {"gary": "angry"}},
-  {"who": "narrator", "text": "So Gary bought every light in *town*.", "react": {"gary": "angry"},
-   "do": [{"type": "set", "key": "gary_lights", "value": 2, "at": "end", "dt": 0.2, "sound": "lights_on", "shake": 10}], "pause": 0.8},
-  {"who": "gary", "emo": "proud", "text": "Beat THAT, *Doug*!", "react": {"doug": "smug"},
-   "do": [{"type": "set", "key": "gary_lights", "value": 3, "at": "kw0", "sound": "lights_on", "shake": 14}], "pause": 0.5},
-  {"who": "narrator", "text": "But Doug just smiled. He knew something Gary *didn't*.", "cam": "doug", "react": {"doug": "smug", "gary": "proud"}},
-  {"who": "doug", "emo": "smug", "text": "Gary... whose *power* is that?", "cam": "doug",
-   "do": [{"type": "cam", "shot": "cord", "at": "kw0", "dt": 0.25}, {"type": "reveal", "at": "kw0", "dt": 0.25, "sound": "sting"},
-          {"type": "emo", "who": "gary", "emo": "shocked", "at": "end", "dt": 0.1}], "pause": 0.3},
-  {"who": "narrator", "text": "It was *Doug's*.", "cam": "cord",
-   "do": [{"type": "cam", "shot": "wide", "at": "end", "dt": 0.15},
-          {"type": "unplug", "at": "end", "dt": 0.45, "sound": "click"},
-          {"type": "music_stop", "at": "end", "dt": 0.45, "sound": "power_down", "shake": 8}], "pause": 1.7},
-  {"who": "gary", "emo": "sad", "text": "...Merry *Christmas*?", "cam": "gary", "react": {"doug": "smug"},
-   "do": [{"type": "fx", "at": "start", "sound": "crickets", "gain": 1.0}]}
- ]
+  {
+   "who": "narrator",
+   "text": "Doug had the classiest Christmas *lights* on the street.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Tasteful. Elegant. *Classy*.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Hold my *eggnog*.",
+   "cam": "gary",
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "lights_on",
+     "shake": 6
+    }
+   ],
+   "pause": 0.55
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary bought every light in *town*.",
+   "react": {
+    "gary": "angry"
+   },
+   "do": [
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "lights_on",
+     "shake": 10
+    }
+   ],
+   "pause": 0.55
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Beat THAT, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "do": [
+    {
+     "type": "set",
+     "key": "gary_lights",
+     "value": 3,
+     "at": "kw0",
+     "sound": "lights_on",
+     "shake": 14
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... whose *power* is that?",
+   "cam": "doug",
+   "do": [
+    {
+     "type": "cam",
+     "shot": "cord",
+     "at": "kw0",
+     "dt": 0.25
+    },
+    {
+     "type": "reveal",
+     "at": "kw0",
+     "dt": 0.25,
+     "sound": "sting"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "who": "narrator",
+   "text": "It was *Doug's*.",
+   "cam": "cord",
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.15
+    },
+    {
+     "type": "unplug",
+     "at": "end",
+     "dt": 0.45,
+     "sound": "click"
+    },
+    {
+     "type": "music_stop",
+     "at": "end",
+     "dt": 0.45,
+     "sound": "power_down",
+     "shake": 8
+    }
+   ],
+   "pause": 1.7
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...Merry *Christmas*?",
+   "cam": "gary",
+   "react": {
+    "doug": "smug"
+   },
+   "do": [
+    {
+     "type": "fx",
+     "at": "start",
+     "sound": "crickets",
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry",
+    "doug": "smug"
+   },
+   "pause": 0
+  }
+ ],
+ "speed": 1.07,
+ "cover_line": 6,
+ "cover_dt": 0.3,
+ "cold_open": {
+  "line": 6,
+  "force": {
+   "gary_lights": 3
+  }
+ }
 }

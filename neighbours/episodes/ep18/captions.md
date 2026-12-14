@@ -1,4 +1,4 @@
-# Captions ep18: Snow Fort
+# Captions ep18: Snow Fort (deel 5)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ Then Doug points at Gary's roof...
 Who wins the snowball fight now? 👇
 Follow for more The Neighbours
 
-The Neighbours #18
+The Neighbours #5
 #shorts #snow #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a cozy little snow fort. Gary: a whole snow CASTLE ❄️
 Then Doug points at Gary's roof...
 
 Who wins the snowball fight now? 👇
-The Neighbours, part 18. Follow for part 19 🏡
+The Neighbours, part 5. Follow for part 6 🏡
 #snow #winter #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my snow fort ❄️ pt. 18 #snow #neighbours #animation #fyp
+he really tried to beat my snow fort ❄️ pt. 5 #snow #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

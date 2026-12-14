@@ -1,4 +1,4 @@
-# Captions ep08: Dog Show
+# Captions ep08: Dog Show (deel 10)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ Then Doug mentions the mailman...
 Big dog or small dog? 👇
 Follow for more The Neighbours
 
-The Neighbours #8
+The Neighbours #10
 #shorts #dog #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a small, perfectly trained dog. Gary: the BIGGEST dog at the shelter 🐕
 Then Doug mentions the mailman...
 
 Big dog or small dog? 👇
-The Neighbours, part 8. Follow for part 9 🏡
+The Neighbours, part 10. Follow for part 11 🏡
 #dog #dogs #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to get a bigger dog than me 🐕 pt. 8 #dog #neighbours #animation #fyp
+he really tried to get a bigger dog than me 🐕 pt. 10 #dog #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

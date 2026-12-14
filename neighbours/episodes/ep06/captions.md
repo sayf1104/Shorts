@@ -1,4 +1,4 @@
-# Captions ep06: Fireworks Night
+# Captions ep06: Fireworks Night (deel 17)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ But Doug spots a tiny problem...
 Happy New Year from Gary 😂 Where did he land?
 Follow for more The Neighbours
 
-The Neighbours #6
+The Neighbours #17
 #shorts #fireworks #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: one sensible firework. Gary: the BIGGEST rocket in town 🎆
 But Doug spots a tiny problem...
 
 Happy New Year from Gary 😂 Where did he land?
-The Neighbours, part 6. Follow for part 7 🏡
+The Neighbours, part 17. Follow for part 18 🏡
 #fireworks #newyear #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my firework 🎆 pt. 6 #fireworks #neighbours #animation #fyp
+he really tried to beat my firework 🎆 pt. 17 #fireworks #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

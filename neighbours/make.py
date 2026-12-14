@@ -59,7 +59,7 @@ def step_voice(ep: Path, script: dict) -> None:
     k = Kokoro(str(MODELS / "kokoro" / "kokoro-v1.0.onnx"), str(MODELS / "kokoro" / "voices-v1.0.bin"))
     for i, ln in enumerate(script["lines"], 1):
         c = CAST[ln["who"]]
-        samples, sr = k.create(ln.get("say", clean(ln["text"])), voice=c["voice"], speed=c["speed"] * ln.get("speed", 1.0), lang=c["lang"])
+        samples, sr = k.create(ln.get("say", clean(ln["text"])), voice=c["voice"], speed=c["speed"] * ln.get("speed", 1.0) * script.get("speed", 1.0), lang=c["lang"])
         a = np.asarray(samples, dtype=np.float32)
         x = np.arange(0, len(a), sr / SR)
         a = np.interp(x, np.arange(len(a)), a).astype(np.float32)
@@ -111,6 +111,10 @@ def step_timing(ep: Path, script: dict) -> None:
 def step_timeline(ep: Path, script: dict) -> dict:
     tm = json.loads((ep / "audio" / "timing.json").read_text())
     t = script.get("lead_in", 0.5)
+    cold = script.get("cold_open")
+    if cold:   # vooraf: 0,1 s + die regel + 0,25 s vasthouden + 0,4 s terugspoelen
+        C = round(0.1 + tm[str(cold["line"])]["dur"] + 0.25 + 0.4, 3)
+        t = C + 0.12
     lines, voice_parts = [], [np.zeros(int(t * SR), np.float32)]
     for i, ln in enumerate(script["lines"], 1):
         info = tm[str(i)]
@@ -125,6 +129,10 @@ def step_timeline(ep: Path, script: dict) -> dict:
         t = start + info["dur"] + pause
     voice_parts.append(np.zeros(int(script.get("tail", 1.0) * SR), np.float32))
     voice = np.concatenate(voice_parts)
+    if cold:   # stem van die regel ook vooraan (zelfde audio = zelfde mondbewegingen)
+        s0 = lines[cold["line"] - 1]["start"] - 0.1
+        seg = voice[int(s0 * SR): int((s0 + C - 0.4) * SR)].copy()
+        voice[: len(seg)] = seg
     write_wav(ep / "audio" / "voice.wav", voice)
     dur = len(voice) / SR
     # mond-envelop per frame (luidheid) voor lijfbeweging bij het praten
@@ -145,9 +153,18 @@ def step_timeline(ep: Path, script: dict) -> dict:
             events.append({**a, "t": round(tt + a.get("dt", 0), 3), "line": ln["id"]})
         for w in kws:
             events.append({"type": "pop", "t": w["s"], "line": ln["id"]})
+    if cold:   # geluiden uit dat stuk vooraan herhalen + terugspoel-geluid
+        for e in list(events):
+            snd = e.get("sound", "pop" if e["type"] == "pop" else None)
+            if snd and s0 <= e["t"] < s0 + C - 0.4:
+                events.append({"type": "fx", "t": round(e["t"] - s0, 3), "sound": snd, "gain": e.get("gain", 1.0)})
+        events.append({"type": "fx", "t": 0.0, "sound": "grow"})
+        events.append({"type": "fx", "t": round(C - 0.42, 3), "sound": "rewind"})
     tl = {"id": script["id"], "title": script["title"], "headline": script.get("headline", ""), "fps": FPS,
           "frames": n, "duration": round(dur, 3), "lines": lines, "events": sorted(events, key=lambda e: e["t"]),
           "env": [round(float(x), 3) for x in env], "start_state": script.get("start_state", {})}
+    if cold:
+        tl["cold"] = {"dur": C, "src": round(s0, 3), "rewind": 0.4, "force": cold.get("force", {})}
     (ep / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
     print(f"  duur {dur:.2f}s, {n} frames, {len(lines)} regels")
     return tl
@@ -270,6 +287,10 @@ def sfx(kind: str) -> np.ndarray:
         n = n_(0.4); t = np.arange(n) / SR
         f = 300 * np.exp(-t * 6)
         return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.12) * 0.5
+    if kind == "rewind":     # band dat terugspoelt
+        n = n_(0.45); t = np.arange(n) / SR
+        f = 900 + 2600 * t / 0.45 + 300 * np.sin(2 * np.pi * 38 * t)
+        return (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.08 + rng.standard_normal(n) * 0.06) * np.sin(np.pi * t / 0.45)
     if kind == "blast":      # luidspreker: één harde akkoordklap
         n = n_(1.6); t = np.arange(n) / SR
         a = sum(np.sign(np.sin(2 * np.pi * f * t)) for f in [55, 82.4, 110, 164.8]) / 4

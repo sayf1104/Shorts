@@ -4,10 +4,17 @@
  "headline": "BIGGEST MAILBOX WINS",
  "music": "sunny",
  "lead_in": 0.3,
- "pause": 0.35,
- "tail": 1.6,
- "cover_line": 7,
+ "pause": 0.25,
+ "tail": 0.35,
+ "speed": 1.07,
+ "cover_line": 6,
  "cover_dt": 0.25,
+ "cold_open": {
+  "line": 6,
+  "force": {
+   "g_level": 3
+  }
+ },
  "start_state": {
   "layout": "props",
   "night": false,
@@ -50,7 +57,7 @@
    "emo": "angry",
    "text": "Proper? Hold my *stamps*.",
    "cam": "gary",
-   "pause": 0.8,
+   "pause": 0.55,
    "do": [
     {
      "type": "cam",
@@ -70,21 +77,12 @@
    ]
   },
   {
-   "who": "doug",
-   "emo": "smug",
-   "text": "Hm. *Red*.",
-   "cam": "doug",
-   "react": {
-    "gary": "proud"
-   }
-  },
-  {
    "who": "narrator",
    "text": "So Gary built a much bigger *mailbox*.",
    "react": {
-    "gary": "angry"
+    "gary": "proud"
    },
-   "pause": 0.8,
+   "pause": 0.55,
    "do": [
     {
      "type": "set",
@@ -104,7 +102,7 @@
    "react": {
     "doug": "smug"
    },
-   "pause": 0.6,
+   "pause": 0.45,
    "do": [
     {
      "type": "set",
@@ -118,7 +116,7 @@
   },
   {
    "who": "narrator",
-   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "text": "But Doug knew something Gary *didn't*.",
    "cam": "doug",
    "react": {
     "doug": "smug",
@@ -187,6 +185,16 @@
    "react": {
     "doug": "smug"
    }
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "low",
+   "react": {
+    "gary": "angry",
+    "doug": "smug"
+   },
+   "pause": 0
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Captions ep04: Christmas Tree
+# Captions ep04: Christmas Tree (deel 3)
 
 ## YouTube Shorts
 Titel:
@@ -13,7 +13,7 @@ Doug only has one question...
 Has this ever happened to you?
 Follow for more The Neighbours
 
-The Neighbours #4
+The Neighbours #3
 #shorts #christmastree #neighbours #animation #funny
 ```
 
@@ -23,13 +23,13 @@ Doug: a small, perfect tree. Gary: the tallest tree in the forest 🎄
 Doug only has one question...
 
 Has this ever happened to you?
-The Neighbours, part 4. Follow for part 5 🏡
+The Neighbours, part 3. Follow for part 4 🏡
 #christmastree #christmas #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my christmas tree 🎄 pt. 4 #christmastree #neighbours #animation #fyp
+he really tried to beat my christmas tree 🎄 pt. 3 #christmastree #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

@@ -39,3 +39,12 @@ Uitvoer: `neighbours/out/epNN/` (mp4 1080x1920 30 fps, -14 LUFS / -1 dBTP, cover
   runaway, sink, bury, blast, crush, lobster, roll, birds (mode eat/splat), rain, domino.
 - Cover: `"cover_line": 7, "cover_dt": 0.25` = wide shot net nadat het reuzenvoorwerp verschijnt.
 - Alleen stemmen/tijdlijn: `python3 make.py episodes/epNN --to timeline`.
+
+## Social-regels (sinds de herziening, voor elke aflevering)
+- **Cold open:** `"cold_open": {"line": N, "force": {...}}` zet regel N (Gary's reuzenmoment) vooraan, met de toestand
+  vastgezet op het hoogtepunt (`g_level: 3` of bij ep01 `gary_lights: 3`). Frame 1 toont meteen het concept.
+  Daarna 0,4 s terugspoelen (VHS-strepen + ◀◀ + spoelgeluid) naar het begin van het verhaal.
+- **Kort:** geen "Hm. Cute."-regel meer, pauzes 0,25 s, `"speed": 1.07`. Twist rond 75% van de video.
+- **Loop:** laatste regel is altijd de verteller: "Gary took that *personally*." (`tail` 0,35 s). Die loopt naadloos over in
+  de cold open, waar Gary alweer overdrijft. Geen voortgangsbalk (die verraadt waar de loop begint).
+- **Postvolgorde:** `series1.POST_ORDER`; het deelnummer in de captions volgt de postvolgorde (zie `out/POSTPLAN.md`).
