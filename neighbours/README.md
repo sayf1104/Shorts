@@ -28,3 +28,14 @@ Uitvoer: `neighbours/out/epNN/` (mp4 1080x1920 30 fps, -14 LUFS / -1 dBTP, cover
 - `do`-acties: `set` (key/value in de wereld), `cam`, `emo`, `reveal`, `unplug`, `music_stop`, `fx`; `at`: start|end|kwN, `dt`, `sound`, `shake`.
 - `start_state`: begintoestand (bv. nacht, lampjes, emoties).
 - `loops`: welke vragen open gaan en wanneer ze dicht gaan.
+
+## Reeks 1 (ep02-ep21): voorwerpen + twists
+- `python3 series1.py` schrijft `episodes/epNN/{script.json,captions.md}` uit één compacte opzet per aflevering.
+  Vaste opbouw (11 regels): Doug heeft X → "Gary took that *personally*." → Gary's voorwerp groeit in 3 stappen →
+  "But Doug just smiled. He knew something Gary *didn't*." → Dougs aanwijzing → twist → Gary's laatste zin.
+- `start_state.layout: "props"`: personages iets naar binnen, voorwerpen naast de huizen (`renderer/props.js`).
+  State: `g_prop`/`g_level` (Gary, groeit 1 → 1,85 → 3x), `d_prop`/`d_level` (Doug, klein en netjes), `snow`, `night`, `d_shade`.
+- Twist-event `{"type":"twist","kind":...,"dur":s}`, kinds: soak, geyser, melt, collapse, deflate, flyaway, launch, pop,
+  runaway, sink, bury, blast, crush, lobster, roll, birds (mode eat/splat), rain, domino.
+- Cover: `"cover_line": 7, "cover_dt": 0.25` = wide shot net nadat het reuzenvoorwerp verschijnt.
+- Alleen stemmen/tijdlijn: `python3 make.py episodes/epNN --to timeline`.

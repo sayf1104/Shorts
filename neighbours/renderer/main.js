@@ -5,17 +5,79 @@
 // =====================================================================
 import { setSvg, W, H } from "./set.js";
 import { CHARACTERS, INK } from "./characters.js";
+import { drawProp, twistAt, LEVEL_SCALE, mix } from "./props.js";
 
 // personages onderin, zodat de huizen (en de lampjes = de grap) helemaal zichtbaar blijven
-const POS = { gary: [270, 1800, 0.78], doug: [810, 1800, 0.7] };
-const HEAD = { gary: [270, 1800 - 800 * 0.78], doug: [810, 1800 - 935 * 0.7] };
-let TL = null;
+let POS = { gary: [270, 1800, 0.78], doug: [810, 1800, 0.7] };
+let HEAD = {};
+// afleveringen met voorwerpen: personages iets naar binnen, voorwerpen naast hun huis (grond y=1230)
+const PROP_AT = { gary: [205, 1230], doug: [935, 1230] };
+let TL = null, PROPS_MODE = false;
 
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const easeOutBack = (u) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); };
 const decay = (d, k) => (d < 0 ? 0 : Math.exp(-d / k));
 
-function setup(tl) { TL = tl; }
+function setup(tl) {
+  TL = tl;
+  PROPS_MODE = (tl.start_state || {}).layout === "props";
+  if (PROPS_MODE) POS = { gary: [400, 1800, 0.72], doug: [745, 1800, 0.66] };
+  HEAD = { gary: [POS.gary[0], POS.gary[1] - 800 * POS.gary[2]], doug: [POS.doug[0], POS.doug[1] - 935 * POS.doug[2]] };
+}
+
+// ------------------------------------------------------------ voorwerpen + twist
+// huidige schaal van een voorwerp: groeit met een kleine overshoot als het niveau omhoog gaat
+function levelAt(key, t) {
+  let prev = 0, cur = (TL.start_state || {})[key] || 0, tc = -9;
+  for (const e of TL.events) { if (e.t > t) break; if (e.type === "set" && e.key === key) { prev = cur; cur = e.value; tc = e.t; } }
+  const u = clamp((t - tc) / 0.45, 0, 1);
+  return { lvl: cur, lv: LEVEL_SCALE[prev] + (LEVEL_SCALE[cur] - LEVEL_SCALE[prev]) * easeOutBack(u) };
+}
+function twistNow(t) {
+  const e = TL.events.find((ev) => ev.type === "twist");
+  if (!e || t < e.t) return null;
+  const dur = e.dur || 2.5, dt = t - e.t;
+  const { lv } = levelAt("g_level", t);
+  const [x, y] = PROP_AT.gary, [gx, gy] = POS.gary;
+  return { ...twistAt(e.kind, { u: clamp(dt / dur, 0, 1), dt, t, x, y, lv, gx, gy, mode: e.mode, color: e.color, leaves: e.leaves }), kind: e.kind };
+}
+function garyProp(s, t, tw) {
+  const name = s.g_prop; if (!name) return "";
+  const { lv, lvl } = levelAt("g_level", t);
+  const pt = (tw && tw.pt) || {}, po = (tw && tw.po) || {};
+  const [x, y] = PROP_AT.gary;
+  const sc = pt.scale || 1;
+  const rot = pt.center ? `rotate(${(pt.rot || 0).toFixed(1)} 0 ${(-100 * lv).toFixed(0)})` : `rotate(${((pt.rot || 0) + (pt.tilt || 0)).toFixed(1)})`;
+  const inner = drawProp(name, 0, 0, lv, lvl, "gary", t, po);
+  const g = `<g transform="translate(${(x + (pt.dx || 0)).toFixed(1)} ${(y + (pt.dy || 0) + (pt.sinkY || 0)).toFixed(1)}) ${rot} scale(${((pt.sx || 1) * sc * (pt.flip ? -1 : 1)).toFixed(3)} ${((pt.sy ?? 1) * sc).toFixed(3)})" opacity="${pt.op ?? 1}">${inner}</g>`;
+  const clip = pt.sinkY ? `<clipPath id="ground"><rect x="-600" y="-600" width="2400" height="${y + 600}"/></clipPath>` : "";
+  return clip + (pt.sinkY ? `<g clip-path="url(#ground)">${g}</g>` : g);
+}
+function dougProp(s, t) {
+  if (!s.d_prop) return "";
+  const [x, y] = PROP_AT.doug;
+  return drawProp(s.d_prop, x, y, LEVEL_SCALE[s.d_level || 1], s.d_level || 1, "doug", t, {});
+}
+// sneeuw: wit gazon, sneeuw op de daken, grijzere lucht
+function snowRoofs() {
+  const roof = (cx) => `<path d="M${cx - 270} 646 L${cx} 470 L${cx + 270} 646 L${cx + 240} 640 Q${cx + 120} 580 ${cx} 520 Q${cx - 120} 580 ${cx - 240} 640Z" fill="#F4FAFF" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>`;
+  return roof(270) + roof(810);
+}
+// schaduwboom bij Doug (zijn sneeuwpop staat in de schaduw)
+function shadeTree() {
+  return `<ellipse cx="960" cy="1240" rx="190" ry="60" fill="#8FA8C8" opacity="0.55"/>
+    <rect x="1030" y="900" width="44" height="340" fill="#7A4A2A" stroke="${INK}" stroke-width="8"/>
+    <path d="M900 980 Q880 760 1050 700 Q1180 720 1160 980Z" fill="#2E8B57" stroke="${INK}" stroke-width="8"/>
+    <path d="M930 860 Q1000 800 1060 820" stroke="#F4FAFF" stroke-width="14" fill="none" stroke-linecap="round"/>`;
+}
+// geverfd gazon van Gary (neon), spoelt weg in de regen
+function lawnPaint(s, t, tw) {
+  const lvl = levelAt("g_level", t).lvl;
+  const wash = tw && tw.lawnWash !== undefined ? tw.lawnWash : 0;
+  const op = [0, 0.35, 0.6, 0.85][lvl] * (1 - wash);
+  if (op <= 0) return "";
+  return `<rect x="0" y="1080" width="540" height="840" fill="#39FF14" opacity="${op.toFixed(2)}"/>${lvl >= 3 ? `<rect x="40" y="640" width="460" height="450" fill="#39FF14" opacity="${(0.55 * (1 - wash)).toFixed(2)}"/>` : ""}`;
+}
 
 // ------------------------------------------------------------ toestand op tijd t
 function stateAt(t) {
@@ -193,6 +255,9 @@ function cameraAt(t) {
   if (shot.kind === "cord") { [cx, cy] = [555, 1160]; z = 2.4; }
   if (shot.kind === "house") { [cx, cy] = [400, 900]; z = 1.25; }
   if (shot.kind === "medium") { [cx, cy] = [540, 1150]; z = 1.25; }
+  if (shot.kind === "gprop") { [cx, cy] = [300, 1020]; z = 1.3; }
+  if (shot.kind === "dprop") { [cx, cy] = [860, 1130]; z = 1.75; }
+  if (shot.kind === "low") { [cx, cy] = [POS.gary[0] + 60, 1600]; z = 1.45; }
   z *= push;
   let shake = 0;
   for (const e of TL.events) if (e.shake) shake += e.shake * decay(t - e.t, 0.3);
@@ -240,7 +305,7 @@ function arms(id, emo, talking, env, t) {
   }
 }
 
-function charSvg(id, t, s) {
+function charSvg(id, t, s, tw = null) {
   const { cur } = lineAt(t);
   const talking = cur && cur.who === id && t >= cur.start && t <= cur.end;
   const env = TL.env[Math.min(TL.env.length - 1, Math.round(t * TL.fps))] || 0;
@@ -249,9 +314,21 @@ function charSvg(id, t, s) {
   // Doug houdt de stekker vast nadat hij hem eruit trok
   let a = arms(id, emo, talking, env, t);
   if (id === "doug" && !s.plugged) a = { armL: 120, armR: 8 };
-  const st = { t, emo, look: other, vis: talking ? visAt(cur, t) : null, bob: talking ? -env * 10 : 0, tilt: talking ? env * (id === "gary" ? 3 : -2) : 0, ...a };
-  const [x, y, sc] = POS[id];
+  const g = (tw && tw.g) || {};
+  if (g.hide) return "";
+  if (g.arms === "up") a = { armL: 168, armR: 168 };
+  if (g.arms === "front") a = { armL: 110, armR: 60 };
+  const st = { t, emo, look: other, vis: talking ? visAt(cur, t) : null, bob: talking ? -env * 10 : 0, tilt: talking ? env * (id === "gary" ? 3 : -2) : 0, ...a,
+    skin: g.skin, noStache: g.noStache };
+  let [x, y, sc] = POS[id];
   let extra = "";
+  let tr = `translate(${x} ${y}) scale(${sc})`;
+  if (id === "gary" && tw) {
+    const k = sc * (g.sc || 1);
+    tr = `translate(${(x + (g.dx || 0)).toFixed(1)} ${(y + (g.dy || 0) - (g.jump || 0)).toFixed(1)}) rotate(${(g.rot || 0).toFixed(1)}) scale(${(k * (g.sx || 1)).toFixed(3)} ${(k * (g.sy || 1)).toFixed(3)})`;
+    if (g.wet) for (let k2 = 0; k2 < 6; k2++) { const ph = (t * 1.4 + k2 / 6) % 1;
+      extra += `<path d="M${-170 + k2 * 68} ${-800 + 60 + ph * 260} q-12 20 0 28 q12 -8 0 -28Z" fill="#7FD3FF" stroke="${INK}" stroke-width="4" opacity="${(g.wet * (1 - ph)).toFixed(2)}"/>`; }
+  }
   if (id === "doug" && !s.plugged) {   // stekker in de opgestoken hand
     const r = (120 * Math.PI) / 180, hx = -95 - Math.sin(r) * 250, hy = -700 + Math.cos(r) * 250;
     extra = `<g transform="translate(${hx.toFixed(0)} ${hy.toFixed(0)})"><rect x="-22" y="-40" width="44" height="46" rx="6" fill="#FF8A3D" stroke="${INK}" stroke-width="6"/>
@@ -259,7 +336,8 @@ function charSvg(id, t, s) {
   }
   // hoe veel licht valt er op dit personage (achter hem branden lampjes = lichter)
   const lit = id === "gary" ? (s.gary_lights && s.plugged ? 0.95 : 0.6) : (s.doug_lights ? 0.85 : 0.6);
-  return `<g transform="translate(${x} ${y}) scale(${sc})" filter="url(#lit_${id})">${CHARACTERS[id](st)}${extra}</g>
+  if (!s.night) return `<g transform="${tr}">${CHARACTERS[id](st)}${extra}</g>`;
+  return `<g transform="${tr}" filter="url(#lit_${id})">${CHARACTERS[id](st)}${extra}</g>
     <filter id="lit_${id}"><feComponentTransfer><feFuncR type="linear" slope="${lit}"/><feFuncG type="linear" slope="${lit}"/><feFuncB type="linear" slope="${Math.min(1, lit + 0.12)}"/></feComponentTransfer></filter>`;
 }
 
@@ -268,6 +346,10 @@ function renderFrame(n) {
   const t = n / TL.fps;
   const s = stateAt(t);
   const cam = cameraAt(t);
+  const tw = PROPS_MODE ? twistNow(t) : null;
+  const snowFront = s.snow ? snowRoofs() : "";
+  const lawn = s.g_prop === "paint" ? lawnPaint(s, t, tw) : "";
+  const shade = s.d_shade ? shadeTree() : "";
   const revEv = TL.events.find((e) => e.type === "reveal");
   const reveal = revEv && t >= revEv.t ? clamp((t - revEv.t) / 0.3, 0, 1) : 0;
   const night = s.night ? `<rect width="${W}" height="${H}" fill="#0A1240" opacity="0.62"/>` : "";
@@ -284,15 +366,22 @@ function renderFrame(n) {
   const svg = `
     <defs>${glowDefs()}
       <radialGradient id="warmL"><stop offset="0" stop-color="#FFB86B" stop-opacity="0.9"/><stop offset="1" stop-color="#FFB86B" stop-opacity="0"/></radialGradient>
+      <filter id="litp"><feComponentTransfer><feFuncR type="linear" slope="0.7"/><feFuncG type="linear" slope="0.7"/><feFuncB type="linear" slope="0.85"/></feComponentTransfer></filter>
       <radialGradient id="warmR"><stop offset="0" stop-color="#FFF4C2" stop-opacity="0.9"/><stop offset="1" stop-color="#FFF4C2" stop-opacity="0"/></radialGradient>
     </defs>
     <g transform="${cam.tr}">
-      ${setSvg(t, s.night)}
+      ${setSvg(t, s.night, s.snow)}
       ${night}${stars}${moon}${windows}
       ${glowL}${glowR}
       ${dougLights(s, t)}${garyLights(s, t)}
-      ${cord(s, t, reveal)}
-      ${charSvg("gary", t, s)}${charSvg("doug", t, s)}
+      ${PROPS_MODE ? "" : cord(s, t, reveal)}
+      ${snowFront}${lawn}${shade}
+      ${tw ? tw.bg : ""}
+      <g ${s.night ? 'filter="url(#litp)"' : ""}>${dougProp(s, t)}${tw && tw.pt.front ? "" : garyProp(s, t, tw)}</g>
+      ${tw && tw.g.front ? "" : charSvg("gary", t, s, tw)}${charSvg("doug", t, s)}
+      <g ${s.night ? 'filter="url(#litp)"' : ""}>${tw && tw.pt.front ? garyProp(s, t, tw) : ""}</g>
+      ${tw ? tw.fx : ""}
+      ${tw && tw.g.front ? charSvg("gary", t, s, tw) : ""}
       ${garyWrapped(s, t)}
     </g>
     ${headline(t)}

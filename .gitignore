@@ -8,3 +8,5 @@ node_modules/
 # The Neighbours: tussenbestanden
 neighbours/episodes/*/frames/
 neighbours/episodes/*/raw.mp4
+neighbours/episodes/*/audio.log
+neighbours/episodes/*/render.log

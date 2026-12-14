@@ -1,0 +1,198 @@
+{
+ "id": "ep07",
+ "title": "Pool Party",
+ "headline": "BIGGEST POOL WINS",
+ "music": "sunny",
+ "lead_in": 0.3,
+ "pause": 0.35,
+ "tail": 1.6,
+ "cover_line": 7,
+ "cover_dt": 0.25,
+ "start_state": {
+  "layout": "props",
+  "night": false,
+  "snow": false,
+  "d_shade": false,
+  "g_prop": "pool",
+  "g_level": 0,
+  "d_prop": "pool",
+  "d_level": 1,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "Doug set up a neat little *pool*.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Refreshing. And very *tidy*.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Tidy? Hold my *floaties*.",
+   "cam": "gary",
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "grow",
+     "shake": 5
+    }
+   ]
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Splashy*.",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary bought a bigger pool. Then a *bigger* one.",
+   "react": {
+    "gary": "angry"
+   },
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "grow",
+     "shake": 8
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Dive in THAT, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "pause": 0.6,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 3,
+     "at": "kw0",
+     "sound": "grow",
+     "shake": 12
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... how much does all that water *weigh*?",
+   "cam": "doug",
+   "pause": 0.3,
+   "do": [
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Too *much*.",
+   "cam": "wide",
+   "react": {
+    "gary": "shocked"
+   },
+   "pause": 2.2,
+   "do": [
+    {
+     "type": "twist",
+     "kind": "pop",
+     "dur": 2.4,
+     "at": "kw0",
+     "dt": 0.15,
+     "shake": 10
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.15,
+     "sound": "crash"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.2,
+     "sound": "splash"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.44999999999999996,
+     "sound": "water"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "scared",
+     "at": "kw0",
+     "dt": 0.35
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...Pool *party*?",
+   "cam": "medium",
+   "react": {
+    "doug": "smug"
+   }
+  }
+ ]
+}

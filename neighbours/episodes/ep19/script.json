@@ -1,0 +1,198 @@
+{
+ "id": "ep19",
+ "title": "Statue",
+ "headline": "BIGGEST STATUE WINS",
+ "music": "sunny",
+ "lead_in": 0.3,
+ "pause": 0.35,
+ "tail": 1.6,
+ "cover_line": 7,
+ "cover_dt": 0.25,
+ "start_state": {
+  "layout": "props",
+  "night": false,
+  "snow": false,
+  "d_shade": false,
+  "g_prop": "statue",
+  "g_level": 0,
+  "d_prop": "statue",
+  "d_level": 1,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "Doug had a classy little *birdbath*.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "For the birds. *Generous*, really.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Hold my *chisel*.",
+   "cam": "gary",
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "grow",
+     "shake": 5
+    }
+   ]
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Artsy*.",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary built a giant statue of *himself*.",
+   "react": {
+    "gary": "angry"
+   },
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "grow",
+     "shake": 8
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Bow down, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "pause": 0.6,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 3,
+     "at": "kw0",
+     "sound": "grow",
+     "shake": 12
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... where do you think the birds *sit*?",
+   "cam": "doug",
+   "pause": 0.3,
+   "do": [
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Right on Gary's *head*.",
+   "cam": "wide",
+   "react": {
+    "gary": "shocked"
+   },
+   "pause": 2.65,
+   "do": [
+    {
+     "type": "twist",
+     "kind": "birds",
+     "dur": 3.0,
+     "at": "kw0",
+     "dt": 0.1,
+     "mode": "splat"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.1,
+     "sound": "chirps"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.9,
+     "sound": "squish"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 1.4000000000000001,
+     "sound": "squish"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "scared",
+     "at": "kw0",
+     "dt": 0.30000000000000004
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...It's still a good *likeness*.",
+   "cam": "wide",
+   "react": {
+    "doug": "smug"
+   }
+  }
+ ]
+}

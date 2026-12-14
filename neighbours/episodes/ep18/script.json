@@ -1,0 +1,192 @@
+{
+ "id": "ep18",
+ "title": "Snow Fort",
+ "headline": "BIGGEST SNOW FORT WINS",
+ "music": "xmas",
+ "lead_in": 0.3,
+ "pause": 0.35,
+ "tail": 1.6,
+ "cover_line": 7,
+ "cover_dt": 0.25,
+ "start_state": {
+  "layout": "props",
+  "night": false,
+  "snow": true,
+  "d_shade": false,
+  "g_prop": "snowfort",
+  "g_level": 0,
+  "d_prop": "snowfort",
+  "d_level": 1,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "Doug built a cozy little snow *fort*.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Small. Cozy. *Warm*.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Hold my *mittens*.",
+   "cam": "gary",
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "grow",
+     "shake": 5
+    }
+   ]
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Chilly*.",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary built a snow *castle*.",
+   "react": {
+    "gary": "angry"
+   },
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "grow",
+     "shake": 8
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Conquer THAT, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "pause": 0.6,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 3,
+     "at": "kw0",
+     "sound": "grow",
+     "shake": 12
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... look at your *roof*.",
+   "cam": "doug",
+   "pause": 0.3,
+   "do": [
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was full of *snow*.",
+   "cam": "wide",
+   "react": {
+    "gary": "shocked"
+   },
+   "pause": 1.6,
+   "do": [
+    {
+     "type": "twist",
+     "kind": "bury",
+     "dur": 1.6,
+     "at": "kw0",
+     "dt": 0.15,
+     "color": "#F4FAFF"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.15,
+     "sound": "rumble"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.44999999999999996,
+     "sound": "whoosh"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "scared",
+     "at": "kw0",
+     "dt": 0.35
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...I *surrender*.",
+   "cam": "gary",
+   "react": {
+    "doug": "smug"
+   }
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "ep20",
+ "title": "Greenest Lawn",
+ "headline": "GREENEST LAWN WINS",
+ "music": "sunny",
+ "lead_in": 0.3,
+ "pause": 0.35,
+ "tail": 1.6,
+ "cover_line": 7,
+ "cover_dt": 0.25,
+ "start_state": {
+  "layout": "props",
+  "night": false,
+  "snow": false,
+  "d_shade": false,
+  "g_prop": "paint",
+  "g_level": 0,
+  "d_prop": null,
+  "d_level": 1,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "Doug had the greenest lawn on the *street*.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Mowed in perfect *stripes*.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Hold my *paint*.",
+   "cam": "gary",
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "grow",
+     "shake": 5
+    }
+   ]
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Bright*.",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary painted his whole *lawn*.",
+   "react": {
+    "gary": "angry"
+   },
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "grow",
+     "shake": 8
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "And my HOUSE, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "pause": 0.6,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 3,
+     "at": "kw0",
+     "sound": "grow",
+     "shake": 12
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... is that paint *waterproof*?",
+   "cam": "doug",
+   "pause": 0.3,
+   "do": [
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then it started to *rain*.",
+   "cam": "wide",
+   "react": {
+    "gary": "shocked"
+   },
+   "pause": 2.65,
+   "do": [
+    {
+     "type": "twist",
+     "kind": "rain",
+     "dur": 3.0,
+     "at": "kw0",
+     "dt": 0.1
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.1,
+     "sound": "rain"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 1.3,
+     "sound": "rain"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "scared",
+     "at": "kw0",
+     "dt": 0.30000000000000004
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...At least I'm *green*.",
+   "cam": "gary",
+   "react": {
+    "doug": "smug"
+   }
+  }
+ ]
+}

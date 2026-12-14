@@ -28,13 +28,14 @@ function bush(x, y, s, c = "#3E9B4F") {
   return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 0 Q-90 -50 -45 -60 Q-35 -100 5 -88 Q40 -110 62 -70 Q100 -55 78 0Z" fill="${c}" stroke="${INK}" stroke-width="${SW}" stroke-linejoin="round"/></g>`;
 }
 
-export function setSvg(t = 0, night = false) {
+export function setSvg(t = 0, night = false, snow = false) {
   // gazon links (Gary): ongelijk met gele plekken; rechts (Doug): perfecte maaistroken
   let stripes = "";
-  for (let k = 0; k < 7; k++) stripes += `<path d="M${560 + k * 80} 1080 L${640 + k * 80} 1080 L${640 + k * 150} 1920 L${560 + k * 150} 1920Z" fill="${k % 2 ? "#6CC04A" : "#7ACF56"}"/>`;
+  for (let k = 0; k < 7; k++) stripes += `<path d="M${560 + k * 80} 1080 L${640 + k * 80} 1080 L${640 + k * 150} 1920 L${560 + k * 150} 1920Z" fill="${snow ? (k % 2 ? "#EAF3FA" : "#F4FAFF") : (k % 2 ? "#6CC04A" : "#7ACF56")}"/>`;
   let patches = "";
   [[150, 1300, 70], [380, 1500, 50], [120, 1720, 60], [420, 1820, 45]].forEach(([x, y, r]) => (patches += `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.4}" fill="#B8C254" opacity="0.8"/>`));
-  for (let k = 0; k < 26; k++) { const x = (k * 97) % 520 + 10, y = 1110 + ((k * 211) % 780); patches += `<path d="M${x} ${y} l6 -18 l6 18 M${x + 8} ${y} l8 -14" stroke="#4E9A35" stroke-width="4" fill="none"/>`; }
+  if (snow) patches = [[160, 1350, 160], [420, 1600, 120], [150, 1800, 120]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.22}" fill="#D4E4F2"/>`).join("");
+  else for (let k = 0; k < 26; k++) { const x = (k * 97) % 520 + 10, y = 1110 + ((k * 211) % 780); patches += `<path d="M${x} ${y} l6 -18 l6 18 M${x + 8} ${y} l8 -14" stroke="#4E9A35" stroke-width="4" fill="none"/>`; }
   // hek in het midden: loopt van achter (smal, hoog) naar voren (breed, laag)
   let fence = "";
   const N = 14;
@@ -49,13 +50,13 @@ export function setSvg(t = 0, night = false) {
     <rect width="${W}" height="1100" fill="url(#sky)"/>
     ${night ? "" : `<circle cx="930" cy="150" r="80" fill="#FFE066" stroke="${INK}" stroke-width="7"/>`}
     ${clouds}
-    <path d="M0 1000 Q200 930 420 990 Q700 920 1080 980 L1080 1100 L0 1100Z" fill="#9AD97A" stroke="${INK}" stroke-width="6"/>
+    <path d="M0 1000 Q200 930 420 990 Q700 920 1080 980 L1080 1100 L0 1100Z" fill="${snow ? "#EAF3FA" : "#9AD97A"}" stroke="${INK}" stroke-width="6"/>
     ${house(270, "#FFD66B", "#D9483B", "#8C4A2F", "#FFFFFF", false)}
     ${house(810, "#9EE6C9", "#3D6FD9", "#2F4B8C", "#FFFFFF", true)}
     ${bush(60, 1095, 0.9)}${bush(470, 1100, 0.7, "#4FA85A")}${bush(1020, 1095, 0.9)}${bush(610, 1100, 0.7, "#4FA85A")}
-    <rect y="1080" width="540" height="840" fill="#8CC94F"/>
+    <rect y="1080" width="540" height="840" fill="${snow ? "#F4FAFF" : "#8CC94F"}"/>
     ${patches}
-    <rect x="540" y="1080" width="540" height="840" fill="#6CC04A"/>
+    <rect x="540" y="1080" width="540" height="840" fill="${snow ? "#F4FAFF" : "#6CC04A"}"/>
     ${stripes}
     <path d="M0 1080 L1080 1080" stroke="${INK}" stroke-width="6"/>
     ${fence}`;

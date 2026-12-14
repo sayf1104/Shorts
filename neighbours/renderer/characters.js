@@ -75,7 +75,8 @@ function arm(x, y, len, deg, sleeve, skin, w, side) {
 // ---------------------------------------------------------------------
 export function gary(st) {
   const e = EMO[st.emo] || EMO.neutral, t = st.t || 0;
-  const skin = "#F2B48C", ginger = "#D9622B", shirt = "#FF8A3D";
+  // optioneel (twists): st.skin (andere huidkleur), st.noStache (snor weggeblazen)
+  const skin = st.skin || "#F2B48C", ginger = "#D9622B", shirt = "#FF8A3D";
   const bob = (st.bob || 0) + Math.sin(t * 2 * Math.PI / 3) * 3;
   const look = st.look || 0, bl = blinkAt(t, 1);
   const flower = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})">${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="0" cy="-13" rx="8" ry="13" fill="${c}" transform="rotate(${a})"/>`).join("")}<circle r="6" fill="#FFD23F"/></g>`;
@@ -112,10 +113,15 @@ export function gary(st) {
       ${[-1, 1].map((s) => `<ellipse cx="${s * 115}" cy="45" rx="28" ry="16" fill="#FF7B7B" opacity="0.5"/>`).join("")}
       <g transform="translate(0 112)">${mouth(e.mouth, 44, talk, t)}</g>
       <!-- enorme snor -->
-      <path d="M0 70 Q-60 50 -110 80 Q-150 100 -165 60 Q-150 120 -95 112 Q-40 108 0 88 Q40 108 95 112 Q150 120 165 60 Q150 100 110 80 Q60 50 0 70Z"
-        fill="${ginger}" stroke="${INK}" stroke-width="${SW - 1}" stroke-linejoin="round"/>
+      ${st.noStache ? "" : `<path d="M0 70 Q-60 50 -110 80 Q-150 100 -165 60 Q-150 120 -95 112 Q-40 108 0 88 Q40 108 95 112 Q150 120 165 60 Q150 100 110 80 Q60 50 0 70Z"
+        fill="${ginger}" stroke="${INK}" stroke-width="${SW - 1}" stroke-linejoin="round"/>`}
     </g>
   </g>`;
+}
+
+// losse snor (vliegt weg bij een twist)
+export function stache() {
+  return `<path d="M0 70 Q-60 50 -110 80 Q-150 100 -165 60 Q-150 120 -95 112 Q-40 108 0 88 Q40 108 95 112 Q150 120 165 60 Q150 100 110 80 Q60 50 0 70Z" fill="#D9622B" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>`;
 }
 
 // ---------------------------------------------------------------------

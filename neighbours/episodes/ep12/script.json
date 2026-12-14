@@ -1,0 +1,192 @@
+{
+ "id": "ep12",
+ "title": "Mailbox",
+ "headline": "BIGGEST MAILBOX WINS",
+ "music": "sunny",
+ "lead_in": 0.3,
+ "pause": 0.35,
+ "tail": 1.6,
+ "cover_line": 7,
+ "cover_dt": 0.25,
+ "start_state": {
+  "layout": "props",
+  "night": false,
+  "snow": false,
+  "d_shade": false,
+  "g_prop": "mailbox",
+  "g_level": 0,
+  "d_prop": "mailbox",
+  "d_level": 1,
+  "emo": {
+   "gary": "angry",
+   "doug": "smug"
+  }
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "Doug had a classy little *mailbox*.",
+   "react": {
+    "doug": "smug",
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hand painted. Very *proper*.",
+   "cam": "doug"
+  },
+  {
+   "who": "narrator",
+   "text": "Gary took that *personally*.",
+   "cam": "gary",
+   "react": {
+    "gary": "angry"
+   }
+  },
+  {
+   "who": "gary",
+   "emo": "angry",
+   "text": "Proper? Hold my *stamps*.",
+   "cam": "gary",
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "cam",
+     "shot": "wide",
+     "at": "end",
+     "dt": 0.2
+    },
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 1,
+     "at": "end",
+     "dt": 0.25,
+     "sound": "grow",
+     "shake": 5
+    }
+   ]
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Hm. *Red*.",
+   "cam": "doug",
+   "react": {
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "So Gary built a much bigger *mailbox*.",
+   "react": {
+    "gary": "angry"
+   },
+   "pause": 0.8,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 2,
+     "at": "end",
+     "dt": 0.2,
+     "sound": "grow",
+     "shake": 8
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "proud",
+   "text": "Mail THAT, *Doug*!",
+   "react": {
+    "doug": "smug"
+   },
+   "pause": 0.6,
+   "do": [
+    {
+     "type": "set",
+     "key": "g_level",
+     "value": 3,
+     "at": "kw0",
+     "sound": "grow",
+     "shake": 12
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Doug just smiled. He knew something Gary *didn't*.",
+   "cam": "doug",
+   "react": {
+    "doug": "smug",
+    "gary": "proud"
+   }
+  },
+  {
+   "who": "doug",
+   "emo": "smug",
+   "text": "Gary... the town has a size *limit*.",
+   "cam": "doug",
+   "pause": 0.3,
+   "do": [
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "shocked",
+     "at": "end",
+     "dt": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And Gary got *mail*.",
+   "cam": "wide",
+   "react": {
+    "gary": "shocked"
+   },
+   "pause": 1.75,
+   "do": [
+    {
+     "type": "twist",
+     "kind": "crush",
+     "dur": 1.8,
+     "at": "kw0",
+     "dt": 0.2,
+     "shake": 18
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.2,
+     "sound": "whoosh"
+    },
+    {
+     "type": "fx",
+     "at": "kw0",
+     "dt": 0.75,
+     "sound": "thud"
+    },
+    {
+     "type": "emo",
+     "who": "gary",
+     "emo": "scared",
+     "at": "kw0",
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "who": "gary",
+   "emo": "sad",
+   "text": "...It's a *fine*.",
+   "cam": "low",
+   "react": {
+    "doug": "smug"
+   }
+  }
+ ]
+}

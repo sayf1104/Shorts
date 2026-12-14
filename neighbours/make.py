@@ -203,16 +203,89 @@ def sfx(kind: str) -> np.ndarray:
         n = int(2.0 * SR); t = np.arange(n) / SR
         g = (np.sin(2 * np.pi * 28 * t) > 0.6) * ((t % 0.7) < 0.25)
         return np.sin(2 * np.pi * 4300 * t) * g * 0.05
+    n_ = lambda d: int(d * SR)
+    if kind == "grow":       # voorwerp wordt groter: opzwellende toon + glinster
+        n = n_(0.7); t = np.arange(n) / SR
+        f = 180 * np.exp(t * 2.2)
+        sw = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / 0.05) * np.exp(-((t - 0.45) / 0.25) ** 2) * 0.3
+        tw = sum(np.sin(2 * np.pi * fr * t) * (t > 0.35 + k * 0.05) * np.exp(-np.maximum(0, t - 0.35 - k * 0.05) / 0.12) for k, fr in enumerate([1568, 2093, 2637]))
+        return sw + tw * 0.08
+    if kind == "whoosh":
+        n = n_(0.5); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        x = np.convolve(x, np.ones(12) / 12, mode="same")
+        return x * np.sin(np.pi * t / 0.5) ** 2 * 0.5
+    if kind in ("thud", "crash"):
+        n = n_(0.7); t = np.arange(n) / SR
+        f = 90 * np.exp(-t * 4)
+        a = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.18) * 0.7 + rng.standard_normal(n) * np.exp(-t / 0.05) * 0.3
+        if kind == "crash": a += rng.standard_normal(n) * np.exp(-t / 0.25) * 0.2
+        return a
+    if kind == "splash":
+        n = n_(1.0); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        x = x - np.convolve(x, np.ones(30) / 30, mode="same")
+        return x * np.minimum(1, t / 0.01) * np.exp(-t / 0.3) * 0.5
+    if kind == "water":      # aanhoudend water/sproeier
+        n = n_(2.2); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        x = x - np.convolve(x, np.ones(8) / 8, mode="same")
+        return x * np.minimum(1, t / 0.1) * np.minimum(1, (2.2 - t) / 0.4) * 0.25
+    if kind == "boom":
+        n = n_(1.5); t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 55 * t) * 0.6 + rng.standard_normal(n) * 0.4) * np.exp(-t / 0.35) * 0.8
+    if kind == "rocket":
+        n = n_(1.6); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        f = 400 + 1600 * t
+        return (x * 0.3 + np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.15) * np.minimum(1, t / 0.05) * np.exp(-t / 0.9)
+    if kind == "hiss":       # lucht/stoom
+        n = n_(1.6); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        x = x - np.convolve(x, np.ones(4) / 4, mode="same")
+        return x * np.minimum(1, t / 0.05) * np.exp(-t / 0.8) * 0.35
+    if kind == "chirps":
+        n = n_(2.0); t = np.arange(n) / SR; a = np.zeros(n)
+        for k in range(14):
+            i = int(rng.uniform(0, 1.7) * SR); m = n_(0.09); tt = np.arange(m) / SR
+            f = rng.uniform(2500, 4200) + 2000 * tt / 0.09
+            a[i:i + m] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.09) * 0.12
+        return a
+    if kind == "rain":
+        n = n_(3.0); t = np.arange(n) / SR; x = rng.standard_normal(n)
+        x = x - np.convolve(x, np.ones(3) / 3, mode="same")
+        return x * np.minimum(1, t / 0.3) * np.minimum(1, (3.0 - t) / 0.6) * 0.2
+    if kind == "rumble":
+        n = n_(1.8); t = np.arange(n) / SR; x = np.convolve(rng.standard_normal(n), np.ones(200) / 200, mode="same")
+        return x * 6 * np.minimum(1, t / 0.2) * np.exp(-t / 1.0)
+    if kind == "clacks":     # dominostenen
+        n = n_(2.2); a = np.zeros(n)
+        for k in range(16):
+            i = int(k * 0.12 * SR); m = n_(0.04)
+            a[i:i + m] += rng.standard_normal(m) * env_ad(m, 0.0005, 0.008) * (0.5 + 0.3 * (k % 2))
+        return a
+    if kind == "bark":
+        n = n_(0.9); a = np.zeros(n)
+        for k in range(3):
+            i = int(k * 0.28 * SR); m = n_(0.16); tt = np.arange(m) / SR
+            f = 520 - 900 * tt
+            a[i:i + m] += (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.15 + rng.standard_normal(m) * 0.08) * np.sin(np.pi * tt / 0.16)
+        return a
+    if kind == "squish":
+        n = n_(0.4); t = np.arange(n) / SR
+        f = 300 * np.exp(-t * 6)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.12) * 0.5
+    if kind == "blast":      # luidspreker: één harde akkoordklap
+        n = n_(1.6); t = np.arange(n) / SR
+        a = sum(np.sign(np.sin(2 * np.pi * f * t)) for f in [55, 82.4, 110, 164.8]) / 4
+        return a * np.minimum(1, t / 0.005) * np.exp(-t / 0.5) * 0.45
     return np.zeros(1)
 
 
 def music(dur: float, mood: str) -> np.ndarray:
     """Eigen deuntje (rechtenvrij): vrolijk walsje met belletjes (kerst) of pizzicato-baslijn."""
-    bpm = 112; beat = 60 / bpm
+    sunny = mood != "xmas"
+    bpm = 112 if not sunny else 116; beat = 60 / bpm
     out = np.zeros(int((dur + 2) * SR), np.float32)
     # eigen melodie (geen bestaand lied): pentatonisch, 8 maten
     mel = [0, 4, 7, 9, 7, 4, 2, 4, 0, 2, 4, 7, 9, 12, 9, 7]
-    root = 261.63
+    root = 261.63 if not sunny else 293.66
+    if mood == "night": root = 246.94
     k = 0; t = 0.0
     while t < dur + 1:
         bar = int(t / (beat * 4))
@@ -225,13 +298,16 @@ def music(dur: float, mood: str) -> np.ndarray:
         for h in (0, 0.5):
             note = mel[k % len(mel)]; k += 1
             fm = root * 2 * 2 ** (note / 12); n2 = int(beat * 0.5 * SR); i2 = int((t + h * beat) * SR)
-            b = (tone(fm, beat * 0.5) + 0.4 * tone(fm * 2.76, beat * 0.5)) * env_ad(n2, 0.002, 0.18)
+            if sunny:   # marimba: korte, houtachtige toon
+                b = (tone(fm, beat * 0.5) + 0.25 * tone(fm * 4.0, beat * 0.5)) * env_ad(n2, 0.002, 0.09)
+            else:
+                b = (tone(fm, beat * 0.5) + 0.4 * tone(fm * 2.76, beat * 0.5)) * env_ad(n2, 0.002, 0.18)
             out[i2:i2 + n2] += (b * 0.12)[: len(out) - i2]
         # sleebellen (ruis) op elke tel
         n3 = int(0.12 * SR); i3 = int(t * SR)
         rng = np.random.default_rng(k)
         hp = np.diff(rng.standard_normal(n3 + 1))
-        out[i3:i3 + n3] += (hp * env_ad(n3, 0.002, 0.04) * 0.05)[: len(out) - i3]
+        out[i3:i3 + n3] += (hp * env_ad(n3, 0.002, 0.04) * (0.02 if sunny else 0.05))[: len(out) - i3]
         t += beat
     return out[: int(dur * SR)]
 
@@ -244,7 +320,7 @@ def step_mix(ep: Path, script: dict) -> None:
     for e in tl["events"]:
         s = e.get("sound", "pop" if e["type"] == "pop" else None)
         if not s: continue
-        a = sfx(s) * e.get("gain", 1.0); i = int(e["t"] * SR)
+        a = sfx(s); a = a / max(1.0, float(np.abs(a).max()) / 0.7) * e.get("gain", 1.0); i = int(e["t"] * SR)
         fx[i:i + len(a)] += a[: len(fx) - i]
     fx = fx[:n]
     mu = music(dur, script.get("music", "xmas"))
@@ -284,7 +360,9 @@ def step_mix(ep: Path, script: dict) -> None:
                         "-movflags", "+faststart", str(fixed)], check=True)
         fixed.replace(mp4)
     # cover = gekozen frame
-    cf = int(script.get("cover_time", 1.0) * FPS)
+    ct = script.get("cover_time", 1.0)
+    if "cover_line" in script: ct = tl["lines"][script["cover_line"] - 1]["end"] + script.get("cover_dt", 0.6)
+    cf = min(tl["frames"] - 1, int(ct * FPS))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(ep / "frames" / f"f_{cf:05d}.png"), str(out / "cover.png")], check=True)
     # teksten
     cap = ep / "captions.md"
@@ -298,11 +376,12 @@ def step_mix(ep: Path, script: dict) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ep"); ap.add_argument("--from", dest="start", default="voice", choices=STEPS)
+    ap.add_argument("--to", dest="end", default="mix", choices=STEPS)
     ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
     ep = Path(a.ep).resolve()
     script = json.loads((ep / "script.json").read_text())
-    todo = STEPS[STEPS.index(a.start):]
+    todo = STEPS[STEPS.index(a.start):STEPS.index(a.end) + 1]
     if "voice" in todo: print("[1] Stemmen"); step_voice(ep, script)
     if "timing" in todo: print("[2] Timing + mondvormen"); step_timing(ep, script)
     if "timeline" in todo: print("[3] Tijdlijn"); step_timeline(ep, script)
