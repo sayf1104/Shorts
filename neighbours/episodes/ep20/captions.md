@@ -1,4 +1,4 @@
-# Captions ep20: Greenest Lawn (deel 8)
+# Captions ep20: Greenest Lawn (deel 9)
 
 ## YouTube Shorts
 Titel:
@@ -12,7 +12,7 @@ Then Doug asks one question...
 
 Is painting your lawn cheating? 👇
 
-The Neighbours, part 8. Watch them all in the playlist "The Neighbours".
+The Neighbours, part 9. Watch them all in the playlist "The Neighbours".
 
 #TheNeighbours #lawn #animation
 ```
@@ -23,13 +23,13 @@ Doug: the greenest lawn on the street. Gary: green PAINT 🟩
 Then Doug asks one question...
 
 Is painting your lawn cheating? 👇
-The Neighbours, part 8. Follow for part 9 🏡
+The Neighbours, part 9. Follow for part 10 🏡
 #lawn #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really painted his lawn to beat mine 🟩 pt. 8 #lawn #neighbours #animation #fyp
+he really painted his lawn to beat mine 🟩 pt. 9 #lawn #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

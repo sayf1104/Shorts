@@ -301,50 +301,7 @@ Very calming. Very zen 😂 Team Doug? 👇
 the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, fountain, garden
 ```
 
-# Captions ep20: Greenest Lawn (deel 8)
-
-## YouTube Shorts
-Titel:
-```
-He Painted His Lawn To Beat His Neighbour 🟩
-```
-Beschrijving:
-```
-Doug: the greenest lawn on the street. Gary: green PAINT 🟩
-Then Doug asks one question...
-
-Is painting your lawn cheating? 👇
-
-The Neighbours, part 8. Watch them all in the playlist "The Neighbours".
-
-#TheNeighbours #lawn #animation
-```
-
-## Instagram Reels
-```
-Doug: the greenest lawn on the street. Gary: green PAINT 🟩
-Then Doug asks one question...
-
-Is painting your lawn cheating? 👇
-The Neighbours, part 8. Follow for part 9 🏡
-#lawn #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
-```
-
-## TikTok
-```
-he really painted his lawn to beat mine 🟩 pt. 8 #lawn #neighbours #animation #fyp
-```
-Vastgepinde reactie:
-```
-Gary is the greenest now. Technically he won 😂👇
-```
-
-## YouTube tags
-```
-the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, lawn, garden
-```
-
-# Captions ep14: Hot Tub (deel 9)
+# Captions ep14: Hot Tub (deel 8)
 
 ## YouTube Shorts
 Titel:
@@ -358,7 +315,7 @@ Then Doug asks about the temperature...
 
 What temperature would YOU set it to? 👇
 
-The Neighbours, part 9. Watch them all in the playlist "The Neighbours".
+The Neighbours, part 8. Watch them all in the playlist "The Neighbours".
 
 #TheNeighbours #hottub #animation
 ```
@@ -369,13 +326,13 @@ Doug: a cozy little hot tub. Gary: one the size of a POOL ♨️
 Then Doug asks about the temperature...
 
 What temperature would YOU set it to? 👇
-The Neighbours, part 9. Follow for part 10 🏡
+The Neighbours, part 8. Follow for part 9 🏡
 #hottub #spa #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my hot tub ♨️ pt. 9 #hottub #neighbours #animation #fyp
+he really tried to beat my hot tub ♨️ pt. 8 #hottub #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```
@@ -385,6 +342,49 @@ Gary is fine. Probably. 🦞👇
 ## YouTube tags
 ```
 the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, hottub, spa
+```
+
+# Captions ep20: Greenest Lawn (deel 9)
+
+## YouTube Shorts
+Titel:
+```
+He Painted His Lawn To Beat His Neighbour 🟩
+```
+Beschrijving:
+```
+Doug: the greenest lawn on the street. Gary: green PAINT 🟩
+Then Doug asks one question...
+
+Is painting your lawn cheating? 👇
+
+The Neighbours, part 9. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #lawn #animation
+```
+
+## Instagram Reels
+```
+Doug: the greenest lawn on the street. Gary: green PAINT 🟩
+Then Doug asks one question...
+
+Is painting your lawn cheating? 👇
+The Neighbours, part 9. Follow for part 10 🏡
+#lawn #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
+```
+
+## TikTok
+```
+he really painted his lawn to beat mine 🟩 pt. 9 #lawn #neighbours #animation #fyp
+```
+Vastgepinde reactie:
+```
+Gary is the greenest now. Technically he won 😂👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, lawn, garden
 ```
 
 # Captions ep08: Dog Show (deel 10)
@@ -602,93 +602,7 @@ Still bouncier 😂 Agree? 👇
 the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, bouncycastle, party
 ```
 
-# Captions ep02: BBQ Battle (deel 15)
-
-## YouTube Shorts
-Titel:
-```
-He Bought The Biggest Grill In Town To Win 🔥
-```
-Beschrijving:
-```
-Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
-But Doug knows something about six o'clock...
-
-Team Gary or Team Doug?
-
-The Neighbours, part 15. Watch them all in the playlist "The Neighbours".
-
-#TheNeighbours #bbq #animation
-```
-
-## Instagram Reels
-```
-Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
-But Doug knows something about six o'clock...
-
-Team Gary or Team Doug?
-The Neighbours, part 15. Follow for part 16 🏡
-#bbq #grill #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
-```
-
-## TikTok
-```
-he really tried to out-grill me 🍔 pt. 15 #bbq #neighbours #animation #fyp
-```
-Vastgepinde reactie:
-```
-Would you have warned Gary? 👇
-```
-
-## YouTube tags
-```
-the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, bbq, grill
-```
-
-# Captions ep13: Sunflower (deel 16)
-
-## YouTube Shorts
-Titel:
-```
-He Used A Truck Of Fertilizer On One Sunflower 🌻
-```
-Beschrijving:
-```
-Doug: one perfect sunflower. Gary: a WHOLE TRUCK of fertilizer 🌻
-Then Doug asks about the birds...
-
-Did you know birds love sunflower seeds? 👇
-
-The Neighbours, part 16. Watch them all in the playlist "The Neighbours".
-
-#TheNeighbours #sunflower #animation
-```
-
-## Instagram Reels
-```
-Doug: one perfect sunflower. Gary: a WHOLE TRUCK of fertilizer 🌻
-Then Doug asks about the birds...
-
-Did you know birds love sunflower seeds? 👇
-The Neighbours, part 16. Follow for part 17 🏡
-#sunflower #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
-```
-
-## TikTok
-```
-he really tried to beat my sunflower 🌻 pt. 16 #sunflower #neighbours #animation #fyp
-```
-Vastgepinde reactie:
-```
-The birds said thank you Gary 🐦😂👇
-```
-
-## YouTube tags
-```
-the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, sunflower, garden
-```
-
-# Captions ep06: Fireworks Night (deel 17)
+# Captions ep06: Fireworks Night (deel 15)
 
 ## YouTube Shorts
 Titel:
@@ -702,7 +616,7 @@ But Doug spots a tiny problem...
 
 Happy New Year from Gary 😂 Where did he land?
 
-The Neighbours, part 17. Watch them all in the playlist "The Neighbours".
+The Neighbours, part 15. Watch them all in the playlist "The Neighbours".
 
 #TheNeighbours #fireworks #animation
 ```
@@ -713,13 +627,13 @@ Doug: one sensible firework. Gary: the BIGGEST rocket in town 🎆
 But Doug spots a tiny problem...
 
 Happy New Year from Gary 😂 Where did he land?
-The Neighbours, part 17. Follow for part 18 🏡
+The Neighbours, part 15. Follow for part 16 🏡
 #fireworks #newyear #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my firework 🎆 pt. 17 #fireworks #neighbours #animation #fyp
+he really tried to beat my firework 🎆 pt. 15 #fireworks #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```
@@ -729,6 +643,92 @@ Safety first. Always safety 🧯 Team Doug? 👇
 ## YouTube tags
 ```
 the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, fireworks, newyear
+```
+
+# Captions ep02: BBQ Battle (deel 16)
+
+## YouTube Shorts
+Titel:
+```
+He Bought The Biggest Grill In Town To Win 🔥
+```
+Beschrijving:
+```
+Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
+But Doug knows something about six o'clock...
+
+Team Gary or Team Doug?
+
+The Neighbours, part 16. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #bbq #animation
+```
+
+## Instagram Reels
+```
+Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
+But Doug knows something about six o'clock...
+
+Team Gary or Team Doug?
+The Neighbours, part 16. Follow for part 17 🏡
+#bbq #grill #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
+```
+
+## TikTok
+```
+he really tried to out-grill me 🍔 pt. 16 #bbq #neighbours #animation #fyp
+```
+Vastgepinde reactie:
+```
+Would you have warned Gary? 👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, bbq, grill
+```
+
+# Captions ep13: Sunflower (deel 17)
+
+## YouTube Shorts
+Titel:
+```
+He Used A Truck Of Fertilizer On One Sunflower 🌻
+```
+Beschrijving:
+```
+Doug: one perfect sunflower. Gary: a WHOLE TRUCK of fertilizer 🌻
+Then Doug asks about the birds...
+
+Did you know birds love sunflower seeds? 👇
+
+The Neighbours, part 17. Watch them all in the playlist "The Neighbours".
+
+#TheNeighbours #sunflower #animation
+```
+
+## Instagram Reels
+```
+Doug: one perfect sunflower. Gary: a WHOLE TRUCK of fertilizer 🌻
+Then Doug asks about the birds...
+
+Did you know birds love sunflower seeds? 👇
+The Neighbours, part 17. Follow for part 18 🏡
+#sunflower #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
+```
+
+## TikTok
+```
+he really tried to beat my sunflower 🌻 pt. 17 #sunflower #neighbours #animation #fyp
+```
+Vastgepinde reactie:
+```
+The birds said thank you Gary 🐦😂👇
+```
+
+## YouTube tags
+```
+the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime, sunflower, garden
 ```
 
 # Captions ep07: Pool Party (deel 18)

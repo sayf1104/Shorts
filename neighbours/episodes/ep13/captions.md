@@ -1,4 +1,4 @@
-# Captions ep13: Sunflower (deel 16)
+# Captions ep13: Sunflower (deel 17)
 
 ## YouTube Shorts
 Titel:
@@ -12,7 +12,7 @@ Then Doug asks about the birds...
 
 Did you know birds love sunflower seeds? 👇
 
-The Neighbours, part 16. Watch them all in the playlist "The Neighbours".
+The Neighbours, part 17. Watch them all in the playlist "The Neighbours".
 
 #TheNeighbours #sunflower #animation
 ```
@@ -23,13 +23,13 @@ Doug: one perfect sunflower. Gary: a WHOLE TRUCK of fertilizer 🌻
 Then Doug asks about the birds...
 
 Did you know birds love sunflower seeds? 👇
-The Neighbours, part 16. Follow for part 17 🏡
+The Neighbours, part 17. Follow for part 18 🏡
 #sunflower #garden #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to beat my sunflower 🌻 pt. 16 #sunflower #neighbours #animation #fyp
+he really tried to beat my sunflower 🌻 pt. 17 #sunflower #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```

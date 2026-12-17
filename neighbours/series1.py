@@ -215,7 +215,7 @@ YT_TITLE = {
 YT_TAGS = "the neighbours, gary and doug, neighbour war, neighbor, cartoon, animation, animated comedy, funny, comedy, storytime"
 
 # postvolgorde (winter vóór kerst, vuurwerk op oudejaarsavond); het deelnummer in de captions volgt deze volgorde
-POST_ORDER = [1, 5, 4, 3, 18, 11, 17, 20, 14, 8, 12, 15, 19, 16, 2, 13, 6, 7, 9, 10, 21]
+POST_ORDER = [1, 5, 4, 3, 18, 11, 17, 14, 20, 8, 12, 15, 19, 16, 6, 2, 13, 7, 9, 10, 21]
 PART = {ep: i + 1 for i, ep in enumerate(POST_ORDER)}
 
 

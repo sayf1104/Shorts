@@ -1,4 +1,4 @@
-# Captions ep02: BBQ Battle (deel 15)
+# Captions ep02: BBQ Battle (deel 16)
 
 ## YouTube Shorts
 Titel:
@@ -12,7 +12,7 @@ But Doug knows something about six o'clock...
 
 Team Gary or Team Doug?
 
-The Neighbours, part 15. Watch them all in the playlist "The Neighbours".
+The Neighbours, part 16. Watch them all in the playlist "The Neighbours".
 
 #TheNeighbours #bbq #animation
 ```
@@ -23,13 +23,13 @@ Doug: two perfect burgers. Gary: the BIGGEST grill in town 🔥
 But Doug knows something about six o'clock...
 
 Team Gary or Team Doug?
-The Neighbours, part 15. Follow for part 16 🏡
+The Neighbours, part 16. Follow for part 17 🏡
 #bbq #grill #neighbours #animation #cartoon #funny #storytime #plottwist #comedy
 ```
 
 ## TikTok
 ```
-he really tried to out-grill me 🍔 pt. 15 #bbq #neighbours #animation #fyp
+he really tried to out-grill me 🍔 pt. 16 #bbq #neighbours #animation #fyp
 ```
 Vastgepinde reactie:
 ```
